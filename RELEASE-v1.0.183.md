@@ -1,0 +1,11 @@
+# WSET v1.0.183 – Server Profile Modal Layout
+
+Baseline: WSET v1.0.182 FULL SOURCE. The approved modal is implemented in the existing Server / FTP workspace. Four sections: Tilkobling, Mapper, SMTP og webrot, Status og validering. The profile modal is wider, uses two columns on desktop, collapses to one column on smaller windows, and scrolls its body while retaining its header and action footer. All original fields, password storage and clearing controls, SSH/local directory pickers, protocol-dependent TLS/SSH fields and save/cancel behavior are preserved. Other dialogs retain their existing sizes. New UI translations are scoped to the profile dialog (NO/EN/ES).
+
+The new Test tilkobling button calls the existing serverTest for the unchanged saved profile with existing credentials. For a new/edited profile the user must save first. If a saved profile requires a password, use the existing Test under Tilkoblinger, which prompts for credentials. The modal never saves implicitly and does not alter credentials or the server-test API. Its SMTP summary only indicates whether directories have been specified and pass a preliminary syntax check, not whether the server or deployment has been verified. The existing authoritative checks remain unchanged. No new remote directory picker or server functionality.
+
+## QA
+- 51/51 targeted Node tests passed (server manager, publication, contact deployment, SMTP and package startup).
+- Four Chromium browser tests passed: new modal, server workspace, password prompt, contact deployment. The modal test covers 1440×1000, 1366×768, 900×650 and 600×700 viewports; fixed footer, protocol changes, test success/failure, dirty/new guard, preserved password options, pickers, validation summary, NO/EN/ES, save/cancel. IPC simulated; no actual server connection.
+- Electron Builder configuration and source inventory check passed. Node 22.16.0 available, below declared minimum 22.23.4. Windows NSIS build and actual server connection not performed.
+- Original files: 1409, 1404 byte-identical, 5 modified, none removed. Modified: package.json, designer/ui/index.html (version); designer/ui/server-workspace.js, designer/ui/server-workspace.css, designer/ui/app-i18n.js (profile modal and scoped translations). New browser test and two release notes. All backend/SMTP, transfer and publication engines unchanged.

@@ -1,0 +1,4112 @@
+{
+  "schema": 1,
+  "release": "1.0.391",
+  "currentNativeFixture": {
+    "id": "property.mediterranean-essence",
+    "version": "1.0.117"
+  },
+  "active": [
+    {
+      "file": "tests/account-bound-pin-v245.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/account-redesign-v229.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/acquisition-modes-v261.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_REDSP_TEST_FEED"
+      ]
+    },
+    {
+      "file": "tests/ai-analytics-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_TEST_AI_ANALYTICS_ZIP",
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_NORDIC_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-access-recovery-v1.0.150.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 11,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_CANDIDATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-area-search-v1.0.161.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_153_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-completion-v1.0.165.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_XLSX"
+      ]
+    },
+    {
+      "file": "tests/analytics-dashboard-v1.0.125.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-decoupling-v1.0.123.test.mjs",
+      "classification": "revised-contract-v276",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_MAL12_ARCHIVE",
+        "WSET_TEST_ANALYTICS_CANDIDATE_ZIP",
+        "WSET_TEST_FURNITURE_ANALYTICS_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-independent-provision-v1.0.148.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_CANDIDATE_ZIP",
+        "WSET_TEST_PCC_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-insights-v1.0.166.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-keywords-v1.0.167.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-presentation-v1.0.156.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_152_ZIP",
+        "WSET_TEST_REPORT_HTML"
+      ]
+    },
+    {
+      "file": "tests/analytics-property-resolution-v1.0.160.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-provision-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 5
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-reinstall-v281.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-reinstallation-v370.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-renderer-integrity-v1.0.89.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_LATEST_MAL01_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-reporting-v1.0.124.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 11,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-runtime-update-v1.0.163.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 18
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_151_ZIP",
+        "WSET_TEST_ANALYTICS_152_ZIP",
+        "WSET_TEST_ANALYTICS_153_ZIP",
+        "WSET_TEST_ANALYTICS_154_ZIP",
+        "WSET_TEST_ANALYTICS_155_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-runtime-update-v1.0.174.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 16
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_155_ZIP",
+        "WSET_TEST_ANALYTICS_156_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-security-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-server-automation-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-signed-release-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_CBPM_ROOT",
+        "WSET_TEST_ANALYTICS_ZIP",
+        "WSET_TEST_SECURITY_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-startup-decoupling-v374.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-visitor-kpis-v1.0.176.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/analytics-visitor-transition-v1.5.7.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 4
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_155_ZIP",
+        "WSET_TEST_ANALYTICS_156_ZIP",
+        "WSET_TEST_ANALYTICS_157_ZIP"
+      ]
+    },
+    {
+      "file": "tests/analytics-workspace-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP"
+      ]
+    },
+    {
+      "file": "tests/app-language-administration-wp03-v361.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/app-language-registry-wp01-v359.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/app-language-verification-wp04-v363.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/app-language-workspaces-wp02-v360.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/app-packaging-rc56.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "LOCALAPPDATA"
+      ]
+    },
+    {
+      "file": "tests/application-updater-rc57.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/area-subpage-navigation-v1.0.154.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_MAL12_ROOT"
+      ]
+    },
+    {
+      "file": "tests/asar-license-path-v219.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/asset-version-paths-v1.0.144.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/assigned-project-v224.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/assistant-identity-rc42.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_IDENTITY_MODULE",
+        "WSET_TEST_PUBLIC_ZIP",
+        "WSET_TEST_WEBSITE"
+      ]
+    },
+    {
+      "file": "tests/assistant-industry-v1.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/assistant-signed-release-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP",
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_RUNTIME_TEMPLATE_ZIP",
+        "WSET_TEST_SECURITY_ZIP"
+      ]
+    },
+    {
+      "file": "tests/audit-recovery-v1.0.142.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 10,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_AUDIT_AFTER",
+        "WSET_AUDIT_BEFORE",
+        "WSET_AUDIT_PROTECTION_REPORT",
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT",
+        "WSET_TEST_RENTAL_FOLDER"
+      ]
+    },
+    {
+      "file": "tests/automatic-price-integrity-v249.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 11,
+        "fail": 2,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/background-job-engine-rc4-v240.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/brand-placement-v1.0.132.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 3,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/build-release-workflow-v391.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/build-ux-v1.0.87.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/bulk-publication-v280.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/catalog-service-v320.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP CLI required for two runtime checks"
+      ]
+    },
+    {
+      "file": "tests/central-consent-consumers-v2.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_CURRENCY_ZIP",
+        "WSET_TEST_SMART_ASSISTANT_ZIP"
+      ]
+    },
+    {
+      "file": "tests/central-consent-v2.test.mjs",
+      "classification": "revised-contract-v276",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_FURNITURE_ANALYTICS_ZIP",
+        "WSET_TEST_PCC_ZIP",
+        "WSET_TEST_SECURITY_ZIP"
+      ]
+    },
+    {
+      "file": "tests/central-service-config-v310.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/chromium-locales-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/clean-license-v220.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "ULM_SOURCE"
+      ]
+    },
+    {
+      "file": "tests/coastal-lifestyle-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_COASTAL_ZIP"
+      ]
+    },
+    {
+      "file": "tests/complete-feed-automation-v382.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "PHP required for actual selective merge fixture"
+      ]
+    },
+    {
+      "file": "tests/consent-preview-recovery-v1.0.145.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_PCC_PREVIEW_TEMPLATE_ROOT",
+        "WSET_TEST_PRIVACY_130_ZIP"
+      ]
+    },
+    {
+      "file": "tests/contact-analytics-v1.0.187.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_MAL12_ZIP"
+      ]
+    },
+    {
+      "file": "tests/contact-deployment-v1.0.178.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/contact-smtp-auth-v1.0.181.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 13,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/contact-smtp-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/content-register-v1.0.81.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/content-register-v323.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP CLI required"
+      ]
+    },
+    {
+      "file": "tests/contextual-rc22.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/conversion-analytics-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 4
+      },
+      "environmentHints": [
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_CONVERSION_ANALYTICS_ZIP",
+        "WSET_TEST_NORDIC_ZIP"
+      ]
+    },
+    {
+      "file": "tests/cookie-consent-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_ESTATE_ANALYTICS_ZIP"
+      ]
+    },
+    {
+      "file": "tests/currency-core-decoupling-v1.0.111.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_CURRENCY_MODULE_ARCHIVE",
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/database-manager-v309.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/dependency-integrity-v1.0.173.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/design-rc21.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/desktop-lifecycle-v229.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/dynamic-catalog-preview-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/dynamic-content-localization-wp06.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/dynamic-real-estate-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_DYNAMIC_ZIP"
+      ]
+    },
+    {
+      "file": "tests/dynamic-template-collection-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/entity-media-storage-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/exclusive-living-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_EXCLUSIVE_ZIP",
+        "WSET_TEST_NORDIC_PREVIEW_ZIP"
+      ]
+    },
+    {
+      "file": "tests/feed-acquisition-recovery-v263.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 16,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/feed-integrity-v380.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "PHP acceptance requires PHP CLI"
+      ]
+    },
+    {
+      "file": "tests/feed-lifecycle-v285.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/feed-publication-v313.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "PHP CLI required"
+      ]
+    },
+    {
+      "file": "tests/feed-reliability-v312.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "PHP CLI required for worker and image projection tests"
+      ]
+    },
+    {
+      "file": "tests/feed-runtime-recovery-v265.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 15,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/feed-stability-v314.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "PHP CLI required for simulated PDO and local file-lock checks"
+      ]
+    },
+    {
+      "file": "tests/final-acceptance-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/ftp-access-v227.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "ULM_SOURCE",
+        "ULS_SOURCE"
+      ]
+    },
+    {
+      "file": "tests/ftp-performance-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 10,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-analytics-v1.4.test.mjs",
+      "classification": "revised-contract-v276",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_FURNITURE_ANALYTICS_ZIP"
+      ]
+    },
+    {
+      "file": "tests/furniture-archive-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-carousel-v1.0.88.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-catalog-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 10,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-database-v321.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP CLI for projection test; optional WSET_TEST_FURNITURE_DEMO_ZIP for supplied archive"
+      ]
+    },
+    {
+      "file": "tests/furniture-demo-v1.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-editor-v1.0.71.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-editor-v325.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP CLI; WSET_TEST_FURNITURE_DEMO_ZIP for supplied archive"
+      ]
+    },
+    {
+      "file": "tests/furniture-import-sync-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-independent-export-v1.0.77.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 3,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-language-preferences-v1.0.103.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-layout-parity-v1.0.72.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-private-publication-v1.0.76.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 5,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-remote-security-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-search-publication-v1.0.188.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 2,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP_BINARY",
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-selective-v1.0.81.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 4,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-single-index-v1.0.86.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-template-parity-v1.0.74.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/furniture-transfer-action-v1.0.78.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 2,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/furniture-translation-wp03.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/general-ui-translation-wp05.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/global-content-rc43.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/global-kpi-v339.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/global-performance-v256.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 12,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/granular-permissions-v230.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "ULM_SOURCE",
+        "ULS_SOURCE"
+      ]
+    },
+    {
+      "file": "tests/hero-video-standard-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/hybrid-module-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP",
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_TRANSLATION_RUNTIME_ZIP"
+      ]
+    },
+    {
+      "file": "tests/import-storage-v1.0.83.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/independent-price-sync-v254.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/inline-rc20.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/kyero-schema-partner-v1.0.201.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/language-workspace-rc32.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 2,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/large-scale-publication-v257.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/legacy-module-migration-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/license-trust-v218.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "ULM_SOURCE"
+      ]
+    },
+    {
+      "file": "tests/linked-area-navigation-v1.0.155.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_MAL12_ROOT"
+      ]
+    },
+    {
+      "file": "tests/local-feed-test-v260.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_REDSP_TEST_FEED"
+      ]
+    },
+    {
+      "file": "tests/media-lifecycle-rc31.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 3,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/media-replacement-rc30.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 7,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/media-workspace-rc29.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/mediaelx-v332.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP CLI required; full XMLReader test skips explicitly when extension missing"
+      ]
+    },
+    {
+      "file": "tests/module-adapter-decoupling-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_SECURITY_ZIP",
+        "WSET_TEST_UNIVERSAL_CBPM"
+      ]
+    },
+    {
+      "file": "tests/module-archive-startup-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/module-build-integration-v1.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/module-deployment-v1.0.190.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 41,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_ASSISTANT_NEW",
+        "WSET_TEST_ASSISTANT_OLD",
+        "WSET_TEST_SEO_MODULE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/module-deployment-v1.0.195-progress.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/module-deployment-v1.0.196-reliability.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/module-discovery-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP",
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_SECURITY_ZIP"
+      ]
+    },
+    {
+      "file": "tests/module-ftp-folders-v1.0.80.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/module-ftp-preview-v1.0.79.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/module-integration.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 4
+      },
+      "environmentHints": [
+        "WSET_REQUIRE_INTEGRATION",
+        "WSET_TEST_MODULE_ZIP",
+        "WSET_TEST_OLD_MODULE_ZIP",
+        "WSET_TEST_WEBSITE"
+      ]
+    },
+    {
+      "file": "tests/module-management-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/multi-template-qa-rc54.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/native-data-ownership-v296.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": null,
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT (required; set by --mal-root)"
+      ]
+    },
+    {
+      "file": "tests/native-final-consolidation-v300.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/native-legacy-removal-v299.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/native-property-publication-v292.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": null,
+      "environmentHints": [
+        "MAL_NATIVE_ROOT (set by --mal-root)"
+      ]
+    },
+    {
+      "file": "tests/native-publication-recovery-v298.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "MAL_NATIVE_ROOT and PHP for fixture tests"
+      ]
+    },
+    {
+      "file": "tests/native-release-candidate-v306.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/native-residual-purge-v301.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/native-residual-purge-v303.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/native-runtime-profiles-v359.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": null,
+      "environmentHints": [
+        "MAL_NATIVE_ROOT (set by --mal-root)",
+        "MAL_PREVIOUS_ROOT (optional verified older MAL fixture)"
+      ]
+    },
+    {
+      "file": "tests/native-workspace-v297.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT for MAL renderer integration"
+      ]
+    },
+    {
+      "file": "tests/new-resale-v251.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/nonblocking-publication-v243.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/nordic-industry-merge-v1.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NORDIC_ZIP"
+      ]
+    },
+    {
+      "file": "tests/nordic-modern-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/operational-dashboard-v1.0.203.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/overview-tasks-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/own-property-agent-v341.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environment": "PHP CLI; no live server"
+    },
+    {
+      "file": "tests/packaging-startup-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/page-hierarchy-v1.0.113.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_MAL12_ARCHIVE"
+      ]
+    },
+    {
+      "file": "tests/password-vault-v242.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_VAULT_MODULE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/performance-release-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_TEST_INTERACTIVE_ZIP",
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/portable-project-v223.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "LPM_SOURCE",
+        "ULM_SOURCE",
+        "WSET_TEST_EXPORT_FIXTURE",
+        "WSET_TEST_LARGE_PROJECT"
+      ]
+    },
+    {
+      "file": "tests/preview-media-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 11
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/preview-publication-wp07.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/private-provision-v1.0.126.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 10,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/production-assets-v377.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_SECURITY_SIGNED_ZIP"
+      ]
+    },
+    {
+      "file": "tests/production-export-integrity-v244.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/production-license-integration-v390.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "ULS_SOURCE for real ULS TLS fixture, openssl"
+      ]
+    },
+    {
+      "file": "tests/professional-services-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_PROFESSIONAL_ZIP"
+      ]
+    },
+    {
+      "file": "tests/program-module-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_ASSISTANT_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-archive-rc43.1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_PROJECT_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-creation-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-dashboard-rc48.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-deletion-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-integrity-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 12
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-library.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/project-lifecycle-rc50.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-model-consolidation-v302.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT for MAL-12 archive round-trip"
+      ]
+    },
+    {
+      "file": "tests/project-registry-consistency-v1.0.152.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/project-registry-task-persistence-v1.0.151.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/project-transaction-native-v1.0.142.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 19
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/project-transaction-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 9,
+        "skip": 10
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT",
+        "WSET_TEST_NATIVE_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/project-workspace-v1.0.202.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-audit-recovery-v286.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-background-rc3-v240.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-badge-ui-v385.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-broker-integration-v362.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP CLI required for PHP acceptance"
+      ]
+    },
+    {
+      "file": "tests/property-cold-queue-v264.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-developments-v235.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-dispatcher-publication-v1.0.147.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_PRIVACY_130_ZIP",
+        "WSET_TEST_PROPERTY_DISPATCHER_ASSISTANT_ZIP",
+        "WSET_TEST_PROPERTY_DISPATCHER_BASELINE_ROOT",
+        "WSET_TEST_PROPERTY_DISPATCHER_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/property-draft-editor-rc34.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-drafts-rc33.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-feed-workflow-v266.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 14,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-identity-v1.0.201.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 22,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-language-integrity-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 13,
+        "fail": 0,
+        "skip": 10
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-location-facilities-v1.0.99.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-marking-runtime-rc6e.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_MARKING_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/property-markings-rc36.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-mode-independence-v284.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-native-export-v290.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-operations-v1.0.204.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-owned-feed-rc35.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-pipeline-v282.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-publication-rc27.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-queue-collation-v386.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-queue-recovery-v262.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 24,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-register-initialization-v236.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-register-legacy-rc2-v240.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 14,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-register-reconnection-v232.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 12,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-register-retry-v285.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-registry-recovery-v264.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-separation-rc26.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-service-deployment-v307.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": [
+        "PHP CLI optional"
+      ]
+    },
+    {
+      "file": "tests/property-service-v287.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-settings-v269.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-settings-v270.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-translation-integrity-wp07a.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT",
+        "WSET_TEST_TRANSLATION_RUNTIME_ZIP"
+      ]
+    },
+    {
+      "file": "tests/property-ui-restoration-v356.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP for service acceptance test"
+      ]
+    },
+    {
+      "file": "tests/property-url-feeds-v1.0.201.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 44,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-workspace-preview-v364.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-workspace-rc25.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/property-workspace-v1.0.207.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/publication-access-v225.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/publication-access-v226.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "ULM_SOURCE",
+        "ULS_SOURCE"
+      ]
+    },
+    {
+      "file": "tests/publication-diagnostics-v1.0.146.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/publication-handler-v1.0.140.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/publication-integrity-v1.0.141.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_STAGED_PUBLIC_ZIP"
+      ]
+    },
+    {
+      "file": "tests/publication-manifest-lifecycle-v1.0.91.test.mjs",
+      "classification": "revised-contract-v276",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/publication-phase-v1.0.139.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 2,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/publication-pipeline-v1.0.85.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/publish-workspace-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 10
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/queue-category-isolation-v278.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/queue-resource-v279.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rc5-view-and-access.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rc5b-resource-scheduler.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 5,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rc5c-unified-property.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rc5d-incremental-property.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 16,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rc6b-prepared-transport.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 11,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rc6b-server-change-batch.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rc6c-runtime.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/real-estate-analytics-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP",
+        "WSET_TEST_ESTATE_ANALYTICS_ZIP",
+        "WSET_TEST_NORDIC_ZIP"
+      ]
+    },
+    {
+      "file": "tests/register-preview-v1.0.81.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rental-catalog-v1.0.135.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rental-database-v322.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "PHP CLI for validator/projection; WSET_TEST_RENTAL_DEMO_ZIP for supplied archive"
+      ]
+    },
+    {
+      "file": "tests/rental-editor-v324.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/rental-translation-wp04.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/safe-publication-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 13,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/scheduled-tasks-v316.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/section-picker-v366.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/section-presentation-v365.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/security-api-media-v375.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/security-independent-provision-v1.0.149.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 13
+      },
+      "environmentHints": [
+        "WSET_TEST_EXPORT_TREE",
+        "WSET_TEST_SECURITY_APACHE",
+        "WSET_TEST_SECURITY_LEGACY_SIGNED_ZIP"
+      ]
+    },
+    {
+      "file": "tests/security-metadata-relocation-v1.0.170.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 4
+      },
+      "environmentHints": [
+        "WSET_TEST_SECURITY_SIGNED_ZIP"
+      ]
+    },
+    {
+      "file": "tests/security-policy-publication-v1.0.175.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 7
+      },
+      "environmentHints": [
+        "WSET_TEST_SECURITY_APACHE_175",
+        "WSET_TEST_SECURITY_SIGNED_ZIP",
+        "WSET_TEST_SECURITY_LEGACY_SIGNED_ZIP"
+      ]
+    },
+    {
+      "file": "tests/security-reporting-v378.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/seo-compact-publication-v1.0.189.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/separated-property-feeds-v252.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/server-diagnostics-v317.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/server-feed-state-v258.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 10,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/server-integration-v237.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/server-lifecycle-v318.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": [
+        "PHP CLI, bash, tar"
+      ]
+    },
+    {
+      "file": "tests/server-manager-rc41.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 17,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/server-publication-rc42.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 17,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/service-item-management-v372.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_SERVICE_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/service-visibility-v373.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_VISIBILITY_TEMPLATE_ZIP",
+        "WSET_TEST_VISIBILITY_PREVIOUS_ZIP"
+      ]
+    },
+    {
+      "file": "tests/settings-ui-consistency-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/settings-workspace-rc40.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/shared-project-configuration-v319.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/smart-assistant-global-v1.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/smart-feed-operations-v268.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/split-project-archives.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 4
+      },
+      "environmentHints": [
+        "WSET_REQUIRE_INTEGRATION",
+        "WSET_TEST_WEBSITE"
+      ]
+    },
+    {
+      "file": "tests/ssh-clipboard-v387.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/ssh-terminal-v315.test.mjs",
+      "classification": "active",
+      "baseline274": null,
+      "environmentHints": []
+    },
+    {
+      "file": "tests/standalone-core-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 1,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT",
+        "WSET_TEST_NATIVE_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/standalone-ui-v1.0.82.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/step4-preview-http.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/streamlined-workflows-v248.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/styled-update-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/system-dialogs-v347.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/technical-stabilization-v1.0.143.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_FURNITURE_DEMO_ZIP",
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT",
+        "WSET_TEST_RENTAL_FOLDER"
+      ]
+    },
+    {
+      "file": "tests/template-activation-v1.0.171.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_MAL60_ZIP",
+        "WSET_TEST_MAL61_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-assistant-merge-v1.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/template-compatibility-rc51.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-content-ui-v367.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/template-content-v367.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-contract-rc44.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/template-gallery-rc49.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-in-place-v1.0.172.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 14,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/template-independence-v1.test.mjs",
+      "classification": "revised",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/template-library-rc45.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-module-contract-v1.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_ASSISTANT_ZIP",
+        "WSET_TEST_NORDIC_PREVIEW_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-progress-v1.0.168.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/template-registry-integrity-v1.0.169.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_155_ZIP",
+        "WSET_TEST_MAL61_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-renderer-rc46.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/template-runtime-decoupling-v369.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ZIP",
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT",
+        "WSET_TEST_LOCAL_TEMPLATE_ZIP",
+        "WSET_TEST_PREVIOUS_LOCAL_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-runtime-v1.0.137.test.mjs",
+      "classification": "revised-contract-v276",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_RENTAL_DEMO_ZIP",
+        "WSET_TEST_RENTAL_NEW_TEMPLATE",
+        "WSET_TEST_RENTAL_OLD_TEMPLATE"
+      ]
+    },
+    {
+      "file": "tests/template-switching-rc52.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_SWITCH_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/template-versions-rc53.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ZIP",
+        "WSET_TEST_SWITCH_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/topbar-refinement-v228.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/topbar-settings-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/transaction-integrity-v271.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/translation-engine-rc37.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/translation-module-independence-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 4
+      },
+      "environmentHints": [
+        "WSET_TEST_TRANSLATION_RUNTIME_ZIP"
+      ]
+    },
+    {
+      "file": "tests/translation-module-integration-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/translation-performance-v379.test.mjs",
+      "classification": "active-regression",
+      "automatic": true
+    },
+    {
+      "file": "tests/translation-rc38.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/translation-rc39.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 5,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/translation-registry-wp01.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/unified-auth-v222.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/unified-property-approval-v239.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 20,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/unified-property-feed-v267.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/unified-publication-v259.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_REDSP_TEST_FEED"
+      ]
+    },
+    {
+      "file": "tests/unified-rendering-v1.0.114.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/unified-rendering-v1.0.138.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT",
+        "WSET_TEST_NATIVE_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/unified-workspace-rc55.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/universal-capabilities-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_SECURITY_ZIP",
+        "WSET_TEST_UNIVERSAL_CBPM"
+      ]
+    },
+    {
+      "file": "tests/universal-document-management-v1.0.133.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_PRIVACY_130_ZIP"
+      ]
+    },
+    {
+      "file": "tests/universal-icon-selection-v371.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_ICON_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/universal-localized-settings-v1.0.119.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/universal-media-capabilities-v2.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_MEDIA_V1_ARCHIVE_DIR",
+        "WSET_MEDIA_V2_ARCHIVE_DIR",
+        "WSET_MEDIA_V2_TEMPLATE_DIR"
+      ]
+    },
+    {
+      "file": "tests/universal-media-v1.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_CURRENCY_TEMPLATE_DIR"
+      ]
+    },
+    {
+      "file": "tests/universal-module-settings-layout-v1.0.112.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/universal-module-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 2
+      },
+      "environmentHints": [
+        "WSET_TEST_SECURITY_ZIP",
+        "WSET_TEST_UNIVERSAL_CBPM"
+      ]
+    },
+    {
+      "file": "tests/universal-preview-language-v1.0.115.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_MAL12_40_ZIP",
+        "WSET_MAL12_41_ZIP",
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/universal-property-feed-v234.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 9,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/universal-rc23.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_SITE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/universal-runtime-v2.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_TEST_RUNTIME_TEMPLATE_ZIP",
+        "WSET_TEST_SECURITY_ZIP",
+        "WSET_TEST_UNIVERSAL_CBPM"
+      ]
+    },
+    {
+      "file": "tests/universal-search-publication-v1.0.184.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/universal-server-provisioning-v381.test.mjs",
+      "classification": "active"
+    },
+    {
+      "file": "tests/universal-template-v117.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 8,
+        "fail": 0,
+        "skip": 8
+      },
+      "environmentHints": [
+        "WSET_V117_ARCHIVE_ROOT",
+        "WSET_V117_STATIC_ROOT",
+        "WSET_V117_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/universal-ui-v2.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 4,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/universal-website-capabilities-v1.0.110.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/unrestricted-drafts-v329.test.mjs",
+      "classification": "active",
+      "environmentHints": [
+        "PHP CLI"
+      ]
+    },
+    {
+      "file": "tests/video-processing-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 0,
+        "skip": 3
+      },
+      "environmentHints": [
+        "WSET_V54_NEW_ARCHIVE_DIR",
+        "WSET_V54_OLD_ARCHIVE_DIR",
+        "WSET_V54_TEMPLATE_DIR"
+      ]
+    },
+    {
+      "file": "tests/video-thumbnails-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/visual-property-editor-v253.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 1
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/website-management-v1.0.153.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/website-security-integration-v1.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 6
+      },
+      "environmentHints": [
+        "WSET_TEST_ANALYTICS_ZIP",
+        "WSET_TEST_SECURITY_ANALYTICS_PRIVATE",
+        "WSET_TEST_SECURITY_ANALYTICS_PUBLIC",
+        "WSET_TEST_SECURITY_TEMPLATE_ZIP",
+        "WSET_TEST_SECURITY_ZIP"
+      ]
+    },
+    {
+      "file": "tests/workspace-bootstrap-recovery-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 6,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/workspace-language-qa-v389.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": [
+        "native template fixture"
+      ]
+    },
+    {
+      "file": "tests/workspace-login-v231.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 5,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/workspace-queue-kpi-v388.test.mjs",
+      "classification": "active",
+      "environmentHints": []
+    },
+    {
+      "file": "tests/workspace-rc18.test.mjs",
+      "classification": "fixture-dependent",
+      "baseline274": {
+        "pass": 2,
+        "fail": 2,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_NATIVE_TEMPLATE_ROOT"
+      ]
+    },
+    {
+      "file": "tests/workspace-rc47.test.mjs",
+      "classification": "review-required",
+      "baseline274": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "environmentHints": [
+        "WSET_TEST_TEMPLATE_ZIP"
+      ]
+    },
+    {
+      "file": "tests/workspace-reliability-v1.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 7,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    },
+    {
+      "file": "tests/xml-engine-step1-v240.test.mjs",
+      "classification": "active",
+      "baseline274": {
+        "pass": 83,
+        "fail": 0,
+        "skip": 0
+      },
+      "environmentHints": []
+    }
+  ],
+  "browserScripts": [
+    "tests/account-bound-pin-v245-browser.py",
+    "tests/account-redesign-v229-browser.py",
+    "tests/acquisition-ui-v261-browser.py",
+    "tests/ai-analytics-v1-browser.py",
+    "tests/analytics-ai-conversion-v1.0.164-browser.py",
+    "tests/analytics-area-search-v1.0.161-browser.py",
+    "tests/analytics-area-search-v1.0.162-browser.py",
+    "tests/analytics-compact-v1.0.157-browser.py",
+    "tests/analytics-completion-v1.0.165-browser.py",
+    "tests/analytics-dashboard-v1.0.125-browser.py",
+    "tests/analytics-insight-v1.0.166-browser.py",
+    "tests/analytics-keywords-v1.0.167-browser.py",
+    "tests/analytics-presentation-v1.0.156-browser.py",
+    "tests/analytics-refinement-v1.0.158-browser.py",
+    "tests/analytics-refinement-v1.0.159-browser.py",
+    "tests/analytics-reporting-v1.0.124-browser.py",
+    "tests/analytics-ui-consolidation-v1.0.163-browser.py",
+    "tests/analytics-visitor-kpis-v1.0.176-browser.py",
+    "tests/analytics-workspace-v1-browser.py",
+    "tests/area-subpage-navigation-v1.0.154-browser.py",
+    "tests/automatic-price-integrity-v249-browser.py",
+    "tests/brand-placement-v1.0.132-browser.py",
+    "tests/catalog-service-v320-browser.py",
+    "tests/central-service-config-v310-browser.py",
+    "tests/clean-license-v220-browser.py",
+    "tests/compact-import-v1.0.208-browser.py",
+    "tests/contact-deployment-v1.0.178-browser.py",
+    "tests/content-recovery-v326-browser.py",
+    "tests/content-register-v323-browser.py",
+    "tests/contextual-rc22-browser.py",
+    "tests/contextual-rc22-panel-browser.py",
+    "tests/conversion-analytics-v1-browser.py",
+    "tests/cookie-consent-v1-browser.py",
+    "tests/currency-core-decoupling-v1.0.111-browser.py",
+    "tests/database-manager-v309-browser.py",
+    "tests/design-rc21-browser.py",
+    "tests/editor-navigation-v1-browser.py",
+    "tests/extended-property-v333-browser.py",
+    "tests/feed-integrity-v380-browser.py",
+    "tests/feed-lifecycle-v285-browser.py",
+    "tests/feed-publication-v313-browser.py",
+    "tests/feed-reliability-v312-browser.py",
+    "tests/ftp-access-v227-browser.py",
+    "tests/ftp-performance-v1-browser.py",
+    "tests/furniture-database-v321-browser.py",
+    "tests/furniture-editor-v1.0.100-browser.py",
+    "tests/furniture-editor-v325-browser.py",
+    "tests/furniture-language-v1.0.103-browser.py",
+    "tests/furniture-media-v1.0.102-browser.py",
+    "tests/furniture-products-v1.0.101-browser.py",
+    "tests/global-content-rc43-browser.py",
+    "tests/global-content-rc43-preview-browser.py",
+    "tests/granular-permissions-v230-browser.py",
+    "tests/hybrid-module-v1-browser.py",
+    "tests/inline-rc20-bridge-browser.py",
+    "tests/inline-rc20-browser.py",
+    "tests/inline-rc20-panel-browser.py",
+    "tests/language-workspace-rc32-browser.py",
+    "tests/linked-area-navigation-v1.0.155-browser.py",
+    "tests/local-feed-ui-v260-browser.py",
+    "tests/lpm-project-import-v224-browser.py",
+    "tests/media-replacement-rc30-browser.py",
+    "tests/media-ui-v337-browser.py",
+    "tests/media-workspace-rc29-browser.py",
+    "tests/module-archive-startup-v1-browser.py",
+    "tests/module-build-integration-v1-browser.py",
+    "tests/module-deployment-v1.0.190-browser.py",
+    "tests/module-deployment-v1.0.192-settings-browser.py",
+    "tests/module-deployment-v1.0.195-progress-browser.py",
+    "tests/module-discovery-v1-browser.py",
+    "tests/module-ftp-folders-v1.0.80-browser.py",
+    "tests/module-management-v1-browser.py",
+    "tests/module-ui-consistency-v1-browser.py",
+    "tests/new-resale-v251-browser.py",
+    "tests/notification-center-v268-browser.py",
+    "tests/operational-dashboard-v1.0.203-browser.py",
+    "tests/overview-tasks-v1-browser.py",
+    "tests/overview-ui-v334-browser.py",
+    "tests/own-register-v342-browser.py",
+    "tests/page-hierarchy-v1.0.113-browser.py",
+    "tests/password-vault-v242-browser.py",
+    "tests/portable-project-v223-browser.py",
+    "tests/private-provision-v1.0.126-browser.py",
+    "tests/program-module-v1-browser.py",
+    "tests/project-creation-v1-browser.py",
+    "tests/project-dashboard-rc48-browser.py",
+    "tests/project-deletion-v1-browser.py",
+    "tests/project-lifecycle-rc50-browser.py",
+    "tests/project-registry-task-persistence-v1.0.151-browser.py",
+    "tests/project-workspace-v1.0.202-browser.py",
+    "tests/project-workspace-v224-browser.py",
+    "tests/property-audit-recovery-v286-browser.py",
+    "tests/property-category-bulk-v286-browser.py",
+    "tests/property-developments-v235-browser.py",
+    "tests/property-draft-editor-rc34-browser.py",
+    "tests/property-drafts-rc33-browser.py",
+    "tests/property-editor-ui-v344-browser.py",
+    "tests/property-editor-usability-v1.0.98-browser.py",
+    "tests/property-feed-settings-v1.0.201-browser.py",
+    "tests/property-feed-workflow-v266-browser.py",
+    "tests/property-global-selection-v291-browser.py",
+    "tests/property-import-queue-v1.0.201-browser.py",
+    "tests/property-local-files-v1.0.201-browser.py",
+    "tests/property-location-facilities-v1.0.99-browser.py",
+    "tests/property-markings-rc36-browser.py",
+    "tests/property-mode-independence-v284-browser.py",
+    "tests/property-operations-v1.0.204-browser.py",
+    "tests/property-original-workspace-v290-browser.py",
+    "tests/property-own-register-v328-browser.py",
+    "tests/property-own-workspace-v290-browser.py",
+    "tests/property-pipeline-v282-browser.py",
+    "tests/property-queue-global-v292-browser.py",
+    "tests/property-queue-timeout-v285-browser.py",
+    "tests/property-register-reconnection-v232-browser.py",
+    "tests/property-server-auth-v255-browser.py",
+    "tests/property-service-v287-browser.py",
+    "tests/property-session-cache-v281-browser.py",
+    "tests/property-settings-v269-browser.py",
+    "tests/property-settings-v270-browser.py",
+    "tests/property-translation-controls-v357-browser.py",
+    "tests/property-workspace-rc26-browser.py",
+    "tests/property-workspace-rc27-browser.py",
+    "tests/publication-workspace-v1.0.109-browser.py",
+    "tests/publication-workspace-v225-browser.py",
+    "tests/publication-workspace-v226-browser.py",
+    "tests/publish-workspace-v1-browser.py",
+    "tests/published-own-agent-v342-browser.py",
+    "tests/queue-category-isolation-v278-browser.py",
+    "tests/queue-empty-v250-browser.py",
+    "tests/rc5-queue-view-browser.py",
+    "tests/rc6c-server-browse-browser.py",
+    "tests/real-estate-analytics-v1-browser.py",
+    "tests/register-splitter-v342-browser.py",
+    "tests/rental-database-v322-browser.py",
+    "tests/rental-editor-v324-browser.py",
+    "tests/scheduled-tasks-v316-browser.py",
+    "tests/seo-compact-publication-v1.0.189-browser.py",
+    "tests/separated-property-files-v252-browser.py",
+    "tests/server-diagnostics-v317-browser.py",
+    "tests/server-integration-v237-browser.py",
+    "tests/server-lifecycle-v318-browser.py",
+    "tests/server-password-v1-browser.py",
+    "tests/server-profile-layout-v1.0.183-browser.py",
+    "tests/server-publication-rc42-browser.py",
+    "tests/server-session-history-v1.0.107-browser.py",
+    "tests/server-shell-v338-browser.py",
+    "tests/server-ui-v338-browser.py",
+    "tests/server-workspace-rc41-browser.py",
+    "tests/settings-feed-ui-v340-browser.py",
+    "tests/settings-feeds-v330-browser.py",
+    "tests/settings-ui-consistency-v1-browser.py",
+    "tests/settings-ui-v340-browser.py",
+    "tests/settings-workspace-rc40-browser.py",
+    "tests/settings-workspace-v1.0.108-browser.py",
+    "tests/shared-project-configuration-v319-browser.py",
+    "tests/smart-assistant-settings-v1-browser.py",
+    "tests/smart-assistant-settings-v1.0.197-browser.py",
+    "tests/smart-assistant-settings-v2.2-browser.py",
+    "tests/smart-feed-operations-v268-browser.py",
+    "tests/ssh-terminal-v315-browser.py",
+    "tests/step4-preview-browser.py",
+    "tests/styled-update-v1-browser.py",
+    "tests/supplier-groups-v251-browser.py",
+    "tests/system-dialogs-v347-browser.py",
+    "tests/template-compatibility-rc51-browser.py",
+    "tests/template-gallery-rc49-browser.py",
+    "tests/template-gallery-v116-browser.py",
+    "tests/template-library-rc45-browser.py",
+    "tests/template-progress-v1.0.168-browser.py",
+    "tests/template-renderer-rc46-browser.py",
+    "tests/template-switching-rc52-browser.py",
+    "tests/template-versions-rc53-browser.py",
+    "tests/topbar-refinement-v228-browser.py",
+    "tests/topbar-settings-v1-browser.py",
+    "tests/translation-language-rc38-browser.py",
+    "tests/translation-module-integration-v1-browser.py",
+    "tests/translation-rc37-browser.py",
+    "tests/ui-interaction-stability-v1.0.177-browser.py",
+    "tests/unified-auth-v222-browser.py",
+    "tests/unified-editor-v327-browser.py",
+    "tests/unified-project-dashboard-v1-browser.py",
+    "tests/unified-property-approval-v239-browser.py",
+    "tests/unified-property-feed-v267-browser.py",
+    "tests/unified-property-v342-browser.py",
+    "tests/universal-capabilities-v1-browser.py",
+    "tests/universal-document-management-v1.0.133-browser.py",
+    "tests/universal-media-capabilities-v2-browser.py",
+    "tests/universal-media-v1-browser.py",
+    "tests/universal-module-settings-layout-v1.0.112-browser.py",
+    "tests/universal-rc23-browser.py",
+    "tests/universal-ui-v2-browser.py",
+    "tests/universal-website-capabilities-v1.0.110-browser.py",
+    "tests/unrestricted-drafts-v329-browser.py",
+    "tests/video-thumbnails-v1-browser.py",
+    "tests/visual-media-picker-v1-browser.py",
+    "tests/visual-property-editor-v253-browser.py",
+    "tests/website-management-v1.0.153-browser.py",
+    "tests/workspace-rc19-browser.py",
+    "tests/workspace-rc47-browser.py",
+    "tests/workspace-reliability-v1-browser.py",
+    "tests/wysiwyg-property-v341-browser.py"
+  ],
+  "note": "All registered Node files run, including review-required; classification is triage, not exclusion. Browser scripts inventoried separately; environment hints are best-effort static detection, not complete prerequisites. Other scripts inventoried separately; historical diagnostic is not part of accepted scope.",
+  "otherScripts": [
+    {
+      "file": "tests/analytics-browser-batch-fixture.js",
+      "classification": "helper",
+      "automatic": false
+    },
+    {
+      "file": "tests/analytics-property-resolution-v1.0.160-php.py",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/analytics-rolling-sql-v1.5.2.py",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/analytics-search-keywords-v1.0.161-php.py",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/assistant-experience-v2.2-php.php",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/assistant-identity-rc42-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/assistant-industry-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/complete-feed-automation-v382-fixture.php",
+      "classification": "helper",
+      "automatic": false
+    },
+    {
+      "file": "tests/contact-analytics-v1.0.187-actual-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/conversion-analytics-v1-php.py",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/currency-core-decoupling-v1.0.111-preview-fixture.mjs",
+      "classification": "helper",
+      "automatic": false
+    },
+    {
+      "file": "tests/dependency-npm-real-v1.0.173-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/feed-stability-v314-php.php",
+      "classification": "php-unit",
+      "automatic": false
+    },
+    {
+      "file": "tests/final-renderer-matrix.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/furniture-seo-v1.0.188-actual-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/global-content-rc43-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/inline-rc20-fixture.mjs",
+      "classification": "helper",
+      "automatic": false
+    },
+    {
+      "file": "tests/language-workspace-rc32-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/media-replacement-rc30-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/mediaelx-v332-verify.php",
+      "classification": "manual",
+      "environmentHints": [
+        "CLI fixture acceptance check, invoked during server deployment"
+      ]
+    },
+    {
+      "file": "tests/module-build-integration-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/performance-benchmark-v1.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/prepared-property-transport-fixture.mjs",
+      "classification": "helper",
+      "automatic": false
+    },
+    {
+      "file": "tests/property-draft-editor-rc34-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/property-drafts-rc33-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/property-export-rc27-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/property-markings-rc36-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/property-owned-feed-rc35-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/publication-modules-v1.0.170-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/publication-phase-actual-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/publish-workspace-assistant-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/real-estate-analytics-v1-php.py",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/search-publication-v1.0.184-actual-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/seo030-actual-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/seo110-actual-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/server-publication-rc42-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/settings-workspace-rc40-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/smart-assistant-global-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/step4-preview-browser-fixture.mjs",
+      "classification": "helper",
+      "automatic": false
+    },
+    {
+      "file": "tests/template-gallery-rc49-live.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/template-module-contract-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/translation-module-import-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/translation-rc37-project-check.mjs",
+      "classification": "manual-integration",
+      "automatic": false
+    },
+    {
+      "file": "tests/universal-media-capabilities-v2-browser.mjs",
+      "classification": "manual-browser",
+      "automatic": false
+    },
+    {
+      "file": "tests/wp273-transition-diagnostic.mjs",
+      "classification": "historical-diagnostic",
+      "automatic": false
+    }
+  ],
+  "supportDirectories": [
+    "tests/fixtures",
+    "tests/helpers"
+  ]
+}

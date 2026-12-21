@@ -1,0 +1,5 @@
+PASS: empty Overview startup, recent history False
+PASS: overview card and actual subpage are separate; branch reveals all 15 detail pages without scrolling through overview cards
+PASS: 15/15 pages open their own preview routes and all 105 sections retain their visibility flags
+PASS: detail text, gallery caption, image controls and SEO use correct detail page
+PASS: search, overview access, rental hierarchy and NO/EN/ES editor labels; no browser errors

@@ -1,0 +1,8 @@
+Publisher fingerprint: 46bd23fb7c63ddd4d868dc223112e5dc721e40956d2c4f712afca3a6aa29f095
+Publisher fingerprint: 46bd23fb7c63ddd4d868dc223112e5dc721e40956d2c4f712afca3a6aa29f095
+ZIP SHA-256: 28e20c661a6483b1039a0dbf791e07f343673906fbef20a9e5b61b1e002fcb5c
+Archive:  /tmp/tmp.0GAqCBBRKr/module.zip
+    testing: modules/sdk-demo-module/assets/demo.js   OK
+    testing: modules/sdk-demo-module/module.json   OK
+    testing: modules/sdk-demo-module/signature.json   OK
+No errors detected in compressed data of /tmp/tmp.0GAqCBBRKr/module.zip.

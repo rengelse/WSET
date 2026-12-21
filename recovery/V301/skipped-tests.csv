@@ -1,0 +1,271 @@
+﻿file;test;reported_skip_reason
+acquisition-modes-v261.test.mjs;actual RedSP 500 rows: chunked local import keeps restrictions and approval routing;No explicit reason in reporter
+ai-analytics-v1.test.mjs;"1.2.0 actual module and trusted patch; no AI scope or hook when off; unapproved bytes rejected";No explicit reason in reporter
+ai-analytics-v1.test.mjs;Server consent guard, normalized event, scope and no duplicate carried preferences;No explicit reason in reporter
+ai-analytics-v1.test.mjs;"Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.2.0; ON/OFF and restore";No explicit reason in reporter
+analytics-area-search-v1.0.161.test.mjs;Actual signed module imports and provisions through unchanged approved module contract;No explicit reason in reporter
+analytics-decoupling-v1.0.123.test.mjs;full signed furniture ABI supports v1.4.1 and future release, requires trust and backend approval, preserves rollback;No explicit reason in reporter
+analytics-decoupling-v1.0.123.test.mjs;central publication keeps module retry and acknowledgement bytes, fail-closed receipt, exact signed inventory and furniture routes;No explicit reason in reporter
+analytics-decoupling-v1.0.123.test.mjs;transformed collector retries the identical event, denies before consent and stops retry immediately on revocation;No explicit reason in reporter
+analytics-decoupling-v1.0.123.test.mjs;MAL-12 actual property and AJAX sources still accept host integration;No explicit reason in reporter
+analytics-decoupling-v1.0.123.test.mjs;actual transformed PHP rejects direct collection without a central receipt before database access;No explicit reason in reporter
+analytics-independent-provision-v1.0.148.test.mjs;Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database;No explicit reason in reporter
+analytics-independent-provision-v1.0.148.test.mjs;Central installation failure rolls back and leaves private config absent;No explicit reason in reporter
+analytics-independent-provision-v1.0.148.test.mjs;Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent;No explicit reason in reporter
+analytics-presentation-v1.0.156.test.mjs;Actual signed module imports and provisions through unchanged approved module contract;No explicit reason in reporter
+analytics-provision-v1.test.mjs;"standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database";No explicit reason in reporter
+analytics-provision-v1.test.mjs;standalone rejects foreign manifest, and rolls back failed initial transfer;No explicit reason in reporter
+analytics-provision-v1.test.mjs;v49 SFTP home discovery and provisioning do not list / or parent directories;No explicit reason in reporter
+analytics-provision-v1.test.mjs;"v49 reports the exact failed write path; leaves existing website untouched";No explicit reason in reporter
+analytics-provision-v1.test.mjs;v49 refuses symlinked private storage before transferring;No explicit reason in reporter
+analytics-renderer-integrity-v1.0.89.test.mjs;Current published MAL-01 runtime can be instrumented when template archive is available;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;"Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes";No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;"Legacy consent stays unchanged; cancellation performs no writes";No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Failed HTTPS verification rolls back exact runtime and manifest;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Failed staging and wrong server identity fail without data change;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Concurrent config change during staging prevents activation;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Unknown server runtime, missing identity and plaintext FTP blocked;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Existing runtime with no configured report identity is not treated as a new install;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Absent private storage with existing runtime cannot initialize a replacement;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Wrong local report key is rejected before transfer;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Diagnostics identify exact unknown runtime files without uploads;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;1.5.5 verification failure rolls back exact runtime and manifest;No explicit reason in reporter
+analytics-runtime-update-v1.0.163.test.mjs;Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Cancellation, wrong identity, tampered runtime: never write;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Central receipt tampering blocks update;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;"HTTPS failure restores collector and ownership; database untouched";No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Upload failure and concurrent config change prevent activation;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;FTPS updates, plaintext FTP fails closed;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;"Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked";No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;"Unpinned future signed 1.5.10 accepted; numeric downgrade blocked";No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Signed no-migration contract permits exact source and approved PHP changes;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Future signed release blocked: no declaration;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Future signed release blocked: wrong source;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Future signed release blocked: schema change;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Future signed release blocked: broken consent contract;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Future signed backend can declare keyword deletion protocol without a host version pin;No explicit reason in reporter
+analytics-runtime-update-v1.0.174.test.mjs;Historical source can be verified with only new release remaining in module library;No explicit reason in reporter
+analytics-security-v1.test.mjs;actual Analytics v1.3.0 PHP rejects missing and wrong keys before database access;No explicit reason in reporter
+analytics-signed-release-v1.test.mjs;Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore;No explicit reason in reporter
+analytics-signed-release-v1.test.mjs;Signed Analytics and Website Security coexist on actual CBPM export;No explicit reason in reporter
+analytics-visitor-transition-v1.5.7.test.mjs;Actual signed v1.5.7 transition, central=false, source=missing-source-fixture;No explicit reason in reporter
+analytics-visitor-transition-v1.5.7.test.mjs;Actual signed v1.5.7 transition, central=false, source=missing-source-fixture;No explicit reason in reporter
+analytics-visitor-transition-v1.5.7.test.mjs;Actual signed v1.5.7 transition, central=true, source=missing-source-fixture;No explicit reason in reporter
+analytics-visitor-transition-v1.5.7.test.mjs;Actual signed v1.5.7 transition, central=true, source=missing-source-fixture;No explicit reason in reporter
+analytics-workspace-v1.test.mjs;Actual approved module, tamper rejection, no desktop/runtime files in deployment;No explicit reason in reporter
+analytics-workspace-v1.test.mjs;Actual NORDIC offline generation ON/OFF and restore preserve private boundary;No explicit reason in reporter
+analytics-workspace-v1.test.mjs;Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary;No explicit reason in reporter
+area-subpage-navigation-v1.0.154.test.mjs;All 15 actual area pages render their own active sections in NO/EN/ES, without overview card IDs;No explicit reason in reporter
+area-subpage-navigation-v1.0.154.test.mjs;Detail edit commands change rendered title, text and gallery captions without changing overview or sibling;No explicit reason in reporter
+area-subpage-navigation-v1.0.154.test.mjs;Page SEO and overview card remain independent of child title and sections;No explicit reason in reporter
+assistant-identity-rc42.test.mjs;Original published archive: update all existing public configurations and verify hashes;No explicit reason in reporter
+assistant-identity-rc42.test.mjs;Original module import and actual offline HTTP preview;No explicit reason in reporter
+assistant-signed-release-v1.test.mjs;Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security false, estate false;No explicit reason in reporter
+assistant-signed-release-v1.test.mjs;Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate false;No explicit reason in reporter
+assistant-signed-release-v1.test.mjs;Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate true;No explicit reason in reporter
+audit-recovery-v1.0.142.test.mjs;Actual audited MAL-12 protected package passes without allowing missing references;No explicit reason in reporter
+audit-recovery-v1.0.142.test.mjs;F07: rental planner maps six validated demo listings to private paths, manifest last;No explicit reason in reporter
+central-consent-consumers-v2.test.mjs;signed Currency module: no persistence without consent, optional persistence and revocation, conversion independent;No explicit reason in reporter
+central-consent-consumers-v2.test.mjs;"signed Assistant module: extracted actual history functions require functional consent; map category denies absent provider";No explicit reason in reporter
+central-consent-v2.test.mjs;"actual signed PCC and Analytics 1.4.0 integrate in generated HTML and PHP; exact host inventory and hooks";No explicit reason in reporter
+central-consent-v2.test.mjs;server proof rejects missing, tampered, expired, foreign, revoked and stale policy markers;No explicit reason in reporter
+central-consent-v2.test.mjs;Website Security 1.6.0 protects central-mode publication without changing exact Analytics runtime;No explicit reason in reporter
+central-consent-v2.test.mjs;actual generated collect.php rejects direct POST before parsing an event if receipt is absent;No explicit reason in reporter
+clean-license-v220.test.mjs;Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke;No explicit reason in reporter
+coastal-lifestyle-v1.test.mjs;"Actual Coastal Lifestyle imports with three covers, localized hero and editable search; AI publication gate unchanged";No explicit reason in reporter
+consent-preview-recovery-v1.0.145.test.mjs;Actual signed consent v1.3.2 and MAL-12 v1.0.58: valid project edit, active and inactive Preview and exact signed assets;No explicit reason in reporter
+contact-analytics-v1.0.187.test.mjs;Current exact SMTP endpoint retains failure handling and logs only after send success;No explicit reason in reporter
+conversion-analytics-v1.test.mjs;Actual 1.3.0 import, approved payload, contact/favourite patches and OFF;No explicit reason in reporter
+conversion-analytics-v1.test.mjs;Actual PHP consent proof, site binding, withdrawal and favourite token validation;No explicit reason in reporter
+conversion-analytics-v1.test.mjs;Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary;No explicit reason in reporter
+conversion-analytics-v1.test.mjs;"Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore";No explicit reason in reporter
+cookie-consent-v1.test.mjs;Approved 1.1.0 module: static page and dynamic shell settings, without expanding collection scope;No explicit reason in reporter
+dynamic-real-estate-v1.test.mjs;Mal 06 ZIP: three covers, video, same stable sections, editable catalogue and safety gate;No explicit reason in reporter
+exclusive-living-v1.test.mjs;Actual Exclusive template: registered, covers, independent project, editable hero, existing AI gate;No explicit reason in reporter
+exclusive-living-v1.test.mjs;Actual Nordic preview release has three valid preview images and retains the Nordic identity;No explicit reason in reporter
+final-acceptance-v1.test.mjs;Project duplication excludes case variants of private files and history without altering original;No explicit reason in reporter
+ftp-access-v227.test.mjs;Universal License Server preserves account types and supports independent FTP grant;No explicit reason in reporter
+ftp-access-v227.test.mjs;License & Product Manager preserves account types and supports independent FTP grant;No explicit reason in reporter
+furniture-analytics-v1.4.test.mjs;1.4.0 imports approved unmodified module, rejects mutated module, accepts its deployment inventory;No explicit reason in reporter
+furniture-analytics-v1.4.test.mjs;Signed furniture PHP contexts bind only verified package, page, event and site;No explicit reason in reporter
+furniture-analytics-v1.4.test.mjs;Published PHP renders correct signed catalogue/detail contexts for private catalogue without rebuilding;No explicit reason in reporter
+granular-permissions-v230.test.mjs;ULS import preserves old rights and supports staff/admin differentiation;No explicit reason in reporter
+granular-permissions-v230.test.mjs;Manager import preserves old rights and supports staff/admin differentiation;No explicit reason in reporter
+hybrid-module-v1.test.mjs;Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine;No explicit reason in reporter
+license-trust-v218.test.mjs;actual ULM 1.6.2: first-password change, local enrollment, restart without server contact;No explicit reason in reporter
+linked-area-navigation-v1.0.155.test.mjs;Actual MAL-12 links pair all 15 area cards with unique direct children;No explicit reason in reporter
+local-feed-test-v260.test.mjs;direct local test reads actual RedSP feed 500 rows, with no project writes;No explicit reason in reporter
+media-replacement-rc30.test.mjs;Sharp creates variants and preserves original, old files and project property images (optional dependency);Sharp not installed
+module-adapter-decoupling-v1.test.mjs;Actual CBPM package through common pipeline: all modules finalize before Website Security;No explicit reason in reporter
+module-deployment-v1.0.190.test.mjs;Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair;No explicit reason in reporter
+module-deployment-v1.0.190.test.mjs;v2.2 actual signed Smart Assistant: explicit publisher transition, unchanged HTML and config-only update;No explicit reason in reporter
+module-discovery-v1.test.mjs;Actual legacy ZIPs: no phantom settings, correct assistant activation, optional analytics workspace;No explicit reason in reporter
+module-integration.test.mjs;"Modul-ZIP importeres uavhengig av nettstedet; nyeste godkjente versjon velges";Historiske modul-ZIP mangler
+module-integration.test.mjs;Forhåndsvisning henter widget fra modulbiblioteket og aldri prosjektkopier;Modul-ZIP eller nettstedskilde mangler
+module-integration.test.mjs;Prosjekt-ZIP og mal-ZIP kan åpnes uten å ha Smart Assistant inne i nettstedet;Nettstedskilde mangler
+module-integration.test.mjs;Godkjent separat module ZIP har forventet manifest og kildefiler;Historisk modul-ZIP mangler
+page-hierarchy-v1.0.113.test.mjs;Real MAL-12 import, all page and section flags, independent toggle, URL persistence through save and reopen;No explicit reason in reporter
+password-vault-v242.test.mjs;Delivered Password Vault ZIP validates and installs through the existing signed release adapter;No explicit reason in reporter
+performance-release-v1.test.mjs;Actual template library coalesces concurrent lists, digest-bound thumbnail does not authorize changed archive;No explicit reason in reporter
+performance-release-v1.test.mjs;Actual dynamic renderer alias uses local homepage API and map CSP;No explicit reason in reporter
+performance-release-v1.test.mjs;Local catalogue and preview reread changed XML bytes, share no mutable cached records;No explicit reason in reporter
+portable-project-v223.test.mjs;large ZIP exceeds old 512 MiB archive limit and round-trips with bounded memory;No explicit reason in reporter
+portable-project-v223.test.mjs;portable project ZIP accepted by unchanged Universal License Server ZIP validator;No explicit reason in reporter
+portable-project-v223.test.mjs;WSET project version is authoritative on Universal License Server v1.0.1;No explicit reason in reporter
+preview-media-v1.test.mjs;Native Sharp: real pixel crops remain different and undo-safe;Sharp is not installed in this test environment
+preview-media-v1.test.mjs;Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+preview-media-v1.test.mjs;Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported;No explicit reason in reporter
+professional-services-v1.test.mjs;Actual Professional Services archive imports with covers, editable settings, localized CTAs and AI gate;No explicit reason in reporter
+program-module-v1.test.mjs;Actual Smart Assistant shares one catalogue and independent reference with program module;No explicit reason in reporter
+project-archive-rc43.1.test.mjs;Actual supplied project ZIP imports and re-exports without losing files;No explicit reason in reporter
+project-creation-v1.test.mjs;Actual template: named independent project with private metadata, stale digest blocked, original unchanged;No explicit reason in reporter
+project-dashboard-rc48.test.mjs;Actual Mal 01 project cover and local metadata excluded from export;No explicit reason in reporter
+project-deletion-v1.test.mjs;Actual template project can be deleted and restored from simulated recycle bin without changing template;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes;No explicit reason in reporter
+project-integrity-v1.test.mjs;backup checksum mismatch rejected even with freshly recalculated ZIP CRC;No explicit reason in reporter
+project-integrity-v1.test.mjs;"cleanup preserves references, originals and old model history; quarantine recoverable";No explicit reason in reporter
+project-lifecycle-rc50.test.mjs;Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual TEMPLATE: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual NORDIC: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual EXCLUSIVE: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual PROFESSIONAL: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual COASTAL: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual DYNAMIC: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual EXPLORER: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual CINEMATIC: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual INTERACTIVE: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-native-v1.0.142.test.mjs;Actual EDITORIAL: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual TEMPLATE: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual NORDIC: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual EXCLUSIVE: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual PROFESSIONAL: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual COASTAL: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual DYNAMIC: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual EXPLORER: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual CINEMATIC: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual INTERACTIVE: save, stale revision protection and independent validated copy;No explicit reason in reporter
+project-transaction-v1.test.mjs;Actual EDITORIAL: save, stale revision protection and independent validated copy;No explicit reason in reporter
+property-dispatcher-publication-v1.0.147.test.mjs;Actual MAL-12 staging, signed consent, all property PHP routes and strict post-insertion layout and resource verification;No explicit reason in reporter
+property-draft-editor-rc34.test.mjs;RC34 real image conversion, private storage and unchanged original;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual TEMPLATE: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual NORDIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual EXCLUSIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual PROFESSIONAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual COASTAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual DYNAMIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual EXPLORER: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual CINEMATIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual INTERACTIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-language-integrity-v1.test.mjs;Actual EDITORIAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard;No explicit reason in reporter
+property-marking-runtime-rc6e.test.mjs;RC6-E actual MAL package: all three publication runtime files compile idempotently;No explicit reason in reporter
+publication-access-v226.test.mjs;Universal License Server imports additions without overwriting existing matrix;No explicit reason in reporter
+publication-access-v226.test.mjs;License & Product Manager imports additions without overwriting existing matrix;No explicit reason in reporter
+publication-integrity-v1.0.141.test.mjs;Actual MAL-12 staged archive: version all known public entrypoints and verify package hashes;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual TEMPLATE: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual NORDIC: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual EXCLUSIVE: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual PROFESSIONAL: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual COASTAL: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual DYNAMIC: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual EXPLORER: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual CINEMATIC: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual INTERACTIVE: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+publish-workspace-v1.test.mjs;Actual EDITORIAL: offline generation → verified Publish, backup, split ZIP and restore;No explicit reason in reporter
+real-estate-analytics-v1.test.mjs;Actual 1.1.0 import, exact version hashes, distinct legacy support, mixed archive rejected;No explicit reason in reporter
+real-estate-analytics-v1.test.mjs;Actual renderer instrumentation, explicit search form, PHP syntax and module boundary;No explicit reason in reporter
+real-estate-analytics-v1.test.mjs;Actual NORDIC offline generation ON/OFF and restore preserve private boundary;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Signed module: install on empty webroot, repair, preserve website, restore absent original;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;"Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original";No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Failed live verification rolls back all changes: fail500;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Failed live verification rolls back all changes: wronghost;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Failed live verification rolls back all changes: unprotected;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Failed live verification rolls back all changes: noheaders;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Unknown directives, linked files and externally modified policy fail closed;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;First website publication after install preserves protection and rollback retains new website baseline;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Asset ownership: audit-only security keeps host-versioned assets byte-identical;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Actual exported website: core-versioned HTML/PHP resources and audit-only preservation;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Actual local Apache/PHP with exported website: independent installation and exact rollback;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;Empty webroot: expected disabling and restoring directory listing is permitted;No explicit reason in reporter
+security-independent-provision-v1.0.149.test.mjs;A real indexed website must not unexpectedly become forbidden;No explicit reason in reporter
+security-metadata-relocation-v1.0.170.test.mjs;Signed audit-only runtime relocates only known metadata, preserves exact bytes, excludes both private metadata files from transfer;No explicit reason in reporter
+security-metadata-relocation-v1.0.170.test.mjs;"Referenced or unknown structure metadata is not silently removed {""referenced"":true}";No explicit reason in reporter
+security-metadata-relocation-v1.0.170.test.mjs;"Referenced or unknown structure metadata is not silently removed {""invalid"":true}";No explicit reason in reporter
+security-metadata-relocation-v1.0.170.test.mjs;Conflicting private metadata fails closed;No explicit reason in reporter
+security-policy-publication-v1.0.175.test.mjs;Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade;No explicit reason in reporter
+security-policy-publication-v1.0.175.test.mjs;Missing declared header rolls back policy installation and leaves existing website intact;No explicit reason in reporter
+security-policy-publication-v1.0.175.test.mjs;"Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original";No explicit reason in reporter
+security-policy-publication-v1.0.175.test.mjs;Signed descriptor bytes cannot be edited without invalidating signature;No explicit reason in reporter
+security-policy-publication-v1.0.175.test.mjs;Missing local approval prevents preserving untrusted remote extended policy;No explicit reason in reporter
+security-policy-publication-v1.0.175.test.mjs;"Post-publication missing headers are reported separately; committed content is not rolled back";No explicit reason in reporter
+security-policy-publication-v1.0.175.test.mjs;Real local Apache: extended policy headers and rollback preserve static website;No explicit reason in reporter
+split-project-archives.test.mjs;Komplett prosjekt-ZIP kan eksporteres, importeres, redigeres, lagres og eksporteres igjen;No explicit reason in reporter
+split-project-archives.test.mjs;"Mal-ZIP utelater XML og lokale eiendomsbilder; prosjekt-ZIP beholder dem";No explicit reason in reporter
+split-project-archives.test.mjs;Forhåndsvisning med importert prosjekt viser ansatte og bildefiler uten å kjøre Astro;No explicit reason in reporter
+split-project-archives.test.mjs;Utrygg ZIP-sti blir avvist uten filutpakking;No explicit reason in reporter
+standalone-core-v1.test.mjs;"Actual template import and demo content are external; template export drops project module binding";No explicit reason in reporter
+technical-stabilization-v1.0.143.test.mjs;F23 and F24 actual rental demo, conflict validation and actual PHP reader boundary;No explicit reason in reporter
+technical-stabilization-v1.0.143.test.mjs;F25 real native target and selected register furniture data remain independent;No explicit reason in reporter
+template-activation-v1.0.171.test.mjs;"Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved";No explicit reason in reporter
+template-activation-v1.0.171.test.mjs;Native Windows: child holds project working directory throughout successful in-place activation;No explicit reason in reporter
+template-contract-rc44.test.mjs;Actual native project: import, reopen, save as and export preserve identity and data;No explicit reason in reporter
+template-contract-rc44.test.mjs;Actual native template: import, reopen, save as and export preserve identity and data;No explicit reason in reporter
+template-registry-integrity-v1.0.169.test.mjs;Actual signed Analytics 1.5.5 stays trusted throughout both template IPC operations and dry publication with MAL-12 .61 adapters;No explicit reason in reporter
+template-registry-integrity-v1.0.169.test.mjs;"Revoked module approval fails at inspection before copying, npm/build or activation; original unchanged";No explicit reason in reporter
+template-versions-rc53.test.mjs;Real folder sync: new archive, removal, version conflict, unchanged projects and original ZIP;No explicit reason in reporter
+template-versions-rc53.test.mjs;Real template update uses existing staged transaction, records update, rollback restores version;Native template archive missing
+translation-module-independence-v1.test.mjs;Actual approved module ZIP provides independent runtime, original settings and diagnostics without host runtime;No explicit reason in reporter
+translation-module-independence-v1.test.mjs;"Import and selection never execute unapproved v2 code; a forged receipt and trust override cannot replace the built-in digest";No explicit reason in reporter
+translation-module-independence-v1.test.mjs;"A future compatible runtime can be approved by independent digest without changing WSET; revocation fails closed";No explicit reason in reporter
+translation-module-independence-v1.test.mjs;"Contract v2 requires one bounded runtime payload and cannot introduce extra files; v1 still rejects executable code";No explicit reason in reporter
+unified-publication-v259.test.mjs;real RedSP feed: 500 rows, unchanged 69 restrictions, 431 routed only to server batches;No explicit reason in reporter
+unified-rendering-v1.0.138.test.mjs;Actual MAL-12 library archive and project sources have identical technical inventory;No explicit reason in reporter
+unified-workspace-rc55.test.mjs;Actual Mal 01: save and switch backups in central workspace survive move and rollback;No explicit reason in reporter
+universal-capabilities-v1.test.mjs;Actual CBPM export: new module transformation and existing Website Security, verified final hashes;No explicit reason in reporter
+universal-document-management-v1.0.133.test.mjs;Signed Privacy 1.3.0: import, catalogue, approval, preview/publication parity and new language gate;No explicit reason in reporter
+universal-module-v1.test.mjs;New signed security version uses same host runtime contract without pin update;No explicit reason in reporter
+universal-module-v1.test.mjs;Actual CBPM deployment pair: generic signed extension, manifest and package verification;No explicit reason in reporter
+universal-runtime-v2.test.mjs;Actual CBPM package: runtime private/public data, manifest, and direct publication plan;No explicit reason in reporter
+universal-runtime-v2.test.mjs;Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure;No explicit reason in reporter
+universal-runtime-v2.test.mjs;Actual CBPM + approved v2 PHP module + existing Website Security: final private and public integrity;No explicit reason in reporter
+universal-template-v117.test.mjs;REAL WASM security and resource gate;No explicit reason in reporter
+universal-template-v117.test.mjs;MAL-01 raw parity, annotated Preview and static publication shell [trusted fixture harness only];No explicit reason in reporter
+universal-template-v117.test.mjs;MAL-02 raw parity, annotated Preview and static publication shell [trusted fixture harness only];No explicit reason in reporter
+universal-template-v117.test.mjs;MAL-03 raw parity, annotated Preview and static publication shell [trusted fixture harness only];No explicit reason in reporter
+universal-template-v117.test.mjs;MAL-12 raw parity, annotated Preview and static publication shell [trusted fixture harness only];No explicit reason in reporter
+universal-template-v117.test.mjs;actual four template ZIP imports plus previously unknown v2 template ZIP and changed renderer version;No explicit reason in reporter
+universal-template-v117.test.mjs;actual missing-runtime failure is visible in project Preview and gallery;No explicit reason in reporter
+universal-template-v117.test.mjs;REAL WASM Unicode hyphen regression, through the universal compiler;No explicit reason in reporter
+video-processing-v1.test.mjs;Ten actual template validators match WSET on real valid and invalid hero video paths;No explicit reason in reporter
+video-processing-v1.test.mjs;CBPM update with imported video and private original retains user data and permits template validation;No explicit reason in reporter
+video-processing-v1.test.mjs;All ten templates preserve video URLs during actual public organization, including retry;No explicit reason in reporter
+website-security-integration-v1.test.mjs;Import is explicit and payload tampering fails even with valid ZIP CRC;No explicit reason in reporter
+website-security-integration-v1.test.mjs;Protection, private manifest, local report, Publish/Backup, transfer and restore;No explicit reason in reporter
+website-security-integration-v1.test.mjs;Critical leak blocks protection and reports without changing input;No explicit reason in reporter
+website-security-integration-v1.test.mjs;Actual CBPM offline generation through WSET, security ON, Analytics false;No explicit reason in reporter
+website-security-integration-v1.test.mjs;Actual CBPM offline generation through WSET, security ON, Analytics true;No explicit reason in reporter
+website-security-integration-v1.test.mjs;Actual Analytics 1.3.0 staged CBPM pair: protect and validate trusted publication bytes;No explicit reason in reporter

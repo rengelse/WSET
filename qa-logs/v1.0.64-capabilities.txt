@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: Previously unknown signed module: explicit HTTPS action, encrypted credential, numeric report only, key revocation
+ok 1 - Previously unknown signed module: explicit HTTPS action, encrypted credential, numeric report only, key revocation
+  ---
+  duration_ms: 156.388351
+  type: 'test'
+  ...
+# Subtest: New signed version cannot inherit old credential; input cannot choose a URL
+ok 2 - New signed version cannot inherit old credential; input cannot choose a URL
+  ---
+  duration_ms: 85.712519
+  type: 'test'
+  ...
+# Subtest: Invalid HTTP manifest and permission combinations rejected before import
+ok 3 - Invalid HTTP manifest and permission combinations rejected before import
+  ---
+  duration_ms: 4.642238
+  type: 'test'
+  ...
+# Subtest: Host HTTPS broker pins public address and denies private, mixed DNS, redirects, large and malformed responses
+ok 4 - Host HTTPS broker pins public address and denies private, mixed DNS, redirects, large and malformed responses
+  ---
+  duration_ms: 11.674712
+  type: 'test'
+  ...
+# Subtest: Signed package transformation: own namespace, exact hash, no secret export, atomic failure
+ok 5 - Signed package transformation: own namespace, exact hash, no secret export, atomic failure
+  ---
+  duration_ms: 49.502994
+  type: 'test'
+  ...
+# Subtest: Transformation cannot overwrite settings, escape namespace or run in read-only phase
+ok 6 - Transformation cannot overwrite settings, escape namespace or run in read-only phase
+  ---
+  duration_ms: 2.855238
+  type: 'test'
+  ...
+# Subtest: Unauthenticated HTTPS report needs no secret; copied project root has no report
+ok 7 - Unauthenticated HTTPS report needs no secret; copied project root has no report
+  ---
+  duration_ms: 104.556466
+  type: 'test'
+  ...
+# Subtest: Actual CBPM export: new module transformation and existing Website Security, verified final hashes
+ok 8 - Actual CBPM export: new module transformation and existing Website Security, verified final hashes
+  ---
+  duration_ms: 5843.629228
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6363.31415

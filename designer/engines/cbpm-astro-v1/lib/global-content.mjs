@@ -44,9 +44,14 @@ export function applyGlobalMarkup(html,site,locale,{strict=false}={}){
    footer=footer.replace(/<p class="footer-intro">[\s\S]*?<\/p>/,()=>f.showIntro&&pick(f.intro,site,locale).trim()?`<p class="footer-intro">${esc(pick(f.intro,site,locale))}</p>`:'');
    footer=footer.replace(/(<div class="footer-col"><h4>[^<]*<\/h4>)<span class="footer-link">([\s\S]*?)<\/span><span class="footer-link">[\s\S]*?<\/span>/,(_m,start,area)=>start+`<span class="footer-link">${f.useBrandArea?esc(site.brand?.area||''):area}</span>`+(f.showContact&&pick(f.contact,site,locale).trim()?`<span class="footer-link">${esc(pick(f.contact,site,locale))}</span>`:''));
    const extra=pick(f.extra,site,locale),brand=site.brand||{};const copy=f.showCopyright?`<span>© ${f.showYear?new Date().getFullYear()+' · ':''}${esc(brand.shortName||'CBPM')} · ${esc(brand.displayName||'Costa Blanca Property Management')}</span>`:'';
-   footer=footer.replace(/<div class="footer-bottom">[\s\S]*?<\/div>/,()=>copy||f.showExtra&&extra.trim()?`<div class="footer-bottom">${copy}${f.showExtra&&extra.trim()?`<span>${esc(extra)}</span>`:''}</div>`:'');
+   const bottomText=copy+(f.showExtra&&extra.trim()?`<span>${esc(extra)}</span>`:'');
+   // Native footers may have a nested legal-link group after the copyright.
+   // Replace only direct text spans; never consume the closing tag of the group.
+   const nestedBottom=/<div class="footer-bottom">(?:\s*<span\b[^>]*>[\s\S]*?<\/span>\s*)*(?=<div\b)/;
+   if(nestedBottom.test(footer))footer=footer.replace(nestedBottom,()=>'<div class="footer-bottom">'+bottomText);
+   else footer=footer.replace(/<div class="footer-bottom">[\s\S]*?<\/div>/,()=>bottomText?`<div class="footer-bottom">${bottomText}</div>`:'');
   }
-  if(g.legal?.configured){const {links,dialogs}=docsMarkup(site,locale);const pattern=/<button\b[^>]*data-modal="legal"[^>]*>[\s\S]*?<\/button>/i;if(strict&&!pattern.test(footer))throw Error('Ukjent juridisk lenke i Mal 01.');footer=footer.replace(pattern,()=>links).replace('</footer>',()=>dialogs+'</footer>');}
+  if(g.legal?.configured){const {links,dialogs}=docsMarkup(site,locale);const pattern=/<button\b[^>]*data-modal="legal"[^>]*>[\s\S]*?<\/button>/i;if(pattern.test(footer))footer=footer.replace(pattern,()=>links);else if(/<div class="essence-footer-legal">/.test(footer))footer=footer.replace('<div class="essence-footer-legal">',()=>'<div class="essence-footer-legal">'+links);else if(strict)throw Error('Ukjent juridisk lenke i bunntekst.');footer=footer.replace('</footer>',()=>dialogs+'</footer>');}
   return footer;
  });
  if(strict&&!matched)throw Error('Ukjent bunntekst i Mal 01.');return html;

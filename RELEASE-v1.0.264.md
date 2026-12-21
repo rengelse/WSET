@@ -1,0 +1,16 @@
+# WP03 – WSET v1.0.264 / MAL-12 v1.0.90
+
+Testkandidat, ikke produksjonsgodkjent. Basis: WSET v1.0.263 og MAL-12 v1.0.89. F01–F27, 58 pipelines, 132 akseptansescenarier beholdt. Ingen punkter lukket. F27 kun eventuell backup av egne annonser; ingen ny backupmodul. Prioritet videreført fra WP02.
+
+## WP03
+- F12: Behold gjeldende WSET/PHP-nettsidepolicy, samkjør MAL-JS og valider restriksjonsgrupper. 64 binære kombinasjoner i JS; PHP DOM-matrisen ikke kjørt. Eksakte RedSP-vilkår ikke verifisert.
+- F13: Felles alias-/referanseregler, permanente ID-er og duplikatfeil; legitim utviklingsreferanse beholdes. Ingen automatisk merge.
+- F14/F16: Tillatte registerdelta for automatiske pris-/restriksjonsendringer, avvisning av dupliserte linkmål, ugyldig pris, feil kilde eller hash. F20: egne annonser kun Existing; leverandørmutasjoner skal ikke endre egne eller andre leverandørers boliger.
+- F15: Vellykket server-feedmetadata og snapshot i samme transaksjon som registeroppdatering; journal/rollback deltestet. Full commit/avbruddstest åpen.
+- F26: Behold automatisk RedSP-solgt ved gyldig komplett feed, manuell Sett tilgjengelig og øvrige leverandørers eksisterende arbeidsflyt; tilbakeføring krever gyldig status/restriksjon. Komplett feed og fullstendighet ikke E2E-verifisert.
+
+## Ekstra retting etter brukerens praktiske test av v263
+Bruker rapporterer feil ved lagring av Automatisk via WSET og tom Eiendomsfeed. Reproduserte gjenværende cold-start-mekanismen: serveren har sist validerte XML, men readiness/refreshRequired avviser nedlasting før visning når lokal cache mangler. WSET leser nå et separat readOnly-flagget server-snapshot med bekreftet kildeidentitet og siste SHA-256, også ved publiseringssperre. PHP readOnly-lesing krever at filens digest stemmer med siste validerte digest, men ikke publiseringsberedskap. Vanlige skriveoperasjoner har fortsatt streng preflight. Ingen ny lokal backup, ingen ny innhenting ved kølesing. Når serveren mangler validert feed eller riktig kilde kan ikke WSET vise data; dette er ukjent, ikke bekreftet tom kø. Feilmeldinger i innstillingsflyt beskriver konkret API-støtte fremfor MAL-designversjon. Bytte server→WSET→manuell er testet direkte mot PHP-lagringsfunksjonen med samme URL og kode. Faktisk feilårsak hos bruker kan ikke fastslås uten autentisert respons fra webhotell. PHP-patch er nødvendig for den nye readOnly-oppførselen ved refreshRequired; eldre PHP vil fortsatt kunne avvise denne lesingen. Ingen behov for å bytte designmal.
+
+## Tester etter siste kodeendring
+WSET full: 1578 totalt, 1208 bestått, 104 feilet, 266 hoppet over. Tidligere v263: 1565 / 1197 / 102 / 266. 13 nye tester bestått; de to nye feilende testene er ordlydskontrakter som forventer "installere" eller "v1.0.72". Ingen tester omskrevet; 102 tidligere feil beholdt. Målrettet WSET: 53/53. MAL full: 253 totalt, 245 bestått, 0 feilet, 8 hoppet over. Målrettet PHP/JS: 12 bestått, 1 hoppet over. PHP DOM/XMLReader-matrise blokkert. Node 22.16.0 under minstekrav 22.23.4, PHP 8.4.24 uten DOM/XMLReader/cURL. Reell HTTP/PHP, Windows/Electron, leverandørdata, pris- og publiseringstransaksjon E2E ikke verifisert. F01–F05 fortsatt åpne etter brukerens tilbakemelding; WP04 ikke godkjent for oppstart før praktisk kontroll.

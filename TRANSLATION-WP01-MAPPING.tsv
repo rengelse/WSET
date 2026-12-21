@@ -1,0 +1,506 @@
+Area	Source file	Source field	Existing registry key	Norwegian	English
+furniture	src/lib/furniture-pages.mjs	demoNotice	ui.furniture.demoNotice	DEMO · Fiktiv pakke. Bilder, innhold og priser er kun eksempler – ikke et faktisk tilbud.	DEMO · Fictional package. Photos, contents and prices are examples, not a real offer.
+furniture	src/lib/furniture-pages.mjs	demoInquiry	ui.furniture.demoInquiry	Kontakt oss (DEMO)	Contact us (DEMO)
+furniture	src/lib/furniture-pages.mjs	kicker	ui.furniture.kicker	MØBLER & INTERIØR	FURNITURE & INTERIORS
+furniture	src/lib/furniture-pages.mjs	heading	ui.furniture.heading	Innflyttingsklare møbelpakker for Costa Blanca	Ready-to-move-in furniture packages for Costa Blanca
+furniture	src/lib/furniture-pages.mjs	intro	ui.furniture.intro	Gjennomtenkte møbel- og interiørpakker, tilpasset ditt nye hjem på Costa Blanca. Se hva som inngår og be om et personlig tilbud.	Thoughtfully curated furniture and interior packages for your new Costa Blanca home. Explore what is included and request a personalised quote.
+furniture	src/lib/furniture-pages.mjs	all	ui.furniture.all	Alle	All
+furniture	src/lib/furniture-pages.mjs	complete	ui.furniture.complete	Komplett	Complete
+furniture	src/lib/furniture-pages.mjs	indoor	ui.furniture.indoor	Innendørs	Indoor
+furniture	src/lib/furniture-pages.mjs	outdoor	ui.furniture.outdoor	Utendørs	Outdoor
+furniture	src/lib/furniture-pages.mjs	premium	ui.furniture.premium	Premium	Premium
+furniture	src/lib/furniture-pages.mjs	rental	ui.furniture.rental	Utleie	Rental
+furniture	src/lib/furniture-pages.mjs	other	ui.furniture.other	Annet	Other
+furniture	src/lib/furniture-pages.mjs	packages	ui.furniture.packages	møbelpakker	furniture packages
+furniture	src/lib/furniture-pages.mjs	view	ui.furniture.view	Se pakken	View package
+furniture	src/lib/furniture-pages.mjs	from	ui.furniture.from	fra	from
+furniture	src/lib/furniture-pages.mjs	price	ui.furniture.price	Pris på forespørsel	Price on request
+furniture	src/lib/furniture-pages.mjs	bedrooms	ui.furniture.bedrooms	soverom	bedrooms
+furniture	src/lib/furniture-pages.mjs	rooms	ui.furniture.rooms	rom	rooms
+furniture	src/lib/furniture-pages.mjs	included	ui.furniture.included	Innhold	Contents
+furniture	src/lib/furniture-pages.mjs	main	ui.furniture.main	Om pakken	About the package
+furniture	src/lib/furniture-pages.mjs	options	ui.furniture.options	Tilvalg	Options
+furniture	src/lib/furniture-pages.mjs	delivery	ui.furniture.delivery	Levering	Delivery
+furniture	src/lib/furniture-pages.mjs	faq	ui.furniture.faq	Spørsmål & svar	FAQ
+furniture	src/lib/furniture-pages.mjs	quote	ui.furniture.quote	Be om tilbud	Request a quote
+furniture	src/lib/furniture-pages.mjs	compare	ui.furniture.compare	Sammenlign pakker	Compare packages
+furniture	src/lib/furniture-pages.mjs	contact	ui.furniture.contact	Kontakt oss	Contact us
+furniture	src/lib/furniture-pages.mjs	details	ui.furniture.details	Komplett innredning tilpasset din bolig	Furniture for your Costa Blanca home
+furniture	src/lib/furniture-pages.mjs	installation	ui.furniture.installation	Montering	Installation
+furniture	src/lib/furniture-pages.mjs	yes	ui.furniture.yes	inkludert	included
+furniture	src/lib/furniture-pages.mjs	custom	ui.furniture.custom	Tilpasningsmuligheter	Customise
+furniture	src/lib/furniture-pages.mjs	empty	ui.furniture.empty	Her kommer møbelpakkene når de er publisert i WSET.	Packages will appear here once published in WSET.
+furniture	src/lib/furniture-pages.mjs	benefit	ui.furniture.benefit	Mer enn bare møbler	More than furniture
+furniture	src/lib/furniture-pages.mjs	benefitText	ui.furniture.benefitText	Én oversiktlig løsning fra valg av stil til en møblert bolig. Innhold, pris og leveringsvilkår avklares for hver enkelt pakke.	An easy solution from choosing your style to a furnished home. Package contents, price and delivery terms are confirmed individually.
+furniture	src/lib/furniture-pages.mjs	notSet	ui.furniture.notSet	Dette er en forespørsel – ikke en bestilling.	This is an enquiry, not an order.
+furniture	src/lib/furniture-pages.mjs	images	ui.furniture.images	Bilder	Photos
+furniture	src/lib/furniture-pages.mjs	showAll	ui.furniture.showAll	Se alle bilder	View all photos
+furniture	src/lib/furniture-pages.mjs	back	ui.furniture.back	Alle møbelpakker	All furniture packages
+furniture	src/lib/furniture-pages.mjs	style	ui.furniture.style	Designuttrykk	Style
+furniture	src/lib/furniture-pages.mjs	linked	ui.furniture.linked	Kan kombineres med bolig	Can complement a property
+furniture	src/lib/furniture-pages.mjs	property	ui.furniture.property	Boligreferanse	Property reference
+furniture	src/lib/furniture-pages.mjs	noPackages	ui.furniture.noPackages	Ingen publiserte møbelpakker ennå.	No published furniture packages yet.
+furniture	src/lib/furniture-pages.mjs	supplier	ui.furniture.supplier	Leverandør	Supplier
+furniture	src/lib/furniture-pages.mjs	content	ui.furniture.content	Dette inngår	What is included
+furniture	src/lib/furniture-pages.mjs	faqTitle	ui.furniture.faqTitle	Ofte stilte spørsmål	Frequently asked questions
+furniture	src/lib/furniture-pages.mjs	next	ui.furniture.next	Neste bilde	Next photo
+furniture	src/lib/furniture-pages.mjs	prev	ui.furniture.prev	Forrige bilde	Previous photo
+furniture	src/lib/furniture-pages.mjs	previousPackage	ui.furniture.previousPackage	Forrige møbelpakke	Previous furniture package
+furniture	src/lib/furniture-pages.mjs	nextPackage	ui.furniture.nextPackage	Neste møbelpakke	Next furniture package
+furniture	src/lib/furniture-pages.mjs	gallery	ui.furniture.gallery	Bildegalleri	Photo gallery
+furniture	src/lib/furniture-pages.mjs	close	ui.close.faa44301	Lukk	Close
+furniture	src/lib/furniture-pages.mjs	consult	ui.furniture.consult	Usikker på hvilken pakke som passer?	Need help choosing?
+furniture	src/lib/furniture-pages.mjs	consultText	ui.furniture.consultText	Fortell oss litt om boligen, så hjelper vi deg videre.	Tell us about your property and we will help you decide.
+furniture	src/lib/furniture-pages.mjs	suit	ui.furniture.suit	Passer til	Suitable for
+furniture	src/lib/furniture-pages.mjs	print	ui.furniture.print	Skriv ut / lagre som PDF	Print / save as PDF
+furniture	src/lib/furniture-pages.mjs	disclaimer	ui.furniture.disclaimer	Pris og innhold må bekreftes ved forespørsel. Endringer og lagerstatus kan påvirke endelig tilbud.	Prices and contents must be confirmed upon enquiry. Availability and substitutions can affect the final offer.
+furniture.product	src/lib/furniture-pages.mjs	lines	ui.furniture.product.lines	produkter	products
+furniture.product	src/lib/furniture-pages.mjs	pieces	ui.furniture.product.pieces	stk.	pcs
+furniture.product	src/lib/furniture-pages.mjs	qty	ui.furniture.product.qty	Antall	Quantity
+furniture.product	src/lib/furniture-pages.mjs	unit	ui.furniture.product.unit	Enhetspris	Unit price
+furniture.product	src/lib/furniture-pages.mjs	included	ui.furniture.product.included	Dette følger med	Included in this package
+furniture.product	src/lib/furniture-pages.mjs	more	ui.furniture.product.more	m.m.	and more
+furniture.toolbar	public/furniture-packages.js	heading	ui.furniture.toolbar.heading	Våre boligpakker	Our home packages
+furniture.toolbar	public/furniture-packages.js	kicker	ui.furniture.toolbar.kicker	Interiør & husholdning	Interiors & household
+furniture.toolbar	public/furniture-packages.js	complete	ui.furniture.toolbar.complete	Komplette pakker	Complete packages
+furniture.toolbar	public/furniture-packages.js	completeText	ui.furniture.toolbar.completeText	Møbler, interiør og husholdningsutstyr	Furniture, interiors and household essentials
+furniture.toolbar	public/furniture-packages.js	custom	ui.furniture.toolbar.custom	Tilpasningsmuligheter	Customisation
+furniture.toolbar	public/furniture-packages.js	customText	ui.furniture.toolbar.customText	Tilpasset boligen og dine behov	Tailored to your home and needs
+furniture.toolbar	public/furniture-packages.js	delivery	ui.furniture.toolbar.delivery	Levering og montering	Delivery and installation
+furniture.toolbar	public/furniture-packages.js	deliveryText	ui.furniture.toolbar.deliveryText	Etter avtale for den enkelte pakken	Agreed for each individual package
+furniture.room	public/furniture-packages.js	close	ui.close.faa44301	Lukk	Close
+furniture.room	public/furniture-packages.js	previous	ui.furniture.room.previous	Forrige rom	Previous room
+furniture.room	public/furniture-packages.js	next	ui.furniture.room.next	Neste rom	Next room
+furniture.room	public/furniture-packages.js	illustration	ui.furniture.room.illustration	Illustrasjon	Illustration
+furniture.room	public/furniture-packages.js	viewProducts	ui.furniture.room.viewProducts	Se produkter	View products
+property.home	src/lib/essence-presentation.mjs	area	ui.area.278ab4a0	Område	Area
+property.home	src/lib/essence-presentation.mjs	allAreas	ui.property.home.allAreas	Alle områder	All areas
+property.home	src/lib/essence-presentation.mjs	type	ui.property.home.type	Boligtype	Property type
+property.home	src/lib/essence-presentation.mjs	allTypes	ui.property.home.allTypes	Alle typer	All types
+property.home	src/lib/essence-presentation.mjs	price	ui.property.home.price	Pris	Price
+property.home	src/lib/essence-presentation.mjs	allPrices	ui.property.home.allPrices	Alle priser	All prices
+property.home	src/lib/essence-presentation.mjs	beds	ui.smart-assistant.beds	Soverom	Bedrooms
+property.home	src/lib/essence-presentation.mjs	any	ui.property.home.any	Alle	Any
+property.home	src/lib/essence-presentation.mjs	search	ui.property.home.search	Søk boliger	Find homes
+property.home	src/lib/essence-presentation.mjs	favorites	ui.property.home.favorites	Favoritter	Favourites
+property.home	src/lib/essence-presentation.mjs	newBuild	ui.property.home.newBuild	Nybygg – enkeltboliger	New builds – individual homes
+property.home	src/lib/essence-presentation.mjs	keywords	ui.property.home.keywords	Søk etter sted eller referanse	Search town or reference
+property.home	src/lib/essence-presentation.mjs	newest	ui.property.home.newest	Nyeste først	Newest first
+property.home	src/lib/essence-presentation.mjs	priceAsc	ui.property.home.priceAsc	Laveste pris	Lowest price
+property.home	src/lib/essence-presentation.mjs	priceDesc	ui.property.home.priceDesc	Høyeste pris	Highest price
+property.home	src/lib/essence-presentation.mjs	previous	ui.property.home.previous	Forrige	Previous
+property.home	src/lib/essence-presentation.mjs	next	ui.property.home.next	Neste	Next
+property.home	src/lib/essence-presentation.mjs	open	ui.property.home.open	Åpne boligkatalogen	Open property catalogue
+property.home	src/lib/essence-presentation.mjs	empty	ui.property.home.empty	Ingen boliger funnet.	No homes found.
+property.home	src/lib/essence-presentation.mjs	unavailable	ui.property.home.unavailable	Boligkatalogen er ikke tilgjengelig akkurat nå.	The property catalogue is currently unavailable.
+property.home	src/lib/essence-presentation.mjs	count	ui.property.home.count	boliger	homes
+property.home	src/lib/essence-presentation.mjs	showing	ui.property.home.showing	Viser	Showing
+property.home	src/lib/essence-presentation.mjs	of	ui.property.home.of	av	of
+rental.booking	src/lib/essence-presentation.mjs	arrival	ui.rental.booking.arrival	Ankomst	Arrival
+rental.booking	src/lib/essence-presentation.mjs	departure	ui.rental.booking.departure	Avreise	Departure
+rental.booking	src/lib/essence-presentation.mjs	guests	ui.rental.booking.guests	Gjester	Guests
+rental.booking	src/lib/essence-presentation.mjs	price	ui.property.home.price	Pris	Price
+rental.booking	src/lib/essence-presentation.mjs	unavailable	ui.rental.booking.unavailable	Ikke tilgjengelig	Unavailable
+rental.booking	src/lib/essence-presentation.mjs	calendar	ui.rental.booking.calendar	Tilgjengelighetskalender	Availability calendar
+rental.booking	src/lib/essence-presentation.mjs	area	ui.area.278ab4a0	Område	Area
+rental.booking	src/lib/essence-presentation.mjs	allAreas	ui.property.home.allAreas	Alle områder	All areas
+rental.booking	src/lib/essence-presentation.mjs	search	ui.rental.booking.search	Søk	Search
+rental.booking	src/lib/essence-presentation.mjs	name	ui.name.083f39b5	Navn	Name
+rental.booking	src/lib/essence-presentation.mjs	email	ui.rental.booking.email	E-post	Email
+rental.booking	src/lib/essence-presentation.mjs	phone	ui.phone.9310f793	Telefon	Phone
+rental.booking	src/lib/essence-presentation.mjs	address	ui.rental.booking.address	Adresse	Address
+rental.booking	src/lib/essence-presentation.mjs	extras	ui.rental.booking.extras	Tilleggstjenester	Extras
+rental.booking	src/lib/essence-presentation.mjs	payment	ui.rental.booking.payment	Betaling	Payment
+rental.booking	src/lib/essence-presentation.mjs	terms	ui.rental.booking.terms	Vilkår	Terms
+rental.booking	src/lib/essence-presentation.mjs	continuePayment	ui.rental.booking.continuePayment	Gå videre til betaling	Continue to payment
+rental.booking	src/lib/essence-presentation.mjs	reference	ui.rental.booking.reference	Bookingreferanse	Booking reference
+rental.booking	src/lib/essence-presentation.mjs	notCreated	ui.rental.booking.notCreated	Ikke opprettet	Not created
+rental.booking	src/lib/essence-presentation.mjs	download	ui.rental.booking.download	Last ned bekreftelse	Download confirmation
+rental.booking	src/lib/essence-presentation.mjs	stay	ui.rental.booking.stay	Opphold	Stay
+rental.booking	src/lib/essence-presentation.mjs	noPayment	ui.rental.booking.noPayment	Ingen betaling registrert	No payment recorded
+rental.booking	src/lib/essence-presentation.mjs	illustration	ui.rental.booking.illustration	Bildeillustrasjon – ikke en utleieannonse	Illustration – not a rental listing
+rental.booking	src/lib/essence-presentation.mjs	checkin	ui.rental.booking.checkin	Innsjekk	Check-in
+rental.booking	src/lib/essence-presentation.mjs	checkout	ui.rental.booking.checkout	Utsjekk	Check-out
+rental.booking	src/lib/essence-presentation.mjs	chooseStay	ui.rental.booking.chooseStay	Velg opphold	Choose stay
+rental.booking	src/lib/essence-presentation.mjs	yourDetails	ui.rental.booking.yourDetails	Dine opplysninger	Your details
+rental.booking	src/lib/essence-presentation.mjs	paymentStep	ui.rental.booking.payment	Betaling	Payment
+rental.booking	src/lib/essence-presentation.mjs	confirmation	ui.rental.booking.confirmation	Bekreftelse	Confirmation
+rental.booking	src/lib/essence-presentation.mjs	disconnected	ui.rental.booking.disconnected	Ingen utleiedata tilkoblet	No rental data connected
+common.layout	src/lib/universal-layout.mjs	playVideo	ui.common.layout.playVideo	Spill av video	Play video
+common.layout	src/lib/universal-layout.mjs	pauseVideo	ui.common.layout.pauseVideo	Sett video på pause	Pause video
+common.layout	src/lib/universal-layout.mjs	featured	ui.common.layout.featured	Utvalgte eiendommer	Featured properties
+common.layout	src/lib/universal-layout.mjs	allProperties	ui.common.layout.allProperties	Se alle eiendommer	View all properties
+common.layout	src/lib/universal-layout.mjs	exploreAreas	ui.common.layout.exploreAreas	Utforsk boligområdene	Explore the neighbourhoods
+common.layout	src/lib/universal-layout.mjs	sale	ui.common.layout.sale	Boliger til salgs	Homes for sale
+common.layout	src/lib/universal-layout.mjs	areas	ui.common.layout.areas	Boligområder	Areas
+common.layout	src/lib/universal-layout.mjs	previous	ui.property.home.previous	Forrige	Previous
+common.layout	src/lib/universal-layout.mjs	next	ui.property.home.next	Neste	Next
+common.layout	src/lib/universal-layout.mjs	catalogueNote	ui.common.layout.catalogueNote	Eiendomskatalogen vises når nettstedet er publisert og boliger er tilgjengelige.	Listings appear when the website is published and properties are available.
+common.layout	src/lib/universal-layout.mjs	map	ui.common.layout.map	Utforsk kartet	Explore the map
+property.development	src/lib/property-developments.mjs	from	ui.property.development.from	Pris fra	Price from
+property.development	src/lib/property-developments.mjs	multiple	ui.property.development.multiple	Flere enheter	Multiple units
+property.development	src/lib/property-developments.mjs	units	ui.property.development.units	Enheter	Units
+property.development	src/lib/property-developments.mjs	available	ui.property.development.available	Tilgjengelige enheter	Project units
+property.development	src/lib/property-developments.mjs	ref	ui.property.development.ref	Enhet / ref.	Unit / ref.
+property.development	src/lib/property-developments.mjs	status	ui.property.development.status	Status	Status
+property.development	src/lib/property-developments.mjs	see	ui.property.development.see	Se enhet	View unit
+property.development	src/lib/property-developments.mjs	variant	ui.property.development.variant	Boligvariant	Property variant
+property.development	src/lib/property-developments.mjs	unknown	ui.property.development.unknown	Boligoppføring	Property listing
+property.development	src/lib/property-developments.mjs	sold	ui.property.development.sold	Solgt	Sold
+property.development	src/lib/property-developments.mjs	reserved	ui.property.development.reserved	Reservert	Reserved
+property.development	src/lib/property-developments.mjs	availableStatus	ui.property.development.availableStatus	Ledig	Available
+property.development	src/lib/property-developments.mjs	unknownStatus	ui.property.development.unknownStatus	Ikke bekreftet	Unconfirmed
+property.development	src/lib/property-developments.mjs	request	ui.property.development.request	Pris på forespørsel	Price on request
+property.development	src/lib/property-developments.mjs	intro	ui.property.development.intro	Se boligoppføringene i prosjektet. Kontakt oss for oppdatert tilgjengelighet.	Explore the project listings. Contact us for current availability.
+property.preview.demo	src/lib/property-preview.mjs	sample	ui.property.preview.demo.sample	DEMO · REDsp testdata – ikke publisert	DEMO · REDsp test data – not published
+property.preview.demo	src/lib/property-preview.mjs	notice	ui.property.preview.demo.notice	Eksempelannonser bare i Designer. Bildene vises fra leverandørens URL, men ingenting publiseres.	Designer-only examples. Images use the provider URL; nothing is published.
+property.preview.demo	src/lib/property-preview.mjs	search	ui.property.home.keywords	Søk etter sted eller referanse	Search town or reference
+property.preview.demo	src/lib/property-preview.mjs	filter	ui.rental.booking.search	Søk	Search
+property.preview.demo	src/lib/property-preview.mjs	price	ui.property.home.price	Pris	Price
+property.preview.demo	src/lib/property-preview.mjs	bedrooms	ui.furniture.bedrooms	soverom	bedrooms
+property.preview.demo	src/lib/property-preview.mjs	bathrooms	ui.property.preview.demo.bathrooms	bad	bathrooms
+property.preview.demo	src/lib/property-preview.mjs	area	ui.property.preview.demo.area	Bebygd areal	Built area
+property.preview.demo	src/lib/property-preview.mjs	detail	ui.property.preview.demo.detail	Se eiendommen	View property
+property.preview.demo	src/lib/property-preview.mjs	back	ui.property.preview.demo.back	Til oversikten	Back to listings
+property.preview.demo	src/lib/property-preview.mjs	empty	ui.property.preview.demo.empty	Ingen eksempelboliger her. Prøvefilen inneholder bare nybygg.	No sample properties here. The trial feed includes new builds only.
+property.preview.demo	src/lib/property-preview.mjs	contact	ui.property.preview.demo.contact	Kontakt om boligen	Enquire about this property
+property.preview.search	src/lib/property-preview.mjs	search	ui.property.preview.search.search	Søk etter bolig	Search properties
+property.preview.search	src/lib/property-preview.mjs	hint	ui.property.preview.search.hint	Område, boligtype, egenskap eller referanse	Area, type, feature or reference
+property.preview	src/lib/property-preview.mjs	all	ui.property.preview.all	Alle eiendommer	All properties
+property.preview	src/lib/property-preview.mjs	properties	ui.property.preview.properties	Brukte boliger	Resale properties
+property.preview	src/lib/property-preview.mjs	developments	ui.property.preview.developments	Nybygg	New builds
+property.preview	src/lib/property-preview.mjs	province	ui.property.preview.province	Provins	Province
+property.preview	src/lib/property-preview.mjs	city	ui.property.preview.city	By	Town
+property.preview	src/lib/property-preview.mjs	type	ui.property.preview.type	Boligtype	Property type
+property.preview	src/lib/property-preview.mjs	allOption	ui.furniture.all	Alle	All
+property.preview	src/lib/property-preview.mjs	min	ui.property.preview.min	Pris fra (€)	Price from (€)
+property.preview	src/lib/property-preview.mjs	max	ui.property.preview.max	Pris til (€)	Price to (€)
+property.preview	src/lib/property-preview.mjs	minBeds	ui.property.preview.minBeds	Min. soverom	Min. bedrooms
+property.preview	src/lib/property-preview.mjs	minBaths	ui.property.preview.minBaths	Min. bad	Min. bathrooms
+property.preview	src/lib/property-preview.mjs	minArea	ui.property.preview.minArea	Areal fra (m²)	Area from (m²)
+property.preview	src/lib/property-preview.mjs	maxArea	ui.property.preview.maxArea	Areal til (m²)	Area to (m²)
+property.preview	src/lib/property-preview.mjs	sort	ui.property.preview.sort	Sorter	Sort by
+property.preview	src/lib/property-preview.mjs	newest	ui.property.home.newest	Nyeste først	Newest first
+property.preview	src/lib/property-preview.mjs	priceAsc	ui.property.preview.priceAsc	Laveste pris	Lowest price
+property.preview	src/lib/property-preview.mjs	priceDesc	ui.property.preview.priceDesc	Høyeste pris	Highest price
+property.preview	src/lib/property-preview.mjs	areaAsc	ui.property.preview.areaAsc	Minst areal	Smallest area
+property.preview	src/lib/property-preview.mjs	areaDesc	ui.property.preview.areaDesc	Størst areal	Largest area
+property.preview	src/lib/property-preview.mjs	bedsDesc	ui.property.preview.bedsDesc	Flest soverom	Most bedrooms
+property.preview	src/lib/property-preview.mjs	reset	ui.property.preview.reset	Nullstill	Reset
+property.preview	src/lib/property-preview.mjs	showFilters	ui.property.preview.showFilters	Vis filtre	Show filters
+property.preview	src/lib/property-preview.mjs	results	ui.property.preview.results	treff	results
+property.detail	src/lib/coastal-air-property-detail.mjs	viewing	ui.property.detail.viewing	Be om visning	Request a viewing
+property.detail	src/lib/coastal-air-property-detail.mjs	print	ui.property.detail.print	Skriv ut / lagre som PDF	Print / save as PDF
+property.detail	src/lib/coastal-air-property-detail.mjs	contactTitle	ui.property.detail.contactTitle	Kontakt megler	Contact agent
+property.detail	src/lib/coastal-air-property-detail.mjs	contactText	ui.property.detail.contactText	Vi hjelper deg med mer informasjon og neste steg.	We can help with details and the next steps.
+property.detail	src/lib/coastal-air-property-detail.mjs	contactLink	ui.property.detail.contactLink	Kontakt oss	Contact us
+property.detail	src/lib/coastal-air-property-detail.mjs	highlights	ui.property.detail.highlights	Høydepunkter	Highlights
+property.detail	src/lib/coastal-air-property-detail.mjs	about	ui.property.detail.about	Om boligen	About this property
+property.detail	src/lib/coastal-air-property-detail.mjs	facts	ui.property.detail.facts	Fakta	Details
+property.detail	src/lib/coastal-air-property-detail.mjs	photos	ui.furniture.images	Bilder	Photos
+property.detail	src/lib/coastal-air-property-detail.mjs	floorplans	ui.property.detail.floorplans	Plantegning	Floor plans
+property.detail	src/lib/coastal-air-property-detail.mjs	location	ui.property.detail.location	Beliggenhet	Location
+property.detail	src/lib/coastal-air-property-detail.mjs	all	ui.furniture.showAll	Se alle bilder	View all photos
+property.detail	src/lib/coastal-air-property-detail.mjs	noPhoto	ui.property.detail.noPhoto	Bilde ikke tilgjengelig	Photo unavailable
+property.detail	src/lib/coastal-air-property-detail.mjs	ref	ui.property.detail.ref	Referanse	Reference
+property.detail	src/lib/coastal-air-property-detail.mjs	beds	ui.smart-assistant.beds	Soverom	Bedrooms
+property.detail	src/lib/coastal-air-property-detail.mjs	baths	ui.smart-assistant.baths	Bad	Bathrooms
+property.detail	src/lib/coastal-air-property-detail.mjs	area	ui.property.preview.demo.area	Bebygd areal	Built area
+property.detail	src/lib/coastal-air-property-detail.mjs	pool	ui.property.detail.pool	Basseng	Pool
+property.detail	src/lib/coastal-air-property-detail.mjs	yes	ui.property.detail.yes	Ja	Yes
+property.detail	src/lib/coastal-air-property-detail.mjs	no	ui.property.detail.no	Nei	No
+property.detail	src/lib/coastal-air-property-detail.mjs	map	ui.property.detail.map	Vis plassering på kart	View on map
+property.detail	src/lib/coastal-air-property-detail.mjs	empty	ui.property.detail.empty	Kontakt oss for nærmere informasjon om boligen	Contact us for more information about this property
+property.detail	src/lib/coastal-air-property-detail.mjs	previous	ui.property.detail.previous	Forrige bilde	Previous image
+property.detail	src/lib/coastal-air-property-detail.mjs	next	ui.property.detail.next	Neste bilde	Next image
+property.detail	src/lib/coastal-air-property-detail.mjs	close	ui.property.detail.close	Lukk bilder	Close gallery
+property.detail	src/lib/coastal-air-property-detail.mjs	documents	ui.property.detail.documents	Dokumenter	Documents
+property.detail	src/lib/coastal-air-property-detail.mjs	locationNote	ui.property.detail.locationNote	Kartposisjonen kan være omtrentlig.	Location may be approximate.
+property.type	public/site.js	villa	ui.property.type.villa	Villa	Villa
+property.type	public/site.js	apartment	ui.property.type.apartment	Leilighet	Apartment
+property.type	public/site.js	townhouse	ui.property.type.townhouse	Rekkehus	Townhouse
+property.type	public/site.js	quadHouse	ui.property.type.quadHouse	Firemannsbolig	Quad house
+property.type	public/site.js	bungalow	ui.property.type.bungalow	Bungalow	Bungalow
+property.type	public/site.js	penthouse	ui.property.type.penthouse	Toppleilighet	Penthouse
+property.type	public/site.js	duplex	ui.property.type.duplex	Dupleks	Duplex
+property.type	public/site.js	semiDetached	ui.property.type.semiDetached	Tomannsbolig	Semi-detached house
+property.type	public/site.js	detached	ui.property.type.detached	Enebolig	Detached house
+property.type	public/site.js	studio	ui.property.type.studio	Studioleilighet	Studio
+property.type	public/site.js	plot	ui.property.type.plot	Tomt	Plot
+property.type	public/site.js	countryHouse	ui.property.type.countryHouse	Landsted	Country house
+property.type	public/site.js	groundFloor	ui.property.type.groundFloor	Leilighet på bakkeplan	Ground-floor apartment
+property.type	public/site.js	commercial	ui.property.type.commercial	Næringseiendom	Commercial property
+property.card	public/site.js	beds	ui.smart-assistant.beds	Soverom	Bedrooms
+property.card	public/site.js	baths	ui.smart-assistant.baths	Bad	Bathrooms
+property.card	public/site.js	area	ui.smart-assistant.area	Areal	Area
+property.homeFilter	public/site.js	all	ui.property.homeFilter.all	Alle boliger	All homes
+property.homeFilter	public/site.js	newBuild	ui.property.preview.developments	Nybygg	New builds
+common.services	public/site.js	readMore	ui.read-more.44e0a901	Les mer	Read more
+common.services	public/site.js	close	ui.close.faa44301	Lukk	Close
+common.services	public/site.js	contact	ui.property.detail.contactLink	Kontakt oss	Contact us
+common.services	public/site.js	previous	ui.property.home.previous	Forrige	Previous
+common.services	public/site.js	next	ui.property.home.next	Neste	Next
+rental.catalogue	public/site.js	demoNotice	ui.rental.catalogue.demoNotice	Demokatalog – fiktive boliger, bilder og priser. Ingen reservasjon eller reell tilgjengelighet.	Demo catalogue – fictional homes, images and prices. No booking or real availability.
+rental.catalogue	public/site.js	area	ui.area.278ab4a0	Område	Area
+rental.catalogue	public/site.js	allAreas	ui.property.home.allAreas	Alle områder	All areas
+rental.catalogue	public/site.js	arrival	ui.rental.booking.arrival	Ankomst	Arrival
+rental.catalogue	public/site.js	departure	ui.rental.booking.departure	Avreise	Departure
+rental.catalogue	public/site.js	guests	ui.rental.booking.guests	Gjester	Guests
+rental.catalogue	public/site.js	any	ui.property.home.any	Alle	Any
+rental.catalogue	public/site.js	search	ui.rental.booking.search	Søk	Search
+rental.catalogue	public/site.js	reset	ui.property.preview.reset	Nullstill	Reset
+rental.catalogue	public/site.js	demoCount	ui.rental.catalogue.demoCount	eksempelboliger	example homes
+rental.catalogue	public/site.js	sort	ui.rental.catalogue.sort	Sorter	Sort
+rental.catalogue	public/site.js	recommended	ui.rental.catalogue.recommended	Anbefalt	Recommended
+rental.catalogue	public/site.js	priceAsc	ui.property.home.priceAsc	Laveste pris	Lowest price
+rental.catalogue	public/site.js	priceDesc	ui.property.home.priceDesc	Høyeste pris	Highest price
+rental.catalogue	public/site.js	from	ui.rental.catalogue.from	Fra	From
+rental.catalogue	public/site.js	night	ui.rental.catalogue.night	natt	night
+rental.catalogue	public/site.js	view	ui.rental.catalogue.view	Se boligen	View home
+rental.catalogue	public/site.js	demoEmpty	ui.rental.catalogue.demoEmpty	Ingen eksempelboliger samsvarer med søket.	No example homes match your search.
+rental.catalogue	public/site.js	invalidDates	ui.rental.catalogue.invalidDates	Velg både ankomst og avreise. Avreise må være etter ankomst, og ankomst kan ikke være i fortiden.	Select both arrival and departure. Departure must follow arrival and arrival cannot be in the past.
+rental.catalogue	public/site.js	demoDates	ui.rental.catalogue.demoDates	Datoene er kun demonstrasjon. Tilgjengelighet og totalpris er ikke kontrollert.	Dates are for demonstration only. Availability and total price have not been checked.
+rental.catalogue	public/site.js	previous	ui.property.home.previous	Forrige	Previous
+rental.catalogue	public/site.js	next	ui.property.home.next	Neste	Next
+rental.catalogue	public/site.js	close	ui.close.faa44301	Lukk	Close
+rental.catalogue	public/site.js	beds	ui.smart-assistant.beds	Soverom	Bedrooms
+rental.catalogue	public/site.js	baths	ui.smart-assistant.baths	Bad	Bathrooms
+rental.catalogue	public/site.js	privatePool	ui.rental.catalogue.privatePool	Privat basseng	Private pool
+rental.catalogue	public/site.js	seaView	ui.rental.catalogue.seaView	Havutsikt	Sea view
+rental.catalogue	public/site.js	terrace	ui.rental.catalogue.terrace	Terrasse	Terrace
+rental.catalogue	public/site.js	airConditioning	ui.rental.catalogue.airConditioning	Klimaanlegg	Air conditioning
+rental.catalogue	public/site.js	sharedPool	ui.rental.catalogue.sharedPool	Felles basseng	Shared pool
+rental.catalogue	public/site.js	nearBeach	ui.rental.catalogue.nearBeach	Nær stranden	Near the beach
+rental.catalogue	public/site.js	demoHome	ui.rental.catalogue.demoHome	Fiktiv bolig – kan ikke bookes.	Fictional home – cannot be booked.
+rental.catalogue	public/site.js	page	ui.rental.catalogue.page	Side	Page
+rental.status	public/site.js	empty	ui.rental.status.empty	Ingen utleieboliger samsvarer med søket.	No rental homes match your search.
+rental.status	public/site.js	count	ui.rental.status.count	utleieboliger	rental homes
+rental.status	public/site.js	unavailable	ui.rental.status.unavailable	Utleiekatalogen er utilgjengelig akkurat nå.	The rental catalogue is currently unavailable.
+rental.status	public/site.js	missing	ui.rental.status.missing	Utleieboligen finnes ikke lenger i katalogen.	This rental home is no longer in the catalogue.
+rental.status	public/site.js	unknown	ui.rental.status.unknown	Tilgjengelighet og totalpris er ikke kontrollert. Ingen reservasjon kan gjennomføres.	Availability and total price have not been checked. Reservations are not possible.
+rental.status	public/site.js	date	ui.rental.status.date	Valgte datoer filtrerer ikke på bekreftet tilgjengelighet.	Selected dates do not filter confirmed availability.
+rental.status	public/site.js	notListed	ui.rental.status.notListed	Ingen nærmere opplysninger er registrert.	No further information is listed.
+rental.status	public/site.js	rules	ui.rental.status.rules	Ingen husregler er registrert.	No house rules are listed.
+rental.status	public/site.js	estimate	ui.rental.status.estimate	Veiledende overnattingspris	Indicative accommodation price
+rental.status	public/site.js	info	ui.rental.status.info	Pris og opplysninger er katalogdata.	Price and information are catalogue data.
+rental.status	public/site.js	wifi	ui.rental.status.wifi	Wi-Fi	Wi-Fi
+rental.status	public/site.js	air	ui.rental.catalogue.airConditioning	Klimaanlegg	Air conditioning
+rental.status	public/site.js	location	ui.rental.status.location	Ingen nøyaktig adresse eller koordinater er registrert.	No exact address or coordinates are listed.
+common.footer	src/lib/render-site.mjs	contact	ui.common.footer.contact	Kontakt	Contact
+common.footer	src/lib/render-site.mjs	follow	ui.common.footer.follow	Følg oss	Follow us
+common.footer	src/lib/render-site.mjs	privacy	ui.common.footer.privacy	Personvern	Privacy
+common.footer	src/lib/render-site.mjs	terms	ui.rental.booking.terms	Vilkår	Terms
+common.footer	src/lib/render-site.mjs	cookies	ui.common.footer.cookies	Informasjonskapsler	Cookies
+common.serviceModal	src/lib/render-site.mjs	learnMore	ui.common.serviceModal.learnMore	Les mer	Learn more
+common.serviceModal	src/lib/render-site.mjs	close	ui.close.faa44301	Lukk	Close
+common.serviceModal	src/lib/render-site.mjs	contact	ui.common.serviceModal.contact	Kontakt oss	Contact us
+common.team	src/lib/render-site.mjs	call	ui.common.team.call	Ring	Call
+common.team	src/lib/render-site.mjs	email	ui.email.1295ad74	E-post	Email
+common.team	src/lib/render-site.mjs	details	ui.common.team.details	Vis profil	View profile
+common.team	src/lib/render-site.mjs	portrait	ui.common.team.portrait	Portrett mangler	Portrait unavailable
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	intro	ui.property.listing.intro	Finn brukte boliger på Costa Blanca.	Browse resale properties on the Costa Blanca.
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	newIntro	ui.property.listing.newIntro	Utforsk nye boliger og boligtyper i Spania.	Explore new-build homes and property types in Spain.
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	allIntro	ui.property.listing.allIntro	Finn nybygg og brukte boliger i Spania.	Explore new builds and resale properties in Spain.
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	allProperties	ui.property.preview.all	Alle eiendommer	All properties
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	saleProperties	ui.property.preview.properties	Brukte boliger	Resale properties
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	developments	ui.property.listing.developments	Nybygg	New builds
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	province	ui.property.preview.province	Provins	Province
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	allAreas	ui.property.listing.allAreas	Alle områder	All regions
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	allTypes	ui.property.listing.allTypes	Alle boligtyper	All types
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	allCities	ui.property.listing.allCities	Alle byer	All towns
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	advanced	ui.property.listing.advanced	Flere filtre	More filters
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	showFilters	ui.property.preview.showFilters	Vis filtre	Show filters
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	baths	ui.property.preview.minBaths	Min. bad	Min. bathrooms
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	builtMinimum	ui.property.listing.builtMinimum	Areal fra (m²)	Built area from (m²)
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	builtMaximum	ui.property.listing.builtMaximum	Areal til (m²)	Built area to (m²)
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	plotMinimum	ui.property.listing.plotMinimum	Tomt fra (m²)	Plot from (m²)
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	plotMaximum	ui.property.listing.plotMaximum	Tomt til (m²)	Plot to (m²)
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	poolOnly	ui.property.detail.pool	Basseng	Pool
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	parkingOnly	ui.property.listing.parkingOnly	Parkering	Parking
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	seaViewOnly	ui.rental.catalogue.seaView	Havutsikt	Sea view
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	gardenOnly	ui.property.listing.gardenOnly	Hage	Garden
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	activeFilters	ui.property.listing.activeFilters	Aktive filtre	Active filters
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	removeFilter	ui.property.listing.removeFilter	Fjern filter	Remove filter
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortNewest	ui.property.listing.sortNewest	Sist oppdatert	Recently updated
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortOldest	ui.property.listing.sortOldest	Eldst oppdatert	Oldest updated
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortPriceLow	ui.property.listing.sortPriceLow	Pris: lavest først	Price: low to high
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortPriceHigh	ui.property.listing.sortPriceHigh	Pris: høyest først	Price: high to low
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortAreaLow	ui.property.listing.sortAreaLow	Areal: minst først	Area: smallest first
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortAreaHigh	ui.property.listing.sortAreaHigh	Areal: størst først	Area: largest first
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortBedsHigh	ui.property.preview.bedsDesc	Flest soverom	Most bedrooms
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortBedsLow	ui.property.listing.sortBedsLow	Færrest soverom	Fewest bedrooms
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sortApply	ui.rental.catalogue.sort	Sorter	Sort
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	search	ui.property.listing.search	Søk etter bolig	Find a property
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	keywords	ui.property.preview.search.search	Søk etter bolig	Search properties
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	keywordHint	ui.property.preview.search.hint	Område, boligtype, egenskap eller referanse	Area, type, feature or reference
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	city	ui.property.listing.city	By / område	Town / area
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	type	ui.property.preview.type	Boligtype	Property type
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	minimum	ui.property.listing.minimum	Min. pris (€)	Min. price (€)
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	maximum	ui.property.listing.maximum	Maks. pris (€)	Max. price (€)
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	beds	ui.property.preview.minBeds	Min. soverom	Min. bedrooms
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	sort	ui.rental.catalogue.sort	Sorter	Sort
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	newest	ui.property.listing.newest	Nyeste	Newest
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	low	ui.property.home.priceAsc	Laveste pris	Lowest price
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	high	ui.property.home.priceDesc	Høyeste pris	Highest price
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	area	ui.property.preview.areaDesc	Størst areal	Largest area
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	filter	ui.property.listing.filter	Vis boliger	Show properties
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	reset	ui.property.preview.reset	Nullstill	Reset
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	results	ui.property.listing.results	annonser funnet	listings found
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	empty	ui.property.listing.empty	Ingen boliger samsvarer med søket.	No properties match your search.
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	unavailable	ui.property.listing.unavailable	Boligkatalogen er ennå ikke tilgjengelig. Ta kontakt for informasjon.	The property catalogue is not yet available. Please contact us for details.
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	details	ui.property.preview.demo.detail	Se eiendommen	View property
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	back	ui.property.listing.back	Tilbake til boligoversikten	Back to properties
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	contact	ui.property.listing.contact	Spør om denne boligen	Enquire about this property
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	reference	ui.property.detail.ref	Referanse	Reference
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	bedrooms	ui.smart-assistant.beds	Soverom	Bedrooms
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	bathrooms	ui.property.listing.bathrooms	Bad	Bathrooms
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	built	ui.property.preview.demo.area	Bebygd areal	Built area
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	plot	ui.property.type.plot	Tomt	Plot
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	pool	ui.property.detail.pool	Basseng	Pool
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	yes	ui.property.detail.yes	Ja	Yes
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	no	ui.property.detail.no	Nei	No
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	description	ui.property.listing.description	Beskrivelse	Description
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	features	ui.property.listing.features	Fasiliteter	Features
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	photos	ui.furniture.images	Bilder	Photos
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	floorplans	ui.property.listing.floorplans	Plantegninger	Floor plans
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	location	ui.property.detail.location	Beliggenhet	Location
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	noPhoto	ui.property.detail.noPhoto	Bilde ikke tilgjengelig	Photo unavailable
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	missing	ui.property.listing.missing	Denne boligen finnes ikke eller er ikke publisert.	This listing does not exist or is not published.
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	page	ui.rental.catalogue.page	Side	Page
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	of	ui.property.home.of	av	of
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	previous	ui.property.home.previous	Forrige	Previous
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	next	ui.property.home.next	Neste	Next
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	price	ui.property.home.price	Pris	Price
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	enquire	ui.property.listing.enquire	Oppgi referansen ved henvendelse	Mention the reference in your enquiry
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	newBuild	ui.property.listing.newBuild	Nybygg	New build
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	favorites	ui.property.listing.favorites	Mine favoritter	My favourites
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	favoritesAdd	ui.property.listing.favoritesAdd	Legg til favoritter	Add to favourites
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	favoritesRemove	ui.property.listing.favoritesRemove	Fjern fra favoritter	Remove from favourites
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	favoritesContact	ui.property.listing.favoritesContact	Spør om favorittene	Enquire about favourites
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	galleryClose	ui.property.listing.galleryClose	Lukk bilder	Close images
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	galleryNext	ui.property.listing.galleryNext	Neste bilde	Next image
+property.listing	server/property/runtime/listing.php + property-ui-locales.php	galleryPrevious	ui.property.listing.galleryPrevious	Forrige bilde	Previous image
+property.provider.type	server/property/runtime/property-localization.php	apartment	ui.property.provider.type.apartment	Leilighet	apartment
+property.provider.type	server/property/runtime/property-localization.php	villa	ui.property.provider.type.villa	Villa	villa
+property.provider.type	server/property/runtime/property-localization.php	town house	ui.property.provider.type.town-house	Rekkehus	town house
+property.provider.type	server/property/runtime/property-localization.php	townhouse	ui.property.provider.type.townhouse	Rekkehus	townhouse
+property.provider.type	server/property/runtime/property-localization.php	bungalow	ui.property.provider.type.bungalow	Bungalow	bungalow
+property.provider.type	server/property/runtime/property-localization.php	penthouse	ui.property.provider.type.penthouse	Toppleilighet	penthouse
+property.provider.type	server/property/runtime/property-localization.php	duplex	ui.property.provider.type.duplex	Dupleks	duplex
+property.provider.type	server/property/runtime/property-localization.php	country house	ui.property.provider.type.country-house	Landsted	country house
+property.provider.type	server/property/runtime/property-localization.php	finca	ui.property.provider.type.finca	Finca	finca
+property.provider.type	server/property/runtime/property-localization.php	studio	ui.property.provider.type.studio	Studioleilighet	studio
+property.provider.feature	server/property/runtime/property-localization.php	private pool	ui.property.provider.feature.private-pool	Privat basseng	private pool
+property.provider.feature	server/property/runtime/property-localization.php	communal pool	ui.property.provider.feature.communal-pool	Felles basseng	communal pool
+property.provider.feature	server/property/runtime/property-localization.php	garden	ui.property.provider.feature.garden	Hage	garden
+property.provider.feature	server/property/runtime/property-localization.php	gated	ui.property.provider.feature.gated	Inngjerdet område	gated
+property.provider.feature	server/property/runtime/property-localization.php	parking - space	ui.property.provider.feature.parking-space	Parkeringsplass	parking - space
+property.provider.feature	server/property/runtime/property-localization.php	near golf / golf resort property	ui.property.provider.feature.near-golf-golf-resort-property	Nær golfbane	near golf / golf resort property
+property.provider.feature	server/property/runtime/property-localization.php	near schools	ui.property.provider.feature.near-schools	Nær skoler	near schools
+property.provider.feature	server/property/runtime/property-localization.php	near bus route	ui.property.provider.feature.near-bus-route	Nær bussforbindelse	near bus route
+property.provider.feature	server/property/runtime/property-localization.php	near commercial center	ui.property.provider.feature.near-commercial-center	Nær kjøpesenter	near commercial center
+property.provider.feature	server/property/runtime/property-localization.php	elevator/lift	ui.property.provider.feature.elevator-lift	Heis	elevator/lift
+property.provider.feature	server/property/runtime/property-localization.php	key ready	ui.property.provider.feature.key-ready	Innflyttingsklar	key ready
+property.provider.feature	server/property/runtime/property-localization.php	gym	ui.property.provider.feature.gym	Treningsrom	gym
+property.provider.feature	server/property/runtime/property-localization.php	laundry room	ui.property.provider.feature.laundry-room	Vaskerom	laundry room
+property.provider.feature	server/property/runtime/property-localization.php	storage / trastero	ui.property.provider.feature.storage-trastero	Bod	storage / trastero
+property.provider.feature	server/property/runtime/property-localization.php	air conditioning: pre-installed	ui.property.provider.feature.air-conditioning-pre-installed	Klargjort for klimaanlegg	air conditioning: pre-installed
+property.provider.feature	server/property/runtime/property-localization.php	solarium: yes	ui.property.provider.feature.solarium-yes	Solarium	solarium: yes
+property.provider.feature	server/property/runtime/property-localization.php	views: sea	ui.property.provider.feature.views-sea	Havutsikt	views: sea
+property.metric	server/property/runtime/property-localization.php	Terrace	ui.rental.catalogue.terrace	Terrasse	Terrace
+property.metric	server/property/runtime/property-localization.php	Useable Build Space	ui.property.metric.Useable-Build-Space	Bruksareal	Useable Build Space
+property.metric	server/property/runtime/property-localization.php	Double Bedrooms	ui.property.metric.Double-Bedrooms	dobbeltsoverom	Double Bedrooms
+property.metric	server/property/runtime/property-localization.php	Number of Parking Spaces	ui.property.metric.Number-of-Parking-Spaces	parkeringsplasser	Number of Parking Spaces
+property.metric	server/property/runtime/property-localization.php	Beach	ui.property.metric.Beach	Strand	Beach
+property.metric	server/property/runtime/property-localization.php	Shops	ui.property.metric.Shops	Butikker	Shops
+property.metric	server/property/runtime/property-localization.php	Airport	ui.property.metric.Airport	Flyplass	Airport
+property.metric	server/property/runtime/property-localization.php	Location	ui.property.metric.Location	Beliggenhet	Location
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	pool	ui.property.detail.pool	Basseng	Pool
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	garage	ui.rental.amenity.garage	Garasje	Garage
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	garden	ui.property.listing.gardenOnly	Hage	Garden
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	balcony	ui.rental.amenity.balcony	Balkong	Balcony
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	elevator	ui.rental.amenity.elevator	Heis	Lift
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	parking	ui.property.listing.parkingOnly	Parkering	Parking
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	furnished	ui.rental.amenity.furnished	Møblert	Furnished
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	heating	ui.rental.amenity.heating	Oppvarming	Heating
+rental.amenity	WSET designer/ui/rental-editor.js (existing amenity identifiers)	washing-machine	ui.rental.amenity.washing-machine	Vaskemaskin	Washing machine
+rental.detail	public/site.js	back	ui.rental.detail.back	Alle utleieboliger	All rental homes
+rental.detail	public/site.js	about	ui.rental.detail.about	Om boligen	About the home
+rental.detail	public/site.js	amenities	ui.rental.detail.amenities	Fasiliteter	Amenities
+rental.detail	public/site.js	availability	ui.rental.detail.availability	Tilgjengelighet	Availability
+rental.detail	public/site.js	location	ui.property.detail.location	Beliggenhet	Location
+rental.detail	public/site.js	rules	ui.rental.detail.rules	Husregler	House rules
+rental.detail	public/site.js	checkPrice	ui.rental.detail.checkPrice	Sjekk tilgjengelighet og pris	Check availability and price
+rental.detail	public/site.js	demoPrice	ui.rental.detail.demoPrice	Beregn eksempelpris	Calculate example price
+rental.detail	public/site.js	noBooking	ui.rental.detail.noBooking	Ingen reell reservasjon eller betaling kan gjennomføres.	No real reservation or payment is possible.
+rental.detail	public/site.js	stayPrice	ui.rental.detail.stayPrice	Eksempelpris for oppholdet	Example stay price
+rental.detail	public/site.js	nights	ui.rental.detail.nights	netter	nights
+rental.detail	public/site.js	subtotal	ui.rental.detail.subtotal	Sum for overnatting (demo)	Accommodation subtotal (demo)
+rental.detail	public/site.js	disclaimer	ui.rental.detail.disclaimer	Avgifter, depositum og tilgjengelighet er ikke beregnet. Dette er ikke et tilbud.	Fees, deposit and availability have not been calculated. This is not an offer.
+rental.detail	public/site.js	illustrative	ui.rental.detail.illustrative	Bilder og opplysninger er illustrative.	Images and information are illustrative.
+rental.detail	public/site.js	introLocation	ui.rental.detail.introLocation	Illustrativ feriebolig i	Illustrative holiday home in
+rental.detail	public/site.js	introCapacity	ui.rental.detail.introCapacity	med plass til	with space for
+rental.detail	public/site.js	introGuests	ui.rental.detail.introGuests	gjester. Utforsk bildene og fasilitetene i dette fiktive eksempelet.	guests. Explore the images and amenities of this fictional example.
+rental.detail	public/site.js	wifi	ui.rental.status.wifi	Wi-Fi	Wi-Fi
+rental.detail	public/site.js	airConditioning	ui.rental.catalogue.airConditioning	Klimaanlegg	Air conditioning
+rental.detail	public/site.js	unknownAvailability	ui.rental.detail.unknownAvailability	Ingen bekreftet tilgjengelighet – alle dager har ukjent status.	No confirmed availability – all dates have unknown status.
+rental.detail	public/site.js	selectedDates	ui.rental.detail.selectedDates	Valgt periode (ikke bekreftet)	Selected dates (unconfirmed)
+rental.detail	public/site.js	noAddress	ui.rental.detail.noAddress	Ingen nøyaktig adresse er registrert for denne demoboligen. Kart vises først når reelle posisjonsdata finnes.	No exact address is registered for this demo home. A map will be shown when real location data is available.
+rental.detail	public/site.js	checkin	ui.rental.detail.checkin	Innsjekking	Check-in
+rental.detail	public/site.js	checkout	ui.rental.detail.checkout	Utsjekking	Check-out
+rental.detail	public/site.js	exampleRules	ui.rental.detail.exampleRules	Eksempel på husregler – faktiske vilkår må hentes fra bookingmotoren.	Example house rules – actual terms must come from the booking engine.
+rental.detail	public/site.js	noSmoking	ui.rental.detail.noSmoking	Røyking innendørs ikke tillatt	No smoking indoors
+rental.detail	public/site.js	pets	ui.rental.detail.pets	Kjæledyr etter avtale	Pets by arrangement
+rental.detail	public/site.js	previousImage	ui.property.listing.galleryPrevious	Forrige bilde	Previous image
+rental.detail	public/site.js	nextImage	ui.rental.detail.nextImage	Neste bilde	Next image
+rental.detail	public/site.js	viewImage	ui.rental.detail.viewImage	Vis bilde	View image
+rental.detail	public/site.js	fullscreen	ui.rental.detail.fullscreen	Fullskjerm	Fullscreen
+rental.detail	public/site.js	previousMonth	ui.rental.detail.previousMonth	Forrige måned	Previous month
+rental.detail	public/site.js	nextMonth	ui.rental.detail.nextMonth	Neste måned	Next month
+rental.detail	public/site.js	invalidSelection	ui.rental.detail.invalidSelection	Velg en gyldig periode og gjesteantall.	Choose valid dates and guest count.
+rental.detail	public/site.js	priceSummary	ui.rental.detail.priceSummary	Prisoversikt	Price summary
+rental.detail	public/site.js	area	ui.smart-assistant.area	Areal	Area
+rental.detail	public/site.js	exampleData	ui.rental.detail.exampleData	Eksempeldata	Example data
+common.areaCarousel	public/site.js	previous	ui.property.home.previous	Forrige	Previous
+common.areaCarousel	public/site.js	next	ui.property.home.next	Neste	Next
+common.areaCarousel	public/site.js	showing	ui.property.home.showing	Viser	Showing
+common.areaCarousel	public/site.js	of	ui.property.home.of	av	of
+common.areaCarousel	public/site.js	areas	ui.common.areaCarousel.areas	områder	areas
+common.teamModal	public/site.js	call	ui.common.team.call	Ring	Call
+common.teamModal	public/site.js	email	ui.email.1295ad74	E-post	Email
+common.teamModal	public/site.js	role	ui.common.teamModal.role	Teammedlem	Team member
+property.card	public/site.js	favorite	ui.property.card.favorite	Favoritt	Favourite
+property.areaFilter	src/lib/universal-layout.mjs	allAreas	ui.property.home.allAreas	Alle områder	All areas
+property.areaFilter	src/lib/universal-layout.mjs	filter	ui.property.areaFilter.filter	Filtrer etter område	Filter by area
+property.areaFilter	src/lib/universal-layout.mjs	empty	ui.property.areaFilter.empty	Ingen boliger i dette utvalget.	No properties in this selection.
+property.areaFilter	src/lib/universal-layout.mjs	error	ui.property.areaFilter.error	Kunne ikke hente boliger. Prøv igjen.	Could not load properties. Try again.
+property.homeMap	src/lib/universal-layout.mjs	heading	ui.property.homeMap.heading	Utforsk boliger på kartet	Explore homes on the map
+property.homeMap	src/lib/universal-layout.mjs	maximum	ui.property.homeMap.maximum	Makspris (€)	Maximum price (€)
+property.homeMap	src/lib/universal-layout.mjs	show	ui.property.listing.filter	Vis boliger	Show properties
+property.homeMap	src/lib/universal-layout.mjs	reset	ui.property.preview.reset	Nullstill	Reset
+property.homeMap	src/lib/universal-layout.mjs	loading	ui.property.homeMap.loading	Kartet lastes når eiendomsdata er tilgjengelige.	The map loads when property data is available.
+property.homeMap	src/lib/universal-layout.mjs	unavailable	ui.property.homeMap.unavailable	Kartet er utilgjengelig. Boliglisten fungerer fortsatt.	Map unavailable. The property list still works.
+property.homeMap	src/lib/universal-layout.mjs	selection	ui.property.homeMap.selection	Viser opptil 12 boliger i utvalget.	Showing up to 12 homes in the selection.
+property.homeMap	src/lib/universal-layout.mjs	noLocation	ui.property.homeMap.noLocation	Ingen av disse boligene har kartposisjon.	None of these homes has a mapped location.
+property.homeMap	src/lib/universal-layout.mjs	showOnMap	ui.property.homeMap.showOnMap	Vis på kart	Show on map
+property.homeMap	src/lib/universal-layout.mjs	viewProperty	ui.property.homeMap.viewProperty	Åpne bolig	View property
+property.homeMap	src/lib/universal-layout.mjs	showMap	ui.property.homeMap.showMap	Vis kart og boliger	Show map and properties
+property.area	src/lib/essence-presentation.mjs	loading	ui.property.area.loading	Laster aktuelle boliger…	Loading current homes…
+property.area	src/lib/essence-presentation.mjs	empty	ui.property.area.empty	Ingen aktive boliger i dette området akkurat nå.	There are no active listings in this area right now.
+property.area	src/lib/essence-presentation.mjs	intro	ui.property.area.intro	Se hele boligkatalogen eller kontakt oss for å få hjelp med boligsøket.	Explore the full catalogue or contact us for help with your property search.
+property.area	src/lib/essence-presentation.mjs	all	ui.property.area.all	Se alle boliger	View all homes
+property.area	src/lib/essence-presentation.mjs	contact	ui.property.detail.contactLink	Kontakt oss	Contact us
+property.detail.descriptionToggle	server/property/runtime/listing.php	more	ui.property.detail.descriptionToggle.more	Les hele beskrivelsen	Read full description
+property.detail.descriptionToggle	server/property/runtime/listing.php	less	ui.property.detail.descriptionToggle.less	Vis mindre	Show less
+property.map	server/property/runtime/listing.php	clearZone	ui.property.map.clearZone	Fjern kartsonen	Clear map area
+property.map	server/property/runtime/listing.php	view	ui.property.map.view	Visning	View
+property.map	server/property/runtime/listing.php	list	ui.property.map.list	Liste	List
+property.map	server/property/runtime/listing.php	map	ui.property.map.map	Kart	Map
+property.map	server/property/runtime/listing.php	controls	ui.property.map.controls	Kartkontroller	Map controls
+property.map	server/property/runtime/listing.php	draw	ui.property.map.draw	Tegn sone	Draw area
+property.map	server/property/runtime/listing.php	clear	ui.property.map.clear	Fjern sone	Clear area
+property.map	server/property/runtime/listing.php	expand	ui.property.map.expand	Utvid kart	Expand map
+property.map	server/property/runtime/listing.php	region	ui.property.map.region	Kart med eiendommer	Property map
+property.map	server/property/runtime/listing.php	approximate	ui.property.map.approximate	Kartplasseringen kan være omtrentlig.	Map positions may be approximate.
+property.preview	src/lib/property-preview.mjs	unavailableDetail	ui.property.preview.unavailableDetail	Boligen er ikke tilgjengelig.	Property not available.
+property.detail	src/lib/coastal-air-property-detail.mjs	back	ui.property.detail.back	Til boligoversikten	Back to properties

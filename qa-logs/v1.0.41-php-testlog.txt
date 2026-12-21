@@ -1,0 +1,8 @@
+PASS unsigned browser marker is not consent proof
+PASS cross-origin and missing CSRF request header rejected
+PASS signed HttpOnly consent proof
+PASS actual PHP recommendation and comparison token signing, unknown ID omitted
+PASS actual contact endpoint after accepted SMTP fixture; no form contents
+PASS failed, false and spam submissions do not record
+PASS withdrawal blocks statistics, not contact delivery
+7/7 checks passed. PHP endpoints real; TLS/SMTP and PDO record sink simulated.

@@ -1,0 +1,5 @@
+# WSET v1.0.162 – Area & Search Chart Alignment
+
+Baseline: WSET v1.0.161. Layout only. On Områder, the existing area trend chart is now the first panel in the left column, immediately above Områdeinteresse. The right column remains unchanged. On Søkeanalyse, Søkeutvikling and Mest brukte søkeord exchange positions: chart upper left, keyword table upper right. On narrow displays the existing single-column layout puts the chart first. All data, filters, chart controls, markers and other functionality are unchanged. No module, template, map implementation, server, or database changes.
+
+QA: existing full nine-tab Chromium fixture regression with mocked IPC passed, including new chart-position assertions at 1600, 1280, 1040, 760 and 600 px; three existing area/search Node integration tests passed with the signed Analytics v1.5.3 module; JavaScript syntax and source package inventory passed. Screenshots use test data and no active local preview map URL. Live map and native Windows application were not tested for this release. No republishing is needed for this UI-only update.

@@ -1,0 +1,57 @@
+PASS: disconnected New shows actual original provider panels, all tabs, disabled writes and unknown counts; logo assets load
+PASS: disconnected Used shows independent provider and all three tabs
+PASS: compact server status; no duplicate configuration or shortcut
+PASS: failed central connection preserves full layout
+PASS: verified central configuration enables native feeds without duplicate fields
+Traceback (most recent call last):
+  File "/tmp/wset335/tests/property-service-v287-browser.py", line 50, in <module>
+    h.locator('[data-native-field=name]').fill('RedSP ny');h.locator('[data-native-field=name]').blur();h.get_by_text('Alle endringer lagret',exact=True).wait_for();assert page.evaluate("calls.filter(x=>x.route==='feed-save').at(-1).body.settings.name==='RedSP ny' && !('source_url' in calls.filter(x=>x.route==='feed-save').at(-1).body.settings)");print('PASS: API feed edit retains existing source URL when field blank')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 15989, in fill
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.fill(
+        ^^^^^^^^^^^^^^^^^^^^
+            value=value, timeout=timeout, noWaitAfter=no_wait_after, force=force
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 215, in fill
+    return await self._frame.fill(self._selector, strict=True, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 607, in fill
+    await self._fill(**locals_to_params(locals()))
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 619, in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("[data-property-feed-host]").locator("[data-native-field=name]")
+    - locator resolved to <input readonly value="RedSP" autocomplete="off" data-native-field="name"/>
+    - fill("RedSP ny")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not editable
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not editable
+    - retrying fill action
+      - waiting 100ms
+    10 × waiting for element to be visible, enabled and editable
+       - element is not editable
+     - retrying fill action
+       - waiting 500ms
+

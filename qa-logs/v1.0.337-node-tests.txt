@@ -1,0 +1,366 @@
+TAP version 13
+# Subtest: v1.0.73 only owned manual properties/furniture get directories; source XML stays untouched
+ok 1 - v1.0.73 only owned manual properties/furniture get directories; source XML stays untouched
+  ---
+  duration_ms: 152.637319
+  type: 'test'
+  ...
+# Subtest: v1.0.73 publication relocates exclusively owned furniture files and rewrites all references
+ok 2 - v1.0.73 publication relocates exclusively owned furniture files and rewrites all references
+  ---
+  duration_ms: 2.851005
+  type: 'test'
+  ...
+# Subtest: v1.0.73 shared assets retain compatibility aliases; drafts excluded from publication
+ok 3 - v1.0.73 shared assets retain compatibility aliases; drafts excluded from publication
+  ---
+  duration_ms: 1.525267
+  type: 'test'
+  ...
+# Subtest: v1.0.73 photo role change remains readable and copies into new floorplan folder
+ok 4 - v1.0.73 photo role change remains readable and copies into new floorplan folder
+  ---
+  duration_ms: 38.847038
+  type: 'test'
+  ...
+# Subtest: v1.0.73 preserves old image URL when a furniture image also appears on the home page
+ok 5 - v1.0.73 preserves old image URL when a furniture image also appears on the home page
+  ---
+  duration_ms: 0.543719
+  type: 'test'
+  ...
+# Subtest: v1.0.73 exports reused cover/product image into both entity subfolders
+ok 6 - v1.0.73 exports reused cover/product image into both entity subfolders
+  ---
+  duration_ms: 1.349213
+  type: 'test'
+  ...
+# Subtest: v1.0.73 does not publish assets of a disabled furniture catalogue page
+ok 7 - v1.0.73 does not publish assets of a disabled furniture catalogue page
+  ---
+  duration_ms: 0.146541
+  type: 'test'
+  ...
+# Subtest: Detach shared portrait only from selected employee, preserve source, undo/redo
+not ok 8 - Detach shared portrait only from selected employee, preserve source, undo/redo
+  ---
+  duration_ms: 0.991063
+  type: 'test'
+  location: '/tmp/w337/tests/media-lifecycle-rc31.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Required hero cannot be detached; optional before image and explicit gallery can
+not ok 9 - Required hero cannot be detached; optional before image and explicit gallery can
+  ---
+  duration_ms: 0.242886
+  type: 'test'
+  location: '/tmp/w337/tests/media-lifecycle-rc31.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Unused legacy image hidden from catalog, file remains, undo restores, source guard protects hard-coded assets
+not ok 10 - Unused legacy image hidden from catalog, file remains, undo restores, source guard protects hard-coded assets
+  ---
+  duration_ms: 0.135634
+  type: 'test'
+  location: '/tmp/w337/tests/media-lifecycle-rc31.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Single replacement of shared implicit template image only changes the selected section
+not ok 11 - Single replacement of shared implicit template image only changes the selected section
+  ---
+  duration_ms: 2.94073
+  type: 'test'
+  location: '/tmp/w337/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Shared employee photo: specific person, all placements, and existing library image
+not ok 12 - Shared employee photo: specific person, all placements, and existing library image
+  ---
+  duration_ms: 0.129094
+  type: 'test'
+  location: '/tmp/w337/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Multiple placements choose correct variants, preserve gallery captions, metadata and originals; one undo/redo
+not ok 13 - Multiple placements choose correct variants, preserve gallery captions, metadata and originals; one undo/redo
+  ---
+  duration_ms: 0.120671
+  type: 'test'
+  location: '/tmp/w337/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: All supported source images in actual seed are replaced in rendered static pages and project detail pages
+not ok 14 - All supported source images in actual seed are replaced in rendered static pages and project detail pages
+  ---
+  duration_ms: 0.0794
+  type: 'test'
+  location: '/tmp/w337/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Rejected stale reference, unsafe URL, unrelated image and incorrect logo/photo type
+not ok 15 - Rejected stale reference, unsafe URL, unrelated image and incorrect logo/photo type
+  ---
+  duration_ms: 0.074572
+  type: 'test'
+  location: '/tmp/w337/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Logo variants and non-WebP service images work without touching property data
+not ok 16 - Logo variants and non-WebP service images work without touching property data
+  ---
+  duration_ms: 0.089966
+  type: 'test'
+  location: '/tmp/w337/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Sharp creates variants and preserves original, old files and project property images (optional dependency)
+not ok 17 - Sharp creates variants and preserves original, old files and project property images (optional dependency)
+  ---
+  duration_ms: 0.075363
+  type: 'test'
+  location: '/tmp/w337/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w337/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Dynamic catalog detects actual files, excludes derivative duplicates, assigns categories from references
+ok 18 - Dynamic catalog detects actual files, excludes derivative duplicates, assigns categories from references
+  ---
+  duration_ms: 23.611859
+  type: 'test'
+  ...
+# Subtest: Custom categories persist, support many-to-many and can be renamed or removed without changing images
+ok 19 - Custom categories persist, support many-to-many and can be renamed or removed without changing images
+  ---
+  duration_ms: 11.221284
+  type: 'test'
+  ...
+# Subtest: Only unused registered entries can be removed, without touching other content
+ok 20 - Only unused registered entries can be removed, without touching other content
+  ---
+  duration_ms: 58.043409
+  type: 'test'
+  ...
+# Subtest: Catalog scans only flat website assets; private XML files, property images and nested media are excluded
+ok 21 - Catalog scans only flat website assets; private XML files, property images and nested media are excluded
+  ---
+  duration_ms: 65.323146
+  type: 'test'
+  ...
+# Subtest: Replacement preserves ID and manual categories, rebinds variants without mutating original state
+ok 22 - Replacement preserves ID and manual categories, rebinds variants without mutating original state
+  ---
+  duration_ms: 9.396255
+  type: 'test'
+  ...
+# Subtest: MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+ok 23 - MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+  ---
+  duration_ms: 41.476118
+  type: 'test'
+  ...
+# Subtest: HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+ok 24 - HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+  ---
+  duration_ms: 5.723532
+  type: 'test'
+  ...
+# Subtest: Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+ok 25 - Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+  ---
+  duration_ms: 189.807861
+  type: 'test'
+  ...
+# Subtest: Shared media catalog: imported and template video, usage, hide and undo without deleting files
+ok 26 - Shared media catalog: imported and template video, usage, hide and undo without deleting files
+  ---
+  duration_ms: 66.198159
+  type: 'test'
+  ...
+# Subtest: Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+ok 27 - Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+  ---
+  duration_ms: 34.07838
+  type: 'test'
+  ...
+# Subtest: Native Sharp: real pixel crops remain different and undo-safe
+ok 28 - Native Sharp: real pixel crops remain different and undo-safe # SKIP Sharp is not installed in this test environment
+  ---
+  duration_ms: 1.498467
+  type: 'test'
+  ...
+# Subtest: Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+ok 29 - Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+  ---
+  duration_ms: 15.720441
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 30 - Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.08027
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 31 - Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.112179
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 32 - Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.286111
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 33 - Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.048203
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 34 - Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.091417
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 35 - Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.031988
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 36 - Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.181644
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 37 - Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.043806
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 38 - Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.03298
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 39 - Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.04013
+  type: 'test'
+  ...
+# Subtest: STEP4: homepage development filters, pagination, and approval-only photos
+ok 40 - STEP4: homepage development filters, pagination, and approval-only photos
+  ---
+  duration_ms: 2.063318
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 19
+# fail 10
+# cancelled 0
+# skipped 11
+# todo 0
+# duration_ms 911.557893

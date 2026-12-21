@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,mkdir,rm,readFile,writeFile,symlink} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {createFolderTemplateLibrary} from '../designer/core/folder-template-library.mjs';
+import {readDesignerProject,persistDesignerProject} from '../designer/core/project-storage.mjs';
+import {withTemplateRenderer,renderDynamicSite} from '../designer/core/renderer-runtime.mjs';
+import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
+import {assertUniversalRenderer} from '../designer/core/assistant-industry.mjs';
+import {safeHeroVideo} from '../designer/engines/cbpm-astro-v1/lib/hero-video-markup.mjs';
+import {importHeroVideo} from '../designer/core/hero-video.mjs';
+import {startDesignerPreview} from '../designer/core/preview-server.mjs';
+const zip=process.env.WSET_TEST_DYNAMIC_ZIP;
+test('Video import accepts bounded local format, rejects unsafe paths and mismatched signatures',async t=>{
+ const root=await mkdtemp(join(tmpdir(),'video-'));t.after(()=>rm(root,{recursive:true,force:true}));const input=join(root,'test.webm');await mkdir(join(root,'public/assets'),{recursive:true});const bytes=await readFile(new URL('./fixtures/preview-test.webm',import.meta.url));await writeFile(input,bytes);const src=await importHeroVideo(root,input);assert(safeHeroVideo(src));assert.deepEqual(await readFile(join(root,'public',src.slice(1))),bytes);
+ for(const value of ['/assets/videos/../a.mp4','https://host/a.mp4','/assets/videos/a.html','/assets/videos/x/a.mp4'])assert.equal(safeHeroVideo(value),false);
+ await writeFile(input,Buffer.concat([Buffer.from([0x1a,0x45,0xdf,0xa3]),Buffer.alloc(20)]));await assert.rejects(importHeroVideo(root,input),/Ugyldig/);
+});
+test('Mal 06 ZIP: three covers, video, same stable sections, editable catalogue and safety gate',{skip:!zip},async t=>{
+ const root=await mkdtemp(join(tmpdir(),'dynamic06-'));t.after(()=>rm(root,{recursive:true,force:true}));await mkdir(join(root,'templates'));
+ const lib=createFolderTemplateLibrary({getRoot:()=>join(root,'templates'),scratchRoot:join(root,'scratch')});const {entry}=await lib.import(zip);assert.equal(entry.template.id,'property.dynamic-real-estate');assert(entry.supported);assert.deepEqual(entry.previews.sort(),['desktop','mobile','tablet']);
+ const p=await lib.create(entry.key,join(root,'projects'));let project=await readDesignerProject(p.root);const hero=project.site.sitePages.find(p=>p.id==='home').sections.find(s=>s.slot==='hero');
+ const render=(locale='no')=>withTemplateRenderer(project.template,()=>renderDynamicSite({site:project.site,locale,page:'home',annotate:true}).html);
+ assert.match(render(),/class="dynamic-shell" data-cbpm-section="home-hero"/);assert.match(render(),/data-video-src="\/assets\/videos\/hero-motion.webm"/);assert.match(render('es'),/Propiedades destacadas/);assert.match(render(),/data-dynamic-catalogue="no"/);
+ const edit=(field,value)=>withTemplateRenderer(project.template,()=>applyEditorCommand(project.site,{action:'section:update',pageId:'home',id:hero.id,field,value}).site);
+ assert.throws(()=>edit('dynamicVideo','https://host/test.mp4'),/Ugyldig/);assert.throws(()=>edit('dynamicReferences','a'.repeat(601)),/Ugyldig/);
+ for(const [field,value] of [['dynamicFeatured','off'],['dynamicAreas','off'],['nordicHeroMode','static'],['dynamicMotion','off']])project.site=edit(field,value);
+ await persistDesignerProject(project);project=await readDesignerProject(project.root);assert.doesNotMatch(render(),/dynamic-video-toggle/);assert.doesNotMatch(render(),/data-dynamic-catalogue/);assert.match(render(),/data-dynamic-motion="off"/);assert.doesNotThrow(()=>assertUniversalRenderer(project.template));
+ const other=await lib.create(entry.key,join(root,'projects'));const untouched=await readDesignerProject(other.root);assert.equal(untouched.site.sitePages[0].sections[0].nordicHeroMode,'video');
+});

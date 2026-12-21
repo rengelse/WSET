@@ -1,0 +1,438 @@
+TAP version 13
+# (node:2948) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes
+ok 1 - Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes # SKIP
+  ---
+  duration_ms: 0.848096
+  type: 'test'
+  ...
+# Subtest: Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes
+ok 2 - Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes # SKIP
+  ---
+  duration_ms: 0.107431
+  type: 'test'
+  ...
+# Subtest: Cancellation, wrong identity, tampered runtime: never write
+ok 3 - Cancellation, wrong identity, tampered runtime: never write # SKIP
+  ---
+  duration_ms: 0.065909
+  type: 'test'
+  ...
+# Subtest: Central receipt tampering blocks update
+ok 4 - Central receipt tampering blocks update # SKIP
+  ---
+  duration_ms: 0.057897
+  type: 'test'
+  ...
+# Subtest: HTTPS failure restores collector and ownership; database untouched
+ok 5 - HTTPS failure restores collector and ownership; database untouched # SKIP
+  ---
+  duration_ms: 0.066631
+  type: 'test'
+  ...
+# Subtest: Upload failure and concurrent config change prevent activation
+ok 6 - Upload failure and concurrent config change prevent activation # SKIP
+  ---
+  duration_ms: 0.061803
+  type: 'test'
+  ...
+# Subtest: FTPS updates, plaintext FTP fails closed
+ok 7 - FTPS updates, plaintext FTP fails closed # SKIP
+  ---
+  duration_ms: 0.052959
+  type: 'test'
+  ...
+# Subtest: Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked
+ok 8 - Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked # SKIP
+  ---
+  duration_ms: 0.057757
+  type: 'test'
+  ...
+# Subtest: Unpinned future signed 1.5.10 accepted; numeric downgrade blocked
+ok 9 - Unpinned future signed 1.5.10 accepted; numeric downgrade blocked # SKIP
+  ---
+  duration_ms: 0.193891
+  type: 'test'
+  ...
+# Subtest: Signed no-migration contract permits exact source and approved PHP changes
+ok 10 - Signed no-migration contract permits exact source and approved PHP changes # SKIP
+  ---
+  duration_ms: 0.395084
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: no declaration
+ok 11 - Future signed release blocked: no declaration # SKIP
+  ---
+  duration_ms: 0.17242
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: wrong source
+ok 12 - Future signed release blocked: wrong source # SKIP
+  ---
+  duration_ms: 0.098117
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: schema change
+ok 13 - Future signed release blocked: schema change # SKIP
+  ---
+  duration_ms: 0.113971
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: broken consent contract
+ok 14 - Future signed release blocked: broken consent contract # SKIP
+  ---
+  duration_ms: 0.087642
+  type: 'test'
+  ...
+# Subtest: Future signed backend can declare keyword deletion protocol without a host version pin
+ok 15 - Future signed backend can declare keyword deletion protocol without a host version pin # SKIP
+  ---
+  duration_ms: 0.090636
+  type: 'test'
+  ...
+# Subtest: Historical source can be verified with only new release remaining in module library
+ok 16 - Historical source can be verified with only new release remaining in module library # SKIP
+  ---
+  duration_ms: 0.068333
+  type: 'test'
+  ...
+# Subtest: Nested Astro sharp and platform-specific optional packages pass strict verification
+ok 17 - Nested Astro sharp and platform-specific optional packages pass strict verification
+  ---
+  duration_ms: 62.633139
+  type: 'test'
+  ...
+# Subtest: No lock: resolve in a clean directory, then npm ci; stale node_modules cannot influence lock
+ok 18 - No lock: resolve in a clean directory, then npm ci; stale node_modules cannot influence lock
+  ---
+  duration_ms: 59.073386
+  type: 'test'
+  ...
+# Subtest: Existing incomplete local lock: strict approval blocked, approved repair resolves cleanly
+ok 19 - Existing incomplete local lock: strict approval blocked, approved repair resolves cleanly
+  ---
+  duration_ms: 78.770569
+  type: 'test'
+  ...
+# Subtest: Bad source, invalid integrity, links, traversal and nonregistry artifacts are never eligible for repair
+ok 20 - Bad source, invalid integrity, links, traversal and nonregistry artifacts are never eligible for repair
+  ---
+  duration_ms: 28.124239
+  type: 'test'
+  ...
+# Subtest: Network or invalid fresh lock failure preserves original lock and does not touch old dependencies
+ok 21 - Network or invalid fresh lock failure preserves original lock and does not touch old dependencies
+  ---
+  duration_ms: 19.936868
+  type: 'test'
+  ...
+# Subtest: Concurrent lock edit blocks replacement and CI
+ok 22 - Concurrent lock edit blocks replacement and CI
+  ---
+  duration_ms: 13.229223
+  type: 'test'
+  ...
+# Subtest: Template source ownership is obtained from exact library, not from local lock status
+ok 23 - Template source ownership is obtained from exact library, not from local lock status
+  ---
+  duration_ms: 10.232415
+  type: 'test'
+  ...
+# Subtest: Actual export IPC returns completed results with Smart Assistant and module metadata
+ok 24 - Actual export IPC returns completed results with Smart Assistant and module metadata
+  ---
+  duration_ms: 16.41306
+  type: 'test'
+  ...
+# Subtest: Actual export IPC succeeds without optional modules
+ok 25 - Actual export IPC succeeds without optional modules
+  ---
+  duration_ms: 6.199872
+  type: 'test'
+  ...
+# Subtest: Post-build report/history errors become warnings, not export failures
+ok 26 - Post-build report/history errors become warnings, not export failures
+  ---
+  duration_ms: 8.688945
+  type: 'test'
+  ...
+# Subtest: Build errors do not leave completed state or a locked export
+ok 27 - Build errors do not leave completed state or a locked export
+  ---
+  duration_ms: 3.774426
+  type: 'test'
+  ...
+# Subtest: Install cancellation never calls generation; install confirmation reaches completion
+ok 28 - Install cancellation never calls generation; install confirmation reaches completion
+  ---
+  duration_ms: 8.111076
+  type: 'test'
+  ...
+# Subtest: Incomplete generated lock prompts even when Astro exists; rejection never installs or builds
+ok 29 - Incomplete generated lock prompts even when Astro exists; rejection never installs or builds
+  ---
+  duration_ms: 6.554186
+  type: 'test'
+  ...
+# Subtest: v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+ok 30 - v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+  ---
+  duration_ms: 32.068755
+  type: 'test'
+  ...
+# Subtest: v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+ok 31 - v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+  ---
+  duration_ms: 93.013765
+  type: 'test'
+  ...
+# Subtest: v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+ok 32 - v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+  ---
+  duration_ms: 11.600963
+  type: 'test'
+  ...
+# Subtest: v1.0.22 existing remote transaction lock blocks without changing any files
+ok 33 - v1.0.22 existing remote transaction lock blocks without changing any files
+  ---
+  duration_ms: 2.693781
+  type: 'test'
+  ...
+# Subtest: v1.0.22 cancellation during staging leaves old website intact and releases lock
+ok 34 - v1.0.22 cancellation during staging leaves old website intact and releases lock
+  ---
+  duration_ms: 13.411207
+  type: 'test'
+  ...
+# Subtest: v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+ok 35 - v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+  ---
+  duration_ms: 129.481639
+  type: 'test'
+  ...
+# Subtest: v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+ok 36 - v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+  ---
+  duration_ms: 38.156765
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rollback never removes a concurrent external change
+ok 37 - v1.0.22 rollback never removes a concurrent external change
+  ---
+  duration_ms: 51.501239
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+ok 38 - v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+  ---
+  duration_ms: 11.336546
+  type: 'test'
+  ...
+# Subtest: v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+ok 39 - v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+  ---
+  duration_ms: 15.84167
+  type: 'test'
+  ...
+# Subtest: v1.0.22 lockfile validation rejects external package artifacts
+ok 40 - v1.0.22 lockfile validation rejects external package artifacts
+  ---
+  duration_ms: 3.695466
+  type: 'test'
+  ...
+# Subtest: v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+ok 41 - v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+  ---
+  duration_ms: 3.89047
+  type: 'test'
+  ...
+# Subtest: v1.0.22 build artifact staging refuses symlinked output files
+ok 42 - v1.0.22 build artifact staging refuses symlinked output files
+  ---
+  duration_ms: 1.905095
+  type: 'test'
+  ...
+# Subtest: Legacy schema 1 recovery after first directory rename remains supported
+ok 43 - Legacy schema 1 recovery after first directory rename remains supported
+  ---
+  duration_ms: 55.360183
+  type: 'test'
+  ...
+# Subtest: Legacy directory rename never replaces an existing destination
+ok 44 - Legacy directory rename never replaces an existing destination
+  ---
+  duration_ms: 15.24271
+  type: 'test'
+  ...
+# Subtest: Drain failure and changed source after pause do not reach any file change
+ok 45 - Drain failure and changed source after pause do not reach any file change
+  ---
+  duration_ms: 50.732394
+  type: 'test'
+  ...
+# Subtest: Changed source during preview suspension invalidates candidate before journal
+ok 46 - Changed source during preview suspension invalidates candidate before journal
+  ---
+  duration_ms: 39.756435
+  type: 'test'
+  ...
+# Subtest: Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+ok 47 - Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+  ---
+  duration_ms: 58.461696
+  type: 'test'
+  ...
+# Subtest: Preview drain timeout fails closed, and can be resumed/retried
+ok 48 - Preview drain timeout fails closed, and can be resumed/retried
+  ---
+  duration_ms: 50.479819
+  type: 'test'
+  ...
+# Subtest: Actual preview with active video stream is suspended, then serves old origin again
+ok 49 - Actual preview with active video stream is suspended, then serves old origin again
+  ---
+  duration_ms: 143.36052
+  type: 'test'
+  ...
+# Subtest: Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+ok 50 - Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+  ---
+  duration_ms: 3.541756
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+ok 51 - Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved # SKIP
+  ---
+  duration_ms: 0.251918
+  type: 'test'
+  ...
+# Subtest: Candidate edited during preview drain is rejected, not treated as validated
+ok 52 - Candidate edited during preview drain is rejected, not treated as validated
+  ---
+  duration_ms: 69.53772
+  type: 'test'
+  ...
+# Subtest: Native Windows: child holds project working directory throughout successful in-place activation
+ok 53 - Native Windows: child holds project working directory throughout successful in-place activation # SKIP
+  ---
+  duration_ms: 0.203706
+  type: 'test'
+  ...
+# Subtest: In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+ok 54 - In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+  ---
+  duration_ms: 457.613938
+  type: 'test'
+  ...
+# Subtest: Transient single-file EPERM and EBUSY retry without renaming project root
+ok 55 - Transient single-file EPERM and EBUSY retry without renaming project root
+  ---
+  duration_ms: 107.779041
+  type: 'test'
+  ...
+# Subtest: Persistent EPERM on second file rolls back already changed first file and created/deleted files
+ok 56 - Persistent EPERM on second file rolls back already changed first file and created/deleted files
+  ---
+  duration_ms: 115.988367
+  type: 'test'
+  ...
+# Subtest: Locked obsolete file during removal restores any earlier changes
+ok 57 - Locked obsolete file during removal restores any earlier changes
+  ---
+  duration_ms: 91.722428
+  type: 'test'
+  ...
+# Subtest: Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+ok 58 - Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+  ---
+  duration_ms: 103.266842
+  type: 'test'
+  ...
+# Subtest: Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+ok 59 - Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+  ---
+  duration_ms: 240.166132
+  type: 'test'
+  ...
+# Subtest: Recovery refuses tampered original and retains journal
+ok 60 - Recovery refuses tampered original and retains journal
+  ---
+  duration_ms: 94.7099
+  type: 'test'
+  ...
+# Subtest: Recovery refuses unrecognized external edit rather than overwriting it
+ok 61 - Recovery refuses unrecognized external edit rather than overwriting it
+  ---
+  duration_ms: 93.153736
+  type: 'test'
+  ...
+# Subtest: Recovery refuses an injected symlink rather than following it
+ok 62 - Recovery refuses an injected symlink rather than following it
+  ---
+  duration_ms: 83.960147
+  type: 'test'
+  ...
+# Subtest: Prepared candidate changed during preview drain never alters the root
+ok 63 - Prepared candidate changed during preview drain never alters the root
+  ---
+  duration_ms: 32.169432
+  type: 'test'
+  ...
+# Subtest: Project identity cannot change; existing project and history untouched
+ok 64 - Project identity cannot change; existing project and history untouched
+  ---
+  duration_ms: 98.553486
+  type: 'test'
+  ...
+# Subtest: Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+ok 65 - Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+  ---
+  duration_ms: 104.560652
+  type: 'test'
+  ...
+# Subtest: Successful commit marker with uncleared journal is recognized after restart without rolling back
+ok 66 - Successful commit marker with uncleared journal is recognized after restart without rolling back
+  ---
+  duration_ms: 100.020036
+  type: 'test'
+  ...
+# Subtest: An externally changed backup or Publish tree is not silently overwritten during activation recovery
+ok 67 - An externally changed backup or Publish tree is not silently overwritten during activation recovery
+  ---
+  duration_ms: 76.824958
+  type: 'test'
+  ...
+# Subtest: Actual isolated file copy counts and stages; original and history preserved
+ok 68 - Actual isolated file copy counts and stages; original and history preserved
+  ---
+  duration_ms: 335.683441
+  type: 'test'
+  ...
+# Subtest: Build failure never emits activation or changes active project
+ok 69 - Build failure never emits activation or changes active project
+  ---
+  duration_ms: 22.762487
+  type: 'test'
+  ...
+# Subtest: Stale candidate does not advance past inspection
+ok 70 - Stale candidate does not advance past inspection
+  ---
+  duration_ms: 20.6762
+  type: 'test'
+  ...
+# Subtest: No approval no mutation or progress
+ok 71 - No approval no mutation or progress
+  ---
+  duration_ms: 9.981699
+  type: 'test'
+  ...
+1..71
+# tests 71
+# suites 0
+# pass 53
+# fail 0
+# cancelled 0
+# skipped 18
+# todo 0
+# duration_ms 2569.083924

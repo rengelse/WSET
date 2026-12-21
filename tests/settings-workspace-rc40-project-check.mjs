@@ -6,7 +6,7 @@ import {readDesignerProject,persistDesignerProject} from '../designer/core/proje
 import {exportEditableProject,importEditableProject} from '../designer/core/project-archive.mjs';
 import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
 import {renderDynamicSite} from '../designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs';
-import {listLocalFeeds} from '../designer/core/local-property-feeds.mjs';
+import {listLocalFeeds} from './legacy-reference/local-property-feeds.mjs';
 const source=process.argv[2];if(!source)throw Error('Provide an extracted project folder.');
 const temp=await mkdtemp(join(tmpdir(),'wset40-check-'));
 try{

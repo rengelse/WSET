@@ -13,6 +13,7 @@ export function createEditorHistory(limit=50){
   undo(current){if(!past.length)return null;future.push(snapshot(current));return past.pop()},
   redo(current){if(!future.length)return null;past.push(snapshot(current));return future.pop()},
   reset(){past=[];future=[]},
+  snapshots(){return [...past,...future].map(snapshot);},
   get length(){return past.length}
  };
 }

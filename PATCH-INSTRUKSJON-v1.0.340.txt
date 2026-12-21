@@ -1,0 +1,3 @@
+WSET v1.0.340 – UI Improvement & Settings Consolidation
+UPDATE requires WSET v1.0.339. Close WSET, take backup, extract with overwrite. No files removed.
+Client UI only. No server or database changes. See RELEASE-v1.0.340.md.

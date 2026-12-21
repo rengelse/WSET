@@ -5,13 +5,13 @@ import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {migrateProjectForDesigner} from '../designer/core/project-migrations.mjs';
 import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
-import {activateImportedCategory} from '../designer/core/property-publication.mjs';
+import {activateImportedCategory} from './legacy-reference/property-publication.mjs';
 import {enabledPropertyModules,moduleLabel} from '../designer/engines/cbpm-astro-v1/lib/property-modules.mjs';
 import {projectHealth} from '../designer/core/project-health.mjs';
-import {importLocalFeed,listLocalFeeds} from '../designer/core/local-property-feeds.mjs';
+import {importLocalFeed,listLocalFeeds} from './legacy-reference/local-property-feeds.mjs';
 import {exampleOwnXML} from '../designer/core/property-xml.mjs';
 import {writeFile} from 'node:fs/promises';
-const seed=migrateProjectForDesigner(JSON.parse(await readFile(new URL('../designer/compat/website-seed.json',import.meta.url),'utf8')));
+const seed=migrateProjectForDesigner(JSON.parse(await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8')));
 const update=(site,id,field,value,locale)=>applyEditorCommand(site,{action:'property-module:update',id,field,value,locale}).site;
 const pageEnabled=(site,value)=>applyEditorCommand(site,{action:'page:update',id:'properties',field:'enabled',value}).site;
 

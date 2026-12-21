@@ -1,0 +1,12 @@
+WSET v1.0.83 – SOURCE PATCH
+
+Utgangspunkt: WSET v1.0.82 FULL SOURCE.
+
+1. Ta sikkerhetskopi av kildeprosjektet og lokale WSET-prosjekter.
+2. Pakk ut SOURCE PATCH i roten av kildekoden for v1.0.82 og erstatt filer.
+3. Kontroller at package.json angir 1.0.83.
+4. Kjør npm test (krever egnet Node.js-versjon) og bygg normal WSET-distribusjon.
+5. Generer og publiser oppdatert nettside / PHP-visning FØR boliger eller møbelpakker overføres til den nye strukturen.
+6. Bekreft at nettsidene viser eksisterende og ny data før eventuelle manuelle endringer i gamle private mapper.
+
+Viktig: Ingen automatiske servermigreringer eller slettinger. ZIP inneholder kildekode, ikke en ferdig Windows-installer.

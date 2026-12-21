@@ -1,0 +1,1 @@
+PASS: feed panel production renderer with mocked IPC; automatic status, local fetching, server-only settings and deletion.

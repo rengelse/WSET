@@ -1,0 +1,5 @@
+WSET v1.0.112 — SOURCE PATCH over v1.0.111
+1. Back up the source folder. Use FULL SOURCE in a clean folder if uncertain.
+2. Extract patch over v1.0.111 source, not the project/data folder. No file deletions required.
+3. Verify package.json and status bar show 1.0.112. Run npm test.
+4. Existing Currency & Pricing v1.0.1 receives the automatic layout; no reimport necessary if already installed/selected.

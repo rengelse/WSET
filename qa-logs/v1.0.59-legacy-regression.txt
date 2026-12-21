@@ -1,0 +1,188 @@
+TAP version 13
+# Subtest: standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database
+ok 1 - standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database
+  ---
+  duration_ms: 723.551287
+  type: 'test'
+  ...
+# Subtest: standalone rejects foreign manifest, and rolls back failed initial transfer
+ok 2 - standalone rejects foreign manifest, and rolls back failed initial transfer
+  ---
+  duration_ms: 204.585237
+  type: 'test'
+  ...
+# Subtest: diagnostics return only known server code and do not expose arbitrary error text
+ok 3 - diagnostics return only known server code and do not expose arbitrary error text
+  ---
+  duration_ms: 25.984811
+  type: 'test'
+  ...
+# Subtest: v49 SFTP home discovery and provisioning do not list / or parent directories
+ok 4 - v49 SFTP home discovery and provisioning do not list / or parent directories
+  ---
+  duration_ms: 308.987891
+  type: 'test'
+  ...
+# Subtest: v49 reports the exact failed write path; leaves existing website untouched
+ok 5 - v49 reports the exact failed write path; leaves existing website untouched
+  ---
+  duration_ms: 117.421678
+  type: 'test'
+  ...
+# Subtest: v49 refuses symlinked private storage before transferring
+ok 6 - v49 refuses symlinked private storage before transferring
+  ---
+  duration_ms: 114.341637
+  type: 'test'
+  ...
+# Subtest: report probes reject missing/wrong credentials and never use the real secret
+ok 7 - report probes reject missing/wrong credentials and never use the real secret
+  ---
+  duration_ms: 46.482213
+  type: 'test'
+  ...
+# (node:14673) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unsafe API cannot populate local reports, secure API verifies and syncs
+ok 8 - unsafe API cannot populate local reports, secure API verifies and syncs
+  ---
+  duration_ms: 42.624817
+  type: 'test'
+  ...
+# Subtest: actual Analytics v1.3.0 PHP rejects missing and wrong keys before database access
+ok 9 - actual Analytics v1.3.0 PHP rejects missing and wrong keys before database access
+  ---
+  duration_ms: 94.274362
+  type: 'test'
+  ...
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 10 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 2.633564
+  type: 'test'
+  ...
+# (node:14679) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 11 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 68.447745
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 12 - Actual approved module, tamper rejection, no desktop/runtime files in deployment
+  ---
+  duration_ms: 243.266439
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 13 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.146751
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 14 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.072369
+  type: 'test'
+  ...
+# Subtest: Empty library and project state are separate; unknown ID is only a contract candidate, not installed
+ok 15 - Empty library and project state are separate; unknown ID is only a contract candidate, not installed
+  ---
+  duration_ms: 21.04452
+  type: 'test'
+  ...
+# Subtest: One library card groups versions, metadata is declarative, discovery never attaches
+ok 16 - One library card groups versions, metadata is declarative, discovery never attaches
+  ---
+  duration_ms: 170.160108
+  type: 'test'
+  ...
+# Subtest: Assignment, enabled state and version changes isolated per project; remove preserves settings
+ok 17 - Assignment, enabled state and version changes isolated per project; remove preserves settings
+  ---
+  duration_ms: 264.208324
+  type: 'test'
+  ...
+# Subtest: Stale project identity, unknown types, bad references and incompatible engines are rejected
+ok 18 - Stale project identity, unknown types, bad references and incompatible engines are rejected
+  ---
+  duration_ms: 31.620584
+  type: 'test'
+  ...
+# Subtest: Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+ok 19 - Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+  ---
+  duration_ms: 62.503077
+  type: 'test'
+  ...
+# Subtest: Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+ok 20 - Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+  ---
+  duration_ms: 163.128113
+  type: 'test'
+  ...
+# Subtest: RC37 documented TranslateGemma prompt for every CBPM language pair, with Bokmål mapped to nb
+ok 21 - RC37 documented TranslateGemma prompt for every CBPM language pair, with Bokmål mapped to nb
+  ---
+  duration_ms: 1.737315
+  type: 'test'
+  ...
+# Subtest: RC37 loopback only, install, model status, persistence and translation
+ok 22 - RC37 loopback only, install, model status, persistence and translation
+  ---
+  duration_ms: 37.009544
+  type: 'test'
+  ...
+# Subtest: RC37 refuses incomplete output and concurrent jobs, offline is explicit
+ok 23 - RC37 refuses incomplete output and concurrent jobs, offline is explicit
+  ---
+  duration_ms: 4.850911
+  type: 'test'
+  ...
+# Subtest: RC37 translated descriptions roundtrip into existing Kyero XML, engine and source metadata excluded
+ok 24 - RC37 translated descriptions roundtrip into existing Kyero XML, engine and source metadata excluded
+  ---
+  duration_ms: 3.869454
+  type: 'test'
+  ...
+# Subtest: No selection means no runtime, no startup preload and no implicit fallback
+ok 25 - No selection means no runtime, no startup preload and no implicit fallback
+  ---
+  duration_ms: 34.777025
+  type: 'test'
+  ...
+# Subtest: Explicit selection preserves legacy preferences and uses one runtime for text and HTML content
+ok 26 - Explicit selection preserves legacy preferences and uses one runtime for text and HTML content
+  ---
+  duration_ms: 96.332751
+  type: 'test'
+  ...
+# Subtest: Version mismatch and tampered profile cannot use previous runtime
+ok 27 - Version mismatch and tampered profile cannot use previous runtime
+  ---
+  duration_ms: 125.30905
+  type: 'test'
+  ...
+# Subtest: Selection and configuration cannot race with in-flight content translation
+ok 28 - Selection and configuration cannot race with in-flight content translation
+  ---
+  duration_ms: 38.946747
+  type: 'test'
+  ...
+# Subtest: Profile limits model choices and can change workspace without retaining old preferences
+ok 29 - Profile limits model choices and can change workspace without retaining old preferences
+  ---
+  duration_ms: 66.947306
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 1662.203194

@@ -1,0 +1,42 @@
+TAP version 13
+# Subtest: Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+ok 1 - Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+  ---
+  duration_ms: 4.694544
+  type: 'test'
+  ...
+# Subtest: Header 3 succeeds and fallback only on a valid old projection without keyword series
+ok 2 - Header 3 succeeds and fallback only on a valid old projection without keyword series
+  ---
+  duration_ms: 18.894346
+  type: 'test'
+  ...
+# Subtest: Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+ok 3 - Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+  ---
+  duration_ms: 0.58199
+  type: 'test'
+  ...
+# Subtest: CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+ok 4 - CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+  ---
+  duration_ms: 818.08265
+  type: 'test'
+  ...
+# (node:2136) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+ok 5 - SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+  ---
+  duration_ms: 27.623116
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 981.263984

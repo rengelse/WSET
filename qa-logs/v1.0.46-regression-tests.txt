@@ -1,0 +1,401 @@
+TAP version 13
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 1 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 17.539985
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 2 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 2.006877
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 3 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 18.023149
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 4 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 48.99062
+  type: 'test'
+  ...
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 5 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 2.159497
+  type: 'test'
+  ...
+# (node:6694) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 6 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 71.202481
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 7 - Actual approved module, tamper rejection, no desktop/runtime files in deployment
+  ---
+  duration_ms: 252.860294
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 8 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 14093.379426
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 9 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 13109.258714
+  type: 'test'
+  ...
+# Subtest: Actual 1.3.0 import, approved payload, contact/favourite patches and OFF
+ok 10 - Actual 1.3.0 import, approved payload, contact/favourite patches and OFF
+  ---
+  duration_ms: 900.840091
+  type: 'test'
+  ...
+# Subtest: Actual PHP consent proof, site binding, withdrawal and favourite token validation
+ok 11 - Actual PHP consent proof, site binding, withdrawal and favourite token validation
+  ---
+  duration_ms: 182.083788
+  type: 'test'
+  ...
+# (node:6699) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Conversion cache, independent traffic, CSV and invalid report retention
+ok 12 - Conversion cache, independent traffic, CSV and invalid report retention
+  ---
+  duration_ms: 47.243474
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary
+ok 13 - Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 14246.901141
+  type: 'test'
+  ...
+# Subtest: Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore
+ok 14 - Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore # SKIP
+  ---
+  duration_ms: 0.171868
+  type: 'test'
+  ...
+# Subtest: Cookie settings script retains four independent scope keys, translations and approval gates
+ok 15 - Cookie settings script retains four independent scope keys, translations and approval gates
+  ---
+  duration_ms: 3.63774
+  type: 'test'
+  ...
+# Subtest: Approved 1.1.0 module: static page and dynamic shell settings, without expanding collection scope
+ok 16 - Approved 1.1.0 module: static page and dynamic shell settings, without expanding collection scope # SKIP
+  ---
+  duration_ms: 0.185669
+  type: 'test'
+  ...
+# Subtest: parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+ok 17 - parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+  ---
+  duration_ms: 286.466623
+  type: 'test'
+  ...
+# Subtest: server connection limit gracefully falls back; retry does not send completed files
+ok 18 - server connection limit gracefully falls back; retry does not send completed files
+  ---
+  duration_ms: 32.886366
+  type: 'test'
+  ...
+# Subtest: all forces transfer; missing preserves existing; unknown equal size is not skipped
+ok 19 - all forces transfer; missing preserves existing; unknown equal size is not skipped
+  ---
+  duration_ms: 30.349623
+  type: 'test'
+  ...
+# Subtest: Publish protects existing config and storage and excludes analytics data even in all mode
+ok 20 - Publish protects existing config and storage and excludes analytics data even in all mode
+  ---
+  duration_ms: 90.825711
+  type: 'test'
+  ...
+# Subtest: sync download uses local hash and preserves prior file on transfer failure
+ok 21 - sync download uses local hash and preserves prior file on transfer failure
+  ---
+  duration_ms: 33.433274
+  type: 'test'
+  ...
+# Subtest: cancel closes all transfer sessions and no new commits after cancellation
+ok 22 - cancel closes all transfer sessions and no new commits after cancellation
+  ---
+  duration_ms: 80.577768
+  type: 'test'
+  ...
+# Subtest: small-file latency benchmark: serial vs four workers vs unchanged sync
+ok 23 - small-file latency benchmark: serial vs four workers vs unchanged sync
+  ---
+  duration_ms: 3083.815571
+  type: 'test'
+  ...
+# {"files":48,"simulatedLatencyMs":8,"serialMs":2308,"parallelMs":688,"unchangedMs":58,"serialLists":97,"parallelLists":98,"unchangedLists":2,"unchangedUploads":0}
+# Subtest: a destination changed externally during upload is not replaced
+ok 24 - a destination changed externally during upload is not replaced
+  ---
+  duration_ms: 13.019686
+  type: 'test'
+  ...
+# Subtest: server without modification times does not skip based on equal size
+ok 25 - server without modification times does not skip based on equal size
+  ---
+  duration_ms: 20.272591
+  type: 'test'
+  ...
+# Subtest: Markup: autoplay, muted, inline and loop, no controls, safe source only
+ok 26 - Markup: autoplay, muted, inline and loop, no controls, safe source only
+  ---
+  duration_ms: 1.18396
+  type: 'test'
+  ...
+# Subtest: Published autoplay, tab resume, footer motion and reduced motion; duplicate script inert
+ok 27 - Published autoplay, tab resume, footer motion and reduced motion; duplicate script inert
+  ---
+  duration_ms: 5.484727
+  type: 'test'
+  ...
+# Subtest: Editor never loads before preview; direct mode switch and fast transition; gallery starts
+ok 28 - Editor never loads before preview; direct mode switch and fast transition; gallery starts
+  ---
+  duration_ms: 2.868223
+  type: 'test'
+  ...
+# Subtest: Policy gates and denied playback retain fallback
+ok 29 - Policy gates and denied playback retain fallback
+  ---
+  duration_ms: 2.395001
+  type: 'test'
+  ...
+# Subtest: v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+ok 30 - v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+  ---
+  duration_ms: 26.454883
+  type: 'test'
+  ...
+# Subtest: v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+ok 31 - v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+  ---
+  duration_ms: 75.257578
+  type: 'test'
+  ...
+# Subtest: v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+ok 32 - v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+  ---
+  duration_ms: 13.149701
+  type: 'test'
+  ...
+# Subtest: v1.0.22 existing remote transaction lock blocks without changing any files
+ok 33 - v1.0.22 existing remote transaction lock blocks without changing any files
+  ---
+  duration_ms: 3.531179
+  type: 'test'
+  ...
+# Subtest: v1.0.22 cancellation during staging leaves old website intact and releases lock
+ok 34 - v1.0.22 cancellation during staging leaves old website intact and releases lock
+  ---
+  duration_ms: 9.64412
+  type: 'test'
+  ...
+# Subtest: v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+ok 35 - v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+  ---
+  duration_ms: 65.658952
+  type: 'test'
+  ...
+# Subtest: v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+ok 36 - v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+  ---
+  duration_ms: 25.598128
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rollback never removes a concurrent external change
+ok 37 - v1.0.22 rollback never removes a concurrent external change
+  ---
+  duration_ms: 45.384072
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+ok 38 - v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+  ---
+  duration_ms: 10.742577
+  type: 'test'
+  ...
+# Subtest: v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+ok 39 - v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+  ---
+  duration_ms: 17.894275
+  type: 'test'
+  ...
+# Subtest: v1.0.22 lockfile validation rejects external package artifacts
+ok 40 - v1.0.22 lockfile validation rejects external package artifacts
+  ---
+  duration_ms: 5.250814
+  type: 'test'
+  ...
+# Subtest: v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+ok 41 - v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+  ---
+  duration_ms: 6.138891
+  type: 'test'
+  ...
+# Subtest: v1.0.22 build artifact staging refuses symlinked output files
+ok 42 - v1.0.22 build artifact staging refuses symlinked output files
+  ---
+  duration_ms: 3.773554
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 43 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 2.364114
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 44 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 14.8508
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 45 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 38.150932
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 46 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 19.489314
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 47 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 95.529764
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 48 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 8.022392
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 49 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 1.335978
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 50 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.370246
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 51 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 181.423299
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 52 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 13.504295
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 53 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 91.189769
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 54 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 28.061017
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 55 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 75.425912
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 56 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 171.53798
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 57 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 275.333113
+  type: 'test'
+  ...
+# Subtest: operation lifecycle identifies, cancels only its own request, removes after actual completion and prevents new work during close
+ok 58 - operation lifecycle identifies, cancels only its own request, removes after actual completion and prevents new work during close
+  ---
+  duration_ms: 2.027498
+  type: 'test'
+  ...
+# Subtest: critical writes are not cancelled
+ok 59 - critical writes are not cancelled
+  ---
+  duration_ms: 0.790489
+  type: 'test'
+  ...
+# Subtest: network diagnostics distinguish DNS, TLS, timeouts, auth and cancellation
+ok 60 - network diagnostics distinguish DNS, TLS, timeouts, auth and cancellation
+  ---
+  duration_ms: 0.678239
+  type: 'test'
+  ...
+# (node:6921) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cancelled analytics fetch preserves last successful SQLite cache
+ok 61 - cancelled analytics fetch preserves last successful SQLite cache
+  ---
+  duration_ms: 62.19287
+  type: 'test'
+  ...
+# Subtest: missing password prompt credentials persist only after successful connection, transient secrets are not persisted
+ok 62 - missing password prompt credentials persist only after successful connection, transient secrets are not persisted
+  ---
+  duration_ms: 7.545355
+  type: 'test'
+  ...
+# Subtest: shutdown cancels supported work but waits for critical write and saves before closing
+ok 63 - shutdown cancels supported work but waits for critical write and saves before closing
+  ---
+  duration_ms: 5.792649
+  type: 'test'
+  ...
+# Subtest: waiting for a non-cancellable write can be abandoned without killing it
+ok 64 - waiting for a non-cancellable write can be abandoned without killing it
+  ---
+  duration_ms: 11.328984
+  type: 'test'
+  ...
+1..64
+# tests 64
+# suites 0
+# pass 62
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 27737.858379

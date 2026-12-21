@@ -1,0 +1,1 @@
+PASS: explicit check, webroot, existing config, service installation, missing disabled tasks, publication navigation, runtime upgrade, no hidden polling (mock IPC).

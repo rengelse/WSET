@@ -1,0 +1,3 @@
+const languages=Object.freeze({no:['nb','Norwegian Bokmål'],nb:['nb','Norwegian Bokmål'],en:['en','English'],es:['es','Spanish'],de:['de','German'],da:['da','Danish'],fi:['fi','Finnish'],fr:['fr','French'],nl:['nl','Dutch'],pl:['pl','Polish'],sv:['sv','Swedish'],ru:['ru','Russian']});
+export function translationLanguage(code){return typeof code==='string'&&Object.hasOwn(languages,code)?languages[code]:null;}
+export function assertTranslationPair(source,target){const s=translationLanguage(source),t=translationLanguage(target);if(!s||!t||s[0]===t[0])throw Error('Velg to forskjellige støttede språk.');return [s,t];}

@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: N8638 is a legacy match, not a new listing; explicit link preserves old ID, XML and badges
+ok 1 - N8638 is a legacy match, not a new listing; explicit link preserves old ID, XML and badges
+  ---
+  duration_ms: 81.338559
+  type: 'test'
+  ...
+# Subtest: server register beats stale local copy; different supplier reference is blocked as possible duplicate
+ok 2 - server register beats stale local copy; different supplier reference is blocked as possible duplicate
+  ---
+  duration_ms: 20.237712
+  type: 'test'
+  ...
+# Subtest: fresh approved managed price and facts; missing detection does not remove data
+ok 3 - fresh approved managed price and facts; missing detection does not remove data
+  ---
+  duration_ms: 72.66317
+  type: 'test'
+  ...
+# Subtest: SFTP register reads private XML and markings, checks ownership and caches without changing local XML
+ok 4 - SFTP register reads private XML and markings, checks ownership and caches without changing local XML
+  ---
+  duration_ms: 17.082135
+  type: 'test'
+  ...
+# Subtest: baseline cannot advance on mismatching local data; publication conflict blocks stale replace, allows checked changes
+ok 5 - baseline cannot advance on mismatching local data; publication conflict blocks stale replace, allows checked changes
+  ---
+  duration_ms: 0.875489
+  type: 'test'
+  ...
+# Subtest: linked server price stays pending without a verified publisher and never modifies the local copy
+ok 6 - linked server price stays pending without a verified publisher and never modifies the local copy
+  ---
+  duration_ms: 40.359851
+  type: 'test'
+  ...
+# Subtest: price span patch only changes selected price, including whitespace in closing tag
+ok 7 - price span patch only changes selected price, including whitespace in closing tag
+  ---
+  duration_ms: 1.032326
+  type: 'test'
+  ...
+# Subtest: cross-field ID and reference collision blocks approval, including case differences
+ok 8 - cross-field ID and reference collision blocks approval, including case differences
+  ---
+  duration_ms: 30.411457
+  type: 'test'
+  ...
+# Subtest: queue flags same reference with different supplier IDs and cross-field matches before approval
+ok 9 - queue flags same reference with different supplier IDs and cross-field matches before approval
+  ---
+  duration_ms: 53.040444
+  type: 'test'
+  ...
+# Subtest: large snapshot drop keeps prior queue and approved price unchanged
+ok 10 - large snapshot drop keeps prior queue and approved price unchanged
+  ---
+  duration_ms: 48.096362
+  type: 'test'
+  ...
+# Subtest: automatic price updates do not touch a formerly published working file absent on server
+ok 11 - automatic price updates do not touch a formerly published working file absent on server
+  ---
+  duration_ms: 22.414128
+  type: 'test'
+  ...
+# Subtest: unresolved duplicate can be dismissed without changing existing listing or reappearing on sync
+ok 12 - unresolved duplicate can be dismissed without changing existing listing or reappearing on sync
+  ---
+  duration_ms: 57.99168
+  type: 'test'
+  ...
+# Subtest: confirmed existing link is migrated and mirrored on server without changing legacy XML
+ok 13 - confirmed existing link is migrated and mirrored on server without changing legacy XML
+  ---
+  duration_ms: 23.569755
+  type: 'test'
+  ...
+# Subtest: server rejection is mirrored, retained and prevents repeat import
+ok 14 - server rejection is mirrored, retained and prevents repeat import
+  ---
+  duration_ms: 32.987599
+  type: 'test'
+  ...
+# Subtest: server hide request uses fresh snapshot, stable existing identity and marking checksum
+ok 15 - server hide request uses fresh snapshot, stable existing identity and marking checksum
+  ---
+  duration_ms: 25.600106
+  type: 'test'
+  ...
+# Subtest: manual server field changes preserve unrelated decisions and reject stale edits
+ok 16 - manual server field changes preserve unrelated decisions and reject stale edits
+  ---
+  duration_ms: 1.522715
+  type: 'test'
+  ...
+# Subtest: missing marker survives other status edits and clears on deliberate restoration
+ok 17 - missing marker survives other status edits and clears on deliberate restoration
+  ---
+  duration_ms: 0.428516
+  type: 'test'
+  ...
+# Subtest: working copy pull refuses unknown local edits or locally deleted prior sources
+ok 18 - working copy pull refuses unknown local edits or locally deleted prior sources
+  ---
+  duration_ms: 0.095914
+  type: 'test'
+  ...
+# Subtest: accept supplier facts preserves edited descriptions and price and checks protected fields
+ok 19 - accept supplier facts preserves edited descriptions and price and checks protected fields
+  ---
+  duration_ms: 33.560824
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 700.005409

@@ -1,0 +1,372 @@
+TAP version 13
+# (node:12492) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 1 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 281.338918
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 2 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 112.807023
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 3 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 118.734949
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 4 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 39.728336
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 5 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 53.593185
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 6 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 80.663794
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 7 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 101.204968
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 8 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 51.218144
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 9 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 113.134862
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 10 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 105.721412
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 11 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 79.126809
+  type: 'test'
+  ...
+# Subtest: Dashboard summarizes saved data and exposes no brand credentials or full site
+ok 12 - Dashboard summarizes saved data and exposes no brand credentials or full site
+  ---
+  duration_ms: 37.270104
+  type: 'test'
+  ...
+# Subtest: Local admin information persists and register rebuild does not modify website
+ok 13 - Local admin information persists and register rebuild does not modify website
+  ---
+  duration_ms: 45.828215
+  type: 'test'
+  ...
+# Subtest: Dashboard updates are validated, scoped to known ID, serialized
+ok 14 - Dashboard updates are validated, scoped to known ID, serialized
+  ---
+  duration_ms: 33.21564
+  type: 'test'
+  ...
+# Subtest: Covers use saved local raster only and reject traversal, links and non-images
+ok 15 - Covers use saved local raster only and reject traversal, links and non-images
+  ---
+  duration_ms: 16.626888
+  type: 'test'
+  ...
+# Subtest: Malformed site is flagged without failing entire dashboard
+ok 16 - Malformed site is flagged without failing entire dashboard
+  ---
+  duration_ms: 19.81587
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01 project cover and local metadata excluded from export
+ok 17 - Actual Mal 01 project cover and local metadata excluded from export # SKIP
+  ---
+  duration_ms: 0.185056
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 18 - Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 1.03812
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 19 - Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.156734
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 20 - Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.06633
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 21 - Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.060401
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 22 - Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.063414
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 23 - Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.106849
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 24 - Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.097927
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 25 - Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.060109
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 26 - Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.237995
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 27 - Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.253699
+  type: 'test'
+  ...
+# Subtest: content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+ok 28 - content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+  ---
+  duration_ms: 155.383487
+  type: 'test'
+  ...
+# Subtest: ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+ok 29 - ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+  ---
+  duration_ms: 4.330737
+  type: 'test'
+  ...
+# Subtest: backup checksum mismatch rejected even with freshly recalculated ZIP CRC
+ok 30 - backup checksum mismatch rejected even with freshly recalculated ZIP CRC # SKIP
+  ---
+  duration_ms: 0.114521
+  type: 'test'
+  ...
+# Subtest: cleanup preserves references, originals and old model history; quarantine recoverable
+ok 31 - cleanup preserves references, originals and old model history; quarantine recoverable # SKIP
+  ---
+  duration_ms: 0.032108
+  type: 'test'
+  ...
+# Subtest: interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+ok 32 - interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+  ---
+  duration_ms: 27.473901
+  type: 'test'
+  ...
+# Subtest: explicit crash recovery will not remove live process lock; recovers dead process lock
+ok 33 - explicit crash recovery will not remove live process lock; recovers dead process lock
+  ---
+  duration_ms: 79.748572
+  type: 'test'
+  ...
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+ok 34 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 214.805239
+  type: 'test'
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+ok 35 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 135.067414
+  type: 'test'
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+ok 36 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 203.90982
+  type: 'test'
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+ok 37 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 13.327241
+  type: 'test'
+  ...
+# Subtest: Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+ok 38 - Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+  ---
+  duration_ms: 54.488176
+  type: 'test'
+  ...
+# Subtest: Duplicate native ID is not auto-reassigned; missing registered website file is reported
+ok 39 - Duplicate native ID is not auto-reassigned; missing registered website file is reported
+  ---
+  duration_ms: 66.43788
+  type: 'test'
+  ...
+# Subtest: Legacy task migration preserves raw fields, survives new workspace and retains old source
+ok 40 - Legacy task migration preserves raw fields, survives new workspace and retains old source
+  ---
+  duration_ms: 223.698229
+  type: 'test'
+  ...
+# Subtest: Browser legacy import is additive, migrated task list wins including empty list
+ok 41 - Browser legacy import is additive, migrated task list wins including empty list
+  ---
+  duration_ms: 38.329016
+  type: 'test'
+  ...
+# Subtest: Task writes are scoped, malformed existing task file is not overwritten
+ok 42 - Task writes are scoped, malformed existing task file is not overwritten
+  ---
+  duration_ms: 58.356883
+  type: 'test'
+  ...
+# Subtest: Symlink task data is rejected and external data unchanged
+ok 43 - Symlink task data is rejected and external data unchanged
+  ---
+  duration_ms: 24.609328
+  type: 'test'
+  ...
+# Subtest: Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+ok 44 - Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+  ---
+  duration_ms: 118.326891
+  type: 'test'
+  ...
+# Subtest: Task changes do not change website publication fingerprint
+ok 45 - Task changes do not change website publication fingerprint
+  ---
+  duration_ms: 109.080643
+  type: 'test'
+  ...
+# Subtest: Restore folder preserves identity and tasks; copy receives a different identity
+ok 46 - Restore folder preserves identity and tasks; copy receives a different identity
+  ---
+  duration_ms: 188.281152
+  type: 'test'
+  ...
+# Subtest: Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+ok 47 - Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+  ---
+  duration_ms: 161.212891
+  type: 'test'
+  ...
+# Subtest: Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+ok 48 - Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+  ---
+  duration_ms: 196.528842
+  type: 'test'
+  ...
+# Subtest: WSET starter uten å åpne CBPM eller kreve en prosjektmappe
+ok 49 - WSET starter uten å åpne CBPM eller kreve en prosjektmappe
+  ---
+  duration_ms: 11.66575
+  type: 'test'
+  ...
+# Subtest: Tom forhåndsvisning er sikker og viser ikke et standardnettsted
+ok 50 - Tom forhåndsvisning er sikker og viser ikke et standardnettsted
+  ---
+  duration_ms: 30.928705
+  type: 'test'
+  ...
+# Subtest: Komplett prosjekt-ZIP kan eksporteres, importeres, redigeres, lagres og eksporteres igjen
+ok 51 - Komplett prosjekt-ZIP kan eksporteres, importeres, redigeres, lagres og eksporteres igjen # SKIP
+  ---
+  duration_ms: 0.194971
+  type: 'test'
+  ...
+# Subtest: Mal-ZIP utelater XML og lokale eiendomsbilder; prosjekt-ZIP beholder dem
+ok 52 - Mal-ZIP utelater XML og lokale eiendomsbilder; prosjekt-ZIP beholder dem # SKIP
+  ---
+  duration_ms: 0.179729
+  type: 'test'
+  ...
+# Subtest: Forhåndsvisning med importert prosjekt viser ansatte og bildefiler uten å kjøre Astro
+ok 53 - Forhåndsvisning med importert prosjekt viser ansatte og bildefiler uten å kjøre Astro # SKIP
+  ---
+  duration_ms: 0.116124
+  type: 'test'
+  ...
+# Subtest: Utrygg ZIP-sti blir avvist uten filutpakking
+ok 54 - Utrygg ZIP-sti blir avvist uten filutpakking # SKIP
+  ---
+  duration_ms: 0.089835
+  type: 'test'
+  ...
+# Subtest: Topbar displays project context without a project switch or duplicate actions
+ok 55 - Topbar displays project context without a project switch or duplicate actions
+  ---
+  duration_ms: 10.469614
+  type: 'test'
+  ...
+# Subtest: Project management retains original import, open, copy and both archive export routes
+ok 56 - Project management retains original import, open, copy and both archive export routes
+  ---
+  duration_ms: 4.182025
+  type: 'test'
+  ...
+# Subtest: Application settings keep unique existing bindings and translations
+ok 57 - Application settings keep unique existing bindings and translations
+  ---
+  duration_ms: 2.639532
+  type: 'test'
+  ...
+# Subtest: Chosen external folder backup and recovery of native project without package.json preserve identity and tasks
+ok 58 - Chosen external folder backup and recovery of native project without package.json preserve identity and tasks
+  ---
+  duration_ms: 240.312709
+  type: 'test'
+  ...
+# Subtest: Cannot select project itself or child for backup
+ok 59 - Cannot select project itself or child for backup
+  ---
+  duration_ms: 17.416407
+  type: 'test'
+  ...
+# Subtest: Older editable project ZIP can be restored as a new identity; template archive rejected
+ok 60 - Older editable project ZIP can be restored as a new identity; template archive rejected
+  ---
+  duration_ms: 109.352544
+  type: 'test'
+  ...
+1..60
+# tests 60
+# suites 0
+# pass 43
+# fail 0
+# cancelled 0
+# skipped 17
+# todo 0
+# duration_ms 1798.150025

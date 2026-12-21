@@ -3,6 +3,7 @@
 import {createHash} from 'node:crypto';
 import {lstat,realpath,readFile} from 'node:fs/promises';
 import {resolve,sep} from 'node:path';
+import {bindProjectRenderer,bindArchiveRenderer} from './reviewed-renderer.mjs';
 import {validateTemplateDescriptor} from './template-contract.mjs';
 import {installedRenderers,withTemplateRenderer,renderDynamicSite,renderSite,splitMainSections,legacySectionMap,templateTextEntries,propertyModulePreview} from './renderer-runtime.mjs';
 import {prepareTextPage} from './universal-text.mjs';
@@ -13,9 +14,14 @@ const sha=b=>createHash('sha256').update(b).digest('hex');
 const hashSite=site=>sha(JSON.stringify(site));
 const entries=o=>Object.entries(o&&typeof o==='object'&&!Array.isArray(o)?o:{});
 const label=(p,s)=>p.id+(s?'/'+s.id:'');
-const groups=['brand','languages','pages','sitePages','services','categories','projects','reviews','team','media','features','i18n','contactForm','globalContent','propertyModules','smartAssistant','propertyDrafts','propertyMarkings','templateTexts','wsetTextOverrides','wsetDesign'];
+const groups=['brand','languages','pages','sitePages','services','categories','projects','reviews','team','media','features','i18n','contactForm','globalContent','propertyModules','websiteSecurity','universalModules','smartAssistant','propertyDrafts','propertyMarkings','propertyDevelopments','furnitureCatalog','editorPageGroups','websiteAnalytics','templateTexts','wsetTextOverrides','wsetDesign'];
 const known=new Set([...groups,'schemaVersion','defaultLanguage','redspLanguageRosterInstalled','websiteLocaleBasicsInstalled','websiteLocaleFullTextsInstalled']);
-const assetPattern=/^\/assets\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_.-]+\.(?:webp|png|jpe?g|avif|svg|ico|woff2?)$/i;
+// Core-owned data is preserved; renderer functionality is still checked separately.
+export function projectDataCompatibilityRows(site){
+ const rows=[];for(const id of groups){if(!Object.hasOwn(site,id))continue;const value=site[id];rows.push({group:'Prosjektdata',id,status:'preserve',detail:Array.isArray(value)?`${value.length} poster · beholdes med eksisterende ID-er.`:'Behold hele prosjektets verdi; ingen erstatning fra malens eksempeldata.'});}
+ for(const id of Object.keys(site).filter(k=>!known.has(k)))rows.push({group:'Prosjektdata',id,status:'review',detail:'Ukjent felt. Behold uendret; funksjonell støtte må avklares.'});return rows;
+}
+const assetPattern=/^\/assets\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_.-]+\.(?:webp|png|jpe?g|avif|svg|ico|woff2?|mp4|webm)$/i;
 const originalPattern=/^project\/media\/originals\/[a-zA-Z0-9_-]+\.(?:jpe?g|png|webp|avif|tiff?|svg)$/i;
 function assetPaths(site){const out=new Set();function walk(v){if(typeof v==='string'){if(assetPattern.test(v))out.add('public'+v);else if(originalPattern.test(v))out.add(v);}else if(v&&typeof v==='object')for(const x of Object.values(v))walk(x);}walk(site);return out;}
 async function fileDigest(root,name){const path=resolve(root,name);if(!path.startsWith(root+sep))throw Error('Ugyldig filbane.');const actual=await realpath(path);if(!actual.startsWith(root+sep))throw Error('Fil utenfor prosjektmappen.');const st=await lstat(path);if(!st.isFile()||st.size>65*1024*1024)throw Error('Ugyldig eller for stor prosjektfil.');return sha(await readFile(path));}
@@ -25,13 +31,15 @@ export async function analyzeTemplateCompatibility({source,target,registry=insta
  const add=(group,id,status,detail)=>rows.push({group,id,status,detail});
  const same=sourceTemplate.id===targetTemplate.id&&sourceTemplate.engine===targetTemplate.engine;
  const targetFiles=target.files||new Map();
+ await bindProjectRenderer(root,sourceTemplate);
+ if(target.rendererFiles)await bindArchiveRenderer(targetTemplate,target.rendererFiles);
  const recordGroups=['services','categories','projects','reviews','team'];
  const dataPlan={strategy:'preserve-source',fields:Object.keys(site).sort(),pages:site.sitePages.map(p=>({id:p.id,slug:p.slug,enabled:p.enabled!==false,showInNavigation:p.showInNavigation!==false,sections:p.sections.map(s=>({id:s.id,type:s.type,source:s.source||null,slot:s.slot||null,enabled:s.enabled!==false}))})),languages:site.languages.map(l=>({code:l.code,enabled:l.enabled!==false})),records:Object.fromEntries(recordGroups.map(g=>[g,(site[g]||[]).map(r=>r.id)])),media:(site.media?.items||[]).map(m=>m.id)};
+ if(targetTemplate.sectionPresentation!==1&&site.sitePages.some(p=>p.sections.some(s=>s.type==='divider'||s.sectionBackground!==undefined)))add('Kontrakt','Seksjonsutseende','blocked','Målmalen støtter ikke seksjonsskille eller egendefinert seksjonsbakgrunn. Fjern disse valgte innstillingene før malbytte.');
  const report=validateSiteProject(site,{root});
  for(const error of report.errors)add('Validering','Prosjektdata','blocked',error);
- for(const group of groups){if(!Object.hasOwn(site,group))continue;const value=site[group];add('Prosjektdata',group,'preserve',Array.isArray(value)?`${value.length} poster · beholdes med eksisterende ID-er.`:'Behold hele prosjektets verdi; ingen erstatning fra malens eksempeldata.');}
+ rows.push(...projectDataCompatibilityRows(site));
  for(const group of recordGroups)for(const r of site[group]||[])add('Innhold',`${group}/${r.id||'(mangler ID)'}`,r.id?'preserve':'review',r.id?'Behold hele posten, alle språk og eksisterende ID.':'Post uten stabil ID; behold verdien og avklar identitet før malbytte.');
- for(const k of Object.keys(site).filter(k=>!known.has(k)))add('Prosjektdata',k,'review','Ukjent felt. Behold uendret; funksjonell støtte må avklares.');
  if(sourceTemplate.category!==targetTemplate.category)add('Kontrakt','Kategori','blocked','Ulik bransjekategori. Det finnes ingen godkjent migrering mellom disse kategoriene.');
  let adapter;try{adapter=registry.resolve(targetTemplate);}catch{add('Kontrakt','Renderer','blocked','Må ha en godkjent renderer før innhold kan verifiseres.');}
  // Data model is kept wholesale, including disabled pages, languages and modules.
@@ -45,7 +53,16 @@ export async function analyzeTemplateCompatibility({source,target,registry=insta
   const seen=new Map(),bound=new Map(),sourceFragments=new Map();
   const fragmentFor=(source,slot,locale)=>{const key=JSON.stringify([source,locale]);if(!sourceFragments.has(key)){const data={...publishedContent(draft),routeMap:routeMap(draft),siteNavigation:activePages(draft).filter(p=>p.showInNavigation!==false)};sourceFragments.set(key,legacySectionMap(source,renderSite({locale,page:source,data}).html));}return sourceFragments.get(key)?.[slot]||'';};
   for(const p of pages){const original=site.sitePages.find(x=>x.id===p.id);const issues=[];for(const s of p.sections)s.enabled=true;
-   for(const locale of locales){try{const html=renderDynamicSite({site:draft,locale,page:p.id,annotate:true}).html;const ids=splitMainSections(html).sections.map(f=>f.match(/^\s*<[^>]*\bdata-cbpm-section="([^"]+)"/)?.[1]);seen.set(JSON.stringify([p.id,locale]),new Set(ids));
+   for(const locale of locales){try{const html=renderDynamicSite({site:draft,locale,page:p.id,annotate:true}).html;let ids;
+    if(p.id==='furniture'&&adapter.reviewedRenderer&&typeof adapter.renderFurnitureMain==='function'){
+     // Reviewed catalogue output has a native main element and a data-driven
+     // body, not the ordinary annotated section graph. Map only its supported
+     // editable hero; extra sections and text bindings must still be verified.
+     const native=adapter.renderFurnitureMain(draft,locale,p.id);
+     if(!native?.html||!html.includes(native.html)||!/<main id="main" class="cbpm-furn-root">/.test(native.html)||!/<section class="cbpm-furn-hero">/.test(native.html))throw Error('Møbelkatalogens native renderer avviker.');
+     ids=p.sections.filter(s=>s.id==='furniture-hero'&&s.type==='hero').map(s=>s.id);
+    }else ids=splitMainSections(html).sections.map(f=>f.match(/^\s*<[^>]*\bdata-cbpm-section="([^"]+)"/)?.[1]);
+    seen.set(JSON.stringify([p.id,locale]),new Set(ids));
     if(Object.keys(site.wsetTextOverrides?.[p.id]||{}).length||Object.keys(site.wsetDesign?.sections?.[p.id]||{}).length)bound.set(JSON.stringify([p.id,locale]),prepareTextPage(draft,p.id,locale,html).map);
    }catch(e){issues.push(locale);add('Rendering',`${p.id}/${locale}`,'blocked',String(e.message||e).slice(0,300));}}
    add('Sider',p.id,issues.length?'blocked':'mapped',`${original.enabled===false?'Skjult side; ':''}Behold ID og URL /${p.slug}/. ${issues.length?'Rendering feilet.':`${locales.length} språk kontrollert.`}`);

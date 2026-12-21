@@ -1,0 +1,2 @@
+# WSET v1.0.310 – Centralized Configuration & Installation Refinement
+Server Manager er eneste brukerflate for database- og Property Service-API-konfigurasjon. Tidligere kryptert prosjektbinding gjenbrukes. Kompakt konfigurasjonsdialog, separat installasjon, blanke nye databaseprofiler, trekolonners detaljpanel og statusvisning i New/Used. Ingen SSH-terminal, nye moduler, skjemaendringer eller MAL-12-endringer. Utviklingsruntime er fortsatt begrenset til CBPM. 115 målrettede Node-tester og tre Chromium-skript bestått; ikke live-verifisert. Se recovery/V310/installation.md.

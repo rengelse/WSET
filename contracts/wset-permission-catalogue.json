@@ -1,0 +1,350 @@
+{
+  "schema": "wset-permission-catalogue-v1",
+  "program": "wset",
+  "version": 1,
+  "rights": [
+    {
+      "id": "overview.read",
+      "area": "overview"
+    },
+    {
+      "id": "tasks.read",
+      "area": "tasks"
+    },
+    {
+      "id": "tasks.edit",
+      "area": "tasks"
+    },
+    {
+      "id": "notifications.read",
+      "area": "notifications"
+    },
+    {
+      "id": "notifications.mark",
+      "area": "notifications"
+    },
+    {
+      "id": "properties.read",
+      "area": "properties"
+    },
+    {
+      "id": "properties.edit",
+      "area": "properties"
+    },
+    {
+      "id": "properties.price.edit",
+      "area": "properties"
+    },
+    {
+      "id": "properties.badges.edit",
+      "area": "properties"
+    },
+    {
+      "id": "properties.create",
+      "area": "properties"
+    },
+    {
+      "id": "properties.publish",
+      "area": "properties"
+    },
+    {
+      "id": "properties.hide",
+      "area": "properties"
+    },
+    {
+      "id": "properties.delete",
+      "area": "properties"
+    },
+    {
+      "id": "properties.export",
+      "area": "properties"
+    },
+    {
+      "id": "imports.read",
+      "area": "imports"
+    },
+    {
+      "id": "imports.approve",
+      "area": "imports"
+    },
+    {
+      "id": "imports.reject",
+      "area": "imports"
+    },
+    {
+      "id": "imports.link",
+      "area": "imports"
+    },
+    {
+      "id": "imports.draft",
+      "area": "imports"
+    },
+    {
+      "id": "feeds.read",
+      "area": "feeds"
+    },
+    {
+      "id": "feeds.sync",
+      "area": "feeds"
+    },
+    {
+      "id": "feeds.configure",
+      "area": "feeds"
+    },
+    {
+      "id": "feeds.automation.configure",
+      "area": "feeds"
+    },
+    {
+      "id": "feeds.import",
+      "area": "feeds"
+    },
+    {
+      "id": "furniture.read",
+      "area": "furniture"
+    },
+    {
+      "id": "furniture.edit",
+      "area": "furniture"
+    },
+    {
+      "id": "furniture.publish",
+      "area": "furniture"
+    },
+    {
+      "id": "media.read",
+      "area": "media"
+    },
+    {
+      "id": "media.edit",
+      "area": "media"
+    },
+    {
+      "id": "media.publish",
+      "area": "media"
+    },
+    {
+      "id": "translations.read",
+      "area": "translations"
+    },
+    {
+      "id": "translations.edit",
+      "area": "translations"
+    },
+    {
+      "id": "analytics.read",
+      "area": "analytics"
+    },
+    {
+      "id": "modules.read",
+      "area": "modules"
+    },
+    {
+      "id": "modules.configure",
+      "area": "modules"
+    },
+    {
+      "id": "modules.use",
+      "area": "modules"
+    },
+    {
+      "id": "business.configure",
+      "area": "business"
+    },
+    {
+      "id": "contact.configure",
+      "area": "contact"
+    },
+    {
+      "id": "backup.create",
+      "area": "backup"
+    },
+    {
+      "id": "backup.restore",
+      "area": "backup"
+    },
+    {
+      "id": "website.edit",
+      "area": "website"
+    },
+    {
+      "id": "website.configure",
+      "area": "website"
+    },
+    {
+      "id": "website.publish",
+      "area": "website"
+    },
+    {
+      "id": "website.languages.configure",
+      "area": "website"
+    },
+    {
+      "id": "website.seo.configure",
+      "area": "website"
+    },
+    {
+      "id": "templates.read",
+      "area": "templates"
+    },
+    {
+      "id": "templates.manage",
+      "area": "templates"
+    },
+    {
+      "id": "server.manage",
+      "area": "server"
+    },
+    {
+      "id": "projects.read",
+      "area": "projects"
+    },
+    {
+      "id": "projects.create",
+      "area": "projects"
+    },
+    {
+      "id": "projects.delete",
+      "area": "projects"
+    },
+    {
+      "id": "audit.read",
+      "area": "audit"
+    }
+  ],
+  "suggestedProfiles": {
+    "Standard": [
+      "overview.read",
+      "tasks.read",
+      "tasks.edit",
+      "notifications.read",
+      "notifications.mark",
+      "projects.read",
+      "properties.read",
+      "properties.edit",
+      "properties.price.edit",
+      "properties.badges.edit",
+      "properties.create",
+      "properties.publish",
+      "properties.hide",
+      "imports.read",
+      "imports.approve",
+      "imports.reject",
+      "imports.link",
+      "imports.draft",
+      "feeds.read",
+      "feeds.sync",
+      "furniture.read",
+      "furniture.edit",
+      "furniture.publish",
+      "media.read",
+      "media.edit",
+      "media.publish",
+      "translations.read",
+      "translations.edit",
+      "analytics.read",
+      "modules.read",
+      "modules.use"
+    ],
+    "Professional": [
+      "overview.read",
+      "tasks.read",
+      "tasks.edit",
+      "notifications.read",
+      "notifications.mark",
+      "projects.read",
+      "properties.read",
+      "properties.edit",
+      "properties.price.edit",
+      "properties.badges.edit",
+      "properties.create",
+      "properties.publish",
+      "properties.hide",
+      "imports.read",
+      "imports.approve",
+      "imports.reject",
+      "imports.link",
+      "imports.draft",
+      "feeds.read",
+      "feeds.sync",
+      "furniture.read",
+      "furniture.edit",
+      "furniture.publish",
+      "media.read",
+      "media.edit",
+      "media.publish",
+      "translations.read",
+      "translations.edit",
+      "analytics.read",
+      "modules.read",
+      "modules.use",
+      "properties.delete",
+      "properties.export",
+      "feeds.configure",
+      "feeds.automation.configure",
+      "feeds.import",
+      "modules.configure",
+      "business.configure",
+      "contact.configure",
+      "backup.create",
+      "website.seo.configure",
+      "audit.read"
+    ],
+    "Enterprise": [
+      "overview.read",
+      "tasks.read",
+      "tasks.edit",
+      "notifications.read",
+      "notifications.mark",
+      "properties.read",
+      "properties.edit",
+      "properties.price.edit",
+      "properties.badges.edit",
+      "properties.create",
+      "properties.publish",
+      "properties.hide",
+      "properties.delete",
+      "properties.export",
+      "imports.read",
+      "imports.approve",
+      "imports.reject",
+      "imports.link",
+      "imports.draft",
+      "feeds.read",
+      "feeds.sync",
+      "feeds.configure",
+      "feeds.automation.configure",
+      "feeds.import",
+      "furniture.read",
+      "furniture.edit",
+      "furniture.publish",
+      "media.read",
+      "media.edit",
+      "media.publish",
+      "translations.read",
+      "translations.edit",
+      "analytics.read",
+      "modules.read",
+      "modules.configure",
+      "modules.use",
+      "business.configure",
+      "contact.configure",
+      "backup.create",
+      "backup.restore",
+      "website.edit",
+      "website.configure",
+      "website.publish",
+      "website.languages.configure",
+      "website.seo.configure",
+      "templates.read",
+      "templates.manage",
+      "server.manage",
+      "projects.read",
+      "projects.create",
+      "projects.delete",
+      "audit.read"
+    ]
+  },
+  "modulePolicy": "independent-entitlement",
+  "notes": "Suggested profiles only. The server resolves actual rights, individual overrides, project isolation and module grants. WSET never derives permissions from profile names."
+}

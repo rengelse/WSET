@@ -1,0 +1,3 @@
+WARNING: properties: Hosting requires the native Property Service public catalogue and PHP with pdo_mysql on the same hosting account.
+WARNING: developments: Hosting requires the native Property Service public catalogue and PHP with pdo_mysql on the same hosting account.
+CBPM project valid: 34 pages, 99 static routes, 3 languages.

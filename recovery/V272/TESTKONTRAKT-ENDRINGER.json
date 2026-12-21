@@ -1,0 +1,50 @@
+[
+  [
+    "tests/property-identity-v1.0.201.test.mjs",
+    "WP04 PHP hide response includes id; preserve actual identity checks"
+  ],
+  [
+    "tests/property-url-feeds-v1.0.201.test.mjs",
+    "WP04 PHP approve response includes id; preserve no-mirror assertion; F06 exact current server-write diagnostic, keep prior config on failure"
+  ],
+  [
+    "tests/acquisition-modes-v261.test.mjs",
+    "D10/F25: reject physical file and supply fixture via injected URL fetcher"
+  ],
+  [
+    "tests/server-integration-v237.test.mjs",
+    "F41: no startup repair; retain analytics checks and verify no call"
+  ],
+  [
+    "tests/property-cold-queue-v264.test.mjs",
+    "F29: selection and action verification separate; disabled remote still blocked"
+  ],
+  [
+    "tests/property-queue-recovery-v262.test.mjs",
+    "F29: selection possible on verified snapshot; method mismatch not stale"
+  ],
+  [
+    "tests/feed-runtime-recovery-v265.test.mjs",
+    "F29: pending acquisition settings do not block verified queue selection"
+  ],
+  [
+    "tests/local-feed-test-v260.test.mjs",
+    "F50 connection history authorized; supply extracted handler notification dependency; gateway routing tested via boundary double"
+  ],
+  [
+    "tests/portable-project-v223.test.mjs",
+    "Existing fixed daily interval, no new scheduling requirement"
+  ],
+  [
+    "tests/rc5c-unified-property.test.mjs",
+    "F16: only explicit own listing XML can be transferred; no legacy supplier XML"
+  ],
+  [
+    "tests/property-language-integrity-v1.test.mjs",
+    "Sale-only catalogue; existing export rejection retained"
+  ],
+  [
+    "tests/property-workspace-v1.0.207.test.mjs",
+    "F06 capability-specific diagnostic instead of historical template version"
+  ]
+]

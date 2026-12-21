@@ -1,0 +1,11 @@
+WSET v1.0.377 – SEC-WP04 – Production Asset Optimization
+Grunnlag: v1.0.376. Sikkerhetsmodul: v1.12.0, signert med eksisterende utgiver før import.
+Kilde/MAL-12 1.0.115 og Property Service 0.4.15 beholdes. Ingen UI-endringer.
+Når Website Security er aktiv og den godkjente signerte modulen deklarerer asset-optimizer-v1:
+1. Eksisterende komposisjon/finalisering/layoutkontroll.
+2. Lokal kontroll av original offentlig og privat pakke; kun eksplisitt tillatte JS/CSS-filer vurderes.
+3. WSET validerer inn-/uthash, byteantall, kanonisk base64, liste, unikhet og at hver endret fil krymper. Ingen filnavn, andre filer, private filer eller kildemal endres.
+4. Eksisterende cacheversjonering oppdaterer SHA-256 i direkte referanser og publiseringsmanifest.
+5. Eksisterende audit-only med full pakke og manifestvalidering. Lokale rapporter får assetOptimization med før/etter byte, hash og status, ikke kildekode.
+Tidligere sikkerhetsmoduler uten kapabilitet og deaktivert modul: uendret publiseringsforløp. Ingen nye avhengigheter. Ingen obfuskering, aliaser, bundling eller DevTools-sperre. Integritetsbundne/prekomprimerte ressurser og kildekart håndteres konservativt. Ingen automatisk serveroppgradering.
+Windows npm run dist, full nettleser-/serverakseptanse og hele WSET-regresjonspakken gjenstår.

@@ -1,0 +1,51 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createPublicationStages} from '../designer/core/publication-stages.mjs';
+import {optimizePublicationAssets,resolveSecurityPayload} from '../designer/core/security-publication.mjs';
+import {inspectModuleZip,moduleReference} from '../designer/core/module-library.mjs';
+import {approvePublisher} from '../designer/core/universal-module-contract.mjs';
+import {approveBackendVersion} from '../designer/core/universal-backend.mjs';
+import {importModule,changeHybridModule} from '../designer/core/module-management.mjs';
+import {writeZip} from '../designer/core/project-archive.mjs';
+import {zipFiles,verifyPublicationManifest} from '../designer/core/website-generator.mjs';
+import {verifyPublicationAssetVersions} from '../designer/core/publication-asset-versions.mjs';
+import {createHash} from 'node:crypto';
+import {mkdtemp,readFile,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+const mod=process.env.WSET_TEST_SECURITY_SIGNED_ZIP;
+const sha=b=>createHash('sha256').update(b).digest('hex');
+const zip=(m,privateFiles=false)=>writeZip([...m].map(([name,bytes])=>({name,bytes})),{privateFiles});
+const fixture=()=>{
+ const pub=new Map(Object.entries({'index.html':'<!doctype html><html><script src="/assets/js/site.js"></script></html>','assets/js/site.js':'/* ordinary */\nconst   x = 1;','assets/js/maplibre-gl.js':'/* vendor */\nconst   y = 1;','assets/analytics/collector.js':'/* analytics */\nconst   y = 1;','assets/wset-modules/test/file.js':'/* module */\nconst   y = 1;'}).map(([n,b])=>[n,Buffer.from(b)]));
+ const manifest={format:2,files:Object.fromEntries([...pub].map(([n,b])=>[n,sha(b)]))};
+ pub.set('cbpm-publication-manifest.json',Buffer.from(JSON.stringify(manifest)));
+ return {archive:zip(pub),privateArchive:zip(new Map([['app/test.php',Buffer.from('<?php // untouched')]]),true),manifest,pub,results:{},universalReports:[]};
+};
+test('WP04: stage order and disabled/legacy no-op',async()=>{
+ const input=fixture(),options={site:{websiteSecurity:{enabled:false}},zipFiles};
+ const stages=createPublicationStages(options),idx=n=>stages.findIndex(s=>s.id===n);
+ assert.ok(idx('core-layout-integrity')<idx('core-asset-optimization')&&idx('core-asset-optimization')<idx('core-asset-versions'));
+ assert.equal(await stages[idx('core-asset-optimization')].run(input),null);
+ assert.equal(await optimizePublicationAssets({payload:{files:new Map()},...input}),null);
+ await assert.rejects(optimizePublicationAssets({payload:{files:new Map([['asset-optimizer-v1.json',Buffer.from('{}')]])},...input}),/ugyldig optimaliseringskontrakt/);
+});
+test('WP04: approved runtime integration, exact scope and final version hashes',{skip:!mod},async t=>{
+ const libraryRoot=await mkdtemp(join(tmpdir(),'wp04-'));t.after(()=>rm(libraryRoot,{recursive:true,force:true}));
+ const m=inspectModuleZip(await readFile(mod));await approvePublisher(libraryRoot,m.publisher,m.id);
+ const imported=await importModule({libraryRoot,archive:mod});await approveBackendVersion(libraryRoot,moduleReference(imported),imported.files,'local-runtime');
+ await changeHybridModule({libraryRoot,input:{id:m.id,action:'select',ref:moduleReference(imported)}});
+ const payload=await resolveSecurityPayload(libraryRoot,{websiteSecurity:{enabled:true}});
+ const stages=createPublicationStages({site:{websiteSecurity:{enabled:true}},securityPayload:payload,zipFiles});
+ const f=fixture(),optimized=await stages.find(s=>s.id==='core-asset-optimization').run(f);
+ assert.equal(optimized.results.assetOptimization.optimized,1);
+ assert.equal(optimized.privateArchive,f.privateArchive);
+ assert.ok(!JSON.stringify(optimized.results).includes('ordinary')); // local report contains no source
+ const pub=zipFiles(optimized.archive);
+ for(const [n,b] of f.pub)if(!['assets/js/site.js','cbpm-publication-manifest.json'].includes(n))assert.deepEqual(pub.get(n),b);
+ assert.notDeepEqual(pub.get('assets/js/site.js'),f.pub.get('assets/js/site.js'));
+ verifyPublicationManifest(pub,optimized.manifest,zipFiles(f.privateArchive));
+ const versioned=stages.find(s=>s.id==='core-asset-versions').run(optimized);
+ assert.equal(verifyPublicationAssetVersions(zipFiles(versioned.archive)),1);
+ assert.match(zipFiles(versioned.archive).get('index.html').toString(),new RegExp(sha(pub.get('assets/js/site.js'))));
+});

@@ -1,0 +1,5 @@
+WSET v1.0.178 – Universal SMTP & Contact Form Deployment Integrity
+Oppdater WSET fra full kildekode på vanlig måte. Ingen mal- eller moduloppdateringer i denne ZIP-en.
+Endringer begrenset til SMTP/kontaktskjema og tilhørende installasjon/verifisering.
+MAL-12 v1.0.61 mangler PHPMailer; neste maloppdatering må inkludere biblioteket før aktiv SMTP kan genereres. Demo fungerer som tidligere.
+Se RELEASE-v1.0.178.md og qa-logs/v1.0.178/ for omfang, testresultater og begrensninger.

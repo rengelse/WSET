@@ -8,7 +8,7 @@ import {legacyRenderer,createRendererRegistry,withTemplateRenderer} from './desi
 import {legacyTemplateDescriptor} from './designer/core/template-contract.mjs';
 import {migrateProjectForDesigner} from './designer/core/project-migrations.mjs';
 import {previewDocument} from './designer/core/preview-server.mjs';
-const site=migrateProjectForDesigner(JSON.parse(readFileSync('./designer/compat/website-seed.json','utf8')));
+const site=migrateProjectForDesigner(JSON.parse(readFileSync('./tests/fixtures/website-seed.json','utf8')));
 const template={...legacyTemplateDescriptor(),id:'property.browser-fixture'};
 const adapt=r=>({...r,html:r.html.replaceAll('class="detail-card reveal"','class="technical-tile"').replace(/<h3 (data-content-ref="services:[^"<>]+:title")>([\\s\\S]*?)<\\/h3>/g,'<strong $1>$2</strong>')});
 const registry=createRendererRegistry([{...legacyRenderer,id:template.id,renderPage:args=>adapt(legacyRenderer.renderPage(args)),renderSource:args=>adapt(legacyRenderer.renderSource(args))}]);

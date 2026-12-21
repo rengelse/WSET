@@ -1,0 +1,2 @@
+WSET v1.0.344 – Property Editor UI Consolidation
+UPDATE requires v1.0.343. Close WSET, back up source and project, extract with overwrite. No files removed. Run npm run dist to build the installer. No server upgrade or database migration required. See RELEASE-v1.0.344.md.

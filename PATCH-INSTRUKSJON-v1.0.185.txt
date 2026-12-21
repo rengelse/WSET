@@ -1,0 +1,2 @@
+WSET v1.0.185 – SEO Package Inventory & Build Integrity
+Pakk ut komplett kildekode i egen mappe (eller overskriv kildekoden til v1.0.184). Kjør npm install og npm run dist med støttet Node-versjon. Ingen prosjektdata skal slettes. Korrigerer godkjent programfilinventar; sikkerhetskontrollene beholdes. Se RELEASE-v1.0.185.md.

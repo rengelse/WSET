@@ -1,0 +1,5 @@
+{
+  "mode": "cbpm",
+  "web_root": "/home/ACCOUNT/www",
+  "snapshot_dir": "/home/ACCOUNT/app/assistant/snapshot"
+}

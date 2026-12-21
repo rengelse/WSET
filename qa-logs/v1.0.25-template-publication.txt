@@ -1,0 +1,29 @@
+=== 01 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 625 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 02 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 625 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 03 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 626 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 04 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 626 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 05 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 626 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 06 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 07 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 08 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 09 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 630 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+=== 10 exit=0 ===
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.

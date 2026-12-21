@@ -1,0 +1,30 @@
+[
+  {
+    "file": "tests/publication-handler-v1.0.140.test.mjs",
+    "reason": "Actual handler boundary ends at publication:connect. Add boundPublicationSite and lifecycle host doubles; verify dependency repair precedes explicit code approval (build-trust.mjs), rejection prevents execution, not dependency preparation. Build boundary mocked; not actual Astro."
+  },
+  {
+    "file": "tests/publication-integrity-v1.0.141.test.mjs",
+    "reason": "Current provision handler checks maintenance path and project status before initial install; supply corresponding host doubles (no existing runtime); retain negative cases and verify no credential mutations."
+  },
+  {
+    "file": "tests/xml-engine-step1-v240.test.mjs",
+    "reason": "User scope decision: sale-to-rental and New-to-Used transitions not applicable, not passed; keep real restriction and restore assertions, original test preserved. No production migration."
+  },
+  {
+    "file": "tests/dynamic-template-collection-v1.test.mjs",
+    "reason": "Host-owned fixed registry of ten legacy designs, including legacy fixture rendering; old architecture retired. New native rendering and project isolation still covered by universal-template-v117 / unified-rendering-v1.0.138; actual historic template ZIP compatibility not asserted.",
+    "classification": "Retired legacy implementation; replaced by current fail-closed test",
+    "archive": "recovery/V274/retired-tests/dynamic-template-collection-v1.test.mjs"
+  },
+  {
+    "file": "tests/nordic-modern-v1.test.mjs",
+    "reason": "Old Core-specific Nordic renderer implementation and controls. Template-owned Nordic behavior must be tested with its actual modern template, not the removed Core renderer. Current native renderer security covered by universal-template-v117.",
+    "classification": "Retired legacy implementation; replaced by current fail-closed test",
+    "archive": "recovery/V274/retired-tests/nordic-modern-v1.test.mjs"
+  },
+  {
+    "file": "tests/analytics-visitor-transition-v1.5.7.test.mjs",
+    "reason": "Retain signed Analytics transition tests; avoid path.basename(undefined) at discovery. Explicit skip when required original signed ZIP unavailable; not a pass."
+  }
+]

@@ -1,0 +1,33 @@
+SEC-WP05 – Security Reporting & Release Regression (SEC-10)
+17.12.2026 | WSET 1.0.378 – RELEASE CANDIDATE
+Grunnlag: WSET 1.0.377, Website Security & Production Protection 1.12.0.
+Sikkerhetsmodul, MAL-12 1.0.115 og Property Service 0.4.15 uendret. Ingen serverendringer.
+
+Rapportfunksjon
+- Siste lokale, live HTTPS og serverpolicy-kontroll presenteres separat i eksisterende Website Security-innstillinger.
+- Tidligere grenser 30/20 funn fjernet. Vis full rapport viser alle funn med anbefaling og linje, samt fullstendige rå rapportdata (checks, coverage, limitations, gates, API, CSP, språk, optimalisering, historiske delrevisjoner).
+- UI-etiketter og status gjennom eksisterende NO/EN/ES-appregister; diagnostiske meldinger, maskinnøkler og stier beholdes slik modulen rapporterte dem. Benytter textContent, ikke HTML fra rapporten.
+- Lokal rapport får host-generert kontekst: tidspunkt, valgt modulversjon og checksum, malversjon, prosjekt-/innstillingsfingerprint, aktiverte språk, Analytics-status. Ferdig eksport knyttes til SHA-256 for offentlig/privat ZIP, endelig manifest og input etter vellykket Publish/Backup. Ufullstendig, blokkert eller feilet eksport får ikke ferdigkvittering.
+- Sammenligning mot aktive registrerte innstillinger, revisjon, modul, domene og aktuell eksportkvittering (ikke en ny hashkontroll av pakkeinnhold ved visning). Eldre rapporter merkes som ubundet. Rapporter holdes per prosjekt og type; sist lagret kontroll, ikke komplett historikk.
+- Separat serverinstallasjon med testmarkører skilles fra verifisering av policy/headere etter publisering. Offentlig filinventar er kun navnekontroll, ikke HTTP-tilgangsbevis. HTTPS-rapport knyttes til faktisk kontrollert domene, språk og modul; eventuell tilhørende eksport er referanse, ikke bevis på identiske live bytes.
+- Mislykket/ikke lest rapport vises som uverifisert. Ingen ny IPC-tilgang, ingen endret signatur-, backend-, lisens- eller servergodkjenning. Ingen automatiske kontroller eller installasjoner.
+- Rapportene lagres fortsatt lokalt utenfor publiseringspakker.
+
+FULL REGRESJON – begge baselines med samme testmiljø
+                                   v1.0.377    v1.0.378
+Registrerte Node-testfiler              334         335
+Testresultater                        2123        2131
+Bestått                               1760        1768
+Feil                                    74          74
+Hoppet over                            289         289
+Sammenlignet etter testfil/testnavn/nivå/forekomst: ingen fjernet; ingen endret eksisterende status; åtte nye tester bestått.
+Begge komplette løp med aktivt testinventar, samme MAL-12 v1.0.110 historiske native fixture som inventaret krever, og signerte sikkerhetstest-fixtures for 1.12.0 og legacy-policy. Dette er IKKE den komplette nettleser-/serverpakken; testinventaret har 200 separate nettleserskript. SEC-WP05-REGRESJON.tsv viser alle testresultater, inklusive de 74 eksisterende feilene og 289 hoppede. Ikke alle baselinefeil skyldes manglende miljø; de er ikke utbedret eller avskrevet som ufarlige. Oppfølging før endelig akseptanse.
+
+Målrettede verifikasjoner
+- Åtte nye rapport-/IPC-tester bestått, inklusive blokkert/feilet/ferdig eksport, store rapporter (140+ funn), signaturbundet modulref, stale/legacy/ikke lest, eksakt kvittering, isolert prosjektlagring og rapportchrome i NO/EN/ES. 15/15 bestått i endelig målrettet rapport-/IPC-rerun etter siste mindre valideringspresisering.
+- Sikkerhetsmodul 1.12.0: 67/67 bestått. Ingen endring av modulbytes. Policy v2 uendret.
+- Faktisk signert WSET-bro med tidligere generert MAL-12 1.0.115 offline-fixture: 393 cacheversjonerte referanser, 256 offentlige og 27 private ZIP-oppføringer, 8/9 ressurser optimalisert; 0 kritiske, 0 høye, 24 middels. Eksakt privat manifest-hash, begge ZIP-hasher og full rapport round-trip kontrollert. Negative inline-JSON, offentlig kildekart og signaturmanipulasjon avvist. API runtime ikke verifisert.
+- Kildeinventar og aktivt testinventar godkjent. Full Windows npm run dist ikke kjørt, PHP/MariaDB/reell Apache og faktisk webhotell ikke verifisert, Chromium-binærfil mangler i testmiljøet. Ikke påstått visuell nettleserparitet.
+- Første fullrunde under utvikling avdekket manglende injeksjon av structuredClone og ny rapporttjeneste i gammel IPC-fixture. Fixture oppdatert med reell kontekstmodul, mock av rapportlagring og ekstra faktisk IPC-test; alle eksisterende IPC-asserts beholdt. Endelig sammenligning ovenfor er etter korrigering; siste rapport-/IPC-rerun inkluderer endelige endringer.
+
+Neste: SEC-WP06 – Final Production Acceptance. Prioriter triage av eksisterende feil/hoppede tester og staging-/produksjonsverifisering før endelig godkjenning. Denne leveransen er en kandidat, ikke en fullstendig grønn release.

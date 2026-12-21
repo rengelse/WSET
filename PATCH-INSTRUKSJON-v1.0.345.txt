@@ -1,0 +1,2 @@
+WSET v1.0.345 – WYSIWYG Rental Editor
+UPDATE requires v1.0.344. Close WSET and back up source and project. Extract with overwrite. No files removed. Run npm run dist to build installer. No server or database migration needed. See RELEASE-v1.0.345.md.

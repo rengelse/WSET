@@ -1,0 +1,7 @@
+Unchanged original files: 1393
+Changed original files: 4
+Deleted: 0
+build/app-files.json
+designer/ui/index.html
+package.json
+tests/packaging-startup-v1.test.mjs

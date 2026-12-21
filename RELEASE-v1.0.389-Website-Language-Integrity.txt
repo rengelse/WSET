@@ -1,0 +1,14 @@
+WSET v1.0.389 – Website Language Integrity & Publication Parity
+LANG-QA01–05. Baseline WSET v1.0.388; MAL-12 v1.0.117.
+698 system UI keys for no/en/es/de/fr/sv/nl. Only missing project keys are added;
+nonempty custom texts and explicit blank entries are retained.
+Template-specific contact variants selected by exact original source pair.
+Missing translations in four explicitly flagged original furniture demo packages
+are added only when the source remains unchanged; existing translations and
+real/private packages are retained. Private publication uses the same registry.
+Update WSET and MAL-12 independently. Re-publish website, then independently
+transfer the relevant furniture packages to refresh their private fragments.
+No new Property Service, Furniture Service, Rental Service or License Server.
+Other website languages retain their previous coverage apart from the new
+localized Spain label. Existing manually translated wrong terms need manual correction.
+Legal content is owner-approved only; no privacy-policy content invented.

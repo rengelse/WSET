@@ -1,0 +1,8 @@
+# WSET v1.0.203 – Operational Dashboard & Notification Design Refinement
+
+Based on v1.0.202. MAL-12 v1.0.70 is unchanged.
+
+- Operational-only presentation: four individual colored KPI icons; current follow-up uses current queue/connection observations instead of the persistent notification history. Notifications show timestamps, event-specific icons and severity in the compact, internally scrolling panel. The read state and history are retained. Server and feed status is placed below recent notifications.
+- Existing task table and website overview preserved. Operational secondary tabs collapse into a single Library and statistics menu; original destinations remain available. The original website overview tabs are restored in editing mode. Active mode has a clearer visual state.
+- The activity chart uses seven local calendar days of recorded property activity: approved listings, applied price adjustments, accepted other supplier changes, hidden/reactivated listings. Feed runs are counted separately; failed runs and known no-op manual changes are excluded. No Analytics reports or enquiries are requested by this summary. No invented historical data or cumulative pending-queue counts. Activity is limited to WSET's recorded actions, including local staging; independent server cron runs and historical operations not recorded by WSET are not included. Legacy review entries cannot retrospectively distinguish no-ops.
+- Validation: 63 targeted Node tests pass, Chromium browser scenario passes with simulated Electron IPC, source inventory and ZIP integrity checked. No Windows build or live web host tested. Notification preferences and comprehensive module event integration remain outside this visual refinement.

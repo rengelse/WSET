@@ -1,0 +1,1 @@
+PASS: explicit field view, online status, password removal, proposal, conflict, no background polling (simulated IPC).

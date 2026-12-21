@@ -1,0 +1,148 @@
+TAP version 13
+# Subtest: Signed module: install on empty webroot, repair, preserve website, restore absent original
+ok 1 - Signed module: install on empty webroot, repair, preserve website, restore absent original
+  ---
+  duration_ms: 1483.121213
+  type: 'test'
+  ...
+# Subtest: Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+ok 2 - Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+  ---
+  duration_ms: 1051.703537
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: fail500
+ok 3 - Failed live verification rolls back all changes: fail500
+  ---
+  duration_ms: 1037.428495
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: wronghost
+ok 4 - Failed live verification rolls back all changes: wronghost
+  ---
+  duration_ms: 855.514392
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: unprotected
+ok 5 - Failed live verification rolls back all changes: unprotected
+  ---
+  duration_ms: 799.714642
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: noheaders
+ok 6 - Failed live verification rolls back all changes: noheaders
+  ---
+  duration_ms: 787.267783
+  type: 'test'
+  ...
+# Subtest: Unknown directives, linked files and externally modified policy fail closed
+ok 7 - Unknown directives, linked files and externally modified policy fail closed
+  ---
+  duration_ms: 847.553477
+  type: 'test'
+  ...
+# Subtest: First website publication after install preserves protection and rollback retains new website baseline
+ok 8 - First website publication after install preserves protection and rollback retains new website baseline
+  ---
+  duration_ms: 849.133273
+  type: 'test'
+  ...
+# Subtest: Asset ownership: audit-only security keeps host-versioned assets byte-identical
+ok 9 - Asset ownership: audit-only security keeps host-versioned assets byte-identical
+  ---
+  duration_ms: 1523.842813
+  type: 'test'
+  ...
+# Subtest: Actual exported website: core-versioned HTML/PHP resources and audit-only preservation
+ok 10 - Actual exported website: core-versioned HTML/PHP resources and audit-only preservation # SKIP
+  ---
+  duration_ms: 0.232389
+  type: 'test'
+  ...
+# Subtest: Actual local Apache/PHP with exported website: independent installation and exact rollback
+ok 11 - Actual local Apache/PHP with exported website: independent installation and exact rollback # SKIP
+  ---
+  duration_ms: 0.054392
+  type: 'test'
+  ...
+# Subtest: Empty webroot: expected disabling and restoring directory listing is permitted
+ok 12 - Empty webroot: expected disabling and restoring directory listing is permitted
+  ---
+  duration_ms: 808.936214
+  type: 'test'
+  ...
+# Subtest: A real indexed website must not unexpectedly become forbidden
+ok 13 - A real indexed website must not unexpectedly become forbidden
+  ---
+  duration_ms: 766.490927
+  type: 'test'
+  ...
+# Subtest: Signed audit-only runtime relocates only known metadata, preserves exact bytes, excludes both private metadata files from transfer
+ok 14 - Signed audit-only runtime relocates only known metadata, preserves exact bytes, excludes both private metadata files from transfer
+  ---
+  duration_ms: 1447.085133
+  type: 'test'
+  ...
+# Subtest: Referenced or unknown structure metadata is not silently removed {"referenced":true}
+ok 15 - Referenced or unknown structure metadata is not silently removed {"referenced":true}
+  ---
+  duration_ms: 1087.018842
+  type: 'test'
+  ...
+# Subtest: Referenced or unknown structure metadata is not silently removed {"invalid":true}
+ok 16 - Referenced or unknown structure metadata is not silently removed {"invalid":true}
+  ---
+  duration_ms: 981.152222
+  type: 'test'
+  ...
+# Subtest: Conflicting private metadata fails closed
+ok 17 - Conflicting private metadata fails closed
+  ---
+  duration_ms: 924.574023
+  type: 'test'
+  ...
+# Subtest: Import is explicit and payload tampering fails even with valid ZIP CRC
+ok 18 - Import is explicit and payload tampering fails even with valid ZIP CRC # SKIP
+  ---
+  duration_ms: 1.157942
+  type: 'test'
+  ...
+# Subtest: Protection, private manifest, local report, Publish/Backup, transfer and restore
+ok 19 - Protection, private manifest, local report, Publish/Backup, transfer and restore # SKIP
+  ---
+  duration_ms: 0.153071
+  type: 'test'
+  ...
+# Subtest: Critical leak blocks protection and reports without changing input
+ok 20 - Critical leak blocks protection and reports without changing input # SKIP
+  ---
+  duration_ms: 0.109485
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation through WSET, security ON, Analytics false
+ok 21 - Actual CBPM offline generation through WSET, security ON, Analytics false # SKIP
+  ---
+  duration_ms: 0.128714
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation through WSET, security ON, Analytics true
+ok 22 - Actual CBPM offline generation through WSET, security ON, Analytics true # SKIP
+  ---
+  duration_ms: 0.124557
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.3.0 staged CBPM pair: protect and validate trusted publication bytes
+ok 23 - Actual Analytics 1.3.0 staged CBPM pair: protect and validate trusted publication bytes # SKIP
+  ---
+  duration_ms: 0.104317
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 8
+# todo 0
+# duration_ms 11174.480981

@@ -1,0 +1,5 @@
+WSET v1.0.297 – Native Workspace & Functional Parity
+UPDATE applies to exact v1.0.296 FULL SOURCE. Extract over a clean source tree.
+No files removed. Back up source and project first.
+See RELEASE-v1.0.297.md for scope, constraints and tests.
+MAL-12 v1.0.96, Property Service v0.4.5 and database unchanged.

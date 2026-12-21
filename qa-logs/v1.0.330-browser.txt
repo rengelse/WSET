@@ -1,0 +1,1 @@
+PASS: single status card, masked reveal, New/Existing URL autosave, name/mode/interval/price settings, failure retains input, retry, no fetch trigger

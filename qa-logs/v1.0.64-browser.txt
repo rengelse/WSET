@@ -1,0 +1,2 @@
+PASS: actual renderer, password input, save/delete, metric refresh, no secret echo (mock IPC)
+PASS: actual module renderer, no report, manual action, metric, table, text escaping, refresh, legacy unaffected (mock IPC)

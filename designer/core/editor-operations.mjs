@@ -1,14 +1,17 @@
+import {mediaFields,validMediaSetting,isMediaHero} from './universal-media.mjs';
+import {activeRenderer,rendererCapabilities} from './renderer-runtime.mjs';
+import {safeHeroVideo} from '../engines/cbpm-astro-v1/lib/hero-video-markup.mjs';
+import {editRuntime} from './assistant-industry.mjs';
 import {editGlobalContent} from '../engines/cbpm-astro-v1/lib/global-content.mjs';
 import {editIdentity} from '../engines/cbpm-astro-v1/lib/assistant-identity.mjs';
 import {recordManualWebsite} from './translation-status.mjs';
 import {applyTranslationBatch} from './translation-content.mjs';
-import {applyMarkingCommand} from './property-markings.mjs';
-import {applyPropertyDraftCommand} from './property-drafts.mjs';
 import {applyDesignCommand} from './design-styles.mjs';
 import {applyOccurrenceCommand} from './universal-text.mjs';
 import {resolveInlineEdit} from './inline-editing.mjs';
-import {safeId,sectionTypes} from '../engines/cbpm-astro-v1/lib/site-project.mjs';
+import {safeId,safeAssetPath,sectionTypes,sectionPresentationErrors} from '../engines/cbpm-astro-v1/lib/site-project.mjs';
 import {applyContentCommand} from './content-commands.mjs';
+import {applyFurnitureCommand} from './furniture-catalog.mjs';
 import {localeValid,languageReport,applyLanguagePack,updateTranslation} from '../engines/cbpm-astro-v1/lib/i18n-core.mjs';
 import {propertyModuleSettings,propertyModuleIds} from '../engines/cbpm-astro-v1/lib/property-modules.mjs';
 
@@ -38,7 +41,17 @@ function move(list,index,direction){
 const localizedFields=new Set(['title','seoTitle','seoDescription']);
 const sectionLocalizedFields=new Set(['title','text','kicker','buttonText','imageAlt']);
 const pageFields=new Set(['slug','enabled','showInNavigation']);
-const brandFields=new Set(['shortName','displayName','legalName','logoSubtitle','area','phone','email','whatsapp','logoMode','registrationNumber','streetAddress','postalCode','city','country']);
+const brandFields=new Set(['shortName','displayName','legalName','logoSubtitle','area','phone','email','whatsapp','logoMode','registrationNumber','streetAddress','postalCode','city','country','facebookUrl','instagramUrl','linkedinUrl','googleReviewUrl']);
+const socialHosts={facebookUrl:['facebook.com','fb.com'],instagramUrl:['instagram.com'],linkedinUrl:['linkedin.com']};
+function brandLink(field,value){
+ const text=str(value).trim();if(!text)return '';if(text.length>500||/[\x00-\x20\x7f]/.test(text))throw Error('Ugyldig lenke. Bruk en fullstendig HTTPS-adresse.');
+ let u;try{u=new URL(text);}catch{throw Error('Ugyldig lenke. Bruk en fullstendig HTTPS-adresse.');}
+ if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error('Bruk en HTTPS-lenke uten innloggingsopplysninger eller port.');
+ const h=u.hostname.toLowerCase();if(Object.hasOwn(socialHosts,field)){if(!socialHosts[field].some(host=>h===host||h.endsWith('.'+host))||u.pathname==='/')throw Error('Lenken må peke til en profil på riktig plattform.');}
+ else{if(!['g.page','search.google.com','maps.google.com','www.google.com','google.com','maps.app.goo.gl'].includes(h)||h==='g.page'&&!/^\/r\/[^/]+\/review\/?$/.test(u.pathname)||h==='search.google.com'&&(u.pathname!=='/local/writereview'||!u.searchParams.get('placeid'))||['www.google.com','google.com','maps.google.com'].includes(h)&&!u.pathname.startsWith('/maps')||h==='maps.app.goo.gl'&&u.pathname==='/')throw Error('Bruk en gyldig Google-vurderingslenke.');}
+ if(u.href.length>500)throw Error('Lenken er for lang.');return u.href;
+}
+
 const sectionFields=new Set(['enabled','image','imageRight','target']);
 
 export const sectionOptions=[
@@ -56,9 +69,9 @@ export const sectionOptions=[
 /** Pure, explicit editing contract. No arbitrary property paths, code or layout editing. */
 export function applyEditorCommand(source,command){
  if(!source||typeof command!=='object'||!command)throw Error('Ugyldig redigeringskommando.');
+ if(typeof command.action==='string'&&command.action.startsWith('furniture:'))return {site:applyFurnitureCommand(source,command),selection:null};
  if(command.action==='language:auto-translate')return {site:applyTranslationBatch(source,command),selection:null};
- if(command.action==='property-marking:set')return {site:applyMarkingCommand(source,command),selection:null};
- if(['property-draft:save','property-draft:delete','property-draft:prepare','property-draft:withdraw'].includes(command.action))return {site:applyPropertyDraftCommand(source,command),selection:null};
+ if(/^property-/.test(command.action||'')&&command.action!=='property-module:update')throw Error('Eiendomsdata administreres via Property Service.');
  if(command.action==='design:update')return {site:applyDesignCommand(source,command),selection:null};
  if(command.action==='inline:text'){const resolved=resolveInlineEdit(source,command);return resolved.action==='inline:occurrence'?{site:applyOccurrenceCommand(source,resolved),selection:null}:applyEditorCommand(source,resolved);}
  const site=clone(source);
@@ -115,6 +128,13 @@ export function applyEditorCommand(source,command){
   ordered.forEach((l,i)=>l.order=i*10);break;
  }
  case 'property-module:update':{
+  if(command.field==='contactAgentIds'){
+   const available=new Set((site.team||[]).filter(p=>p&&p.enabled!==false&&p.isVisible!==false&&p.published!==false&&typeof p.name==='string'&&p.name.trim()).map(p=>p.id));
+   site.propertyModules??={};
+   if(command.value===null){delete site.propertyModules.contactAgentIds;break;}
+   if(!Array.isArray(command.value)||new Set(command.value).size!==command.value.length||command.value.some(id=>typeof id!=='string'||!available.has(id)))throw Error('Velg tilgjengelige medarbeidere.');
+   site.propertyModules.contactAgentIds=[...command.value];break;
+  }
   const id=str(command.id);
   if(!propertyModuleIds.includes(id))throw Error('Ukjent eiendomsmodul.');
   const field=str(command.field);
@@ -135,18 +155,25 @@ export function applyEditorCommand(source,command){
   break;
  }
  case 'contact:update':{
-  if(!['mode','privacyUrl'].includes(command.field))throw Error('Ukjent skjemafelt.');
   site.contactForm??={mode:'demo',privacyUrl:''};
-  const value=str(command.value).trim();
-  if(command.field==='mode'){
+  const field=str(command.field),value=str(command.value).trim();
+  if(field==='mode'){
     if(!['demo','smtp'].includes(value))throw Error('Ugyldig skjemamodus.');
     site.contactForm.mode=value;
-  } else {
-    if(value && !((/^https:\/\/[^\s<>"]+$/i).test(value)||(/^\/[a-zA-Z0-9/_-]+\/$/).test(value)))throw Error('Bruk en HTTPS- eller intern nettsideadresse.');
+  } else if(field==='privacyUrl'){
+    if(value && !((/^https:\/\/[^\s<>"]+$/i).test(value)||(/^\/(?!\/)[a-zA-Z0-9/_-]*$/).test(value)))throw Error('Bruk en HTTPS- eller intern nettsideadresse.');
     site.contactForm.privacyUrl=value.slice(0,500);
-  }
+  } else if(field.startsWith('smtp.')){
+    const key=field.slice(5),allowed=['host','port','encryption','username','from','to'];
+    if(!allowed.includes(key))throw Error('Ukjent SMTP-felt.');
+    if(key==='encryption'&&!['starttls','smtps'].includes(value))throw Error('Velg STARTTLS eller SSL/TLS.');
+    if(value.length>254||/[\r\n\x00-\x1f\x7f]/.test(value))throw Error('Ugyldig SMTP-verdi.');
+    if(key==='port'&&(!/^\d{1,5}$/.test(value)||Number(value)<1||Number(value)>65535))throw Error('Ugyldig SMTP-port.');
+    site.contactForm.smtp??={};site.contactForm.smtp[key]=key==='port'?Number(value):value;
+  } else throw Error('Ukjent skjemafelt.');
   break;
  }
+ case 'assistant:runtime':{editRuntime(site,command);break;}
  case 'assistant:identity':{editIdentity(site,command);break;}
  case 'assistant:update':{
   const field=str(command.field);
@@ -169,7 +196,7 @@ export function applyEditorCommand(source,command){
  case 'brand:update':{
   if(!brandFields.has(command.field))throw Error('Ukjent bedriftsfelt.');
   if(command.field==='logoMode'&&!['symbol-text','logo-only','text-only'].includes(command.value))throw Error('Ugyldig logovisning.');
-  site.brand[command.field]=str(command.value).slice(0,500);
+  site.brand[command.field]=(Object.hasOwn(socialHosts,command.field)||command.field==='googleReviewUrl')?brandLink(command.field,command.value):str(command.value).slice(0,500);
   break;
  }
  case 'page:add':{
@@ -242,7 +269,9 @@ export function applyEditorCommand(source,command){
   const page=requirePage(site,command.pageId);
   const type=str(command.type);
   if(!sectionTypes.includes(type)||type==='template')throw Error('Ugyldig ny seksjonstype.');
+  if(type==='divider'&&(page.id!=='home'||!rendererCapabilities(activeRenderer()).includes('home.section-presentation')))throw Error('Seksjonstypen støttes ikke av denne malen.');
   const id=uniqueId(type.toLowerCase(),new Set(page.sections.map(s=>s.id)));
+  if(type==='divider'){page.sections.push({id,type,enabled:true,dividerHeight:'40',dividerTone:'olive',dividerDecoration:true});return {site,selection:{pageId:page.id,sectionId:id}};}
   const title=titleFor('Ny seksjon',site.languages,site.defaultLanguage);
   const section={id,type,enabled:true,title,text:titleFor('',site.languages,site.defaultLanguage)};
   if(type==='hero')section.image='/assets/hero.webp';
@@ -282,7 +311,24 @@ export function applyEditorCommand(source,command){
  }
  case 'section:update':{
   const page=requirePage(site,command.pageId),section=requireSection(page,command.id);
-  if(sectionFields.has(command.field)){
+  if(['sectionBackground','dividerTone','dividerHeight','dividerDecoration'].includes(command.field)){
+   if(!rendererCapabilities(activeRenderer()).includes('home.section-presentation')||page.id!=='home')throw Error('Seksjonsutseende støttes ikke av denne malen.');
+   const field=command.field;
+   if(field==='sectionBackground'&&command.value==='')delete section[field];
+   else section[field]=command.value;
+   if(sectionPresentationErrors(page.id,section).length)throw Error('Ugyldig seksjonsinnstilling.');
+  }else if(mediaFields.includes(command.field)){
+   if(!isMediaHero(page.id,section)||!rendererCapabilities(activeRenderer()).includes('hero.video'))throw Error('Medieinnstillingen støttes ikke av rendererprofilen.');
+   const value=str(command.value);if(value==='')delete section[command.field];else{if(!validMediaSetting(command.field,value))throw Error('Ugyldig medieinnstilling.');section[command.field]=value;}
+  }else if(['nordicHeroMode','nordicInterval','nordicSearch','nordicSlide2','nordicSlide3','dynamicVideo','dynamicMotion','dynamicFeatured','dynamicAreas','dynamicReferences'].includes(command.field)){
+   if(page.id!=='home'||section.type!=='template'||section.source!=='home'||section.slot!=='hero')throw Error('Innstillingen gjelder bare forsiden.');
+   const values={nordicHeroMode:['static','slideshow','video'],nordicInterval:['4','6','8','10'],nordicSearch:['on','off'],dynamicMotion:['on','off'],dynamicFeatured:['on','off'],dynamicAreas:['on','off']};
+   const value=str(command.value),caps=rendererCapabilities(activeRenderer());
+   const required=command.field==='dynamicAreas'?'home.property-areas':['dynamicFeatured','dynamicReferences'].includes(command.field)?'home.featured-properties':command.field==='dynamicMotion'?'home.motion':command.field==='nordicSearch'?'home.property-search':command.field.startsWith('dynamic')||command.field==='nordicHeroMode'&&value==='video'?'hero.video':'hero.slideshow';
+   if(!caps.includes(required))throw Error('Ugyldig innstilling for bildevisning: funksjonen støttes ikke av rendererprofilen.');
+   if(command.field==='dynamicVideo'?(value!==''&&!safeHeroVideo(value)):command.field==='dynamicReferences'?(value.length>600||/[\x00-\x1f\x7f]/.test(value)):values[command.field]?!values[command.field].includes(value):!safeAssetPath(value))throw Error('Ugyldig innstilling for bildevisning.');
+   section[command.field]=value;
+  }else if(sectionFields.has(command.field)){
    if(command.field==='enabled'||command.field==='imageRight')section[command.field]=Boolean(command.value);
    else section[command.field]=str(command.value);
   }else if(sectionLocalizedFields.has(command.field)){

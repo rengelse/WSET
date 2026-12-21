@@ -1,0 +1,13 @@
+tests/brand-placement-v1.0.132.test.mjs
+tests/furniture-independent-export-v1.0.77.test.mjs
+tests/furniture-private-publication-v1.0.76.test.mjs
+tests/furniture-search-publication-v1.0.188.test.mjs
+tests/furniture-selective-v1.0.81.test.mjs
+tests/language-workspace-rc32.test.mjs
+tests/media-lifecycle-rc31.test.mjs
+tests/media-replacement-rc30.test.mjs
+tests/project-transaction-v1.test.mjs
+tests/settings-workspace-rc40.test.mjs
+tests/standalone-core-v1.test.mjs
+tests/translation-rc39.test.mjs
+tests/workspace-rc18.test.mjs

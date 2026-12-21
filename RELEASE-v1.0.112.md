@@ -1,0 +1,5 @@
+# WSET v1.0.112 — Universal Module Settings Layout
+
+Baseline: v1.0.111. Separate settings workspace replaces compact module library card reuse for dynamically discovered universal modules. Responsive two-column group layout, native switches, searchable multiselect with selection count and bulk actions, selected version and activation status, explicit Apply button. Generic fallback for existing modules. Retains values after a failed apply and avoids periodic refresh replacing edited fields. Existing activation, configuration validation and public-data semantics remain unchanged. No changes to currency calculation, module runtime, publication, preview transport, templates, FTP/SFTP or legacy settings layouts.
+
+New optional signed contract-v2 `settingsLayout` is strictly validated and exposed via the catalogue. Currency & Pricing 1.0.1 works with automatic grouping; the module-specific declaration is a separate next release (1.0.2). The declared-layout screenshot uses test metadata and is not a shipped module 1.0.2. Tests use simulated Electron IPC for browser rendering. Full Windows/Electron and real webserver testing not performed.

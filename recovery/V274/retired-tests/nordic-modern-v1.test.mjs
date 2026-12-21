@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {migrateProjectForDesigner} from '../designer/core/project-migrations.mjs';
+import {legacyTemplateDescriptor} from '../designer/core/template-contract.mjs';
+import {withTemplateRenderer,renderDynamicSite} from '../designer/core/renderer-runtime.mjs';
+import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
+const raw=JSON.parse(await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8'));
+const site=migrateProjectForDesigner(raw);site.sitePages.find(p=>p.id==='properties').enabled=true;const legacy=legacyTemplateDescriptor('1.4.4-rc.28'),nordic={...legacy,id:'property.nordic-modern',name:'Nordic Modern',templateVersion:'1.0.0'};
+const render=(descriptor,data=site,locale='no')=>withTemplateRenderer(descriptor,()=>renderDynamicSite({site:data,locale,page:'home',annotate:true}).html);
+test('Nordic renderer adds hero controls without changing the legacy renderer',()=>{assert.doesNotMatch(render(legacy),/data-nordic-mode/);const h=render(nordic);assert.match(h,/data-nordic-mode="slideshow"/);assert.match(h,/data-nordic-interval="6"/);assert.match(h,/class="nordic-search"/);assert.match(h,/action="\/no\/eiendommer\/"/);assert.match(render(nordic,site,'es'),/Buscar viviendas/);});
+test('Nordic settings are editable, validated and respected',()=>{const id=site.sitePages.find(p=>p.id==='home').sections.find(s=>s.slot==='hero').id;const change=(s,field,value)=>withTemplateRenderer(nordic,()=>applyEditorCommand(s,{action:'section:update',pageId:'home',id,field,value}).site);let s=change(site,'nordicHeroMode','static');s=change(s,'nordicInterval','8');s=change(s,'nordicSearch','off');const h=render(nordic,s);assert.match(h,/data-nordic-mode="static"/);assert.match(h,/data-nordic-interval="8"/);assert.doesNotMatch(h,/class="nordic-search"/);assert.throws(()=>change(s,'nordicSlide2','https://example.com/x.webp'),/Ugyldig/);});

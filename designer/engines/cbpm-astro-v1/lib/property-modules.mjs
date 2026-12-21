@@ -10,7 +10,7 @@ export const propertyModuleIds=Object.freeze(Object.keys(propertyModuleDefinitio
 export function propertyCategoryId(record){
   return Number(record?.new_build ?? record?.newBuild ?? 0) === 1 ? 'developments' : 'properties';
 }
-const slugSafe=/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
+const localeSafe=/^[a-z]{2,3}(?:-[a-zA-Z0-9]{2,8})*$/;
 export function propertyModuleSettings(site,id){
   if(!Object.hasOwn(propertyModuleDefinitions,id))throw Error(`Unknown property module ${id}`);
   const item=site?.propertyModules?.[id]||{};
@@ -32,7 +32,7 @@ export function moduleLabel(site,id,locale){
   return settings.labels[locale]||defs.title[locale]||defs.title[locale?.split('-')[0]]||defs.title.en;
 }
 export function moduleRoute(locale,id){
-  if(!slugSafe.test(locale)||!Object.hasOwn(propertyModuleDefinitions,id))throw Error('Invalid module route');
+  if(!localeSafe.test(locale)||!Object.hasOwn(propertyModuleDefinitions,id))throw Error('Invalid module route');
   return `/${locale}/eiendommer/${id==='properties'?'boliger-til-salgs':'nybygg'}/`;
 }
 export function validatePropertyModules(site){
@@ -41,6 +41,7 @@ export function validatePropertyModules(site){
  if(config===undefined)return {errors,warnings};
  if(!config||Array.isArray(config)||typeof config!=='object')return {errors:['propertyModules must be an object.'],warnings};
  for(const [id,value] of Object.entries(config)){
+  if(id==='contactAgentIds'){if(!Array.isArray(value)||value.some(x=>typeof x!=='string'||!x||x.length>191)||new Set(value).size!==value.length)errors.push('Invalid property contact selection.');continue;}
   if(!Object.hasOwn(propertyModuleDefinitions,id)){errors.push(`Unknown property module: ${id}`);continue;}
   if(!value||Array.isArray(value)||typeof value!=='object'){errors.push(`Invalid property module settings: ${id}`);continue;}
   for(const field of ['enabled','showInNavigation'])if(value[field]!==undefined&&typeof value[field]!=='boolean')errors.push(`Invalid ${field}: ${id}`);
@@ -62,11 +63,11 @@ export function validatePropertyModules(site){
 function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 /** Shared parent route for both optional property catalogues. */
 export function propertyGroupRoute(locale){
- if(!slugSafe.test(locale))throw Error('Invalid locale');
+ if(!localeSafe.test(locale))throw Error('Invalid locale');
  return `/${locale}/eiendommer/`;
 }
 export function legacyModuleRoute(locale,id){
- if(!slugSafe.test(locale)||!Object.hasOwn(propertyModuleDefinitions,id))throw Error('Invalid module route');
+ if(!localeSafe.test(locale)||!Object.hasOwn(propertyModuleDefinitions,id))throw Error('Invalid module route');
  return `/${locale}/${propertyModuleDefinitions[id].slug}/`;
 }
 export function propertyGroupLabel(locale,site){

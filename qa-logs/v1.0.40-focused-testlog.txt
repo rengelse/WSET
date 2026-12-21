@@ -1,0 +1,36 @@
+TAP version 13
+# Subtest: 1.2.0 actual module and trusted patch; no AI scope or hook when off; unapproved bytes rejected
+ok 1 - 1.2.0 actual module and trusted patch; no AI scope or hook when off; unapproved bytes rejected
+  ---
+  duration_ms: 754.437154
+  type: 'test'
+  ...
+# Subtest: Server consent guard, normalized event, scope and no duplicate carried preferences
+ok 2 - Server consent guard, normalized event, scope and no duplicate carried preferences
+  ---
+  duration_ms: 222.959798
+  type: 'test'
+  ...
+# (node:22346) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Independent AI report cache; missing usage is null, invalid response preserves previous data
+ok 3 - Independent AI report cache; missing usage is null, invalid response preserves previous data
+  ---
+  duration_ms: 56.011044
+  type: 'test'
+  ...
+# Subtest: Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.2.0; ON/OFF and restore
+ok 4 - Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.2.0; ON/OFF and restore
+  ---
+  duration_ms: 28558.343974
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 29792.738083

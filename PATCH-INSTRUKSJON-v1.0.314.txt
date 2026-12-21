@@ -1,0 +1,1 @@
+UPDATE v1.0.314 installeres over v1.0.313. Lukk WSET, ta backup og overskriv programfilene, eller bruk FULL SOURCE i ny mappe. Ingen filslettinger. Property Service må også oppdateres fra v0.4.7 (inkludert de to manuelle hotfixene) til v0.4.8. Følg recovery/V314/server-update.md. Ingen SQL-import, ny MAL-12, ny publisering eller cron-endring.

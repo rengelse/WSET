@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: both fixed services are available, with distinct development databases and URLs
+ok 1 - both fixed services are available, with distinct development databases and URLs
+  ---
+  duration_ms: 1.962674
+  type: 'test'
+  ...
+# Subtest: both trusted adapters install via private stdin and return sanitized status
+ok 2 - both trusted adapters install via private stdin and return sanitized status
+  ---
+  duration_ms: 1.355462
+  type: 'test'
+  ...
+# Subtest: reject wrong account, DB, host, project ID and SSH fingerprint before transport
+ok 3 - reject wrong account, DB, host, project ID and SSH fingerprint before transport
+  ---
+  duration_ms: 0.601762
+  type: 'test'
+  ...
+# Subtest: read-only empty status and server errors fail closed, including unknown transport outcomes
+ok 4 - read-only empty status and server errors fail closed, including unknown transport outcomes
+  ---
+  duration_ms: 1.298748
+  type: 'test'
+  ...
+# Subtest: install cannot claim success with missing files or another service response
+ok 5 - install cannot claim success with missing files or another service response
+  ---
+  duration_ms: 0.52676
+  type: 'test'
+  ...
+# Subtest: HTTPS verifies the exact service and project binding with no redirects
+ok 6 - HTTPS verifies the exact service and project binding with no redirects
+  ---
+  duration_ms: 24.141358
+  type: 'test'
+  ...
+# Subtest: bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+ok 7 - bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+  ---
+  duration_ms: 124.618904
+  type: 'test'
+  ...
+# Subtest: PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+ok 8 - PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+  ---
+  duration_ms: 99.502974
+  type: 'test'
+  ...
+# Subtest: schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+ok 9 - schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+  ---
+  duration_ms: 2.95335
+  type: 'test'
+  ...
+# Subtest: private catalogue retains original IDs, private data and revision only in local project
+ok 10 - private catalogue retains original IDs, private data and revision only in local project
+  ---
+  duration_ms: 3.733399
+  type: 'test'
+  ...
+# Subtest: only non-demo published packages with active suppliers and cover are eligible
+ok 11 - only non-demo published packages with active suppliers and cover are eligible
+  ---
+  duration_ms: 0.249664
+  type: 'test'
+  ...
+# Subtest: reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+ok 12 - reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+  ---
+  duration_ms: 1.746689
+  type: 'test'
+  ...
+# Subtest: HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+ok 13 - HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+  ---
+  duration_ms: 32.204221
+  type: 'test'
+  ...
+# Subtest: media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+ok 14 - media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+  ---
+  duration_ms: 49.853503
+  type: 'test'
+  ...
+# Subtest: private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+ok 15 - private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+  ---
+  duration_ms: 30.135558
+  type: 'test'
+  ...
+# Subtest: PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+ok 16 - PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+  ---
+  duration_ms: 89.465199
+  type: 'test'
+  ...
+# Subtest: actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO
+ok 17 - actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO
+  ---
+  duration_ms: 757.796959
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 18 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 21.001729
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 19 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 796.328416
+  type: 'test'
+  ...
+# Subtest: SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+ok 20 - SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+  ---
+  duration_ms: 647.124361
+  type: 'test'
+  ...
+# Subtest: SEO publication engine is explicitly approved, packaged and loadable from staged files
+ok 21 - SEO publication engine is explicitly approved, packaged and loadable from staged files
+  ---
+  duration_ms: 465.549734
+  type: 'test'
+  ...
+# Subtest: Property Service integration files are explicitly approved and staged; missing or unexpected files fail closed
+ok 22 - Property Service integration files are explicitly approved and staged; missing or unexpected files fail closed
+  ---
+  duration_ms: 357.359013
+  type: 'test'
+  ...
+# Subtest: canonical JSON and XML produce identical six-home catalogue, independent languages, EUR and demo labels
+ok 23 - canonical JSON and XML produce identical six-home catalogue, independent languages, EUR and demo labels
+  ---
+  duration_ms: 14.189253
+  type: 'test'
+  ...
+# Subtest: reject invalid data, duplicate IDs/slugs, non-EUR, cross-property paths and booking assertions
+ok 24 - reject invalid data, duplicate IDs/slugs, non-EUR, cross-property paths and booking assertions
+  ---
+  duration_ms: 19.464924
+  type: 'test'
+  ...
+# Subtest: source ZIP accepts either manifest and rejects missing, extra and mismatched images
+ok 25 - source ZIP accepts either manifest and rejects missing, extra and mismatched images
+  ---
+  duration_ms: 37.236038
+  type: 'test'
+  ...
+# Subtest: folder input loads each property image and rejects a symlink, without touching source files
+ok 26 - folder input loads each property image and rejects a symlink, without touching source files
+  ---
+  duration_ms: 337.98038
+  type: 'test'
+  ...
+# Subtest: private rental export publishes only selected visible records, paths and media; no drafts
+ok 27 - private rental export publishes only selected visible records, paths and media; no drafts
+  ---
+  duration_ms: 14.102771
+  type: 'test'
+  ...
+# Subtest: empty catalogue is valid and exports no fabricated listings
+ok 28 - empty catalogue is valid and exports no fabricated listings
+  ---
+  duration_ms: 0.736044
+  type: 'test'
+  ...
+# Subtest: website archive installs empty rental folders without packaging the catalogue or affecting property/furniture
+ok 29 - website archive installs empty rental folders without packaging the catalogue or affecting property/furniture
+  ---
+  duration_ms: 2.473841
+  type: 'test'
+  ...
+# Subtest: normal website transfer creates rental folders with preserve policy; no rental file operations
+ok 30 - normal website transfer creates rental folders with preserve policy; no rental file operations
+  ---
+  duration_ms: 80.670257
+  type: 'test'
+  ...
+# Subtest: Rental Preview serves the local catalogue and referenced published media, without executing template PHP
+ok 31 - Rental Preview serves the local catalogue and referenced published media, without executing template PHP
+  ---
+  duration_ms: 625.46424
+  type: 'test'
+  ...
+# Subtest: original private ZIP and standard ZIP import preserve ids, media and demo status; non-demo starts as draft
+ok 32 - original private ZIP and standard ZIP import preserve ids, media and demo status; non-demo starts as draft
+  ---
+  duration_ms: 23.15596
+  type: 'test'
+  ...
+# Subtest: actual uploaded rental demo 6 listings and 29 images, all blocked from DB publication
+ok 33 - actual uploaded rental demo 6 listings and 29 images, all blocked from DB publication
+  ---
+  duration_ms: 577.414103
+  type: 'test'
+  ...
+# Subtest: import merge preserves local rows, rejects conflicting IDs, references and image bytes
+ok 34 - import merge preserves local rows, rejects conflicting IDs, references and image bytes
+  ---
+  duration_ms: 1.37978
+  type: 'test'
+  ...
+# Subtest: working copy writes local folder, revision, and protects same-name assets; XML source remains untouched
+ok 35 - working copy writes local folder, revision, and protects same-name assets; XML source remains untouched
+  ---
+  duration_ms: 120.720112
+  type: 'test'
+  ...
+# Subtest: revision and snapshot validation rejects conflicts, extra media and published demo records
+ok 36 - revision and snapshot validation rejects conflicts, extra media and published demo records
+  ---
+  duration_ms: 1.28706
+  type: 'test'
+  ...
+# Subtest: fixed HTTPS endpoint, project/token binding, no redirects, revision conflict and upload/download hash validation
+ok 37 - fixed HTTPS endpoint, project/token binding, no redirects, revision conflict and upload/download hash validation
+  ---
+  duration_ms: 37.020795
+  type: 'test'
+  ...
+# Subtest: upload deduplicates assets and download verifies hash before local write
+ok 38 - upload deduplicates assets and download verifies hash before local write
+  ---
+  duration_ms: 4.143304
+  type: 'test'
+  ...
+# Subtest: PHP validator and public projection retain rental fields, deny demos, reject unknown fields and cross-property media
+ok 39 - PHP validator and public projection retain rental fields, deny demos, reject unknown fields and cross-property media
+  ---
+  duration_ms: 164.972339
+  type: 'test'
+  ...
+# Subtest: install accepts old rental read-only status for upgrade, but installation requires 1.1.0
+ok 40 - install accepts old rental read-only status for upgrade, but installation requires 1.1.0
+  ---
+  duration_ms: 1.554111
+  type: 'test'
+  ...
+# Subtest: rental database IPC requires project admin, server and property edit; public write requires rental publication right
+ok 41 - rental database IPC requires project admin, server and property edit; public write requires rental publication right
+  ---
+  duration_ms: 22.202965
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2597.381798

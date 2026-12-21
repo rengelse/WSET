@@ -1,0 +1,1 @@
+PASS: actual PHP-normalized MediaELX fixture displayed in published register and Used import queue; zero vs missing, source IDs, private URL, supplier language values; no writes. Simulated IPC.

@@ -1,0 +1,8 @@
+
+
+/* Universal media v2: the video inherits the image slot's exact responsive geometry. */
+[data-wset-media-layout="image-slot"] video.hero-image.dynamic-video{opacity:0;pointer-events:none}
+[data-wset-media-layout="image-slot"].dynamic-video-playing video.hero-image.dynamic-video{opacity:1}
+[data-wset-media-layout].nordic-slideshow-ready img.hero-image{opacity:0;pointer-events:none}
+[data-wset-media-layout].nordic-slideshow-ready img.hero-image.nordic-current{opacity:1}
+@media(prefers-reduced-motion:reduce){[data-wset-media-layout] .hero-image{transition:none!important}}

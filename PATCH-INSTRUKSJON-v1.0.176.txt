@@ -1,0 +1,2 @@
+WSET v1.0.176 – Traffic KPI & Visitor Reporting
+Oppdater fra v1.0.175 med komplett kildekode. Behold eksisterende prosjektmapper og modulbibliotek. Website Analytics v1.5.7 må være oppdatert på server for alle nye målinger. Åpne Analyse → Trafikk → Oppdater. Ingen databaseendring eller ny publisering kreves for rapportvisningen alene. Se RELEASE-v1.0.176.md for teststatus.

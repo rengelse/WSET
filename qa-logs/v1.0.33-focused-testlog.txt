@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: Global selection requires explicit adoption, preserves historic bindings and controls all enabled websites
+ok 1 - Global selection requires explicit adoption, preserves historic bindings and controls all enabled websites
+  ---
+  duration_ms: 370.322301
+  type: 'test'
+  ...
+# Subtest: Global toggle is project-specific, preserves configuration and rejects old per-project selection API
+ok 2 - Global toggle is project-specific, preserves configuration and rejects old per-project selection API
+  ---
+  duration_ms: 57.984008
+  type: 'test'
+  ...
+# Subtest: Global reference protects archival, rejects tampering and refuses clearing while a site is enabled
+ok 3 - Global reference protects archival, rejects tampering and refuses clearing while a site is enabled
+  ---
+  duration_ms: 54.767616
+  type: 'test'
+  ...
+# Subtest: Global adoption rejects incompatible enabled websites without altering selection
+ok 4 - Global adoption rejects incompatible enabled websites without altering selection
+  ---
+  duration_ms: 85.52004
+  type: 'test'
+  ...
+# Subtest: Actual module global selection and project reload with no moduleRef changes
+ok 5 - Actual module global selection and project reload with no moduleRef changes
+  ---
+  duration_ms: 754.769507
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1421.202893

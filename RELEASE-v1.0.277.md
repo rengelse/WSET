@@ -1,0 +1,15 @@
+# WSET v1.0.277 – Resource Optimization & Resilience (WP06)
+
+Delverifisert kandidat, ikke produksjonsgodkjenning. Basis WSET .276 / MAL .91. Ny MAL .92/PHP-patch med fire programfiler. Ingen design/UI-funksjon eller endring av leverandørregler. WSET-endringer: versjon, gjeldende MAL-fixture, testrapportering og audit. Ingen endring i WSETs produksjonslogikk.
+
+## Ressursmåling
+Identisk isolert transaksjonsbenchmark fra v276, syntetiske XML-filer og katalogcallback, ikke faktisk DOM/HTTP/CRON. Før: 22/24, etter: 24/24 i begge kjøringer. Ved 64,3 MiB/256M PHP: RSS 205,7→82,7 MiB, PHP peak 196,9→72,3 MiB; CPU 4,38→3,33 s, wall 4,41→3,36 s i første etterkjøring. Gjentatt måling: RSS ca. 83 MiB, wall 4,12 s; tid varierer med last. Ved 96M fullføres tidligere feilende 32/64 MiB tilfeller. Ingen påstand om full CRON eller hostingkontoens RAM. Metadata-only benchmark i den generiske transaksjonsfunksjonen bygger fortsatt to kataloger; den nye, separate, validerte snapshot-state-flyten unngår dette når publisert register ikke endres. Se RESOURCE-AFTER-277.csv og REPEAT. Ingen kunstig antallsgrense.
+
+## Implementert
+Verifisert, strømmet filkopi i journal og rollback; radvis katalog-JSON; mindre gjentatt DOM-behandling og kildeinnlesing; tmpfile for HTTP-respons, men etterfølgende parser fortsatt streng/DOM-basert; identisk snapshot uten publiseringsendring oppdaterer bare privat metadata etter full validering; felles ikke-blokkerende PHP-lås for CRON/manuell serverkjøring/diagnostikk/lokal commit (lokal WSET-nedlasting før commit er fortsatt separat); CRON teknisk ressursdiagnostikk og deteksjon av forrige running; curl_close fjernet. Transaksjonsjournalformat og retention uendret. Nye 7 målrettede tester består, inklusiv faktisk SIGKILL/64 MiB rollback ved 96M, feil kontrollsum, samtidighet, kataloginnhold og metadata-only. Full XMLReader-omlegging, komplett registerprofilering og opprydding etter SIGKILL gjenstår.
+
+## Testresultater
+WSET 1681 totalt: 1392 bestått, 21 feilet (samme 21 filoppstartsfeil som .276), 268 skip. Én tidligere pakkeimportfeil løst ved å levere TEMPLATE ZIP separat uten UPDATE-manifest; FULL SOURCE beholdes for utvikling. Ingen ny testavviksfil. MAL .92 267 totalt: 259 bestått, 0 feilet, 8 skip. Template import/prosjektopprettelse/persistens 6/6. Faktisk package-manual-site med syntetisk dist verifiserte de fire PHP-filene byte-for-byte i privat eksport; ingen feed-/operatørdata. Ikke full Astro-build. WSET: Node 22.16.0 under minstekrav; PHP 8.4.24 uten DOM/XMLReader/cURL. Ingen live webhotell-, ekte leverandørfeed- eller Windows/Electron-test. Ingen nye UI-tester. 65 forbedringspunkter, 66 pipelines, 187 akseptansekriterier, 19 beslutninger; ingen endelig lukket. For ressurspunkter F54–F65 se register.
+
+## Neste
+Full WP06 XMLReader/filbasert behandlingskjede og reell CRON/HTTP/formatverifisering med nødvendige PHP-utvidelser; isolert oppgradering og live ressursmåling. Ikke gå direkte til produksjonsgodkjenning. Eksisterende WP05-avvik beholdes.

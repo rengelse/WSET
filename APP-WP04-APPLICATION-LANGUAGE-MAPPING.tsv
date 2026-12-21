@@ -1,0 +1,328 @@
+no	en	es	source	context
+Rapporttilgangen må gjenopprettes. Lesenøkkelen endres aldri automatisk.	Report access must be restored. The read key is never changed automatically.	Debe restaurarse el acceso a los informes. La clave de lectura nunca se cambia automáticamente.	app.js:44	property:error
+Godkjenn første Analytics-installasjon for servermålet.	Approve the first Analytics installation for the server target.	Apruebe la primera instalación de Analytics para el destino del servidor.	app.js:47	property:error
+Kontroller HTTPS-domene og serverprofil under Server Manager.	Check the HTTPS domain and server profile in Server Manager.	Compruebe el dominio HTTPS y el perfil del servidor en Server Manager.	app.js:49	property:error
+Serveren er opptatt. Prøv igjen etter pågående operasjon.	The server is busy. Try again after the current operation.	El servidor está ocupado. Inténtelo de nuevo cuando termine la operación.	app.js:51	property:error
+Analytics-installasjon ikke godkjent.	Analytics installation not approved.	Instalación de Analytics no aprobada.	app.js:53	property:error
+Fullfør tekstredigeringen med Enter eller Escape.	Finish editing the text with Enter or Escape.	Termine de editar el texto con Enter o Escape.	app.js:74	call:toast
+Kunne ikke fortsette redigeringen. Kontroller eventuelle ulagrede endringer.	Could not resume editing. Check for unsaved changes.	No se pudo reanudar la edición. Compruebe si hay cambios sin guardar.	app.js:89	call:toast
+Fant ikke bildeplasseringen.	Image location not found.	No se encontró la ubicación de la imagen.	app.js:215	call:toast
+Redigeringsmodus er låst. Lås opp igjen for å fullføre tekstredigeringen.	Editing mode is locked. Unlock it to finish editing the text.	El modo de edición está bloqueado. Desbloquéelo para terminar de editar el texto.	app.js:363	call:toast
+Redigeringsmodus låst etter inaktivitet.	Editing mode locked due to inactivity.	Modo de edición bloqueado por inactividad.	app.js:363	call:toast
+Redigeringsmodus er låst. Lagrede og registrerte prosjektendringer er beholdt.	Editing mode is locked. Saved and recorded project changes are preserved.	El modo de edición está bloqueado. Se conservan los cambios guardados y registrados del proyecto.	app.js:364	call:toast
+Funksjonen er ikke tildelt kontoen.	This feature is not assigned to the account.	Esta función no está asignada a la cuenta.	app.js:445	call:toast
+Video importert. Velg den i hero-seksjonen.	Video imported. Select it in the hero section.	Vídeo importado. Selecciónelo en la sección principal.	app.js:770	call:toast
+Fjern video fra mediebiblioteket? Filen beholdes slik at endringen kan angres.	Remove the video from the media library? The file is kept so the change can be undone.	¿Eliminar el vídeo de la biblioteca multimedia? Se conserva el archivo para poder deshacer el cambio.	app.js:771	call:window.wsetConfirm.confirm
+Bildet er fjernet fra biblioteket.	The image has been removed from the library.	Se ha eliminado la imagen de la biblioteca.	app.js:788	call:toast
+Bildet er fjernet fra plasseringen.	The image has been removed from its location.	Se ha eliminado la imagen de su ubicación.	app.js:789	call:toast
+Fant ikke bildet i mediebiblioteket.	Image not found in the media library.	No se encontró la imagen en la biblioteca multimedia.	app.js:818	call:toast
+Fyll ut både knappetekst og melding, eller tøm begge feltene.	Complete both the button text and message, or clear both fields.	Rellene el texto del botón y el mensaje, o vacíe ambos campos.	app.js:1078	call:toast
+Generer og publiser på nytt med WSET for å deaktivere innsamling på serveren. Eksisterende statistikk beholdes.	Generate and publish again with WSET to disable collection on the server. Existing statistics are preserved.	Genere y publique de nuevo con WSET para desactivar la recopilación en el servidor. Se conservan las estadísticas existentes.	app.js:1093	property:message
+Domene.no-profil valgt. Kontroller servernavn mot ditt abonnement. Lagre prosjektet.	Domene.no profile selected. Check the server name against your subscription. Save the project.	Perfil de Domene.no seleccionado. Compruebe el nombre del servidor según su suscripción. Guarde el proyecto.	app.js:1116	call:toast
+Lagre først nettsideprosjektet.	Save the website project first.	Guarde primero el proyecto web.	app.js:1119	call:Error
+SMTP-passord lagret kryptert på denne PC-en.	SMTP password saved encrypted on this PC.	Contraseña SMTP guardada de forma cifrada en este PC.	app.js:1125	call:toast
+Analytics-tilgang gjenopprettet. Historiske data er tilgjengelige. Oppdater statistikken under Analyse.	Analytics access restored. Historical data is available. Refresh statistics in Analytics.	Acceso a Analytics restaurado. Los datos históricos están disponibles. Actualice las estadísticas en Análisis.	app.js:1137	call:toast
+Erstatt eksisterende oversettelser for dette dokumentet / denne bunnteksten på valgt språk?	Replace existing translations for this document or footer in the selected language?	¿Sustituir las traducciones existentes de este documento o pie de página en el idioma seleccionado?	app.js:1143	property:message
+Ingen manglende tekster å oversette.	No missing texts to translate.	No hay textos pendientes de traducción.	app.js:1143	call:toast
+Oversettelse lagret. Kontroller innholdet før publisering.	Translation saved. Review the content before publishing.	Traducción guardada. Revise el contenido antes de publicar.	app.js:1143	call:toast
+Ingen manglende assistenttekster å oversette.	No missing assistant texts to translate.	No hay textos del asistente pendientes de traducción.	app.js:1153	call:toast
+Assistenttekstene er oversatt. Kontroller og lagre prosjektet.	Assistant texts translated. Review and save the project.	Textos del asistente traducidos. Revise y guarde el proyecto.	app.js:1154	call:toast
+Lagre kladden før du bruker Angre eller Gjør om.	Save the draft before using Undo or Redo.	Guarde el borrador antes de usar Deshacer o Rehacer.	app.js:1325	call:toast
+Valgt modulversjon mangler.	The selected module version is missing.	Falta la versión del módulo seleccionado.	app.js:1382	call:Error
+Velg overføringsmetode eller importer lokal utleiekatalog.	Select a transfer method or import a local rental catalogue.	Seleccione un método de transferencia o importe un catálogo local de alquileres.	app.js:1397	property:message
+Velg databasehandling.	Select a database action.	Seleccione una acción de base de datos.	app.js:1399	property:message
+Eksportens webrot samsvarer ikke med serverprofilen. Velg samme webrot ved generering eller korriger serverprofilen.	The export web root does not match the server profile. Select the same web root when generating or correct the server profile.	La raíz web de la exportación no coincide con el perfil del servidor. Seleccione la misma raíz web al generar o corrija el perfil.	app.js:1424	call:toast
+Åpne et nettsted for å generere nettsiden.	Open a website to generate it.	Abra un sitio web para generarlo.	app.js:1436	call:toast
+Eksportere komplett prosjekt er ikke inkludert i lisensen.	Exporting a complete project is not included in the licence.	La exportación de un proyecto completo no está incluida en la licencia.	app.js:1552	call:toast
+Åpne et prosjekt først.	Open a project first.	Abra primero un proyecto.	app.js:1556	call:toast
+Prosjekt oppdatert. Generer nettsiden på nytt før publisering.	Project updated. Generate the website again before publishing.	Proyecto actualizado. Genere de nuevo el sitio web antes de publicarlo.	app.js:1610	call:toast
+Malversjonen er endret eller ikke lenger tilgjengelig. Synkroniser og velg på nytt.	The template version has changed or is no longer available. Synchronize and select it again.	La versión de la plantilla ha cambiado o ya no está disponible. Sincronice y vuelva a seleccionarla.	app.js:1613	call:Error
+Fullfør redigeringen før sletting.	Finish editing before deleting.	Termine la edición antes de eliminar.	app.js:1615	call:Error
+Lagre prosjektet før sletting.	Save the project before deleting.	Guarde el proyecto antes de eliminar.	app.js:1615	call:Error
+Lagre møbelpakken før bildeimport.	Save the furniture package before importing images.	Guarde el paquete de muebles antes de importar imágenes.	app.js:1681	call:Error
+Aktiver siden Møbler & interiør før du åpner den i Designer.	Enable the Furniture & interior page before opening it in Designer.	Active la página Muebles e interiorismo antes de abrirla en Designer.	app.js:1683	call:toast
+Skriv inn navn på den ansatte først.	Enter the employee name first.	Introduzca primero el nombre del empleado.	app.js:1759	call:toast
+Demoansatte lagt til. Husk å lagre.	Demo employees added. Remember to save.	Empleados de demostración añadidos. Recuerde guardar.	app.js:1906	call:toast
+Tekstfeltet støtter ikke automatisk oversettelse. Bruk Språk.	This text field does not support automatic translation. Use Languages.	Este campo de texto no admite traducción automática. Use Idiomas.	app.js:1942	call:Error
+Fiktive eksempelprofiler lagt til. De vises kun i forhåndsvisning. Husk å lagre.	Fictional sample profiles added. They appear only in preview. Remember to save.	Perfiles ficticios de ejemplo añadidos. Solo aparecen en la vista previa. Recuerde guardar.	app.js:1951	call:toast
+Fjern siden og dens seksjoner?	Remove the page and its sections?	¿Eliminar la página y sus secciones?	app.js:1960	call:window.wsetConfirm.confirm
+Fullfør pågående operasjon før oppdatering.	Finish the current operation before updating.	Termine la operación en curso antes de actualizar.	app.js:2033	call:toast
+Autentisering er ikke tilgjengelig.	Authentication is unavailable.	La autenticación no está disponible.	app.js:2043	call:Error
+Oppdater WSET for førstegangsinnlogging.	Update WSET for first-time sign-in.	Actualice WSET para iniciar sesión por primera vez.	app.js:2064	call:Error
+Økten er avsluttet.	The session has ended.	La sesión ha terminado.	app.js:2095	call:Error
+En moduloperasjon pågår allerede.	A module operation is already in progress.	Ya hay una operación de módulo en curso.	deployment-progress.js:17	call:Error
+Forkaste ulagrede endringer i møbeljobben?	Discard unsaved changes in the furniture job?	¿Descartar los cambios sin guardar del trabajo de muebles?	furniture-editor.js:14	call:window.wsetConfirm.confirm
+Fjern romgruppen og produktene?	Remove the room group and its products?	¿Eliminar el grupo de habitaciones y sus productos?	furniture-editor.js:61	call:window.wsetConfirm.confirm
+Pakken er lagret, men lokal språkstatus kunne ikke lagres.	The package was saved, but the local language status could not be saved.	Se guardó el paquete, pero no se pudo guardar el estado local del idioma.	furniture-workspace.js:48	call:ctx.toast
+Vent til lagring eller oversettelse er ferdig.	Wait until saving or translation is complete.	Espere a que termine el guardado o la traducción.	furniture-workspace.js:78	call:ctx?.toast
+Du har ulagrede endringer i møbelpakker. Vil du forkaste dem?	You have unsaved changes in furniture packages. Discard them?	Tiene cambios sin guardar en paquetes de muebles. ¿Descartarlos?	furniture-workspace.js:78	property:message
+Gi pakken et navn før du lagrer.	Give the package a name before saving.	Asigne un nombre al paquete antes de guardar.	furniture-workspace.js:240	call:ctx.toast
+Gi alle rom et navn før du lagrer.	Give every room a name before saving.	Asigne un nombre a cada habitación antes de guardar.	furniture-workspace.js:241	call:ctx.toast
+Alle produkter trenger navn og gyldig antall (1–999).	All products need a name and valid quantity (1–999).	Todos los productos necesitan un nombre y una cantidad válida (1–999).	furniture-workspace.js:242	call:ctx.toast
+Pakken ble lagret, men kunne ikke identifiseres i prosjektet.	The package was saved but could not be identified in the project.	Se guardó el paquete, pero no se pudo identificar en el proyecto.	furniture-workspace.js:243	call:ctx.toast
+Møbelpakken er lagret i prosjektet. Husk Lagre prosjektet.	The furniture package is saved in the project. Remember to save the project.	El paquete de muebles está guardado en el proyecto. Recuerde guardar el proyecto.	furniture-workspace.js:243	call:ctx.toast
+Lokal status oppdatert. Lagre arbeidskopien til database og distribuer fra Pågående jobber.	Local status updated. Save the working copy to the database and deploy from Jobs in progress.	Estado local actualizado. Guarde la copia de trabajo en la base de datos y distribuya desde Trabajos en curso.	furniture-workspace.js:255	call:ctx.toast
+Leverandøren er lagret.	The supplier has been saved.	Se ha guardado el proveedor.	furniture-workspace.js:256	call:ctx.toast
+Åpne en nettside for å se pakken i Designer.	Open a website to view the package in Designer.	Abra un sitio web para ver el paquete en Designer.	furniture-workspace.js:296	call:ctx.toast
+Kun publiserte pakker fra aktive leverandører kan vises offentlig.	Only published packages from active suppliers can be displayed publicly.	Solo pueden mostrarse públicamente paquetes publicados de proveedores activos.	furniture-workspace.js:297	call:ctx.toast
+Slette denne leverandøren?	Delete this supplier?	¿Eliminar este proveedor?	furniture-workspace.js:304	call:window.wsetConfirm.confirm
+Fjerne rommet og alle produktene i det?	Remove the room and all its products?	¿Eliminar la habitación y todos sus productos?	furniture-workspace.js:312	call:window.wsetConfirm.confirm
+Velg hvordan møbelregisteret skal overføres.	Select how to transfer the furniture register.	Seleccione cómo transferir el registro de muebles.	furniture-workspace.js:332	property:message
+Velg minst én publisert møbelpakke.	Select at least one published furniture package.	Seleccione al menos un paquete de muebles publicado.	furniture-workspace.js:344	call:ctx.toast
+HTTPS-adresse til møbelfeed (XML eller JSON):	HTTPS address for the furniture feed (XML or JSON):	Dirección HTTPS del feed de muebles (XML o JSON):	furniture-workspace.js:347	call:window.wsetConfirm.prompt
+Fjerne alle demopakkene fra dette prosjektet?	Remove all demo packages from this project?	¿Eliminar todos los paquetes de demostración de este proyecto?	furniture-workspace.js:351	call:window.wsetConfirm.confirm
+Arkivere møbelpakken?	Archive the furniture package?	¿Archivar el paquete de muebles?	furniture-workspace.js:352	call:window.wsetConfirm.confirm
+Slette møbelpakken permanent?	Permanently delete the furniture package?	¿Eliminar permanentemente el paquete de muebles?	furniture-workspace.js:355	call:window.wsetConfirm.confirm
+Kunne ikke lagre manuelle endringer.	Could not save manual changes.	No se pudieron guardar los cambios manuales.	language-workspace.js:67	call:Error
+Kunne ikke lagre oversettelsen.	Could not save the translation.	No se pudo guardar la traducción.	language-workspace.js:67	call:Error
+Originalteksten er endret. Kontroller eksisterende oversettelser.	The original text has changed. Review existing translations.	El texto original ha cambiado. Revise las traducciones existentes.	property-drafts.js:276	assign:translationMessage
+Publisere endringene på denne boligen? Gjeldende serverregister oppdateres.	Publish the changes to this property? The current server register will be updated.	¿Publicar los cambios de esta propiedad? Se actualizará el registro del servidor actual.	property-drafts.js:279	call:window.wsetConfirm.confirm
+Slette dette upubliserte utkastet permanent? Handlingen kan ikke angres.	Permanently delete this unpublished draft? This action cannot be undone.	¿Eliminar permanentemente este borrador sin publicar? Esta acción no se puede deshacer.	property-drafts.js:279	call:window.wsetConfirm.confirm
+Kontroller tallfeltene.	Check the numeric fields.	Compruebe los campos numéricos.	property-manager.js:274	call:notify
+Slette prosjektet og frigjøre alle boligkoblinger? Alle boliger, priser og salgsstatuser beholdes.	Delete the development and release all property associations? All properties, prices and sales statuses are preserved.	¿Eliminar la promoción y desvincular todas las propiedades? Se conservan las propiedades, los precios y los estados de venta.	property-manager.js:386	call:window.wsetConfirm.confirm
+Oppretter plan – ingen publisering	Creating plan – no publication	Creando plan – sin publicación	property-service-workspace.js:56	property:message
+Endre status?	Change status?	¿Cambiar el estado?	property-service-workspace.js:65	call:window.wsetConfirm.confirm
+Innstillingene er ikke lagret. Forkaste endringene og fortsette?	The settings have not been saved. Discard changes and continue?	Los ajustes no se han guardado. ¿Descartar los cambios y continuar?	property-service-workspace.js:122	call:window.wsetConfirm.confirm
+Forkaste ulagrede endringer og hente serverinnstillinger på nytt?	Discard unsaved changes and retrieve server settings again?	¿Descartar los cambios sin guardar y volver a obtener los ajustes del servidor?	property-service-workspace.js:135	call:window.wsetConfirm.confirm
+Installasjonsdialog kunne ikke åpnes.	The installation dialog could not be opened.	No se pudo abrir el diálogo de instalación.	main.cjs:34	call:Error
+Rettigheter eller prosjekttilgang er endret. Logg inn på nytt.	Permissions or project access have changed. Sign in again.	Los permisos o el acceso al proyecto han cambiado. Inicie sesión de nuevo.	main.cjs:47	call:Error
+Prosjektet er ikke tildelt kontoen.	The project is not assigned to the account.	El proyecto no está asignado a la cuenta.	main.cjs:84	call:Error
+Tildelt modul er ikke ferdig verifisert. Se Oversikt → Moduler.	The assigned module has not been fully verified. See Overview → Modules.	El módulo asignado no se ha verificado por completo. Consulte Resumen → Módulos.	main.cjs:85	call:Error
+Prosjektet er endret. Prøv igjen.	The project has changed. Try again.	El proyecto ha cambiado. Inténtelo de nuevo.	main.cjs:126	call:Error
+Fullfør pågående prosjektoperasjon.	Finish the current project operation.	Termine la operación del proyecto en curso.	main.cjs:132	call:Error
+Logg inn lokalt først.	Sign in locally first.	Inicie sesión localmente primero.	main.cjs:136	call:Error
+Prosjektregisteret må kontrolleres før et nytt prosjekt opprettes.	The project register must be checked before creating a new project.	Debe comprobarse el registro de proyectos antes de crear uno nuevo.	main.cjs:143	call:Error
+Prosjektet er ikke tildelt denne kontoen.	The project is not assigned to this account.	El proyecto no está asignado a esta cuenta.	main.cjs:162	call:Error
+Prosjektet må ligge i Projects. Gjenopprett arkiverte prosjekter eller importer en ekstern prosjektmappe først.	The project must be in Projects. Restore archived projects or import an external project folder first.	El proyecto debe estar en Projects. Restaure los proyectos archivados o importe primero una carpeta externa.	main.cjs:164	call:Error
+Du har endringer som ikke er lagret.	You have unsaved changes.	Tiene cambios sin guardar.	main.cjs:184	property:message
+Maltransaksjonen krever gjenåpning. Avslutt og start WSET på nytt før videre redigering.	The template transaction requires reopening. Quit and restart WSET before editing further.	La transacción de plantilla requiere volver a abrir el proyecto. Cierre y reinicie WSET antes de seguir editando.	main.cjs:202	call:Error
+Maloperasjon pågår.	A template operation is in progress.	Hay una operación de plantilla en curso.	main.cjs:204	call:Error
+Velg et prosjekt først.	Select a project first.	Seleccione primero un proyecto.	main.cjs:204	call:Error
+Kontroller Property Service i Server Manager.	Check Property Service in Server Manager.	Compruebe Property Service en Server Manager.	main.cjs:214	call:Error
+Prosjektet kan ikke endres under aktiv eksport eller oppstart av oversettelsesmotor.	The project cannot be changed during an active export or translation engine startup.	No se puede cambiar el proyecto durante una exportación activa o el inicio del motor de traducción.	main.cjs:253	call:Error
+WSET-vinduet er ikke tilgjengelig.	The WSET window is unavailable.	La ventana de WSET no está disponible.	main.cjs:304	call:Error
+Lisensen er ikke gyldig. Ulagrede endringer kunne ikke sikkerhetskopieres; ikke avslutt programmet.	The licence is invalid. Unsaved changes could not be backed up; do not quit the application.	La licencia no es válida. No se pudo hacer una copia de los cambios sin guardar; no cierre la aplicación.	main.cjs:319	property:message
+Ulagret prosjekt fra tidligere økt er låst. Kontakt administrator for gjenoppretting.	An unsaved project from a previous session is locked. Contact the administrator for recovery.	Un proyecto sin guardar de una sesión anterior está bloqueado. Contacte con el administrador para recuperarlo.	main.cjs:326	call:Error
+Fullfør pågående operasjoner før brukerbytte.	Finish current operations before switching users.	Termine las operaciones en curso antes de cambiar de usuario.	main.cjs:327	call:Error
+Universell lisens krever lokal aktivering med passord og betrodd offentlig lisensnøkkel.	The universal licence requires local activation with a password and a trusted public licence key.	La licencia universal requiere activación local con contraseña y una clave pública de licencia de confianza.	main.cjs:328	call:Error
+Fullfør pågående operasjoner eller logg ut først.	Finish current operations or sign out first.	Termine las operaciones en curso o cierre sesión primero.	main.cjs:333	call:Error
+Start førstegangsinnlogging på nytt.	Restart first-time sign-in.	Reinicie el primer inicio de sesión.	main.cjs:334	call:Error
+Logg ut først.	Sign out first.	Cierre sesión primero.	main.cjs:347	call:Error
+Logg inn med passord for å aktivere lokal PIN.	Sign in with a password to enable a local PIN.	Inicie sesión con contraseña para activar un PIN local.	main.cjs:349	call:Error
+Logg inn eller fullfør pågående operasjoner.	Sign in or finish current operations.	Inicie sesión o termine las operaciones en curso.	main.cjs:350	call:Error
+Lagre prosjektendringer før du endrer passord.	Save project changes before changing your password.	Guarde los cambios del proyecto antes de cambiar la contraseña.	main.cjs:350	call:Error
+Passordene er ikke like.	The passwords do not match.	Las contraseñas no coinciden.	main.cjs:350	call:Error
+Kontoen kunne ikke bekreftes.	The account could not be verified.	No se pudo verificar la cuenta.	main.cjs:350	call:Error
+Vent til innloggingen er ferdig.	Wait until sign-in is complete.	Espere a que termine el inicio de sesión.	main.cjs:351	call:Error
+Lokal PIN må fjernes med kontoeierens passord.	The local PIN must be removed with the account owner's password.	El PIN local debe eliminarse con la contraseña del titular de la cuenta.	main.cjs:351	call:Error
+Lisens eller rettigheter er endret. Logg inn på nytt.	The licence or permissions have changed. Sign in again.	La licencia o los permisos han cambiado. Inicie sesión de nuevo.	main.cjs:352	call:Error
+Fullfør pågående operasjoner før du logger ut.	Finish current operations before signing out.	Termine las operaciones en curso antes de cerrar sesión.	main.cjs:354	call:Error
+Lagre prosjektendringer før du logger ut.	Save project changes before signing out.	Guarde los cambios del proyecto antes de cerrar sesión.	main.cjs:354	call:Error
+Fullfør pågående dialog eller operasjon og prøv igjen.	Finish the current dialog or operation and try again.	Termine el diálogo o la operación en curso e inténtelo de nuevo.	main.cjs:363	property:message
+Den manglende arbeidsmappen er opprettet på nytt.	The missing workspace folder has been recreated.	Se ha vuelto a crear la carpeta de trabajo que faltaba.	main.cjs:396	property:message
+Logg inn først.	Sign in first.	Inicie sesión primero.	main.cjs:408	call:Error
+Dette prosjektet inneholder kode som WSET må kjøre på PC-en din.	This project contains code that WSET must run on your PC.	Este proyecto contiene código que WSET debe ejecutar en su PC.	main.cjs:413	property:message
+Brukerøkten er endret.	The user session has changed.	La sesión del usuario ha cambiado.	main.cjs:415	call:Error
+Kryptert passordlagring krever operativsystemets sikre nøkkellager.	Encrypted password storage requires the operating system's secure key store.	El almacenamiento cifrado de contraseñas requiere el almacén seguro de claves del sistema operativo.	main.cjs:419	call:Error
+Passordhvelvet er låst.	The password vault is locked.	La bóveda de contraseñas está bloqueada.	main.cjs:428	call:Error
+Password Vault er ikke tildelt, installert eller godkjent.	Password Vault is not assigned, installed or approved.	Password Vault no está asignado, instalado o aprobado.	main.cjs:431	call:Error
+Ugyldig oppføring.	Invalid entry.	Entrada no válida.	main.cjs:446	call:Error
+Oppføringen er ikke tilgjengelig.	The entry is unavailable.	La entrada no está disponible.	main.cjs:446	call:Error
+Ingen lagret passordverdi.	No saved password value.	No hay una contraseña guardada.	main.cjs:446	call:Error
+Dette erstatter alle egne oppføringer. WSETs eksisterende server- og SMTP-profiler endres ikke.	This replaces all custom entries. WSET's existing server and SMTP profiles are unchanged.	Esto sustituye todas las entradas propias. No se modifican los perfiles de servidor y SMTP existentes de WSET.	main.cjs:454	property:message
+SMTP-server mangler. Fullfør SMTP-innstillingene eller bruk et eksisterende serveradministrert oppsett uten lokale SMTP-verdier.	SMTP server missing. Complete the SMTP settings or use an existing server-managed setup without local SMTP values.	Falta el servidor SMTP. Complete los ajustes SMTP o utilice una configuración gestionada por el servidor sin valores SMTP locales.	main.cjs:461	call:Error
+SMTP-oppsettet mangler et lagret passord i WSET. Åpne Innstillinger → Kontaktskjema.	The SMTP setup has no saved password in WSET. Open Settings → Contact form.	La configuración SMTP no tiene una contraseña guardada en WSET. Abra Ajustes → Formulario de contacto.	main.cjs:464	call:Error
+Lagre SMTP-passordet før testing.	Save the SMTP password before testing.	Guarde la contraseña SMTP antes de probar.	main.cjs:477	call:Error
+Aktiver SMTP-modus først.	Enable SMTP mode first.	Active primero el modo SMTP.	main.cjs:483	call:Error
+Fyll inn komplett SMTP-oppsett i WSET først.	Complete the SMTP setup in WSET first.	Complete primero la configuración SMTP en WSET.	main.cjs:489	call:Error
+Koble til riktig SFTP- eller FTPS-profil først.	Connect to the correct SFTP or FTPS profile first.	Conéctese primero al perfil SFTP o FTPS correcto.	main.cjs:491	call:Error
+Serverprofilens mapper er endret. Oppdater status før installasjon.	The server profile directories have changed. Refresh status before installation.	Las carpetas del perfil del servidor han cambiado. Actualice el estado antes de instalar.	main.cjs:494	call:Error
+Overføringen er avsluttet, men lokal publiseringshistorikk kunne ikke lagres.	The transfer has ended, but local publication history could not be saved.	La transferencia ha terminado, pero no se pudo guardar el historial local de publicación.	main.cjs:501	property:message
+Sikker passordlagring er ikke tilgjengelig. Fjern avhukingen for lagring av passord.	Secure password storage is unavailable. Clear the save password checkbox.	El almacenamiento seguro de contraseñas no está disponible. Desmarque la opción de guardar la contraseña.	main.cjs:502	call:Error
+Sikker passordlagring er ikke tilgjengelig.	Secure password storage is unavailable.	El almacenamiento seguro de contraseñas no está disponible.	main.cjs:503	call:Error
+Databaseadministrasjon krever prosjektadministrator og Server Manager.	Database administration requires a project administrator and Server Manager.	La administración de bases de datos requiere un administrador del proyecto y Server Manager.	main.cjs:525	call:Error
+Koble til en verifisert SFTP-profil først.	Connect to a verified SFTP profile first.	Conéctese primero a un perfil SFTP verificado.	main.cjs:528	call:Error
+Ugyldig diagnostikkforespørsel.	Invalid diagnostics request.	Solicitud de diagnóstico no válida.	main.cjs:575	call:Error
+Fjern kun den lokale API-nøkkelen?	Remove only the local API key?	¿Eliminar solo la clave API local?	main.cjs:581	property:message
+Konfigurer oppgaveforbindelsen først.	Configure the task connection first.	Configure primero la conexión de tareas.	main.cjs:583	call:Error
+SSH-brukeren finnes ikke i valgt Alwaysdata-konto.	The SSH user does not exist in the selected Alwaysdata account.	El usuario SSH no existe en la cuenta de Alwaysdata seleccionada.	main.cjs:586	call:Error
+Klargjør webrot, CBPM-database og API-forbindelse først.	Prepare the web root, CBPM database and API connection first.	Prepare primero la raíz web, la base de datos CBPM y la conexión API.	main.cjs:610	call:Error
+Kontroller og bind API-registeret før vedlikehold.	Check and bind the API register before maintenance.	Compruebe y vincule el registro API antes del mantenimiento.	main.cjs:612	call:Error
+Installer eller oppgrader Property Service først.	Install or upgrade Property Service first.	Instale o actualice primero Property Service.	main.cjs:615	call:Error
+Direkte oppgradering støttes fra v0.4.7–v0.4.13.	Direct upgrades are supported from v0.4.7–v0.4.13.	Se admite la actualización directa desde v0.4.7–v0.4.13.	main.cjs:619	call:Error
+CBPM: v0.4.7–0.4.13 → v0.4.14. Pause cron-jobber og lukk andre WSET-klienter før du fortsetter. Ta databasebackup først. Eksisterende runtime sikkerhetskopieres; database og konfigurasjon beholdes.	CBPM: v0.4.7–0.4.13 → v0.4.14. Pause cron jobs and close other WSET clients before continuing. Back up the database first. The existing runtime is backed up; the database and configuration are preserved.	CBPM: v0.4.7–0.4.13 → v0.4.14. Pause las tareas cron y cierre otros clientes WSET antes de continuar. Haga primero una copia de la base de datos. Se realiza una copia del runtime existente; se conservan la base de datos y la configuración.	main.cjs:621	call:confirm
+Mellomoppgradering ikke verifisert.	Intermediate upgrade not verified.	Actualización intermedia no verificada.	main.cjs:623	call:Error
+Oppgraderingsskript fullført, men API-versjon ikke bekreftet. Kontroller server før nytt forsøk.	Upgrade script completed, but API version not confirmed. Check the server before retrying.	Script de actualización completado, pero la versión de la API no está confirmada. Compruebe el servidor antes de reintentar.	main.cjs:623	call:Error
+Delt prosjektkonfigurasjon krever et tildelt prosjekt og prosjektadministrator.	Shared project configuration requires an assigned project and a project administrator.	La configuración compartida requiere un proyecto asignado y un administrador del proyecto.	main.cjs:629	call:Error
+Velg en eksisterende serverprofil.	Select an existing server profile.	Seleccione un perfil de servidor existente.	main.cjs:635	call:Error
+Online-innlogging samsvarer ikke med lokal konto og enhet.	Online sign-in does not match the local account and device.	El inicio de sesión en línea no coincide con la cuenta local y el dispositivo.	main.cjs:642	call:Error
+Online-rettigheter samsvarer ikke med lokal konto.	Online permissions do not match the local account.	Los permisos en línea no coinciden con la cuenta local.	main.cjs:644	call:Error
+Lisensserveren avviste status. Kontroller prosjekttildeling, rettigheter og ULS v1.0.5.	The licence server rejected the status. Check project assignment, permissions and ULS v1.0.5.	El servidor de licencias rechazó el estado. Compruebe la asignación del proyecto, los permisos y ULS v1.0.5.	main.cjs:645	call:Error
+Kunne ikke kontrollere prosjektkonfigurasjon. Kontroller lisensserver og innlogging.	Could not check project configuration. Check the licence server and sign-in.	No se pudo comprobar la configuración del proyecto. Compruebe el servidor de licencias y el inicio de sesión.	main.cjs:645	call:Error
+Hent ny status fra lisensserveren først.	Retrieve updated status from the licence server first.	Obtenga primero el estado actualizado del servidor de licencias.	main.cjs:650	call:Error
+Velg den godkjente CBPM-utviklingsdatabasen og API-adressen.	Select the approved CBPM development database and API address.	Seleccione la base de datos de desarrollo CBPM y la dirección API aprobadas.	main.cjs:664	call:Error
+API-token må være 64 små heksadesimale tegn.	The API token must consist of 64 lowercase hexadecimal characters.	El token API debe contener 64 caracteres hexadecimales en minúscula.	main.cjs:664	call:Error
+Kun egne profiler kan fjernes.	Only your own profiles can be removed.	Solo se pueden eliminar los perfiles propios.	main.cjs:665	call:Error
+Fjern kun den lokale tilkoblingsprofilen?	Remove only the local connection profile?	¿Eliminar solo el perfil de conexión local?	main.cjs:665	property:message
+Endre lokal tjenestebinding?	Change the local service binding?	¿Cambiar la vinculación local del servicio?	main.cjs:666	property:message
+Lagre databaseforbindelsen først.	Save the database connection first.	Guarde primero la conexión a la base de datos.	main.cjs:667	call:Error
+Ingen godkjent runtime for denne tjenesten.	No approved runtime for this service.	No hay un runtime aprobado para este servicio.	main.cjs:669	call:Error
+Konfigurer database og API i Server Manager først.	Configure the database and API in Server Manager first.	Configure primero la base de datos y la API en Server Manager.	main.cjs:669	call:Error
+Databaseprofilen samsvarer ikke med CBPM-utviklingspakken.	The database profile does not match the CBPM development package.	El perfil de base de datos no coincide con el paquete de desarrollo CBPM.	main.cjs:669	call:Error
+Prosjektet har et annet aktivt API-endepunkt. Avklar tilkoblingen først.	The project has a different active API endpoint. Resolve the connection first.	El proyecto tiene otro endpoint API activo. Resuelva primero la conexión.	main.cjs:669	call:Error
+Property Service v0.4.14 kan kun installeres på CBPM-utviklingsmiljøet.	Property Service v0.4.14 can only be installed in the CBPM development environment.	Property Service v0.4.14 solo se puede instalar en el entorno de desarrollo CBPM.	main.cjs:669	call:Error
+Eksisterende tjeneste krever en konfigurert API-forbindelse før reparasjon.	The existing service requires a configured API connection before repair.	El servicio existente requiere una conexión API configurada antes de la reparación.	main.cjs:669	call:Error
+Velg et tildelt prosjekt.	Select an assigned project.	Seleccione un proyecto asignado.	main.cjs:671	call:Error
+Lokal filtilgang er begrenset til tildelt prosjekt.	Local file access is restricted to the assigned project.	El acceso a archivos locales está limitado al proyecto asignado.	main.cjs:671	call:Error
+Importer bare moduler fra en kilde du stoler på.	Only import modules from a source you trust.	Importe módulos únicamente de fuentes de confianza.	main.cjs:694	property:message
+Modulversjonen kunne ikke verifiseres.	The module version could not be verified.	No se pudo verificar la versión del módulo.	main.cjs:711	call:Error
+Modulen kunne ikke verifiseres.	The module could not be verified.	No se pudo verificar el módulo.	main.cjs:716	call:Error
+Moduloperasjonen pågår allerede.	The module operation is already in progress.	La operación del módulo ya está en curso.	main.cjs:746	call:Error
+Koble til riktig nettsted under Server / FTP først.	Connect to the correct website in Server / FTP first.	Conéctese primero al sitio web correcto en Server / FTP.	main.cjs:751	call:Error
+Aktiv serverprofil er endret. Kontroller installasjonsmålet på nytt.	The active server profile has changed. Check the installation target again.	El perfil de servidor activo ha cambiado. Compruebe de nuevo el destino de instalación.	main.cjs:752	call:Error
+Serverprofilens mapper er endret. Hent serverprofil på nytt.	The server profile directories have changed. Retrieve the server profile again.	Las carpetas del perfil del servidor han cambiado. Vuelva a obtener el perfil del servidor.	main.cjs:768	call:Error
+Generer og publiser gjeldende nettsted før privat serveroppsett.	Generate and publish the current website before private server setup.	Genere y publique el sitio web actual antes de la configuración privada del servidor.	main.cjs:772	call:Error
+Registrering avbrutt. Ingen filer endret.	Registration cancelled. No files changed.	Registro cancelado. No se modificaron archivos.	main.cjs:774	call:Error
+Programmodulen kunne ikke verifiseres.	The application module could not be verified.	No se pudo verificar el módulo de la aplicación.	main.cjs:782	call:Error
+Modularkivet finnes ikke lenger. Synkroniser biblioteket.	The module archive no longer exists. Synchronize the library.	El archivo del módulo ya no existe. Sincronice la biblioteca.	main.cjs:811	call:Error
+Prosjektet finnes ikke i prosjektregisteret.	The project does not exist in the project register.	El proyecto no existe en el registro de proyectos.	main.cjs:831	call:Error
+Økten er endret.	The session has changed.	La sesión ha cambiado.	main.cjs:839	call:Error
+Ugyldig bildeforespørsel.	Invalid image request.	Solicitud de imagen no válida.	main.cjs:842	call:Error
+Prosjektet finnes ikke.	The project does not exist.	El proyecto no existe.	main.cjs:847	call:Error
+Lagre prosjektet før du oppretter sikkerhetskopi.	Save the project before creating a backup.	Guarde el proyecto antes de crear una copia de seguridad.	main.cjs:848	call:Error
+Åpne et annet nettsted før du rydder i dette prosjektet.	Open a different website before cleaning up this project.	Abra otro sitio web antes de limpiar este proyecto.	main.cjs:862	call:Error
+Lukk prosjektet før gjenoppretting.	Close the project before restoring.	Cierre el proyecto antes de restaurarlo.	main.cjs:869	call:Error
+Kontroller og reparer avbrutt lagring?	Check and repair interrupted saving?	¿Comprobar y reparar el guardado interrumpido?	main.cjs:870	property:message
+Åpne et annet prosjekt eller start WSET på nytt før arkivering.	Open another project or restart WSET before archiving.	Abra otro proyecto o reinicie WSET antes de archivar.	main.cjs:884	call:Error
+Avslutt maloperasjonen og koble fra serveren før sletting.	Finish the template operation and disconnect from the server before deleting.	Termine la operación de plantilla y desconéctese del servidor antes de eliminar.	main.cjs:889	call:Error
+Prosjektet er endret. Oppdater oversikten.	The project has changed. Refresh the overview.	El proyecto ha cambiado. Actualice el resumen.	main.cjs:891	call:Error
+Lagre det åpne prosjektet før du sletter det.	Save the open project before deleting it.	Guarde el proyecto abierto antes de eliminarlo.	main.cjs:893	call:Error
+Vent til synkroniseringen er ferdig før arbeidsområdet endres.	Wait for synchronization to finish before changing the workspace.	Espere a que termine la sincronización antes de cambiar el área de trabajo.	main.cjs:901	call:Error
+Alle undermapper følger hovedmappen.	All subfolders follow the main folder.	Todas las subcarpetas siguen a la carpeta principal.	main.cjs:901	call:Error
+Avslutt maloperasjonen og koble fra serveren først.	Finish the template operation and disconnect from the server first.	Termine primero la operación de plantilla y desconéctese del servidor.	main.cjs:901	call:Error
+Lagre prosjektet før arbeidsområdet endres.	Save the project before changing the workspace.	Guarde el proyecto antes de cambiar el área de trabajo.	main.cjs:902	call:Error
+Prosjektet er endret under kartleggingen. Kjør kontrollen på nytt.	The project has changed during mapping. Run the check again.	El proyecto ha cambiado durante el análisis. Vuelva a ejecutar la comprobación.	main.cjs:918	call:Error
+Fullfør pågående operasjoner og koble fra eiendomsserveren først.	Finish current operations and disconnect from the property server first.	Termine las operaciones en curso y desconéctese primero del servidor inmobiliario.	main.cjs:921	call:Error
+Lagre prosjektet før malbytte eller tilbakeføring.	Save the project before switching or reverting the template.	Guarde el proyecto antes de cambiar o revertir la plantilla.	main.cjs:942	call:Error
+Klargjør malbyttet på nytt.	Prepare the template switch again.	Prepare de nuevo el cambio de plantilla.	main.cjs:950	call:Error
+Prosjektet eller brukerøkten er endret.	The project or user session has changed.	El proyecto o la sesión del usuario han cambiado.	main.cjs:953	call:Error
+Sikkerhetskopien finnes ikke.	The backup does not exist.	La copia de seguridad no existe.	main.cjs:969	call:Error
+Importer bare maler fra kilder du stoler på.	Only import templates from sources you trust.	Importe plantillas únicamente de fuentes de confianza.	main.cjs:979	property:message
+Importer bare prosjekt-ZIP fra kilder du stoler på.	Only import project ZIP files from sources you trust.	Importe archivos ZIP de proyectos únicamente de fuentes de confianza.	main.cjs:994	property:message
+Velg prosjekt eller mal.	Select a project or template.	Seleccione un proyecto o una plantilla.	main.cjs:1002	call:Error
+Prosjektet har ingen tildelt serverpakke.	The project has no assigned server package.	El proyecto no tiene un paquete de servidor asignado.	main.cjs:1020	call:Error
+Prosjektpakken er ikke tilgjengelig på lisensserveren.	The project package is unavailable on the licence server.	El paquete del proyecto no está disponible en el servidor de licencias.	main.cjs:1021	call:Error
+Velg en lagringsplass utenfor prosjektmappen.	Select a storage location outside the project folder.	Seleccione una ubicación fuera de la carpeta del proyecto.	main.cjs:1023	call:Error
+Prosjektbytte eller oppdatering pågår.	A project switch or update is in progress.	Hay un cambio de proyecto o una actualización en curso.	main.cjs:1035	call:Error
+Koble til Property Service.	Connect to Property Service.	Conéctese a Property Service.	main.cjs:1046	call:Error
+Registrer gyldig HTTPS-domene og feednavn først.	Register a valid HTTPS domain and feed name first.	Registre primero un dominio HTTPS válido y un nombre de feed.	main.cjs:1046	call:Error
+Velg en ZIP-fil utenfor WSET-arbeidsområdet.	Select a ZIP file outside the WSET workspace.	Seleccione un archivo ZIP fuera del área de trabajo de WSET.	main.cjs:1047	call:Error
+Bildene kan bare lastes opp til en egen, aktiv annonse eller et utkast med gjeldende revisjon.	Images can only be uploaded to an active listing of your own or a draft with the current revision.	Solo se pueden subir imágenes a un anuncio propio activo o a un borrador con la revisión actual.	main.cjs:1053	call:Error
+Velg et bilde under 30 MB.	Select an image under 30 MB.	Seleccione una imagen de menos de 30 MB.	main.cjs:1055	call:Error
+Prosjektet er endret; kontroller bildene på serveren.	The project has changed; check the images on the server.	El proyecto ha cambiado; compruebe las imágenes en el servidor.	main.cjs:1055	call:Error
+Prosjektet er endret; resultat må kontrolleres i serverregisteret.	The project has changed; the result must be checked in the server register.	El proyecto ha cambiado; debe comprobarse el resultado en el registro del servidor.	main.cjs:1076	call:Error
+Eiendomsendringer må gå via Property Service.	Property changes must go through Property Service.	Los cambios de propiedades deben pasar por Property Service.	main.cjs:1143	call:Error
+Denne handlingen krever en åpen nettside.	This action requires an open website.	Esta acción requiere un sitio web abierto.	main.cjs:1145	call:Error
+Legg prosjektets originale malversjon i Malbibliotek for å hente demoansatte.	Add the project's original template version to the template library to retrieve demo employees.	Añada la versión original de la plantilla del proyecto a la biblioteca de plantillas para obtener empleados de demostración.	main.cjs:1150	call:Error
+Prosjektet er endret. Prøv på nytt.	The project has changed. Try again.	El proyecto ha cambiado. Inténtelo de nuevo.	main.cjs:1159	call:Error
+Assistentvalg må være boolsk.	Assistant options must be Boolean.	Las opciones del asistente deben ser booleanas.	main.cjs:1165	call:Error
+Språkfilen er for stor (maks 1 MB).	The language file is too large (max 1 MB).	El archivo de idioma es demasiado grande (máx. 1 MB).	main.cjs:1183	call:Error
+Språkfilen inneholder ugyldig JSON.	The language file contains invalid JSON.	El archivo de idioma contiene JSON no válido.	main.cjs:1184	call:Error
+Velg hovedseksjonen i en nettsidemal med videostøtte.	Select the main section in a website template that supports video.	Seleccione la sección principal de una plantilla web compatible con vídeo.	main.cjs:1215	call:Error
+Ugyldig møbeldatabasehandling.	Invalid furniture database action.	Acción de base de datos de muebles no válida.	main.cjs:1227	call:Error
+Åpne CBPM-nettstedsprosjektet med installert Furniture Service.	Open the CBPM website project with Furniture Service installed.	Abra el proyecto web CBPM con Furniture Service instalado.	main.cjs:1228	call:Error
+Møbelregisteret krever prosjektadministrator med møbel- og serverrettigheter.	The furniture register requires a project administrator with furniture and server permissions.	El registro de muebles requiere un administrador del proyecto con permisos de muebles y servidor.	main.cjs:1231	call:Error
+Slett upublisert utkast	Delete unpublished draft	Eliminar borrador sin publicar	main.cjs:1239	call:confirm
+Kun valgt upublisert møbelpakke slettes. Publiserte pakker og andre oppføringer beholdes.	Only the selected unpublished furniture package is deleted. Published packages and other entries are preserved.	Solo se elimina el paquete de muebles sin publicar seleccionado. Se conservan los paquetes publicados y las demás entradas.	main.cjs:1239	call:confirm
+Registeret er endret. Oppdater før distribusjon.	The register has changed. Refresh before deployment.	El registro ha cambiado. Actualícelo antes de distribuir.	main.cjs:1239	call:Error
+Valget kan ikke distribueres eller avpubliseres.	The selection cannot be deployed or unpublished.	La selección no se puede distribuir ni retirar de publicación.	main.cjs:1239	call:Error
+Hent møbelregister fra database	Retrieve furniture register from database	Obtener registro de muebles de la base de datos	main.cjs:1245	call:confirm
+Velg publiseringsklare pakker uten DEMO-status.	Select packages ready for publication without DEMO status.	Seleccione paquetes listos para publicar sin estado DEMO.	main.cjs:1251	call:Error
+Avpubliser pakken i publisert register før sletting.	Unpublish the package in the published register before deleting it.	Retire el paquete del registro publicado antes de eliminarlo.	main.cjs:1253	call:Error
+Utleiekatalogen krever aktiv utleieside, prosjektadministrator, eiendoms- og serverrettigheter.	The rental catalogue requires an active rental page, a project administrator, and property and server permissions.	El catálogo de alquileres requiere una página de alquiler activa, un administrador del proyecto y permisos inmobiliarios y de servidor.	main.cjs:1266	call:Error
+Kun valgt upublisert utleiebolig slettes. Publiserte boliger og andre oppføringer beholdes.	Only the selected unpublished rental property is deleted. Published properties and other entries are preserved.	Solo se elimina la propiedad de alquiler sin publicar seleccionada. Se conservan las propiedades publicadas y las demás entradas.	main.cjs:1282	call:confirm
+Hent utleieregister fra database	Retrieve rental register from database	Obtener registro de alquileres de la base de datos	main.cjs:1285	call:confirm
+Ingen publiseringsklare utleieboliger uten DEMO-status. Endre status i lokal katalog først.	No rental properties ready for publication without DEMO status. Change the status in the local catalogue first.	No hay propiedades de alquiler listas para publicar sin estado DEMO. Cambie primero el estado en el catálogo local.	main.cjs:1291	call:Error
+Avpubliser boligen i publisert register før sletting.	Unpublish the property in the published register before deleting it.	Retire la propiedad del registro publicado antes de eliminarla.	main.cjs:1292	call:Error
+Database lagret, men lokal revisjon kunne ikke lagres. Hent database før ny lagring.	Database saved, but the local revision could not be saved. Retrieve the database before saving again.	Base de datos guardada, pero no se pudo guardar la revisión local. Obtenga la base de datos antes de volver a guardar.	main.cjs:1294	call:Error
+Importer møbelpakker med originale ID-er?	Import furniture packages with original IDs?	¿Importar paquetes de muebles con los ID originales?	main.cjs:1311	property:message
+Møbelarkivet må ha en gyldig kilde-ID.	The furniture archive must have a valid source ID.	El archivo de muebles debe tener un ID de origen válido.	main.cjs:1317	call:Error
+Velg en gyldig møbelpakke før bildeimport.	Select a valid furniture package before importing images.	Seleccione un paquete de muebles válido antes de importar imágenes.	main.cjs:1370	call:Error
+Bildet finnes ikke i prosjektet.	The image does not exist in the project.	La imagen no existe en el proyecto.	main.cjs:1380	call:Error
+Velg en gyldig bildeplassering.	Select a valid image location.	Seleccione una ubicación de imagen válida.	main.cjs:1384	call:Error
+Velg et annet kompatibelt bilde.	Select another compatible image.	Seleccione otra imagen compatible.	main.cjs:1388	call:Error
+Foto og logo må erstattes separat.	Photo and logo must be replaced separately.	La foto y el logotipo deben sustituirse por separado.	main.cjs:1390	call:Error
+Ingen lagret original.	No saved original.	No hay un original guardado.	main.cjs:1401	call:Error
+Fant ikke bildet.	Image not found.	No se encontró la imagen.	main.cjs:1420	call:Error
+Denne handlingen støtter ikke ekstra parametere.	This action does not support additional parameters.	Esta acción no admite parámetros adicionales.	main.cjs:1436	call:Error
+Kun tildelte prosjekter kan åpnes.	Only assigned projects can be opened.	Solo se pueden abrir proyectos asignados.	main.cjs:1454	call:Error
+Administrere prosjektet er ikke inkludert i lisensen.	Project administration is not included in the licence.	La administración del proyecto no está incluida en la licencia.	main.cjs:1454	call:Error
+Gjenopprett prosjektet fra Arkiv under Mine prosjekter.	Restore the project from Archive in My projects.	Restaure el proyecto desde Archivo en Mis proyectos.	main.cjs:1454	call:Error
+Prosjekt-ID finnes allerede. Åpne det registrerte prosjektet eller velg Opprett kopi.	Project ID already exists. Open the registered project or select Create copy.	El ID del proyecto ya existe. Abra el proyecto registrado o seleccione Crear copia.	main.cjs:1455	call:Error
+Velg en ny mappe direkte under Projects.	Select a new folder directly under Projects.	Seleccione una carpeta nueva directamente en Projects.	main.cjs:1461	call:Error
+Aktiver Website Security først.	Enable Website Security first.	Active primero Website Security.	main.cjs:1470	call:Error
+Velg eksisterende SFTP-profil.	Select an existing SFTP profile.	Seleccione un perfil SFTP existente.	main.cjs:1482	call:Error
+Koble til serveren under Server / FTP først.	Connect to the server in Server / FTP first.	Conéctese primero al servidor en Server / FTP.	main.cjs:1484	call:Error
+Analytics er AV.	Analytics is OFF.	Analytics está desactivado.	main.cjs:1491	call:Error
+Aktiver Website Analytics først.	Enable Website Analytics first.	Active primero Website Analytics.	main.cjs:1493	call:Error
+Prosjektet er allerede knyttet til et annet domene.	The project is already linked to a different domain.	El proyecto ya está vinculado a otro dominio.	main.cjs:1497	call:Error
+Velg en eksisterende SFTP- eller FTPS-serverprofil.	Select an existing SFTP or FTPS server profile.	Seleccione un perfil de servidor SFTP o FTPS existente.	main.cjs:1499	call:Error
+Serverprofilen mangler passord. Koble til under Server / FTP først.	The server profile has no password. Connect in Server / FTP first.	El perfil del servidor no tiene contraseña. Conéctese primero en Server / FTP.	main.cjs:1501	call:Error
+Lokal lesenøkkel kan ikke åpnes. Bruk Koble til eksisterende Analytics.	The local read key cannot be opened. Use Connect to existing Analytics.	No se puede abrir la clave de lectura local. Use Conectar con Analytics existente.	main.cjs:1514	call:Error
+Nettstedet er allerede knyttet til et annet domene.	The website is already linked to a different domain.	El sitio web ya está vinculado a otro dominio.	main.cjs:1514	call:Error
+Analytics krever godkjenning av servermålet eller gjenoppretting av rapporttilgang.	Analytics requires approval of the server target or restoration of report access.	Analytics requiere aprobar el destino del servidor o restaurar el acceso a los informes.	main.cjs:1515	call:Error
+Serverprofilen mangler lagret passord. Koble til under Server / FTP først.	The server profile has no saved password. Connect in Server / FTP first.	El perfil del servidor no tiene una contraseña guardada. Conéctese primero en Server / FTP.	main.cjs:1517	call:Error
+Analytics: servermålet er endret.	Analytics: the server target has changed.	Analytics: el destino del servidor ha cambiado.	main.cjs:1519	call:Error
+Analytics: tidligere MySQL-lagring må avklares før ny database opprettes.	Analytics: previous MySQL storage must be resolved before creating a new database.	Analytics: debe resolverse el almacenamiento MySQL anterior antes de crear una base de datos nueva.	main.cjs:1521	call:Error
+Privat Analytics-lagring mangler på serveren.	Private Analytics storage is missing on the server.	Falta el almacenamiento privado de Analytics en el servidor.	main.cjs:1521	property:message
+Analytics-installasjon må godkjennes første gang.	The first Analytics installation must be approved.	Debe aprobarse la primera instalación de Analytics.	main.cjs:1527	call:Error
+Kun én samtykkeprovider kan være aktiv.	Only one consent provider may be active.	Solo puede estar activo un proveedor de consentimiento.	main.cjs:1529	call:Error
+Gjenopprettet rapporttilgang kan ikke opprette en ny installasjon.	Restored report access cannot create a new installation.	El acceso a informes restaurado no puede crear una instalación nueva.	main.cjs:1532	call:Error
+Analytics: godkjent servermål er endret.	Analytics: the approved server target has changed.	Analytics: el destino aprobado del servidor ha cambiado.	main.cjs:1537	call:Error
+Aktiver Smart Assistant først.	Enable Smart Assistant first.	Active primero Smart Assistant.	main.cjs:1547	call:Error
+Gjenopprett eksisterende Analytics-tilgang først.	Restore existing Analytics access first.	Restaure primero el acceso existente a Analytics.	main.cjs:1550	call:Error
+Deaktiver innsamling i eksisterende serverkonfigurasjon; ikke erstatt den.	Disable collection in the existing server configuration; do not replace it.	Desactive la recopilación en la configuración existente del servidor; no la sustituya.	main.cjs:1551	call:Error
+Generer nettstedet først.	Generate the website first.	Genere primero el sitio web.	main.cjs:1551	call:Error
+Lagre konfigurasjonen utenfor WSET-arbeidsområdet.	Save the configuration outside the WSET workspace.	Guarde la configuración fuera del área de trabajo de WSET.	main.cjs:1551	call:Error
+Valgt statistikkområde er AV.	The selected statistics area is OFF.	El área de estadísticas seleccionada está desactivada.	main.cjs:1556	call:Error
+Velg Analytics v1.1.0.	Select Analytics v1.1.0.	Seleccione Analytics v1.1.0.	main.cjs:1572	call:Error
+Velg Analytics v1.2.0.	Select Analytics v1.2.0.	Seleccione Analytics v1.2.0.	main.cjs:1572	call:Error
+Velg Analytics v1.3.0.	Select Analytics v1.3.0.	Seleccione Analytics v1.3.0.	main.cjs:1572	call:Error
+Velg Analytics med støtte for møbelstatistikk.	Select Analytics with support for furniture statistics.	Seleccione Analytics con compatibilidad con estadísticas de muebles.	main.cjs:1572	call:Error
+Kjør Installer / reparer Analytics med en godkjent modul først.	Run Install / repair Analytics with an approved module first.	Ejecute primero Instalar / reparar Analytics con un módulo aprobado.	main.cjs:1575	call:Error
+Koble til serverprofilen under Server / FTP først.	Connect to the server profile in Server / FTP first.	Conéctese primero al perfil del servidor en Server / FTP.	main.cjs:1577	call:Error
+Slette denne eksakte søkefrasen fra alle perioder?	Delete this exact search phrase from all periods?	¿Eliminar esta frase de búsqueda exacta de todos los periodos?	main.cjs:1579	property:message
+Oppdater siste 24 timer først.	Refresh the last 24 hours first.	Actualice primero las últimas 24 horas.	main.cjs:1583	call:Error
+Lagre rapporten utenfor WSET-arbeidsområdet.	Save the report outside the WSET workspace.	Guarde el informe fuera del área de trabajo de WSET.	main.cjs:1583	call:Error
+Velg en CSV-fil.	Select a CSV file.	Seleccione un archivo CSV.	main.cjs:1583	call:Error
+Hendelsen finnes ikke.	The event does not exist.	El evento no existe.	main.cjs:1586	call:Error
+Oppdater analysen først.	Refresh the analytics first.	Actualice primero el análisis.	main.cjs:1588	call:Error
+Lagre rapportkopien utenfor WSET-arbeidsområdet.	Save the report copy outside the WSET workspace.	Guarde la copia del informe fuera del área de trabajo de WSET.	main.cjs:1598	call:Error
+Velg riktig filformat.	Select the correct file format.	Seleccione el formato de archivo correcto.	main.cjs:1598	call:Error
+Klargjør Publish og Backup …	Preparing Publish and Backup …	Preparando Publish y Backup …	main.cjs:1633	property:message
+Velg en tilgjengelig, konfigurert serverprofil.	Select an available, configured server profile.	Seleccione un perfil de servidor disponible y configurado.	main.cjs:1646	call:Error
+Serverprofilen mangler lagret passord. Kontakt administrator.	The server profile has no saved password. Contact the administrator.	El perfil del servidor no tiene una contraseña guardada. Contacte con el administrador.	main.cjs:1648	call:Error
+En eksport pågår.	An export is in progress.	Hay una exportación en curso.	main.cjs:1663	call:Error
+Lagre endringer før filklargjøring?	Save changes before preparing files?	¿Guardar los cambios antes de preparar archivos?	main.cjs:1665	property:message
+Aktiver Møbler & interiør før overføring.	Enable Furniture & interior before transferring.	Active Muebles e interiorismo antes de transferir.	main.cjs:1667	call:Error
+Koble til riktig serverprofil først.	Connect to the correct server profile first.	Conéctese primero al perfil del servidor correcto.	main.cjs:1678	call:Error
+Nettstedseksporten mangler eller er utdatert. Generer nettsiden på nytt.	The website export is missing or outdated. Generate the website again.	Falta la exportación del sitio web o está desactualizada. Genere el sitio web de nuevo.	main.cjs:1693	call:Error
+Modulversjon endret. Generer på nytt.	Module version changed. Generate again.	La versión del módulo ha cambiado. Genere de nuevo.	main.cjs:1695	call:Error
+Dette prosjektet har kun gjenopprettet rapporttilgang. Gjenopprett originalprosjektet før nettstedet publiseres.	This project only has restored report access. Restore the original project before publishing the website.	Este proyecto solo tiene acceso restaurado a informes. Restaure el proyecto original antes de publicar el sitio web.	main.cjs:1714	call:Error
+Lokal Analytics-nøkkel kan ikke åpnes. Gjenopprett Analytics-tilgang før publisering.	The local Analytics key cannot be opened. Restore Analytics access before publishing.	No se puede abrir la clave local de Analytics. Restaure el acceso a Analytics antes de publicar.	main.cjs:1714	call:Error
+Nettsiden er publisert, men Analytics kunne ikke verifiseres.	The website was published, but Analytics could not be verified.	Se publicó el sitio web, pero no se pudo verificar Analytics.	main.cjs:1723	property:message
+Nettsiden er publisert, men Analytics-status kunne ikke lagres.	The website was published, but Analytics status could not be saved.	Se publicó el sitio web, pero no se pudo guardar el estado de Analytics.	main.cjs:1723	property:message
+Aktiver utleiekatalogen i nettsideprosjektet først.	Enable the rental catalogue in the website project first.	Active primero el catálogo de alquileres en el proyecto web.	main.cjs:1725	call:Error
+Lagre prosjektet før utleieoverføring.	Save the project before transferring rentals.	Guarde el proyecto antes de transferir alquileres.	main.cjs:1727	call:Error
+Lagre prosjektet før møbeloverføring?	Save the project before transferring furniture?	¿Guardar el proyecto antes de transferir muebles?	main.cjs:1731	property:message
+Klargjør møbeloverføringen med valgt målprosjekt først.	Prepare the furniture transfer with the selected target project first.	Prepare primero la transferencia de muebles con el proyecto de destino seleccionado.	main.cjs:1735	call:Error
+Møbelinnholdet er endret siden klargjøring. Klargjør filene på nytt.	Furniture content has changed since preparation. Prepare the files again.	El contenido de muebles ha cambiado desde la preparación. Prepare los archivos de nuevo.	main.cjs:1738	call:Error
+Nettsiden er publisert, men serverbeskyttelsen er ikke verifisert.	The website was published, but server protection has not been verified.	Se publicó el sitio web, pero no se ha verificado la protección del servidor.	main.cjs:1747	property:message
+HTTPS-kontroll ikke fullført. Kontroller domenet og nettverket.	HTTPS check incomplete. Check the domain and network.	Comprobación HTTPS incompleta. Compruebe el dominio y la red.	main.cjs:1749	property:message
+Velg en backup fra dette prosjektets Backup-mappe.	Select a backup from this project's Backup folder.	Seleccione una copia de seguridad de la carpeta Backup de este proyecto.	main.cjs:1766	call:Error
+Arbeidsområdet er opptatt.	The workspace is busy.	El área de trabajo está ocupada.	main.cjs:1771	call:Error
+Prosjektet er ikke tildelt denne økten.	The project is not assigned to this session.	El proyecto no está asignado a esta sesión.	main.cjs:1772	call:Error
+Fullfør pågående operasjoner, malbytte og koble fra eiendomsserveren før oppdatering.	Finish current operations and template switching, and disconnect from the property server before updating.	Termine las operaciones y el cambio de plantilla, y desconéctese del servidor inmobiliario antes de actualizar.	main.cjs:1789	call:Error
+Prosjektet er endret. Kontroller oppdateringen på nytt.	The project has changed. Check the update again.	El proyecto ha cambiado. Compruebe de nuevo la actualización.	main.cjs:1794	call:Error
+Fullfør lagring eller forkast ulagrede endringer før du avslutter WSET.	Finish saving or discard unsaved changes before quitting WSET.	Termine de guardar o descarte los cambios sin guardar antes de cerrar WSET.	main.cjs:1813	property:message
+WSET kunne ikke starte	WSET could not start	WSET no pudo iniciarse	main.cjs:1831	call:dialog.showErrorBox

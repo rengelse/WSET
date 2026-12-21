@@ -1,0 +1,310 @@
+TAP version 13
+# Subtest: Exact published identity resolves reference, price, city, type and approved rendered image
+ok 1 - Exact published identity resolves reference, price, city, type and approved rendered image
+  ---
+  duration_ms: 4.191678
+  type: 'test'
+  ...
+# Subtest: Reject wrong ID, missing facts, duplicate summaries and inconsistent references
+ok 2 - Reject wrong ID, missing facts, duplicate summaries and inconsistent references
+  ---
+  duration_ms: 0.841869
+  type: 'test'
+  ...
+# Subtest: Rendered own-property image resolves to same origin; unsafe images ignored
+ok 3 - Rendered own-property image resolves to same origin; unsafe images ignored
+  ---
+  duration_ms: 1.440822
+  type: 'test'
+  ...
+# Subtest: Public resolver works without admin or local XML, keeps historical IDs/counts and refuses redirects or credentials
+ok 4 - Public resolver works without admin or local XML, keeps historical IDs/counts and refuses redirects or credentials
+  ---
+  duration_ms: 30.410637
+  type: 'test'
+  ...
+# Subtest: Public metadata wins over duplicate/stale local rows; unique local fallback remains labeled local
+ok 5 - Public metadata wins over duplicate/stale local rows; unique local fallback remains labeled local
+  ---
+  duration_ms: 1.498249
+  type: 'test'
+  ...
+# Subtest: Network error or invalid HTML cannot destroy statistics, subsequent refresh can resolve
+ok 6 - Network error or invalid HTML cannot destroy statistics, subsequent refresh can resolve
+  ---
+  duration_ms: 2.722174
+  type: 'test'
+  ...
+# Subtest: Malformed IDs are not looked up, origin/session isolated, refresh cache expires
+ok 7 - Malformed IDs are not looked up, origin/session isolated, refresh cache expires
+  ---
+  duration_ms: 2.830537
+  type: 'test'
+  ...
+# Subtest: Optional already-connected admin fallback accepts only exact published sale record
+ok 8 - Optional already-connected admin fallback accepts only exact published sale record
+  ---
+  duration_ms: 0.760887
+  type: 'test'
+  ...
+# Subtest: Cancellation rejects rather than committing partial report
+ok 9 - Cancellation rejects rather than committing partial report
+  ---
+  duration_ms: 1.252668
+  type: 'test'
+  ...
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 10 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 3.485264
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 11 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 3.968271
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 12 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 25.054289
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 13 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 46.117523
+  type: 'test'
+  ...
+# Subtest: Furniture full-export private catalog and distinct image per package use the same paths
+ok 14 - Furniture full-export private catalog and distinct image per package use the same paths
+  ---
+  duration_ms: 248.251505
+  type: 'test'
+  ...
+# Subtest: Full website exports public PHP routes but never duplicate assets/furniture
+ok 15 - Full website exports public PHP routes but never duplicate assets/furniture
+  ---
+  duration_ms: 29.71565
+  type: 'test'
+  ...
+# Subtest: Independent Furniture transfer reproduces exactly the full-export private files
+ok 16 - Independent Furniture transfer reproduces exactly the full-export private files
+  ---
+  duration_ms: 461.787508
+  type: 'test'
+  ...
+# Subtest: Furniture-only publisher rejects files outside its private namespace
+ok 17 - Furniture-only publisher rejects files outside its private namespace
+  ---
+  duration_ms: 0.647777
+  type: 'test'
+  ...
+# Subtest: Unpublishing all packages produces empty catalog for independent transfer
+ok 18 - Unpublishing all packages produces empty catalog for independent transfer
+  ---
+  duration_ms: 0.276817
+  type: 'test'
+  ...
+# Subtest: Generated PHP scripts pass PHP syntax checks
+ok 19 - Generated PHP scripts pass PHP syntax checks
+  ---
+  duration_ms: 82.127652
+  type: 'test'
+  ...
+# Subtest: PHP actually reads private image and HTML fragments without public images
+ok 20 - PHP actually reads private image and HTML fragments without public images
+  ---
+  duration_ms: 98.651186
+  type: 'test'
+  ...
+# Subtest: STEP4: published furniture image and detail use configured private target
+ok 21 - STEP4: published furniture image and detail use configured private target
+  ---
+  duration_ms: 42.605768
+  type: 'test'
+  ...
+# Subtest: MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+ok 22 - MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+  ---
+  duration_ms: 18.594507
+  type: 'test'
+  ...
+# Subtest: HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+ok 23 - HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+  ---
+  duration_ms: 0.536639
+  type: 'test'
+  ...
+# Subtest: Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+ok 24 - Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+  ---
+  duration_ms: 71.330586
+  type: 'test'
+  ...
+# Subtest: Shared media catalog: imported and template video, usage, hide and undo without deleting files
+ok 25 - Shared media catalog: imported and template video, usage, hide and undo without deleting files
+  ---
+  duration_ms: 79.496907
+  type: 'test'
+  ...
+# Subtest: Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+ok 26 - Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+  ---
+  duration_ms: 26.361614
+  type: 'test'
+  ...
+# Subtest: Native Sharp: real pixel crops remain different and undo-safe
+ok 27 - Native Sharp: real pixel crops remain different and undo-safe # SKIP Sharp is not installed in this test environment
+  ---
+  duration_ms: 0.952616
+  type: 'test'
+  ...
+# Subtest: Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+ok 28 - Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+  ---
+  duration_ms: 8.334963
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 29 - Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.060101
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 30 - Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.136966
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 31 - Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.225159
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 32 - Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.075264
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 33 - Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.101223
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 34 - Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.069044
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 35 - Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.085589
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 36 - Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.084878
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 37 - Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.053912
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 38 - Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.063897
+  type: 'test'
+  ...
+# Subtest: STEP4: homepage development filters, pagination, and approval-only photos
+ok 39 - STEP4: homepage development filters, pagination, and approval-only photos
+  ---
+  duration_ms: 3.985578
+  type: 'test'
+  ...
+# Subtest: approved legacy target survives deleted website manifest and an empty New folder
+ok 40 - approved legacy target survives deleted website manifest and an empty New folder
+  ---
+  duration_ms: 71.130986
+  type: 'test'
+  ...
+# Subtest: empty existing register reconnects without website manifest only after explicit approval
+ok 41 - empty existing register reconnects without website manifest only after explicit approval
+  ---
+  duration_ms: 79.750277
+  type: 'test'
+  ...
+# Subtest: repair initializes empty server paths without installing PHP or creating manifest; cancellation is non-destructive
+ok 42 - repair initializes empty server paths without installing PHP or creating manifest; cancellation is non-destructive
+  ---
+  duration_ms: 48.140908
+  type: 'test'
+  ...
+# Subtest: independent repair can approve an already complete register, and stale edits remain protected
+ok 43 - independent repair can approve an already complete register, and stale edits remain protected
+  ---
+  duration_ms: 53.588684
+  type: 'test'
+  ...
+# Subtest: independent target rejects unsafe directory links and wrong webroot
+ok 44 - independent target rejects unsafe directory links and wrong webroot
+  ---
+  duration_ms: 22.767397
+  type: 'test'
+  ...
+# Subtest: first approval creates New XML from all supported formats, fetch alone does not publish
+ok 45 - first approval creates New XML from all supported formats, fetch alone does not publish
+  ---
+  duration_ms: 198.023411
+  type: 'test'
+  ...
+# Subtest: STEP4: server preview uses exact public operator IDs, prices, visibility and approved media
+ok 46 - STEP4: server preview uses exact public operator IDs, prices, visibility and approved media
+  ---
+  duration_ms: 112.002557
+  type: 'test'
+  ...
+# Subtest: project opening checks register and maintains verified analytics once
+ok 47 - project opening checks register and maintains verified analytics once
+  ---
+  duration_ms: 4.51137
+  type: 'test'
+  ...
+# Subtest: unconfigured analytics is not installed silently; explicit activation can start installation
+ok 48 - unconfigured analytics is not installed silently; explicit activation can start installation
+  ---
+  duration_ms: 1.504297
+  type: 'test'
+  ...
+# Subtest: missing local report key does not trigger recovery or key rotation
+ok 49 - missing local report key does not trigger recovery or key rotation
+  ---
+  duration_ms: 1.169613
+  type: 'test'
+  ...
+# Subtest: STEP4: actual MAL-12 loopback routes share injected register; unavailable does not show local/demo data
+ok 50 - STEP4: actual MAL-12 loopback routes share injected register; unavailable does not show local/demo data
+  ---
+  duration_ms: 718.331581
+  type: 'test'
+  ...
+1..50
+# tests 50
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 11
+# todo 0
+# duration_ms 1451.580619

@@ -1,0 +1,131 @@
+/* v1.0.62 — deliberately scoped to the project overview and its task dialog. */
+#overview-workspace{gap:12px;container-type:inline-size}
+
+#overview-workspace .overview-project{padding:10px 14px;gap:16px;flex-wrap:wrap}
+#overview-workspace .ov-project-main{display:flex;align-items:center;gap:16px;min-width:0;flex:1}
+#overview-workspace .ov-project-main>div:last-child{min-width:0}
+#overview-workspace .overview-project h2{margin:3px 0;font-size:22px;overflow-wrap:anywhere}
+#overview-workspace .ov-cover{width:110px;height:64px;flex:none;border-radius:9px;overflow:hidden;background:#e3edf9;display:grid;place-items:center;color:#1769d2;font-size:32px;font-weight:750}
+#overview-workspace .ov-cover img{width:100%;height:100%;object-fit:cover}
+#overview-workspace .overview-project-actions{flex-wrap:wrap;gap:7px}
+#overview-workspace #health-dashboard{gap:12px;display:grid;min-width:0}
+#overview-workspace #health-dashboard[hidden]{display:none}
+
+
+#overview-workspace .ov-shortcuts button:hover,#overview-workspace .ov-module:hover{border-color:#a8c5ed;background:#f4f8fe}
+
+
+
+
+
+
+
+
+
+#overview-workspace .ov-middle{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(0,1fr);gap:12px;align-items:start}
+#overview-workspace .ov-main,#overview-workspace .ov-secondary{display:grid;gap:12px;min-width:0;align-items:start;align-content:start}
+#overview-workspace .ov-secondary{grid-template-columns:repeat(2,minmax(0,1fr))}
+#overview-workspace .health-panel{min-width:0;padding:14px}
+#overview-workspace .health-panel h2{font-size:16px;margin:0 0 9px;line-height:1.35}
+#overview-workspace .health-panel-head{gap:6px;flex-wrap:wrap;margin-bottom:8px}
+#overview-workspace .health-panel-head h2{margin:0}
+#overview-workspace .health-panel-head>span{font-size:11px}
+#overview-workspace .health-panel-head .btn{font-size:11px;padding:3px 5px}
+#overview-workspace progress{appearance:none;width:100%;height:9px;border:0;border-radius:8px;overflow:hidden;background:#dfe7ef;color:#25864f}
+#overview-workspace progress::-webkit-progress-bar{background:#dfe7ef;border-radius:8px}#overview-workspace progress::-webkit-progress-value{background:#25864f;border-radius:8px}
+#overview-workspace #overview-setup-checks{margin-top:9px}
+#overview-workspace #overview-setup-checks button{display:grid;grid-template-columns:20px minmax(0,1fr) 10px;align-items:center;gap:9px;width:100%;background:none;border:0;border-bottom:1px solid #e3eaf2;text-align:left;color:#17334d;font:inherit;font-size:12px;cursor:pointer}
+#overview-workspace #overview-setup-checks button:last-child{border-bottom:0}#overview-workspace #overview-setup-checks button:hover{background:#f1f6fd}
+#overview-workspace #dashboard-modules{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#overview-workspace .ov-module{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:9px;min-height:76px;justify-content:flex-start}
+#overview-workspace .ov-module strong{font-size:12px;overflow-wrap:anywhere;line-height:1.3}
+#overview-workspace .ov-module small{font-size:11px;color:#63768b}
+#overview-workspace .ov-module-state{background:#edf1f6;color:#526477;border-radius:9px;padding:2px 7px;font-size:10px;font-weight:650}
+#overview-workspace .ov-module-state.is-ok{background:#e1f3e8;color:#176238}
+#overview-workspace .health-issue{grid-template-columns:64px minmax(0,1fr) auto;gap:7px;padding:7px 0;align-items:center}
+#overview-workspace .health-issue p{font-size:11px;line-height:1.35;margin:2px 0 0;overflow-wrap:anywhere}
+#overview-workspace .health-issue strong{font-size:12px}#overview-workspace .health-issue .btn{font-size:10px;padding:6px;white-space:normal}
+#overview-workspace .health-level{border-radius:12px;padding:3px 7px;text-align:center;justify-self:start;font-size:10px}
+#overview-workspace .health-warning .health-level{background:#fff2cf;color:#885000}#overview-workspace .health-info .health-level{background:#e5f0ff;color:#205aab}#overview-workspace .health-error .health-level{background:#fbe1e1;color:#a52828}
+#overview-workspace .ov-shortcuts{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+#overview-workspace .ov-shortcuts h2{grid-column:1/-1;margin:0}
+#overview-workspace .ov-shortcuts button{display:grid;grid-template-columns:23px minmax(0,1fr) 10px;gap:8px;align-items:center;text-align:left;background:#fff;border:1px solid #dce5f0;border-radius:7px;width:100%;color:#153754;font:inherit;cursor:pointer}
+#overview-workspace .ov-shortcuts button>span:first-child{font-size:21px;color:#1769d2;text-align:center}
+#overview-workspace .ov-shortcuts button strong{display:block;font-size:12px;line-height:1.25}#overview-workspace .ov-shortcuts button small{display:block;font-size:10px;color:#66788b;margin-top:3px}
+#overview-workspace .ov-task-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:9px}
+#overview-workspace .ov-task-head h2{margin:0;white-space:nowrap}
+#overview-workspace .ov-task-progress{display:flex;align-items:center;gap:9px;color:#324f6b;font-size:11px;font-weight:650;min-width:0}
+#overview-workspace .ov-task-progress progress{width:125px;height:8px}
+#overview-workspace .task-form{margin:0 0 0 auto;flex:1;min-width:220px;gap:8px}
+#overview-workspace .task-form input{min-width:0;font-size:12px}
+#overview-workspace .ov-task-filters,#overview-task-dialog .ov-task-filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 9px}
+#overview-workspace .ov-task-filters button,#overview-task-dialog .ov-task-filters button{font-size:11px;padding:5px 12px;min-height:26px}
+#overview-workspace .ov-task-scroll{overflow:auto;border-radius:6px;max-height:420px}
+#overview-workspace .ov-task-table{width:100%;border-collapse:collapse;font-size:12px;min-width:640px;text-align:left}
+#overview-workspace .ov-task-table th{position:sticky;top:0;background:#eaf0f8;color:#29445f;font-size:11px;z-index:1}
+#overview-workspace .ov-task-table td,#overview-workspace .ov-task-table th{border-bottom:1px solid #e4eaf2;vertical-align:middle}
+#overview-workspace .ov-task-table td:first-child,#overview-workspace .ov-task-table td:last-child{width:30px;text-align:center}
+#overview-workspace .ov-task-table td:nth-child(2){width:39%}
+#overview-workspace .ov-task-table tr:hover td{background:#f4f8fd}
+#overview-workspace .ov-task-title{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;overflow-wrap:anywhere}
+#overview-workspace .ov-task-title:hover{text-decoration:underline}
+#overview-workspace .ov-task-title small{color:#718198;font-size:10px}
+#overview-workspace .is-done .ov-task-title>span:first-child{text-decoration:line-through;color:#6d7d8d}
+#overview-workspace .ov-task-table input[type=checkbox],#overview-task-dialog input[type=checkbox]{accent-color:#25864f;width:15px;height:15px;flex:none;margin:0}
+#overview-workspace .ov-pill,#overview-workspace .ov-category,#overview-workspace .ov-avatar{display:inline-block;border-radius:12px;padding:2px 8px;font-size:10px;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+#overview-workspace .priority-high{background:#fde5e5;color:#a32424}#overview-workspace .priority-medium{background:#fff0c9;color:#805000}#overview-workspace .priority-low{background:#e0efff;color:#1658a4}
+#overview-workspace .ov-category{background:#eaf0f7;color:#3f5871}#overview-workspace .ov-avatar{background:#e1ecfd;color:#155cbe;padding:3px 5px}
+#overview-workspace .ov-overdue{color:#a32424;font-weight:650}#overview-workspace .ov-empty{margin:9px 0;color:#6b7d91;font-size:12px}#overview-workspace #task-reminders{font-size:12px;color:#805000;margin:6px 0}
+#overview-workspace .ov-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#overview-task-dialog{box-sizing:border-box;width:min(645px,calc(100vw - 36px));max-height:calc(100vh - 36px);padding:0;border:1px solid #d4e1ee;border-radius:13px;color:#17334d;background:#fff;box-shadow:0 18px 55px #142f5050;overflow:auto}
+#overview-task-dialog::backdrop{background:#142f5066}
+#overview-task-dialog form{display:flex;flex-direction:column;margin:0;padding:0;gap:0}
+#overview-task-dialog .ov-dialog-head{position:sticky;top:0;z-index:2;background:#f8fbff;display:flex;align-items:center;gap:13px;padding:16px 20px;border-bottom:1px solid #dce5f0}
+#overview-task-dialog .ov-dialog-icon{display:grid;place-items:center;width:44px;height:44px;background:#e1edfd;color:#1769d2;font-size:25px;border-radius:10px;flex:none}
+#overview-task-dialog .ov-dialog-head div{flex:1}#overview-task-dialog h2{margin:0;font-size:21px}#overview-task-dialog .ov-dialog-head p{margin:3px 0 0;font-size:12px;color:#5f748b}
+#overview-task-dialog .ov-dialog-body{padding:15px 20px;display:grid;gap:11px}
+#overview-task-dialog label{display:grid;gap:5px;font-weight:650;font-size:12px;margin:0;color:#17334d}
+#overview-task-dialog input:not([type=checkbox]),#overview-task-dialog select,#overview-task-dialog textarea{font:inherit;font-weight:400;color:#17334d;border:1px solid #c9d8e8;border-radius:7px;background:#fbfdff;padding:8px 10px;width:100%;min-width:0;box-sizing:border-box}
+#overview-task-dialog textarea{resize:vertical;min-height:60px}
+#overview-task-dialog .ov-dialog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 17px}
+#overview-task-dialog .ov-dialog-checks{display:flex;gap:25px;flex-wrap:wrap;padding:5px 0}
+#overview-task-dialog .ov-dialog-checks label{display:flex;align-items:center;gap:7px}
+#overview-task-dialog h3{margin:0 0 8px;font-size:13px}#overview-task-dialog #task-dialog-quick{border-top:1px solid #e1e8f0;padding-top:10px}
+#overview-task-dialog .ov-dialog-details{display:flex;gap:12px;align-items:stretch}#overview-task-dialog .ov-dialog-details section{border:1px solid #dce5f0;background:#fafcff;border-radius:8px;padding:10px;min-width:0;flex:1}#overview-task-dialog #task-dialog-activity{flex:0 0 34%;font-size:11px;line-height:1.4}
+#overview-task-dialog #task-dialog-activity small{display:block;color:#687b91;margin-top:8px}#overview-task-dialog .ov-subtask{display:flex;align-items:center;gap:7px;margin-bottom:7px}#overview-task-dialog .ov-subtask input[type=text]{flex:1}
+#overview-task-dialog .ov-subtask .btn{padding:5px}#overview-task-dialog #task-add-subtask{font-size:11px;width:100%;margin-top:4px}
+#overview-task-dialog .ov-dialog-footer{position:sticky;bottom:0;display:flex;gap:8px;align-items:center;justify-content:flex-end;border-top:1px solid #dce5f0;background:#f8fbff;padding:13px 20px;z-index:2}#overview-task-dialog .ov-dialog-footer span{flex:1}#overview-task-dialog #task-dialog-delete{color:#a32424}#overview-task-dialog #task-dialog-error{margin:0;color:#a32424;font-size:12px}
+
+@container (max-width:1000px){#overview-workspace .ov-middle{grid-template-columns:minmax(0,1fr)}#overview-workspace .ov-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:760px){#overview-workspace .ov-secondary{grid-template-columns:minmax(0,1fr)}#overview-workspace .health-issue{grid-template-columns:60px minmax(0,1fr)}#overview-workspace .health-issue .btn{grid-column:2}#overview-workspace .ov-task-head .task-form{margin:0;width:100%}}
+@media(max-width:500px){#overview-task-dialog .ov-dialog-grid{grid-template-columns:1fr}#overview-task-dialog .ov-dialog-details{flex-direction:column}#overview-task-dialog .ov-dialog-head,#overview-task-dialog .ov-dialog-body,#overview-task-dialog .ov-dialog-footer{padding-left:12px;padding-right:12px}}
+
+/* Compact desktop rows, without altering other workspaces. */
+#overview-workspace .ov-shortcuts button{padding:7px 8px;margin:0}
+#overview-workspace #overview-setup-checks button{padding:8px 2px}
+#overview-workspace .ov-task-table td,#overview-workspace .ov-task-table th{padding:5px 8px}
+#overview-workspace .ov-task-table .btn{min-height:25px;padding:2px 7px}
+#overview-workspace .health-disclaimer{margin:0;font-size:11px}
+#overview-workspace .ov-task-head .btn{padding:7px 13px}
+
+/* Follow-up: bounded summary and full, opt-in details. */
+#overview-workspace .ov-issue-group{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #e4eaf2;min-width:0;flex-wrap:wrap}
+#overview-workspace .ov-issue-group>div{flex:1;min-width:95px;overflow-wrap:anywhere}
+#overview-workspace .ov-issue-group strong{display:block;font-size:12px}
+#overview-workspace .ov-issue-group small{display:block;font-size:11px;color:#63768b;margin-top:3px}
+#overview-workspace .ov-issue-group .btn{font-size:10px;padding:6px;white-space:normal}
+#overview-workspace .ov-issue-details{margin-top:8px}
+#overview-workspace .ov-issue-details summary{font-size:12px;color:#1769d2;font-weight:650;text-align:center;padding:7px 0;cursor:pointer;list-style:none}
+#overview-workspace .ov-issue-details summary::-webkit-details-marker{display:none}
+#overview-workspace .ov-issue-details summary::after{content:' ⌄'}
+#overview-workspace .ov-issue-details[open] summary::after{content:' ⌃'}
+#overview-workspace .ov-issue-details[open] .ov-show-issues,#overview-workspace .ov-issue-details:not([open]) .ov-hide-issues{display:none}
+#overview-workspace .ov-issue-detail-group h3{font-size:12px;margin:10px 0 2px;color:#324f6b}
+#overview-workspace .ov-issue-detail-group .health-issue{grid-template-columns:64px minmax(0,1fr);align-items:start}
+#overview-workspace .ov-issue-detail-group .health-issue .btn{grid-column:2;justify-self:start}
+
+#overview-workspace #overview-template-info{font-size:12px;color:#526b81;margin:3px 0;overflow-wrap:anywhere}
+
+/* Stable project controls while the register and health cards are loading. */
+:is(#overview-workspace,#utility-workspace) [data-project-count]{min-inline-size:12rem;white-space:nowrap;flex-shrink:0}
+#overview-workspace .overview-project h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

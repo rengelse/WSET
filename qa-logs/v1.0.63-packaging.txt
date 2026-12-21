@@ -1,0 +1,23 @@
+Source inventory validated; WSET 1.0.63
+
+Changed/added files:
+README.md
+RELEASE-v1.0.63.md
+UNIVERSAL-MODULE-CONTRACT-v2.md
+build/app-files.json
+designer/core/legacy-publication-adapters.mjs
+designer/core/module-publication-pipeline.mjs
+designer/core/publication-stages.mjs
+designer/core/universal-publication.mjs
+designer/core/universal-runtime-rules.mjs
+designer/core/universal-ui-service.mjs
+designer/core/website-generator.mjs
+designer/ui/index.html
+package.json
+qa-logs/v1.0.63-full-finalizer.txt
+qa-logs/v1.0.63-packaging.txt
+qa-logs/v1.0.63-regression.txt
+tests/module-adapter-decoupling-v1.test.mjs
+tests/overview-tasks-v1.test.mjs
+tests/universal-runtime-v2.test.mjs
+No files removed. UI changes limited to index.html version label. No SDK source modifications.

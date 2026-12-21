@@ -1,0 +1,1 @@
+PASS: Chromium consent v4, contact clicks and first form entry, withdrawal, actual patched assistant link and comparison hooks, conversion dashboard, report scope and CSV IPC, cached report on failure, four widths. Network, browser cookies and Electron IPC simulated.

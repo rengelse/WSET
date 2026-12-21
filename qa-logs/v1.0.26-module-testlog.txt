@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: Project binding is the build source: import does not attach, enable pins, latest library version never replaces selection
+ok 1 - Project binding is the build source: import does not attach, enable pins, latest library version never replaces selection
+  ---
+  duration_ms: 167.892873
+  type: 'test'
+  ...
+# Subtest: Missing or modified selected module fails closed, but disabled projects build without it
+ok 2 - Missing or modified selected module fails closed, but disabled projects build without it
+  ---
+  duration_ms: 59.975473
+  type: 'test'
+  ...
+# Subtest: Build resolution preserves legacy binding and validates renderer/module compatibility
+ok 3 - Build resolution preserves legacy binding and validates renderer/module compatibility
+  ---
+  duration_ms: 59.976363
+  type: 'test'
+  ...
+# Subtest: Actual project selection is saved and reopened with exact Smart Assistant v2.0.0 binding
+ok 4 - Actual project selection is saved and reopened with exact Smart Assistant v2.0.0 binding
+  ---
+  duration_ms: 542.246348
+  type: 'test'
+  ...
+# Subtest: Empty library and project state are separate; known module adapter only
+ok 5 - Empty library and project state are separate; known module adapter only
+  ---
+  duration_ms: 15.557112
+  type: 'test'
+  ...
+# Subtest: One library card groups versions, metadata is declarative, discovery never attaches
+ok 6 - One library card groups versions, metadata is declarative, discovery never attaches
+  ---
+  duration_ms: 184.376454
+  type: 'test'
+  ...
+# Subtest: Assignment, enabled state and version changes isolated per project; remove preserves settings
+ok 7 - Assignment, enabled state and version changes isolated per project; remove preserves settings
+  ---
+  duration_ms: 134.259136
+  type: 'test'
+  ...
+# Subtest: Stale project identity, unknown types, bad references and incompatible engines are rejected
+ok 8 - Stale project identity, unknown types, bad references and incompatible engines are rejected
+  ---
+  duration_ms: 23.142627
+  type: 'test'
+  ...
+# Subtest: Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+ok 9 - Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+  ---
+  duration_ms: 57.130884
+  type: 'test'
+  ...
+# Subtest: Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+ok 10 - Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+  ---
+  duration_ms: 173.757694
+  type: 'test'
+  ...
+# Subtest: An explicit renderer profile reuses trusted Core rendering without registering a new ID
+ok 11 - An explicit renderer profile reuses trusted Core rendering without registering a new ID
+  ---
+  duration_ms: 50.31533
+  type: 'test'
+  ...
+# Subtest: Renderer profiles fail closed on malformed metadata, unknown profiles, cross-engine and identity remapping
+ok 12 - Renderer profiles fail closed on malformed metadata, unknown profiles, cross-engine and identity remapping
+  ---
+  duration_ms: 1.649137
+  type: 'test'
+  ...
+# Subtest: Project-specific industry survives separate profile changes and cannot authorize an invalid estate adapter
+ok 13 - Project-specific industry survives separate profile changes and cannot authorize an invalid estate adapter
+  ---
+  duration_ms: 2.393627
+  type: 'test'
+  ...
+# Subtest: Module capabilities are Core-owned and unknown concrete renderer IDs are incompatible
+ok 14 - Module capabilities are Core-owned and unknown concrete renderer IDs are incompatible
+  ---
+  duration_ms: 0.346732
+  type: 'test'
+  ...
+# Subtest: An actual Nordic archive can be imported with a new identity and explicit trusted profile; project roundtrip preserves it
+ok 15 - An actual Nordic archive can be imported with a new identity and explicit trusted profile; project roundtrip preserves it
+  ---
+  duration_ms: 902.329491
+  type: 'test'
+  ...
+# Subtest: Actual assistant import remains inactive; explicit activation is project-scoped; aliases cannot enable universal test mode
+ok 16 - Actual assistant import remains inactive; explicit activation is project-scoped; aliases cannot enable universal test mode
+  ---
+  duration_ms: 181.073839
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1328.015575

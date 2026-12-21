@@ -1,0 +1,70 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {readProjectTemplate,validateTemplateDescriptor} from '../designer/core/template-contract.mjs';
+import {rendererHints,withTemplateRenderer,renderDynamicSite,splitMainSections} from '../designer/core/renderer-runtime.mjs';
+import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
+import {validateSiteProject} from '../designer/engines/cbpm-astro-v1/lib/site-project.mjs';
+import {preparePublicTextPage} from '../designer/core/design-styles.mjs';
+import {trustedExecutor,nativeRoot} from './helpers/native-test-renderer.mjs';
+const root=nativeRoot;
+const site=JSON.parse(readFileSync(resolve(root,'project/website.json'),'utf8'));
+const desc=await readProjectTemplate(root,{executor:trustedExecutor});
+const home=s=>s.sitePages.find(p=>p.id==='home');
+const update=(s,id,field,value)=>applyEditorCommand(s,{action:'section:update',pageId:'home',id,field,value}).site;
+const add=s=>applyEditorCommand(s,{action:'section:add',pageId:'home',type:'divider'});
+const run=fn=>withTemplateRenderer(desc,fn);
+test('descriptor opt-in, no implicit change to existing projects',()=>run(()=>{
+ assert.equal(desc.sectionPresentation,1);
+ assert.ok(rendererHints(desc).capabilities.includes('home.section-presentation'));
+ const old={...desc};delete old.sectionPresentation;
+ assert.ok(!rendererHints(old).capabilities.includes('home.section-presentation'));
+ assert.throws(()=>validateTemplateDescriptor({...desc,sectionPresentation:2}));
+ assert.ok(!home(site).sections.some(s=>s.type==='divider'||s.sectionBackground));
+}));
+test('native editor add, adjust, reorder, duplicate, hide, remove and reset',()=>run(()=>{
+ const original=structuredClone(site);const first=add(site);const id=first.selection.sectionId;
+ let s=add(first.site).site;const second=home(s).sections.at(-1).id;
+ assert.notEqual(id,second);
+ s=update(s,id,'dividerHeight','80');s=update(s,id,'dividerTone','forest');s=update(s,id,'dividerDecoration',false);
+ s=applyEditorCommand(s,{action:'section:reorder',pageId:'home',id,beforeId:'home-furniture'}).site;
+ s=update(s,'home-furniture','sectionBackground','sage');
+ assert.equal(home(s).sections.find(x=>x.id===id).dividerHeight,'80');
+ assert.equal(home(s).sections[home(s).sections.findIndex(x=>x.id==='home-furniture')-1].id,id);
+ assert.equal(validateSiteProject(s,{root}).ok,true);
+ for(const locale of ['no','en','es']){
+  const preview=renderDynamicSite({site:s,page:'home',locale,annotate:true}).html;
+  const parts=splitMainSections(preview).sections;
+  const fragment=parts.find(p=>p.includes('data-cbpm-section="'+id+'"'));
+  assert.match(fragment,/data-essence-divider-height="80"/);assert.match(fragment,/data-essence-divider-tone="forest"/);
+  assert.ok(!fragment.includes('essence-divider-ornament'));
+  assert.match(parts.find(p=>p.includes('data-cbpm-section="home-furniture"')),/data-essence-section-background="sage"/);
+  const pub=renderDynamicSite({site:s,page:'home',locale}).html;
+  assert.doesNotThrow(()=>preparePublicTextPage(s,'home',locale,pub));
+  assert.match(pub,/data-essence-divider-height="80"/);
+ }
+ s=applyEditorCommand(s,{action:'section:duplicate',pageId:'home',id}).site;
+ assert.equal(home(s).sections.find(x=>x.id===id+'-copy-1').enabled,false);
+ s=update(s,id,'enabled',false);assert.ok(!renderDynamicSite({site:s,page:'home',locale:'no',annotate:true}).html.includes('data-cbpm-section="'+id+'"'));
+ s=applyEditorCommand(s,{action:'section:delete',pageId:'home',id}).site;
+ s=update(s,'home-furniture','sectionBackground','');assert.equal(home(s).sections.find(x=>x.id==='home-furniture').sectionBackground,undefined);
+ assert.deepEqual(site,original);
+}));
+test('invalid config is rejected and old template capability is absent',()=>run(()=>{
+ const result=add(site),id=result.selection.sectionId,s=result.site;
+ for(const [field,value] of [['dividerHeight','500'],['dividerTone','red;display:none'],['dividerDecoration','true'],['sectionBackground','white']])assert.throws(()=>update(s,id,field,value));
+ assert.throws(()=>update(s,'home-furniture','dividerTone','olive'));
+ assert.throws(()=>update(s,'home-hero','sectionBackground','white'));
+ assert.throws(()=>update(s,'home-services','sectionBackground','white'));
+ assert.throws(()=>applyEditorCommand(s,{action:'section:add',pageId:'about',type:'divider'}));
+ assert.throws(()=>withTemplateRenderer({...desc,sectionPresentation:undefined},()=>add(site)));
+ const malformed=structuredClone(s);home(malformed).sections.find(x=>x.id===id).dividerHeight='1;display:none';
+ assert.equal(validateSiteProject(malformed,{root}).ok,false);
+}));
+test('existing WSET command pipeline and localised labels retained',()=>{
+ const ui=readFileSync('designer/ui/app.js','utf8'),dict=readFileSync('designer/ui/app-i18n.js','utf8');
+ for(const name of ['Seksjonsskille','Seksjonsbakgrunn','Vis dekorasjon','Høyde','Olivengrønn','Mørkegrønn','Lys olivengrønn','Gull','Hvit','Krem','Sand','Malens standard'])assert.ok(dict.includes('"'+name+'"'),name);
+ assert.ok(ui.includes("sectionPresentationPanel(p,s)"));assert.ok(ui.includes("home.section-presentation"));
+ assert.ok(ui.includes("action==='section:update'"));
+});

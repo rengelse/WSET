@@ -1,0 +1,1 @@
+{"schema":"wset-program-module-v1","id":"password-vault","version":"1.0.1","contractVersion":1,"adapter":"wset-password-vault-v1","scope":"application","deployment":"local-only"}

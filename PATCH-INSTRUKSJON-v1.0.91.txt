@@ -1,0 +1,16 @@
+WSET v1.0.91 – Publication Manifest Lifecycle Reliability
+========================================================
+Kildekodeoppdatering fra v1.0.90 til v1.0.91.
+
+FULL SOURCE: Inneholder hele programkilden og kan brukes som grunnlag for en ny bygging.
+SOURCE PATCH: Inneholder kun nye/endrede kildefiler fra v1.0.90.
+
+Bruk SOURCE PATCH kun på en uendret v1.0.90-kildekopi. Steng WSET før du oppdaterer,
+behold egen kildekodebackup og pakk ut med samme mappestruktur slik at filene erstattes.
+
+Dette er ikke et installasjonsprogram. Etter kildekodeoppdatering bygges WSET på vanlig
+måte. Importerte nettsidemaler og Website Analytics v1.4.0 endres ikke.
+
+Rettelsen gjelder rekkefølgen mellom PHP-møbelsider, ZIP-manifest og Website Security.
+Ved manuell testing: aktiver Analytics/møbelside og generer nettstedet, kontroller at
+01-WWW.zip og 02-UTENFOR-WWW.zip opprettes uten manifest-avvik.

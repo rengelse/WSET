@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: a normal verified read pins the server target; missing website manifest no longer blocks register
+ok 1 - a normal verified read pins the server target; missing website manifest no longer blocks register
+  ---
+  duration_ms: 29.425529
+  type: 'test'
+  ...
+# Subtest: empty folder: approve multiple new properties then directly publish exact selected XML, not website
+ok 2 - empty folder: approve multiple new properties then directly publish exact selected XML, not website
+  ---
+  duration_ms: 86.957641
+  type: 'test'
+  ...
+# Subtest: direct publication rejects unrelated local changes, concurrent remote changes and operator edits
+ok 3 - direct publication rejects unrelated local changes, concurrent remote changes and operator edits
+  ---
+  duration_ms: 23.65796
+  type: 'test'
+  ...
+# Subtest: mixed queue selects price/facts/new/missing across pages, updates images and facts without description loss
+ok 4 - mixed queue selects price/facts/new/missing across pages, updates images and facts without description loss
+  ---
+  duration_ms: 76.729196
+  type: 'test'
+  ...
+# Subtest: rejected local listing may return to queue, without being published
+ok 5 - rejected local listing may return to queue, without being published
+  ---
+  duration_ms: 39.45599
+  type: 'test'
+  ...
+# Subtest: bulk policy blocks ambiguous duplicates, stale drafts, restricted rows, manual image and price overrides
+ok 6 - bulk policy blocks ambiguous duplicates, stale drafts, restricted rows, manual image and price overrides
+  ---
+  duration_ms: 0.272931
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 380.49105

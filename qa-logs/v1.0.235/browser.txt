@@ -1,0 +1,2 @@
+PASS: development register, grouping, editing, classification, assignment, grid and responsive renderer with actual projection / simulated IPC.
+PASS: existing property operation queue.

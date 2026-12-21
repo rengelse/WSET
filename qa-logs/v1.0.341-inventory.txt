@@ -1,0 +1,9 @@
+Aktiv pakke: 306 Node-testfiler. 193 separate nettleserskript; 44 andre skript/hjelpefiler. Ingen automatisk ekskludering av feilende filer.
+{
+  active: 172,
+  'fixture-dependent': 100,
+  'revised-contract-v276': 5,
+  'review-required': 17,
+  revised: 12
+}
+PASS: source inventory and builder config

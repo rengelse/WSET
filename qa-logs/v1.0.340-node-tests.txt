@@ -1,0 +1,243 @@
+TAP version 13
+# Subtest: all three placements independent, whole header is a single explicit global operation
+not ok 1 - all three placements independent, whole header is a single explicit global operation
+  ---
+  duration_ms: 1.216824
+  type: 'test'
+  location: '/tmp/w340/tests/brand-placement-v1.0.132.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w340/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: quick logo catalog does not confuse placement or omit footer references
+not ok 2 - quick logo catalog does not confuse placement or omit footer references
+  ---
+  duration_ms: 2.031433
+  type: 'test'
+  location: '/tmp/w340/tests/brand-placement-v1.0.132.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w340/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: built-in renderer selects light/dark and footer independently on all visible pages and active languages
+not ok 3 - built-in renderer selects light/dark and footer independently on all visible pages and active languages
+  ---
+  duration_ms: 0.247923
+  type: 'test'
+  location: '/tmp/w340/tests/brand-placement-v1.0.132.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w340/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: SMTP: validates multiple hosts without provider hardcoding
+ok 4 - SMTP: validates multiple hosts without provider hardcoding
+  ---
+  duration_ms: 3.993771
+  type: 'test'
+  ...
+# Subtest: SMTP: private config is a PHP array outside public project, with complete fields
+ok 5 - SMTP: private config is a PHP array outside public project, with complete fields
+  ---
+  duration_ms: 3.318052
+  type: 'test'
+  ...
+# Subtest: SMTP: per-project secrets stay encrypted, isolated and deletable
+ok 6 - SMTP: per-project secrets stay encrypted, isolated and deletable
+  ---
+  duration_ms: 44.198992
+  type: 'test'
+  ...
+# Subtest: SMTP: editor and UI settings do not include password in project JSON
+ok 7 - SMTP: editor and UI settings do not include password in project JSON
+  ---
+  duration_ms: 37.169034
+  type: 'test'
+  ...
+# Subtest: v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+ok 8 - v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+  ---
+  duration_ms: 118.498513
+  type: 'test'
+  ...
+# Subtest: WSET accepts v0.4.11 and retains previous compatible server versions
+ok 9 - WSET accepts v0.4.11 and retains previous compatible server versions
+  ---
+  duration_ms: 117.638675
+  type: 'test'
+  ...
+# Subtest: a real source change makes automatic WSET feed due without waiting for the old interval
+ok 10 - a real source change makes automatic WSET feed due without waiting for the old interval
+  ---
+  duration_ms: 1.407742
+  type: 'test'
+  ...
+# Subtest: both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+ok 11 - both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+  ---
+  duration_ms: 48.516571
+  type: 'test'
+  ...
+# Subtest: public JSON remains parseable even with a PHP deprecation logged during response generation
+ok 12 - public JSON remains parseable even with a PHP deprecation logged during response generation
+  ---
+  duration_ms: 247.305304
+  type: 'test'
+  ...
+# Subtest: one presentation renderer for the operational overview, editing overview, property, content and diagnostics
+ok 13 - one presentation renderer for the operational overview, editing overview, property, content and diagnostics
+  ---
+  duration_ms: 26.062731
+  type: 'test'
+  ...
+# Subtest: overview palette roles are stable and independent of filter selection
+ok 14 - overview palette roles are stable and independent of filter selection
+  ---
+  duration_ms: 3.785196
+  type: 'test'
+  ...
+# Subtest: text and action attributes are escaped; disabled and routing preserved
+ok 15 - text and action attributes are escaped; disabled and routing preserved
+  ---
+  duration_ms: 12.187954
+  type: 'test'
+  ...
+# Subtest: read-only diagnostics preserve progress, omit nonfinite progress, adapt long text
+ok 16 - read-only diagnostics preserve progress, omit nonfinite progress, adapt long text
+  ---
+  duration_ms: 0.966728
+  type: 'test'
+  ...
+# Subtest: dynamic publication status IDs are preserved
+ok 17 - dynamic publication status IDs are preserved
+  ---
+  duration_ms: 0.74937
+  type: 'test'
+  ...
+# Subtest: F53 actual register verify handler writes a measured success and failed attempt; cancelled operations do not produce success
+not ok 18 - F53 actual register verify handler writes a measured success and failed attempt; cancelled operations do not produce success
+  ---
+  duration_ms: 244.238369
+  type: 'test'
+  location: '/tmp/w340/tests/property-settings-v270.test.mjs:10:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(start>=0&&end>start)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    extract (file:///tmp/w340/tests/property-settings-v270.test.mjs:9:187)
+    TestContext.<anonymous> (file:///tmp/w340/tests/property-settings-v270.test.mjs:10:197)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: F53 actual PHP status handler records gateway failure before status request, and success without feed acquisition or provisioning
+not ok 19 - F53 actual PHP status handler records gateway failure before status request, and success without feed acquisition or provisioning
+  ---
+  duration_ms: 29.061712
+  type: 'test'
+  location: '/tmp/w340/tests/property-settings-v270.test.mjs:11:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(start>=0&&end>start)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    extract (file:///tmp/w340/tests/property-settings-v270.test.mjs:9:187)
+    TestContext.<anonymous> (file:///tmp/w340/tests/property-settings-v270.test.mjs:11:387)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: F53 status checks never suppress actual server feed events in connection history
+ok 20 - F53 status checks never suppress actual server feed events in connection history
+  ---
+  duration_ms: 47.928764
+  type: 'test'
+  ...
+# Subtest: F51 actual save handler attempts existing server connection without provisioning for local mode; local offline save remains independent
+not ok 21 - F51 actual save handler attempts existing server connection without provisioning for local mode; local offline save remains independent
+  ---
+  duration_ms: 18.916066
+  type: 'test'
+  location: '/tmp/w340/tests/property-settings-v270.test.mjs:13:1'
+  failureType: 'testCodeFailure'
+  error: 'fn is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w340/tests/property-settings-v270.test.mjs:13:1455)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: rc40 new company fields are optional and survive project JSON without touching other data
+ok 22 - rc40 new company fields are optional and survive project JSON without touching other data
+  ---
+  duration_ms: 43.692092
+  type: 'test'
+  ...
+# Subtest: rc40 existing branding, contact, privacy and assistant contracts preserved
+ok 23 - rc40 existing branding, contact, privacy and assistant contracts preserved
+  ---
+  duration_ms: 19.764655
+  type: 'test'
+  ...
+# Subtest: rc40 SEO uses existing language catalogue and guards manually edited target
+not ok 24 - rc40 SEO uses existing language catalogue and guards manually edited target
+  ---
+  duration_ms: 3.585846
+  type: 'test'
+  location: '/tmp/w340/tests/settings-workspace-rc40.test.mjs:12:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w340/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 17
+# fail 7
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1782.516397

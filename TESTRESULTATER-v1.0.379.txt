@@ -1,0 +1,23 @@
+WSET v1.0.379 – Translation Performance & Configuration Restoration
+17.12.2026. Release candidate – lokal verifikasjon, ikke full Windows/produksjonsakseptanse.
+
+FULL REGRESJON (samme aktive historiske MAL 1.0.110 fixture som v1.0.378)
+                                  v1.0.378  v1.0.379
+Node-testfiler                         335       336
+Testresultater                        2131      2137
+Bestått                               1768      1774
+Feil                                    74        74
+Hoppet over                            289       289
+Sammenlignet etter testfil/navn/nivå/forekomst: ingen eksisterende statusendringer, ingen fjernede tester, seks nye tester bestått. Første løp hadde tre nye-versjonslabel-feil, korrigert og alle tre bestått i endelig full løp. Full suite avsluttes fortsatt med feil pga de 74 eksisterende avvikene (SEC-WP06). Disse er ikke lukket i denne arbeidsoppgaven.
+Målrettet regresjon (7 filer, faktisk MAL 1.0.115, faktisk Translation Engine 1.0.1 kildearkiv, test-signert Security 1.12.0): 33/33 bestått, 0 feil, 0 skip.
+Pakkeinventar og testinventar bestått. Windows npm run dist, faktisk Electron/nettleser og faktisk lokal Ollama/GPU, lisensserver og webhotell ikke testet i dette miljøet. Ingen live endringer.
+
+Seks nye tester:
+- 29 tekster, 3 batcher, initial/final autoritativ språkregisterlast; eksisterende motorvindu tillatt/avvist som konfigurert.
+- Stopper etter aktiv tekst og navigation flush venter på commit; fem resultater bevart.
+- Motorfeil etter seks vellykkede tekster; buffer commit, feilfelt ikke fylt.
+- Reell backend: batch gir identiske data/status som individuelle kommandoer, manuell verdi bevart, stale expected/source avvist atomisk.
+- Reell test-signert sikkerhetsmodul 1.12.0, lokalt simulert ordinær ULM-distribusjon: begge signaturlag, kontrollsum, import, aktivering; usignert kilde og ugyldig distribusjonssignatur avvist. Tidligere gyldig modul beholdes. Alle 18 modulkildefiler byte-identiske med v1.12.0-kildeutgivelsen.
+- 1107 tekster via UI-harness: 1107 eksisterende motoranrop (simulert svar), 93 batch-commits, initial og sluttregistrering per språk, samtlige felt skrevet. 91,6 % færre prosjektkommandoer. Ikke mål på GPU-hastighet.
+
+Ingen MAL-, Translation Engine-, Security-, Property Service- eller License Server-endringer. Eksisterende rettigheter beholdt. Sikkerhetens FULL-SOURCE-UNSIGNED.zip er ikke installasjonsklar; lokal avvisning: Ikke tillatt fil i prosjekt-ZIP: LOCAL-TEST-LOG.txt. Signert pakke består i kontrollert test; faktisk produksjonsfeil krever konkret feilmelding. Se utgivelsesnotat i ZIP, inkludert signeringsprosedyre. Ingen testnøkler/pakker inkludert.

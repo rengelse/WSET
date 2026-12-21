@@ -1,0 +1,2 @@
+WSET v1.0.133 – Universal Module Document Management
+Oppdater WSET først, importer Privacy-Cookie-Consent-v1.3.0-MODULE.zip og velg den nye versjonen. Godkjenn den nye utgiveren og forhåndsvisningsversjonen via ordinær WSET-flyt. Behold eksisterende prosjekter, moduler og nettmaler. Bygg med npm run dist i en ren kildekodemappe.

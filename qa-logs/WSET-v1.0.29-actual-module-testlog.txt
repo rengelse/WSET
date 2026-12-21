@@ -1,0 +1,1 @@
+PASS: actual Translation Engine and Smart Assistant ZIPs; explicit activation, retained settings, single text/content runtime, independent website module, clearing blocks translation; simulated provider.

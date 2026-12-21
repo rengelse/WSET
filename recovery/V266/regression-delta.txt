@@ -1,0 +1,10 @@
+Nye avvik (eldre kontrakter som forventer sperre ved metodeavvik/oppdateringsbehov):
+F28 production top-level queue helper uses actual crypt binding; authenticated cold queue works without local XML
+WP03 cold queue reads verified server feed despite refresh
+WP03 cold queue reads verified server feed despite method
+WP03 missing publication capability is not a read prohibition
+F01/F03 queue preserves validated rows and config: refresh
+F01/F03 queue preserves validated rows and config: method
+
+Tidligere avvik som ikke forekommer:
+

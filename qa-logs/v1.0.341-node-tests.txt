@@ -1,0 +1,166 @@
+TAP version 13
+# Subtest: v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+ok 1 - v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+  ---
+  duration_ms: 41.976513
+  type: 'test'
+  ...
+# Subtest: WSET accepts v0.4.11 and retains previous compatible server versions
+ok 2 - WSET accepts v0.4.11 and retains previous compatible server versions
+  ---
+  duration_ms: 30.478744
+  type: 'test'
+  ...
+# Subtest: a real source change makes automatic WSET feed due without waiting for the old interval
+ok 3 - a real source change makes automatic WSET feed due without waiting for the old interval
+  ---
+  duration_ms: 0.984377
+  type: 'test'
+  ...
+# Subtest: both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+ok 4 - both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+  ---
+  duration_ms: 6.434905
+  type: 'test'
+  ...
+# Subtest: public JSON remains parseable even with a PHP deprecation logged during response generation
+ok 5 - public JSON remains parseable even with a PHP deprecation logged during response generation
+  ---
+  duration_ms: 27.572935
+  type: 'test'
+  ...
+# Subtest: own agent ID: opt-in only, strict validation, backward-compatible overlay and public detail only
+ok 6 - own agent ID: opt-in only, strict validation, backward-compatible overlay and public detail only
+  ---
+  duration_ms: 25.233102
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 7 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 8.091064
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 8 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 414.633167
+  type: 'test'
+  ...
+# Subtest: SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+ok 9 - SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+  ---
+  duration_ms: 256.054198
+  type: 'test'
+  ...
+# Subtest: SEO publication engine is explicitly approved, packaged and loadable from staged files
+ok 10 - SEO publication engine is explicitly approved, packaged and loadable from staged files
+  ---
+  duration_ms: 170.276912
+  type: 'test'
+  ...
+# Subtest: Property Service integration files are explicitly approved and staged; missing or unexpected files fail closed
+ok 11 - Property Service integration files are explicitly approved and staged; missing or unexpected files fail closed
+  ---
+  duration_ms: 147.799336
+  type: 'test'
+  ...
+# Subtest: Global KPI component is explicitly approved and included in the builder file list
+ok 12 - Global KPI component is explicitly approved and included in the builder file list
+  ---
+  duration_ms: 5.769049
+  type: 'test'
+  ...
+# Subtest: clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+ok 13 - clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+  ---
+  duration_ms: 2.921182
+  type: 'test'
+  ...
+# Subtest: reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+ok 14 - reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+  ---
+  duration_ms: 0.987772
+  type: 'test'
+  ...
+# Subtest: actual manager uses the verified transport and refuses wrong profile
+ok 15 - actual manager uses the verified transport and refuses wrong profile
+  ---
+  duration_ms: 38.276697
+  type: 'test'
+  ...
+# Subtest: worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+ok 16 - worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+  ---
+  duration_ms: 0.95371
+  type: 'test'
+  ...
+# Subtest: no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+ok 17 - no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+  ---
+  duration_ms: 0.742118
+  type: 'test'
+  ...
+# Subtest: upgrade does not require adapter; known active tasks still block
+ok 18 - upgrade does not require adapter; known active tasks still block
+  ---
+  duration_ms: 0.542445
+  type: 'test'
+  ...
+# Subtest: pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.12
+ok 19 - pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.12
+  ---
+  duration_ms: 158.567511
+  type: 'test'
+  ...
+# Subtest: SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+ok 20 - SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+  ---
+  duration_ms: 2.890235
+  type: 'test'
+  ...
+# Subtest: clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+ok 21 - clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+  ---
+  duration_ms: 45.136478
+  type: 'test'
+  ...
+# Subtest: rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 22 - rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 69.254279
+  type: 'test'
+  ...
+# Subtest: rentals older runtime is rejected explicitly, not silently used to save drafts
+ok 23 - rentals older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 29.071574
+  type: 'test'
+  ...
+# Subtest: furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 24 - furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 78.149972
+  type: 'test'
+  ...
+# Subtest: furniture older runtime is rejected explicitly, not silently used to save drafts
+ok 25 - furniture older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 1.900981
+  type: 'test'
+  ...
+# Subtest: own property draft endpoint accepts empty private content; publication validation remains strict
+ok 26 - own property draft endpoint accepts empty private content; publication validation remains strict
+  ---
+  duration_ms: 37.454065
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1090.177028

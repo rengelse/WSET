@@ -1,0 +1,5 @@
+WSET v1.0.296 – Native Data Ownership & Legacy Write Elimination
+UPDATE applies to the exact v1.0.294 FULL SOURCE (v1.0.295 was audit only).
+Extract over a clean source tree. No files removed. Back up source and project first.
+See RELEASE-v1.0.296.md for scope, limitations, test results and development installation.
+No changes required to MAL-12 v1.0.96, Property Service v0.4.5 or database.

@@ -1,0 +1,25 @@
+--- new ---
+PASS: SVG flags, compact toolbar, identical listing cards and gallery dimensions, modal import/order/type/close, floorplan modal, draft deletion failure/success, new discard, published discard without writes. Simulated IPC.
+--- own ---
+PASS: WYSIWYG modal, cancel, manual translation, selected agent, save/reopen/default and real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+--- pub ---
+PASS: actual PHP-normalized MediaELX fixture, detail data and tab routing; drag and persistence, equal heights, unchanged KPI, explicit publish with revision conflict, preview and cancel no writes, New and Used queues. Simulated IPC.
+--- agent ---
+PASS: published own agent assignment explicitly committed, revision/identity/media retained, reopened. Simulated IPC.
+--- reg ---
+PASS: WYSIWYG modal, cancel, manual translation, selected agent, save/reopen/default and real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+--- split ---
+PASS: rental and furniture published/pending details use correct snapshots; shared keyboard resize, remembered width, edit ID and revision, close, no writes.
+--- old ---
+PASS: real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+--- test inventory ---
+Aktiv pakke: 306 Node-testfiler. 198 separate nettleserskript; 44 andre skript/hjelpefiler. Ingen automatisk ekskludering av feilende filer.
+{
+  active: 172,
+  'fixture-dependent': 100,
+  'revised-contract-v276': 5,
+  'review-required': 17,
+  revised: 12
+}
+--- build inventory ---
+Build inventory OK

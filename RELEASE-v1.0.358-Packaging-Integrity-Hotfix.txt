@@ -1,0 +1,41 @@
+WSET v1.0.358 – Packaging Integrity Hotfix
+2026-12-17
+
+Baseline: WSET v1.0.357 (Translation Controls Refinement).
+User-reported Windows npm run dist fails before building because
+designer/runtime/property-service-upgrade-v0413.tar.gz was omitted from the
+explicit build/app-files.json inventory despite being an approved bundled
+runtime archive introduced in v1.0.356.
+
+Fix: Add only that exact existing archive to the explicit allowlist. Preserve
+all six upgrade archives byte-for-byte, their pinned hashes, the exact
+source inventory check, the afterPack inventory check, license checks, and
+the separate service upgrade flow. No rule or security check bypassed.
+
+Production changes: build/app-files.json plus application version metadata.
+No translation functionality, CSS, services, MAL, data or architecture changes.
+MAL-12 v1.0.105 remains current; existing Property Service and Translation Engine
+remain unchanged. No server update required.
+
+Tests:
+- Reproduced original error with original source inventory.
+- Actual electron-builder CJS configuration now loads successfully.
+- npm run test:packaging: 32 passed, 0 failed, 0 skipped.
+- Focused native runtime + translation integrity regression: 28 passed, 0 failed.
+- New packaging regression stages the exact builder file list and exercises all
+  six existing upgrade archives with their actual pinned checksum validation.
+  Missing archive, tampered archive and unapproved archive are rejected.
+- Two older standalone tests adjusted to current native architecture:
+  accept only explicitly manifested PHP service installation assets in the two
+  native runtime directories (no website PHP); inspect rendered property HTML
+  rather than inert locale registry JSON for absence of demo listings. No
+  production validation or inventory restrictions weakened.
+- Actual Windows installer/NSIS compilation not run in this environment;
+  node_modules and Windows build tooling unavailable. Run npm run dist on
+  the existing Windows development machine to confirm full installer creation.
+
+Install: use the updated complete WSET source package; run existing
+npm run dist, no licensing change. For an immediate v1.0.357 local build only,
+add the exact archive path in build/app-files.json next to the v0412 entry
+and run the existing build command. Do not delete the archive or disable
+any verification.

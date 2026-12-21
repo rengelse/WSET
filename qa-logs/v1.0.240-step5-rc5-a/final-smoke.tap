@@ -1,0 +1,35 @@
+TAP version 13
+# Subtest: access mode unlock and lock while property job pending; transition still guarded
+ok 1 - access mode unlock and lock while property job pending; transition still guarded
+  ---
+  duration_ms: 1.531618
+  type: 'test'
+  ...
+# 20 projections of 10000 rows (VM, includes serialization): 7.0 ms
+# Subtest: real feed snapshot includes all rows including rejected; local projection matches existing queue filters
+ok 2 - real feed snapshot includes all rows including rejected; local projection matches existing queue filters
+  ---
+  duration_ms: 140.816419
+  type: 'test'
+  ...
+# Subtest: 10,000 rows remain available and filter/page locally without server calls
+ok 3 - 10,000 rows remain available and filter/page locally without server calls
+  ---
+  duration_ms: 21.222776
+  type: 'test'
+  ...
+# Subtest: UI filter routes never call refreshQueue, register filters request view-only; duplicate footer meter removed
+ok 4 - UI filter routes never call refreshQueue, register filters request view-only; duplicate footer meter removed
+  ---
+  duration_ms: 6.043526
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 241.514717

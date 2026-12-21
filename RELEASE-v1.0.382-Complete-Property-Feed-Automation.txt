@@ -1,0 +1,39 @@
+WSET v1.0.382 – Complete Property Feed Automation
+18.12.2026 – development candidate, server acceptance pending.
+Baseline WSET 1.0.381; Property Service 0.4.17; MAL-12 1.0.115.
+
+Server: 0.4.18. New per-feed policy settings stored in automation_json.
+Automatic price reductions add a timed badge when explicitly enabled; a
+separate ownership marker protects manually assigned badges. A scheduled
+worker expires automatic badges, and the public projection checks expiry.
+The automatic price receipt includes actual old/new prices and currency.
+Specifications and media are selectively accepted against the current
+source snapshot and category revision. Existing source identity, rights,
+visibility, manual field locks, localized text, agent selection and manually
+edited galleries are preserved. Free-text highlights / translations remain
+in manual review when supplier text changes. An additive uploaded gallery
+can be merged when its source items remain unchanged; otherwise the entire
+explicit media override remains protected. Valid new/reclassified images can
+be published; absent source images are only automatically removed with
+confirmed complete feed coverage. All currently implemented supplier parsers
+report unknown coverage, so removals remain in the import queue for review.
+This is deliberate fail-closed behavior, not a claim of complete provider
+coverage. Error/status summaries are included in import history.
+No new external service or replacement translation engine.
+
+Deployment (after testing on a copy of the existing database):
+1. Back up site, project and database. Pause both Property Service cron tasks,
+   close other clients. Upgrade 0.4.17 to 0.4.18 via WSET Server Manager or
+   the enclosed SSH upgrade kit. A fresh install uses the new schema.
+2. Install WSET v1.0.382; verify service version and both worker tasks.
+3. Import/update active MAL-12 1.0.116 through existing template workflow and
+   publish once to activate its new badge display. No further website
+   distribution is required for future feed changes.
+4. Enable settings per active supplier and category. Re-enable cron.
+   Test with simulator: reduction, increase, expiration, changed beds/area,
+   valid floorplan, omitted/corrupt media, manual override and restrictions.
+
+IMPORTANT: PHP/MariaDB and Windows/Electron not available in local executor.
+PHP fixture, actual schema migration, real server transaction, website render
+and live automation are NOT verified. Do not treat the candidate as a
+production acceptance or deploy directly without a staging test.

@@ -1,0 +1,1 @@
+PASS: nine original pages visible; all core pages enabled (mock IPC).

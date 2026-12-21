@@ -1,4 +1,5 @@
 /** Version precedence for the existing v1 descriptor grammar. No archive code is executed. */
+import {compatibleLayoutUpdate} from './template-layout-contract.mjs';
 import {validateTemplateDescriptor} from './template-contract.mjs';
 const numeric=/^\d+$/;
 function parse(version){
@@ -24,10 +25,11 @@ export function templateVersionStatus(template,catalogue){
  const entries=(catalogue.items||[]).filter(same).sort((a,b)=>compareTemplateVersions(b.template.templateVersion,a.template.templateVersion)||cmp(a.template.templateVersion,b.template.templateVersion));
  const conflicts=(catalogue.conflicts||[]).filter(same);
  const newer=e=>compareTemplateVersions(e.template.templateVersion,template.templateVersion)>0;
- const available=entries.filter(newer),blocked=conflicts.filter(newer),unsupported=available.filter(e=>!e.supported);
+ const sameProfile=e=>compatibleLayoutUpdate(template,e.template);
+ const available=entries.filter(newer),blocked=conflicts.filter(newer),unsupported=available.filter(e=>!e.supported||!sameProfile(e));
  // Equal precedence with a different version string is ambiguous: do not recommend either.
  const all=[...entries,...conflicts];const ambiguous=e=>all.some(x=>x.template.templateVersion!==e.template.templateVersion&&compareTemplateVersions(x.template.templateVersion,e.template.templateVersion)===0);
- const recommended=available.find(e=>e.supported&&!ambiguous(e));
+ const recommended=available.find(e=>e.supported&&sameProfile(e)&&!ambiguous(e));
  const exact=entries.some(e=>e.template.templateVersion===template.templateVersion);
  const exactConflict=conflicts.some(e=>compareTemplateVersions(e.template.templateVersion,template.templateVersion)===0)||entries.some(e=>e.template.templateVersion!==template.templateVersion&&compareTemplateVersions(e.template.templateVersion,template.templateVersion)===0);
  let status='current';
@@ -36,9 +38,10 @@ export function templateVersionStatus(template,catalogue){
  else if(blocked.length||exactConflict||available.some(ambiguous))status='conflict';
  else if(unsupported.length)status='unsupported';
  else if(!exact)status=entries.length&&entries.every(e=>compareTemplateVersions(e.template.templateVersion,template.templateVersion)<0)?'ahead':'not-in-library';
- return {status,installed:template.templateVersion,latest:summary(entries[0]),recommended:catalogue.complete===false?null:summary(recommended),versions:entries.length,newerKeys:catalogue.complete===false?[]:available.filter(e=>e.supported&&!ambiguous(e)).map(e=>e.key),exact,exactConflict,newerConflicts:blocked.map(e=>e.template.templateVersion),newerUnsupported:unsupported.map(e=>e.template.templateVersion)};
+ return {status,installed:template.templateVersion,latest:summary(entries[0]),recommended:catalogue.complete===false?null:summary(recommended),versions:entries.length,newerKeys:catalogue.complete===false?[]:available.filter(e=>e.supported&&sameProfile(e)&&!ambiguous(e)).map(e=>e.key),exact,exactConflict,newerConflicts:blocked.map(e=>e.template.templateVersion),newerUnsupported:unsupported.map(e=>e.template.templateVersion)};
 }
 export function assertTemplateUpdate(source,target){
  if(source.id!==target.id||source.engine!==target.engine||source.contractVersion!==target.contractVersion)throw Error('Oppdatering krever samme mal-ID, motor og kontrakt.');
+ if(!compatibleLayoutUpdate(source,target))throw Error('Oppdatering kan ikke bytte rendererprofil for samme mal-ID. Bruk separat malidentitet.');
  if(compareTemplateVersions(target.templateVersion,source.templateVersion)<=0)throw Error('Velg en nyere malversjon. Bruk Tilbakefør mal for tidligere versjoner.');
 }

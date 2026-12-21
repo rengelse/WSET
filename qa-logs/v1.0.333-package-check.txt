@@ -1,0 +1,1 @@
+Baseline file comparison: only property-manager.js, index.html and package.json changed among existing files. No runtime, parser, CSS, or public API changes. Inventory files present. UPDATE overlay equals FULL SOURCE by SHA-256.

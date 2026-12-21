@@ -1,0 +1,3 @@
+designer/core/property-developments.mjs
+designer/core/property-markings.mjs
+designer/core/property-parse-cache.mjs

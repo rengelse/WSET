@@ -1,0 +1,402 @@
+TAP version 13
+# (node:11081) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 1 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 280.596594
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 2 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 116.767133
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 3 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 80.791145
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 4 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 38.213836
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 5 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 50.058188
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 6 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 80.048094
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 7 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 91.071148
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 8 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 74.939014
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 9 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 97.58037
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 10 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 84.911322
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 11 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 83.250837
+  type: 'test'
+  ...
+# Subtest: Dashboard summarizes saved data and exposes no brand credentials or full site
+ok 12 - Dashboard summarizes saved data and exposes no brand credentials or full site
+  ---
+  duration_ms: 34.911432
+  type: 'test'
+  ...
+# Subtest: Local admin information persists and register rebuild does not modify website
+ok 13 - Local admin information persists and register rebuild does not modify website
+  ---
+  duration_ms: 48.405275
+  type: 'test'
+  ...
+# Subtest: Dashboard updates are validated, scoped to known ID, serialized
+ok 14 - Dashboard updates are validated, scoped to known ID, serialized
+  ---
+  duration_ms: 43.249278
+  type: 'test'
+  ...
+# Subtest: Covers use saved local raster only and reject traversal, links and non-images
+ok 15 - Covers use saved local raster only and reject traversal, links and non-images
+  ---
+  duration_ms: 22.300897
+  type: 'test'
+  ...
+# Subtest: Malformed site is flagged without failing entire dashboard
+ok 16 - Malformed site is flagged without failing entire dashboard
+  ---
+  duration_ms: 20.213322
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01 project cover and local metadata excluded from export
+ok 17 - Actual Mal 01 project cover and local metadata excluded from export # SKIP
+  ---
+  duration_ms: 0.187082
+  type: 'test'
+  ...
+# Subtest: Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+ok 18 - Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+  ---
+  duration_ms: 76.144203
+  type: 'test'
+  ...
+# Subtest: Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+ok 19 - Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+  ---
+  duration_ms: 37.789544
+  type: 'test'
+  ...
+# Subtest: Failed or ineffective recycle operation never falls back to permanent removal
+ok 20 - Failed or ineffective recycle operation never falls back to permanent removal
+  ---
+  duration_ms: 33.874657
+  type: 'test'
+  ...
+# Subtest: Duplicate identity blocks deletion
+ok 21 - Duplicate identity blocks deletion
+  ---
+  duration_ms: 26.589614
+  type: 'test'
+  ...
+# Subtest: Reject project with linked project directory before trash
+ok 22 - Reject project with linked project directory before trash
+  ---
+  duration_ms: 12.583879
+  type: 'test'
+  ...
+# Subtest: Actual template project can be deleted and restored from simulated recycle bin without changing template
+ok 23 - Actual template project can be deleted and restored from simulated recycle bin without changing template # SKIP
+  ---
+  duration_ms: 0.153652
+  type: 'test'
+  ...
+# Subtest: Default progress, applicable checkpoints, approval and stale validation
+ok 24 - Default progress, applicable checkpoints, approval and stale validation
+  ---
+  duration_ms: 3.535625
+  type: 'test'
+  ...
+# Subtest: Invalid fields rejected; approval date changes only on approval transition
+ok 25 - Invalid fields rejected; approval date changes only on approval transition
+  ---
+  duration_ms: 0.512363
+  type: 'test'
+  ...
+# Subtest: Local project lifecycle survives registry rebuild; metadata updates do not erase history
+ok 26 - Local project lifecycle survives registry rebuild; metadata updates do not erase history
+  ---
+  duration_ms: 88.065141
+  type: 'test'
+  ...
+# Subtest: Export, property transfer and failed website transfer are not successful website publication
+ok 27 - Export, property transfer and failed website transfer are not successful website publication
+  ---
+  duration_ms: 25.132255
+  type: 'test'
+  ...
+# Subtest: Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+ok 28 - Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+  ---
+  duration_ms: 0.546234
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP
+ok 29 - Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP # SKIP
+  ---
+  duration_ms: 0.098699
+  type: 'test'
+  ...
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+ok 30 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 160.232253
+  type: 'test'
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+ok 31 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 92.304058
+  type: 'test'
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+ok 32 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 221.394206
+  type: 'test'
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+ok 33 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 24.490146
+  type: 'test'
+  ...
+# Subtest: Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+ok 34 - Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+  ---
+  duration_ms: 56.358391
+  type: 'test'
+  ...
+# Subtest: Duplicate native ID is not auto-reassigned; missing registered website file is reported
+ok 35 - Duplicate native ID is not auto-reassigned; missing registered website file is reported
+  ---
+  duration_ms: 57.538661
+  type: 'test'
+  ...
+# Subtest: Legacy task migration preserves raw fields, survives new workspace and retains old source
+ok 36 - Legacy task migration preserves raw fields, survives new workspace and retains old source
+  ---
+  duration_ms: 161.399274
+  type: 'test'
+  ...
+# Subtest: Browser legacy import is additive, migrated task list wins including empty list
+ok 37 - Browser legacy import is additive, migrated task list wins including empty list
+  ---
+  duration_ms: 28.344132
+  type: 'test'
+  ...
+# Subtest: Task writes are scoped, malformed existing task file is not overwritten
+ok 38 - Task writes are scoped, malformed existing task file is not overwritten
+  ---
+  duration_ms: 60.381502
+  type: 'test'
+  ...
+# Subtest: Symlink task data is rejected and external data unchanged
+ok 39 - Symlink task data is rejected and external data unchanged
+  ---
+  duration_ms: 22.389586
+  type: 'test'
+  ...
+# Subtest: Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+ok 40 - Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+  ---
+  duration_ms: 79.34331
+  type: 'test'
+  ...
+# Subtest: Task changes do not change website publication fingerprint
+ok 41 - Task changes do not change website publication fingerprint
+  ---
+  duration_ms: 63.368063
+  type: 'test'
+  ...
+# Subtest: Restore folder preserves identity and tasks; copy receives a different identity
+ok 42 - Restore folder preserves identity and tasks; copy receives a different identity
+  ---
+  duration_ms: 106.211054
+  type: 'test'
+  ...
+# Subtest: Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+ok 43 - Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+  ---
+  duration_ms: 187.384279
+  type: 'test'
+  ...
+# Subtest: Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+ok 44 - Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+  ---
+  duration_ms: 142.537
+  type: 'test'
+  ...
+# Subtest: v1.0.84 creates a clean workspace without importing obsolete external projects or modules
+ok 45 - v1.0.84 creates a clean workspace without importing obsolete external projects or modules
+  ---
+  duration_ms: 49.053242
+  type: 'test'
+  ...
+# Subtest: Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+ok 46 - Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+  ---
+  duration_ms: 179.905802
+  type: 'test'
+  ...
+# Subtest: Conflicting and nested workspace moves do not change the active workspace
+ok 47 - Conflicting and nested workspace moves do not change the active workspace
+  ---
+  duration_ms: 10.509511
+  type: 'test'
+  ...
+# Subtest: Physical archive and restore preserve project identity and private files
+ok 48 - Physical archive and restore preserve project identity and private files
+  ---
+  duration_ms: 26.584532
+  type: 'test'
+  ...
+# Subtest: v1.0.84 existing outside modules never migrate into a new workspace
+ok 49 - v1.0.84 existing outside modules never migrate into a new workspace
+  ---
+  duration_ms: 7.759291
+  type: 'test'
+  ...
+# Subtest: Server profiles use stable project IDs across moves
+ok 50 - Server profiles use stable project IDs across moves
+  ---
+  duration_ms: 12.872059
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: save and switch backups in central workspace survive move and rollback
+ok 51 - Actual Mal 01: save and switch backups in central workspace survive move and rollback # SKIP
+  ---
+  duration_ms: 0.251478
+  type: 'test'
+  ...
+# Subtest: v1.0.84 UI preferences save directly by stable project ID without import/migration
+ok 52 - v1.0.84 UI preferences save directly by stable project ID without import/migration
+  ---
+  duration_ms: 6.826507
+  type: 'test'
+  ...
+# Subtest: Corrupt project index is recoverable from the workspace without changing identity
+ok 53 - Corrupt project index is recoverable from the workspace without changing identity
+  ---
+  duration_ms: 13.854558
+  type: 'test'
+  ...
+# Subtest: Library displays saved business name, and unavailable projects retain a fallback label
+ok 54 - Library displays saved business name, and unavailable projects retain a fallback label
+  ---
+  duration_ms: 19.466438
+  type: 'test'
+  ...
+# Subtest: Preview has local editing script and stable section IDs, public renderer does not
+not ok 55 - Preview has local editing script and stable section IDs, public renderer does not
+  ---
+  duration_ms: 0.532772
+  type: 'test'
+  location: '/tmp/wset152/tests/workspace-rc18.test.mjs:15:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/wset152/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Preview bridge and selection CSS served by WSET, not imported website
+not ok 56 - Preview bridge and selection CSS served by WSET, not imported website
+  ---
+  duration_ms: 0.66447
+  type: 'test'
+  location: '/tmp/wset152/tests/workspace-rc18.test.mjs:16:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/wset152/tests/workspace-rc18.test.mjs:16:95)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: No export history does not create a false changes-after-export issue
+ok 57 - No export history does not create a false changes-after-export issue
+  ---
+  duration_ms: 3.189612
+  type: 'test'
+  ...
+# file:///tmp/wset152/tests/workspace-rc47.test.mjs:9
+# import {legacyTemplateDescriptor} from '../designer/core/template-contract.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/template-contract.mjs' does not provide an export named 'legacyTemplateDescriptor'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/workspace-rc47.test.mjs
+not ok 9 - tests/workspace-rc47.test.mjs
+  ---
+  duration_ms: 93.821453
+  type: 'test'
+  location: '/tmp/wset152/tests/workspace-rc47.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..58
+# tests 58
+# suites 0
+# pass 51
+# fail 3
+# cancelled 0
+# skipped 4
+# todo 0
+# duration_ms 1564.660343

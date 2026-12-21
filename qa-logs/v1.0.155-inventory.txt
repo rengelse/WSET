@@ -1,0 +1,7 @@
+Changed baseline files:
+designer/ui/app-i18n.js
+designer/ui/app.js
+designer/ui/editor-navigation.css
+designer/ui/index.html
+package.json
+No removed baseline files. Core, renderer and publication files unchanged.

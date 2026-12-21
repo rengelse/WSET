@@ -1,0 +1,172 @@
+TAP version 13
+# Subtest: Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+ok 1 - Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+  ---
+  duration_ms: 38.926383
+  type: 'test'
+  ...
+# Subtest: Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+ok 2 - Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+  ---
+  duration_ms: 360.877307
+  type: 'test'
+  ...
+# Subtest: Archive, restore and recycle are independent; selected hybrid cannot be archived
+ok 3 - Archive, restore and recycle are independent; selected hybrid cannot be archived
+  ---
+  duration_ms: 247.099112
+  type: 'test'
+  ...
+# Subtest: Corruption and unexpected files invalidate selection and payload access
+ok 4 - Corruption and unexpected files invalidate selection and payload access
+  ---
+  duration_ms: 166.072941
+  type: 'test'
+  ...
+# Subtest: Hybrid library rejects symlink homes, project activation and generation are fail-closed
+ok 5 - Hybrid library rejects symlink homes, project activation and generation are fail-closed
+  ---
+  duration_ms: 9.367066
+  type: 'test'
+  ...
+# Subtest: Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+ok 6 - Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+  ---
+  duration_ms: 37.800842
+  type: 'test'
+  ...
+# Subtest: Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+ok 7 - Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+  ---
+  duration_ms: 53.853318
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+ok 8 - Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+  ---
+  duration_ms: 1660.954905
+  type: 'test'
+  ...
+# Subtest: Empty library and project state are separate; known module adapter only
+ok 9 - Empty library and project state are separate; known module adapter only
+  ---
+  duration_ms: 31.45918
+  type: 'test'
+  ...
+# Subtest: One library card groups versions, metadata is declarative, discovery never attaches
+ok 10 - One library card groups versions, metadata is declarative, discovery never attaches
+  ---
+  duration_ms: 373.501617
+  type: 'test'
+  ...
+# Subtest: Assignment, enabled state and version changes isolated per project; remove preserves settings
+ok 11 - Assignment, enabled state and version changes isolated per project; remove preserves settings
+  ---
+  duration_ms: 705.988334
+  type: 'test'
+  ...
+# Subtest: Stale project identity, unknown types, bad references and incompatible engines are rejected
+ok 12 - Stale project identity, unknown types, bad references and incompatible engines are rejected
+  ---
+  duration_ms: 112.927807
+  type: 'test'
+  ...
+# Subtest: Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+ok 13 - Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+  ---
+  duration_ms: 143.078789
+  type: 'test'
+  ...
+# Subtest: Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+ok 14 - Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+  ---
+  duration_ms: 284.154614
+  type: 'test'
+  ...
+# Subtest: Program and website scope are distinct; no program card before import and no auto-selection
+ok 15 - Program and website scope are distinct; no program card before import and no auto-selection
+  ---
+  duration_ms: 91.202969
+  type: 'test'
+  ...
+# Subtest: Global explicit version binding survives new imports, project switching and process-level re-resolution
+ok 16 - Global explicit version binding survives new imports, project switching and process-level re-resolution
+  ---
+  duration_ms: 399.231076
+  type: 'test'
+  ...
+# Subtest: Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+ok 17 - Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+  ---
+  duration_ms: 48.702451
+  type: 'test'
+  ...
+# Subtest: Project assignment and program selection are mutually exclusive
+ok 18 - Project assignment and program selection are mutually exclusive
+  ---
+  duration_ms: 40.571011
+  type: 'test'
+  ...
+# Subtest: Archive blocks selected program version, then allows archive and restore without project inventory
+ok 19 - Archive blocks selected program version, then allows archive and restore without project inventory
+  ---
+  duration_ms: 169.246466
+  type: 'test'
+  ...
+# Subtest: Discovery is read-only, checksum approval is exact, modified files fail closed
+ok 20 - Discovery is read-only, checksum approval is exact, modified files fail closed
+  ---
+  duration_ms: 101.204624
+  type: 'test'
+  ...
+# Subtest: Program library rejects symbolic link version locations and never writes through them
+ok 21 - Program library rejects symbolic link version locations and never writes through them
+  ---
+  duration_ms: 5.812978
+  type: 'test'
+  ...
+# Subtest: Actual Smart Assistant shares one catalogue and independent reference with program module
+ok 22 - Actual Smart Assistant shares one catalogue and independent reference with program module
+  ---
+  duration_ms: 1428.305484
+  type: 'test'
+  ...
+# Subtest: Global selection requires explicit adoption, preserves historic bindings and controls all enabled websites
+ok 23 - Global selection requires explicit adoption, preserves historic bindings and controls all enabled websites
+  ---
+  duration_ms: 583.701765
+  type: 'test'
+  ...
+# Subtest: Global toggle is project-specific, preserves configuration and rejects old per-project selection API
+ok 24 - Global toggle is project-specific, preserves configuration and rejects old per-project selection API
+  ---
+  duration_ms: 121.829582
+  type: 'test'
+  ...
+# Subtest: Global reference protects archival, rejects tampering and refuses clearing while a site is enabled
+ok 25 - Global reference protects archival, rejects tampering and refuses clearing while a site is enabled
+  ---
+  duration_ms: 72.578838
+  type: 'test'
+  ...
+# Subtest: Global adoption rejects incompatible enabled websites without altering selection
+ok 26 - Global adoption rejects incompatible enabled websites without altering selection
+  ---
+  duration_ms: 138.837776
+  type: 'test'
+  ...
+# Subtest: Actual module global selection and project reload with no moduleRef changes
+ok 27 - Actual module global selection and project reload with no moduleRef changes
+  ---
+  duration_ms: 1298.498531
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4239.732249

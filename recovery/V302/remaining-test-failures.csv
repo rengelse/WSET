@@ -1,0 +1,56 @@
+﻿file;test;observed_error;triage;new_in_v302
+assistant-industry-v1.test.mjs;tests/assistant-industry-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+background-job-engine-rc4-v240.test.mjs;RC4 UI uses full editor, common save, separate check column and global tray;The input did not match the regular expression /property-editor:save/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+currency-core-decoupling-v1.0.111.test.mjs;tests/currency-core-decoupling-v1.0.111.test.mjs;test failed;"Load/execution failure; inspect full log";False
+dynamic-catalog-preview-v1.test.mjs;tests/dynamic-catalog-preview-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+feed-runtime-recovery-v265.test.mjs;tests/feed-runtime-recovery-v265.test.mjs;test failed;"Load/execution failure; inspect full log";False
+global-content-rc43.test.mjs;tests/global-content-rc43.test.mjs;test failed;"Load/execution failure; inspect full log";False
+local-feed-test-v260.test.mjs;"actual IPC callback tests a disabled legacy supplier without any webhotel call or source/register writes; connection history allowed";callback is not a function;"Removed handler/helper reference; verify native equivalent";False
+local-feed-test-v260.test.mjs;non-test synchronisation still routes to server gateway;callback is not a function;"Removed handler/helper reference; verify native equivalent";False
+module-build-integration-v1.test.mjs;tests/module-build-integration-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+multi-template-qa-rc54.test.mjs;tests/multi-template-qa-rc54.test.mjs;test failed;"Load/execution failure; inspect full log";False
+nordic-industry-merge-v1.test.mjs;tests/nordic-industry-merge-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+property-background-rc3-v240.test.mjs;RC3 navigation and progress panel are not modal during queue processing;The input did not match the regular expression /function refreshQueue\([^)]*\)\{if\(queueBusy\|\|queueRefreshing\|\|queueChecking\)return/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+property-background-rc3-v240.test.mjs;RC3 shared writes and unclassified actions retain conservative gate;Expected values to be strictly equal:;"Assertion mismatch; evaluate current contract and behavior";False
+property-feed-workflow-v266.test.mjs;"F06 actual renderer removes routine banners; keeps actual action failure display and unknown count";The input did not match the regular expression /summarizeQueueErrors\(errors\)/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+property-feed-workflow-v266.test.mjs;F29 actual IPC approves pending source without starting acquisition;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-feed-workflow-v266.test.mjs;F29 actual IPC publishes pending source without starting acquisition;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe auth before any publishing;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe disabled-remote before any publishing;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe missing before any publishing;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe refresh before any publishing;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe url before any publishing;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-feed-workflow-v266.test.mjs;F29 changed digest is rejected before publication;approvalIPC(...) is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-pipeline-v282.test.mjs;actual IPC: explicit 431 publish selections use one PHP transaction, no local approval;h is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-pipeline-v282.test.mjs;"actual IPC: missing intent or wrong category rejected; explicit 431 local approvals never sent";h is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-pipeline-v282.test.mjs;v283 actual IPC: pre-start lock denial does not reload register or send another write;h is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-queue-recovery-v262.test.mjs;F02/F04 actual main read helper preserves scoped data and rejects changed target;supplierQueueView is not defined;"Removed handler/helper reference; verify native equivalent";False
+property-queue-recovery-v262.test.mjs;main routes share read helper, do not call publication preparation in queue handler;The input did not match the regular expression /supplierQueueView\(project,context,\{category\}\)/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+property-register-legacy-rc2-v240.test.mjs;RC2 main flow: no register permission and cancellation both block publication without changing local binding;propertyRegisterContext is not defined;"Removed handler/helper reference; verify native equivalent";False
+property-register-legacy-rc2-v240.test.mjs;"RC2 main flow: refresh rejects old unverified data; approval confirms once, caches fresh zero, then uses current server automatically";propertyRegisterContext is not defined;"Removed handler/helper reference; verify native equivalent";False
+property-settings-v270.test.mjs;"F51 actual save handler attempts existing server connection without provisioning for local mode; local offline save remains independent";fn is not a function;"Removed handler/helper reference; verify native equivalent";False
+property-settings-v270.test.mjs;F53 actual PHP status handler records gateway failure before status request, and success without feed acquisition or provisioning;The expression evaluated to a falsy value:;"Assertion mismatch; evaluate current contract and behavior";False
+property-settings-v270.test.mjs;"F53 actual register verify handler writes a measured success and failed attempt; cancelled operations do not produce success";The expression evaluated to a falsy value:;"Assertion mismatch; evaluate current contract and behavior";False
+queue-category-isolation-v278.test.mjs;F66 real queue handler passes category into preflight and scoped backend, no server connection for unconfigured category;fn is not a function;"Removed handler/helper reference; verify native equivalent";False
+rc5-view-and-access.test.mjs;"UI filter routes never call refreshQueue, register filters request view-only; duplicate footer meter removed";The expression evaluated to a falsy value:;"Assertion mismatch; evaluate current contract and behavior";False
+rc5b-resource-scheduler.test.mjs;"IPC scheduling uses one gate and rechecks captured identity; transfer waits are not normal busy errors";The input did not match the regular expression /operations\.run\(scopedMode,fn,\{signal:queueController\.signal/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+rc5b-resource-scheduler.test.mjs;RC6: register view is bound to the authenticated connection, not only profile ID;The input did not match the regular expression /snap\.connection===connection\.connection/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+separated-property-feeds-v252.test.mjs;both routes use same feed permission and backend enforces source policy on save and apply;The input did not match the regular expression /return mod\.saveUnifiedSupplierSettings\(project.root,input,/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+server-feed-state-v258.test.mjs;"UI groups repeated errors; persistent per-row cause remains available";The input did not match the regular expression /summarizeQueueErrors\(errors\)/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+smart-assistant-global-v1.test.mjs;tests/smart-assistant-global-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+smart-feed-operations-v268.test.mjs;F41 routine overview uses cache-only path and opens notification panel without requesting queue;"The input did not match the regular expression /const refresh=input\?\.force===true;/. Input:";"Assertion mismatch; evaluate current contract and behavior";False
+streamlined-workflows-v248.test.mjs;routine approval prompts removed but identity, delete and build checks stay;The input did not match the regular expression /title:'Bekreft boligkoblinger'/. Input:;"Assertion mismatch; evaluate current contract and behavior";False
+template-assistant-merge-v1.test.mjs;tests/template-assistant-merge-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+template-compatibility-rc51.test.mjs;tests/template-compatibility-rc51.test.mjs;test failed;"Load/execution failure; inspect full log";False
+template-gallery-rc49.test.mjs;tests/template-gallery-rc49.test.mjs;test failed;"Load/execution failure; inspect full log";False
+template-library-rc45.test.mjs;tests/template-library-rc45.test.mjs;test failed;"Load/execution failure; inspect full log";False
+template-module-contract-v1.test.mjs;tests/template-module-contract-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+template-renderer-rc46.test.mjs;tests/template-renderer-rc46.test.mjs;test failed;"Load/execution failure; inspect full log";False
+template-switching-rc52.test.mjs;tests/template-switching-rc52.test.mjs;test failed;"Load/execution failure; inspect full log";False
+transaction-integrity-v271.test.mjs;F22 actual main handler loop stops later price/fact and status jobs after unknown outcome;The expression evaluated to a falsy value:;"Assertion mismatch; evaluate current contract and behavior";False
+universal-media-capabilities-v2.test.mjs;tests/universal-media-capabilities-v2.test.mjs;test failed;"Load/execution failure; inspect full log";False
+universal-media-v1.test.mjs;tests/universal-media-v1.test.mjs;test failed;"Load/execution failure; inspect full log";False
+universal-preview-language-v1.0.115.test.mjs;tests/universal-preview-language-v1.0.115.test.mjs;test failed;"Load/execution failure; inspect full log";False
+universal-rc23.test.mjs;tests/universal-rc23.test.mjs;test failed;"Load/execution failure; inspect full log";False
+universal-website-capabilities-v1.0.110.test.mjs;tests/universal-website-capabilities-v1.0.110.test.mjs;test failed;"Load/execution failure; inspect full log";False
+workspace-rc47.test.mjs;tests/workspace-rc47.test.mjs;test failed;"Load/execution failure; inspect full log";False

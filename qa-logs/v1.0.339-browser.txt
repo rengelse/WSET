@@ -1,0 +1,32 @@
+
+=== content-register-v323 (exit 0) ===
+PASS: actual published/private title separation, pending jobs, DEMO exclusion, bulk distribution and explicit withdrawal, revision payload (Chromium + simulated IPC).
+
+=== extended-property-v333 (exit 0) ===
+PASS: actual PHP-normalized MediaELX fixture displayed in published register and Used import queue; zero vs missing, source IDs, private URL, supplier language values; no writes. Simulated IPC.
+
+=== overview-limited (exit 0) ===
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=True
+
+=== overview-ui-v334 (exit 0) ===
+PASS: rentals actual application shell, exact Overview KPI computed palette and styles (content size may vary), 18px checkboxes, tab-specific new/publish, pending filters, published data isolation.
+PASS: furniture actual application shell, exact Overview KPI computed palette and styles (content size may vary), 18px checkboxes, tab-specific new/publish, pending filters, published data isolation.
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=False
+
+=== property-own-register-v328 (exit 0) ===
+PASS: real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+
+=== property-queue-global-v292 (exit 0) ===
+PASS: three top-level tabs and separate category selector
+PASS: New 1061 selected in one selection request
+PASS: page change and exclusion
+PASS: filtered selection
+PASS: Used 57 selected independently
+PASS: stale selection rejected without partial selection
+PASS: publish from Handlinger retains selected category and row
+
+=== server-diagnostics-v317 (exit 0) ===
+PASS: diagnostics opens once, refresh, scoped metrics, bounded log browser, literal log text, cancel on tab change, database navigation, no status or diagnostic polling after unmount, active transfer preserved, idle connection released.
+
+=== server-shell-v338 (exit 0) ===
+PASS: actual app shell, account/project navigation, file manager, profile guards and hidden shared configuration, database panel, shared KPI classes, diagnostics toolbar lifecycle, history, return to overview.

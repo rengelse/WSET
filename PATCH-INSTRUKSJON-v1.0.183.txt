@@ -1,0 +1,3 @@
+WSET v1.0.183 – Server Profile Modal Layout
+Pakk ut komplett kildekode i egen mappe. Bygg som vanlig med npm run dist (Node-versjon iht. package.json).
+Server / FTP → Tilkoblinger → Rediger: godkjent modal med fire seksjoner og fast knappelinje. Lagre nye/endret profil før Test tilkobling kan brukes. Hvis passord mangler, bruk Test under Tilkoblinger. Ingen ny serverkonfigurasjon nødvendig.

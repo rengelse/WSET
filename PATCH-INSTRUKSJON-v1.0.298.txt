@@ -1,0 +1,4 @@
+WSET v1.0.298 – Publication & Clean Installation Recovery
+UPDATE overlays exact v1.0.297 FULL SOURCE. No deletions. Back up project and source before applying. FULL SOURCE is not a signed installer.
+Generate the website again before publishing. See RELEASE-v1.0.298.md for the CBPM validation steps and limitations.
+MAL-12 v1.0.96, Property Service v0.4.5, databases unchanged. Private service must be installed separately.

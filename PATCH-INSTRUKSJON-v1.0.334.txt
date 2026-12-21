@@ -1,0 +1,3 @@
+WSET v1.0.334 – UI Improvement: Oversikt
+UPDATE requires WSET v1.0.333. Close WSET, take backup, extract with overwrite. No files removed.
+Client UI only. No Property Service, database or server changes. See RELEASE-v1.0.334.md.

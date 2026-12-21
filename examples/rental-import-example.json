@@ -1,0 +1,306 @@
+{
+  "format": "wset-rental-catalog-v1",
+  "version": 1,
+  "rentals": [
+    {
+      "id": "RNT-001",
+      "slug": "villa-mar-azul",
+      "reference": "RNT-001",
+      "isDemo": true,
+      "status": "published",
+      "title": {
+        "no": "Villa Mar Azul",
+        "en": "Villa Mar Azul",
+        "es": "Villa Mar Azul"
+      },
+      "description": {
+        "no": "Fiktiv utleiebolig i Moraira med plass til 6 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.",
+        "en": "Fictional rental home in Moraira for 6 guests. Images, price and details are illustrative. No confirmed availability.",
+        "es": "Vivienda de alquiler ficticia en Moraira para 6 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada."
+      },
+      "type": "villa",
+      "town": "Moraira",
+      "province": "Alicante",
+      "country": "Spain",
+      "guests": 6,
+      "beds": 3,
+      "baths": 2,
+      "areaM2": 180,
+      "price": {
+        "currency": "EUR",
+        "unit": "night",
+        "from": 185
+      },
+      "media": {
+        "cover": "images/RNT-001/01.webp",
+        "gallery": [
+          "images/RNT-001/01.webp",
+          "images/RNT-001/02.webp",
+          "images/RNT-001/03.webp",
+          "images/RNT-001/04.webp",
+          "images/RNT-001/05.webp"
+        ]
+      },
+      "amenities": [
+        "private-pool",
+        "sea-view",
+        "wifi",
+        "air-conditioning"
+      ],
+      "houseRules": {
+        "no": "Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.",
+        "en": "Example: check-in 16:00, check-out 10:00. No smoking.",
+        "es": "Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar."
+      }
+    },
+    {
+      "id": "RNT-002",
+      "slug": "apartamento-bellavista",
+      "reference": "RNT-002",
+      "isDemo": true,
+      "status": "published",
+      "title": {
+        "no": "Apartamento Bellavista",
+        "en": "Apartamento Bellavista",
+        "es": "Apartamento Bellavista"
+      },
+      "description": {
+        "no": "Fiktiv utleiebolig i Calpe med plass til 4 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.",
+        "en": "Fictional rental home in Calpe for 4 guests. Images, price and details are illustrative. No confirmed availability.",
+        "es": "Vivienda de alquiler ficticia en Calpe para 4 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada."
+      },
+      "type": "apartment",
+      "town": "Calpe",
+      "province": "Alicante",
+      "country": "Spain",
+      "guests": 4,
+      "beds": 2,
+      "baths": 2,
+      "areaM2": 85,
+      "price": {
+        "currency": "EUR",
+        "unit": "night",
+        "from": 95
+      },
+      "media": {
+        "cover": "images/RNT-002/01.webp",
+        "gallery": [
+          "images/RNT-002/01.webp",
+          "images/RNT-002/02.webp",
+          "images/RNT-002/03.webp",
+          "images/RNT-002/04.webp",
+          "images/RNT-002/05.webp"
+        ]
+      },
+      "amenities": [
+        "shared-pool",
+        "terrace",
+        "wifi"
+      ],
+      "houseRules": {
+        "no": "Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.",
+        "en": "Example: check-in 16:00, check-out 10:00. No smoking.",
+        "es": "Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar."
+      }
+    },
+    {
+      "id": "RNT-003",
+      "slug": "casa-mediterranea",
+      "reference": "RNT-003",
+      "isDemo": true,
+      "status": "published",
+      "title": {
+        "no": "Casa Mediterránea",
+        "en": "Casa Mediterránea",
+        "es": "Casa Mediterránea"
+      },
+      "description": {
+        "no": "Fiktiv utleiebolig i Altea med plass til 8 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.",
+        "en": "Fictional rental home in Altea for 8 guests. Images, price and details are illustrative. No confirmed availability.",
+        "es": "Vivienda de alquiler ficticia en Altea para 8 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada."
+      },
+      "type": "villa",
+      "town": "Altea",
+      "province": "Alicante",
+      "country": "Spain",
+      "guests": 8,
+      "beds": 4,
+      "baths": 3,
+      "areaM2": 210,
+      "price": {
+        "currency": "EUR",
+        "unit": "night",
+        "from": 210
+      },
+      "media": {
+        "cover": "images/RNT-003/01.webp",
+        "gallery": [
+          "images/RNT-003/01.webp",
+          "images/RNT-003/02.webp",
+          "images/RNT-003/03.webp",
+          "images/RNT-003/04.webp",
+          "images/RNT-003/05.webp"
+        ]
+      },
+      "amenities": [
+        "terrace",
+        "sea-view",
+        "air-conditioning"
+      ],
+      "houseRules": {
+        "no": "Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.",
+        "en": "Example: check-in 16:00, check-out 10:00. No smoking.",
+        "es": "Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar."
+      }
+    },
+    {
+      "id": "RNT-004",
+      "slug": "villa-sol-y-mar",
+      "reference": "RNT-004",
+      "isDemo": true,
+      "status": "published",
+      "title": {
+        "no": "Villa Sol y Mar",
+        "en": "Villa Sol y Mar",
+        "es": "Villa Sol y Mar"
+      },
+      "description": {
+        "no": "Fiktiv utleiebolig i Jávea med plass til 6 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.",
+        "en": "Fictional rental home in Jávea for 6 guests. Images, price and details are illustrative. No confirmed availability.",
+        "es": "Vivienda de alquiler ficticia en Jávea para 6 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada."
+      },
+      "type": "villa",
+      "town": "Jávea",
+      "province": "Alicante",
+      "country": "Spain",
+      "guests": 6,
+      "beds": 3,
+      "baths": 2,
+      "areaM2": 160,
+      "price": {
+        "currency": "EUR",
+        "unit": "night",
+        "from": 195
+      },
+      "media": {
+        "cover": "images/RNT-004/01.webp",
+        "gallery": [
+          "images/RNT-004/01.webp",
+          "images/RNT-004/02.webp",
+          "images/RNT-004/03.webp",
+          "images/RNT-004/04.webp",
+          "images/RNT-004/05.webp"
+        ]
+      },
+      "amenities": [
+        "private-pool",
+        "sea-view",
+        "wifi"
+      ],
+      "houseRules": {
+        "no": "Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.",
+        "en": "Example: check-in 16:00, check-out 10:00. No smoking.",
+        "es": "Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar."
+      }
+    },
+    {
+      "id": "RNT-005",
+      "slug": "atico-panorama",
+      "reference": "RNT-005",
+      "isDemo": true,
+      "status": "published",
+      "title": {
+        "no": "Ático Panorama",
+        "en": "Ático Panorama",
+        "es": "Ático Panorama"
+      },
+      "description": {
+        "no": "Fiktiv utleiebolig i Benidorm med plass til 4 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.",
+        "en": "Fictional rental home in Benidorm for 4 guests. Images, price and details are illustrative. No confirmed availability.",
+        "es": "Vivienda de alquiler ficticia en Benidorm para 4 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada."
+      },
+      "type": "penthouse",
+      "town": "Benidorm",
+      "province": "Alicante",
+      "country": "Spain",
+      "guests": 4,
+      "beds": 2,
+      "baths": 2,
+      "areaM2": 100,
+      "price": {
+        "currency": "EUR",
+        "unit": "night",
+        "from": 125
+      },
+      "media": {
+        "cover": "images/RNT-005/01.webp",
+        "gallery": [
+          "images/RNT-005/01.webp",
+          "images/RNT-005/02.webp",
+          "images/RNT-005/03.webp",
+          "images/RNT-005/04.webp"
+        ]
+      },
+      "amenities": [
+        "sea-view",
+        "terrace",
+        "air-conditioning"
+      ],
+      "houseRules": {
+        "no": "Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.",
+        "en": "Example: check-in 16:00, check-out 10:00. No smoking.",
+        "es": "Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar."
+      }
+    },
+    {
+      "id": "RNT-006",
+      "slug": "casa-palmeras",
+      "reference": "RNT-006",
+      "isDemo": true,
+      "status": "published",
+      "title": {
+        "no": "Casa Palmeras",
+        "en": "Casa Palmeras",
+        "es": "Casa Palmeras"
+      },
+      "description": {
+        "no": "Fiktiv utleiebolig i Torrevieja med plass til 6 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.",
+        "en": "Fictional rental home in Torrevieja for 6 guests. Images, price and details are illustrative. No confirmed availability.",
+        "es": "Vivienda de alquiler ficticia en Torrevieja para 6 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada."
+      },
+      "type": "house",
+      "town": "Torrevieja",
+      "province": "Alicante",
+      "country": "Spain",
+      "guests": 6,
+      "beds": 3,
+      "baths": 2,
+      "areaM2": 130,
+      "price": {
+        "currency": "EUR",
+        "unit": "night",
+        "from": 145
+      },
+      "media": {
+        "cover": "images/RNT-006/01.webp",
+        "gallery": [
+          "images/RNT-006/01.webp",
+          "images/RNT-006/02.webp",
+          "images/RNT-006/03.webp",
+          "images/RNT-006/04.webp",
+          "images/RNT-006/05.webp"
+        ]
+      },
+      "amenities": [
+        "terrace",
+        "air-conditioning",
+        "wifi"
+      ],
+      "houseRules": {
+        "no": "Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.",
+        "en": "Example: check-in 16:00, check-out 10:00. No smoking.",
+        "es": "Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar."
+      }
+    }
+  ]
+}

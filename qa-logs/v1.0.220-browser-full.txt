@@ -1,0 +1,1 @@
+PASS: nine original pages visible and enabled with complete granted rights and loaded project (mock IPC).

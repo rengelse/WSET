@@ -1,0 +1,2 @@
+WSET v1.0.325 – Visual Furniture Editor
+UPDATE krever v1.0.324. Lukk WSET; sikkerhetskopier prosjekt og kildekode. Pakk ut med overskriving i eksisterende kildekodemappe. Ingen filer skal slettes. Kildekode, ikke Windows-installasjonsprogram. Furniture Service 1.2.0 skal være installert og verifisert. Ingen tjenesteoppgradering nødvendig. Se RELEASE-v1.0.325.md.

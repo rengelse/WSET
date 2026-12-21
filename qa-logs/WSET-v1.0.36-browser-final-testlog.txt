@@ -1,0 +1,1 @@
+PASS: generation dialog, Publish/Backup result, folder actions, FTP default and manual navigation reset on generation, restore command. Chromium with mocked IPC.

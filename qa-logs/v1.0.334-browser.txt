@@ -1,0 +1,2 @@
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=False
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=True

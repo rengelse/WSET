@@ -1,0 +1,48 @@
+WSET v1.0.370 – Analytics Reinstallation & Recovery
+Baseline: WSET v1.0.369. No MAL, Property Service or Website Analytics module
+upgrade is required. The installed approved Analytics runtime remains in use.
+
+WHAT CHANGED
+- Settings > Website Analytics > Server setup and recovery now includes
+  "Opprett ny Analytics-installasjon" (NO/EN/ES).
+- Existing install/repair, reconnect/recover and automatic maintenance remain
+  unchanged. Recovered report-only access continues to prohibit ordinary
+  publication or installation against a foreign site identity.
+- The explicit new-installation action uses the existing authorized provision
+  route, signed module payload, target resolution, SFTP/FTPS checks, confirmation,
+  consent contract, ownership validation and publication transaction. It requires
+  explicit confirmation on the verified server target and manual authorization;
+  it never performs ordinary maintenance on an existing installation.
+- Missing or genuinely empty private storage is required. Existing config,
+  orphan database/identity files, unsafe server paths and known former MySQL
+  storage block this action. Storage is rechecked at plan time and immediately
+  before activation under the remote publication lock.
+- A fresh encrypted key is staged locally before publishing. Only the key hash
+  is transferred. New configuration uses the current local project ID. The
+  active local connection changes only after the new API authenticates and
+  validates all enabled report scopes, and rejects anonymous and wrong keys.
+  Failed verification leaves the previous local connection intact; if remote
+  installation completed, use Connect to existing Analytics to recover the
+  staged key. Cached history is isolated by a fresh installation namespace.
+  Existing cache files are not deleted or imported into the new database.
+- No change to analytics collection, consent, PHP runtime, existing website UI,
+  template/runtime architecture or other modules.
+
+USAGE AFTER INTENTIONAL DELETION OF WEB HOTEL
+1. Install WSET v1.0.370. Keep existing MAL and Analytics module.
+2. In Settings > Website Analytics, expand Server setup and recovery.
+3. Check HTTPS origin, SFTP/FTPS profile, account root and public webroot.
+4. Select "Opprett ny Analytics-installasjon" and confirm only if old Analytics
+   history is not to be recovered. Existing server files/data cause refusal;
+   no reset or destructive cleanup is provided.
+5. The new SQLite database is initialized through the existing authenticated
+   HTTPS verification. When verification succeeds, refresh Analytics reports.
+   If runtime was published but HTTPS verification failed, fix the reported
+   server problem and use "Koble til eksisterende Analytics".
+6. If website HTML was not already generated with Analytics enabled, publish
+   the website normally to activate the collector, subject to existing consent.
+   A new installation cannot recover statistics deleted from the web hotel.
+
+TESTING
+See tests/analytics-reinstallation-v370.test.mjs and external test report.
+No production server was modified or Windows installer built in this environment.

@@ -1,0 +1,23 @@
+=== content-register-v323-browser ===
+PASS: actual published/private title separation, pending jobs, DEMO exclusion, bulk distribution and explicit withdrawal, revision payload (Chromium + simulated IPC).
+=== content-recovery-v326-browser ===
+PASS furniture : HTTP 404 is not empty register; new visual editor available, translation preserves existing text; unavailable save cannot write; reconnect saves draft; two register tabs.
+PASS rentals : HTTP 404 is not empty register; new visual editor available, translation preserves existing text; unavailable save cannot write; reconnect saves draft; two register tabs.
+PASS: public/private metadata, category filtering, list/grid and 25-row pagination.
+=== unified-editor-v327-browser ===
+PASS furniture : property editor background, WSET cards, gallery/tabs within 155px, no horizontal overflow, live language status and functional tabs
+PASS furniture : HTTP 404 is not empty register; new visual editor available, translation preserves existing text; unavailable save cannot write; reconnect saves draft; two register tabs.
+PASS rentals : property editor background, WSET cards, gallery/tabs within 155px, no horizontal overflow, live language status and functional tabs
+PASS rentals : HTTP 404 is not empty register; new visual editor available, translation preserves existing text; unavailable save cannot write; reconnect saves draft; two register tabs.
+PASS: public/private metadata, category filtering, list/grid and 25-row pagination.
+=== unrestricted-drafts-v329-browser ===
+PASS furniture : completely empty save, publication guard, register reopen, partial save; simulated IPC.
+PASS rentals : completely empty save, publication guard, register reopen, partial save; simulated IPC.
+=== extended-property-v333-browser ===
+PASS: actual PHP-normalized MediaELX fixture displayed in published register and Used import queue; zero vs missing, source IDs, private URL, supplier language values; no writes. Simulated IPC.
+=== full-ui ===
+PASS: rentals actual application shell, exact Overview KPI computed styles, 18px checkboxes, tab-specific new/publish, pending filters, published data isolation.
+PASS: furniture actual application shell, exact Overview KPI computed styles, 18px checkboxes, tab-specific new/publish, pending filters, published data isolation.
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=False
+=== overview-limited ===
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=True

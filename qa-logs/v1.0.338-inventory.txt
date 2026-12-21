@@ -1,0 +1,12 @@
+
+> wset-editor@1.0.338 test:inventory
+> node scripts/run-active-tests.mjs --inventory
+
+Aktiv pakke: 304 Node-testfiler. 190 separate nettleserskript; 44 andre skript/hjelpefiler. Ingen automatisk ekskludering av feilende filer.
+{
+  active: 170,
+  'fixture-dependent': 100,
+  'revised-contract-v276': 5,
+  'review-required': 17,
+  revised: 12
+}

@@ -1,0 +1,1 @@
+PASS: Chromium consent v3 approval/withdrawal, existing v2 decision does not opt in, category navigation, AI dashboard, missing usage, offline cache, generic project, four widths. Network and cookie/session transport simulated.

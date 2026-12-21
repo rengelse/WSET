@@ -1,0 +1,6 @@
+PASS: WYSIWYG modal, cancel, manual translation, selected agent, save/reopen/default and real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+PASS: actual PHP-normalized MediaELX fixture, detail data and tab routing; drag and persistence, equal heights, unchanged KPI, explicit publish with revision conflict, preview and cancel no writes, New and Used queues. Simulated IPC.
+PASS: published own agent assignment explicitly committed, revision/identity/media retained, reopened. Simulated IPC.
+PASS: WYSIWYG modal, cancel, manual translation, selected agent, save/reopen/default and real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+PASS: real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+PASS: register-splitter-v342 (rental/furniture details, resizing and persistence)

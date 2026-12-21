@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "wset",
+  "name": "WSET Editor",
+  "features": [
+    {
+      "id": "project.manage",
+      "name": "Tilgang til prosjektet (grunnrettighet)",
+      "category": "Prosjekter"
+    },
+    {
+      "id": "website.edit",
+      "name": "Redigere nettsider",
+      "category": "Nettsider"
+    },
+    {
+      "id": "project.export",
+      "name": "Eksportere komplett prosjekt",
+      "category": "Prosjekter"
+    },
+    {
+      "id": "publish.newbuild",
+      "name": "Publisere nybygg",
+      "category": "Publisering"
+    },
+    {
+      "id": "publish.resale",
+      "name": "Publisere bruktboliger",
+      "category": "Publisering"
+    },
+    {
+      "id": "publish.furniture",
+      "name": "Publisere møbelpakker",
+      "category": "Publisering"
+    },
+    {
+      "id": "publish.rental",
+      "name": "Publisere utleiekatalog",
+      "category": "Publisering"
+    },
+    {
+      "id": "server.manage",
+      "name": "Server / FTP",
+      "category": "Server / FTP"
+    },
+    {
+      "id": "project.admin",
+      "name": "Administrere prosjektinnstillinger",
+      "category": "Prosjekter"
+    },
+    {
+      "id": "properties.edit",
+      "name": "Vedlikeholde boliger",
+      "category": "Innhold"
+    },
+    {
+      "id": "furniture.edit",
+      "name": "Vedlikeholde møbelpakker",
+      "category": "Innhold"
+    },
+    {
+      "id": "media.edit",
+      "name": "Administrere medier",
+      "category": "Innhold"
+    },
+    {
+      "id": "contact.configure",
+      "name": "Konfigurere kontaktskjema",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "feeds.configure",
+      "name": "Konfigurere XML og eiendomsfeeder",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "analytics.read",
+      "name": "Se besøksstatistikk",
+      "category": "Modulbruk"
+    },
+    {
+      "id": "modules.manage",
+      "name": "Administrere og distribuere moduler",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.smart-assistant.configure",
+      "name": "Konfigurere Smart Assistant",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.translation-engine.configure",
+      "name": "Konfigurere Translation Engine",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.website-analytics.configure",
+      "name": "Konfigurere Analytics & Statistics",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.website-security-production-protection.configure",
+      "name": "Konfigurere Website Security & Production Protection (Security Audit)",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.booking-reservations.configure",
+      "name": "Konfigurere Booking & Reservations",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.reviews-testimonials.configure",
+      "name": "Konfigurere Reviews & Testimonials",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.currency-pricing.configure",
+      "name": "Konfigurere Currency & Pricing",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.privacy-cookie-consent.configure",
+      "name": "Konfigurere Privacy & Cookie Consent",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.website-seo-search-visibility.configure",
+      "name": "Konfigurere Website SEO & Search Visibility",
+      "category": "Moduladministrasjon"
+    },
+    {
+      "id": "module.password-vault.configure",
+      "name": "Administrere Password Vault",
+      "category": "Moduladministrasjon"
+    }
+  ],
+  "modules": [
+    {
+      "id": "smart-assistant",
+      "name": "Smart Assistant"
+    },
+    {
+      "id": "translation-engine",
+      "name": "Translation Engine"
+    },
+    {
+      "id": "website-analytics",
+      "name": "Analytics & Statistics"
+    },
+    {
+      "id": "website-security-production-protection",
+      "name": "Website Security & Production Protection (Security Audit)"
+    },
+    {
+      "id": "booking-reservations",
+      "name": "Booking & Reservations"
+    },
+    {
+      "id": "reviews-testimonials",
+      "name": "Reviews & Testimonials"
+    },
+    {
+      "id": "currency-pricing",
+      "name": "Currency & Pricing"
+    },
+    {
+      "id": "privacy-cookie-consent",
+      "name": "Privacy & Cookie Consent"
+    },
+    {
+      "id": "website-seo-search-visibility",
+      "name": "Website SEO & Search Visibility"
+    },
+    {
+      "id": "password-vault",
+      "name": "Password Vault"
+    }
+  ],
+  "accountTypes": [
+    {
+      "slot": 1,
+      "name": "Standard",
+      "features": [
+        "project.manage"
+      ],
+      "modules": [
+        "website-analytics"
+      ]
+    },
+    {
+      "slot": 2,
+      "name": "Professional",
+      "features": [
+        "project.manage",
+        "website.edit"
+      ],
+      "modules": [
+        "website-analytics",
+        "website-security-production-protection",
+        "reviews-testimonials",
+        "currency-pricing"
+      ]
+    },
+    {
+      "slot": 3,
+      "name": "Enterprise",
+      "features": [
+        "project.manage",
+        "website.edit",
+        "project.export"
+      ],
+      "modules": [
+        "website-analytics",
+        "website-security-production-protection",
+        "smart-assistant",
+        "reviews-testimonials",
+        "currency-pricing",
+        "booking-reservations"
+      ]
+    }
+  ],
+  "packageTypes": [
+    "module",
+    "template",
+    "project"
+  ]
+}

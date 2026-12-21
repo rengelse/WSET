@@ -1,0 +1,21 @@
+"""Real module UI and real module core via test IPC bridge. No imported runtime execution."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import os, json, subprocess, tempfile
+root=Path(__file__).resolve().parents[1];ui=root/'designer/ui'
+with tempfile.TemporaryDirectory(prefix='w37-ui-') as temp:
+ def core(action='catalogue',data=None):
+  script='''import {readFileSync} from 'node:fs';import {importModule,moduleCatalogue,changeHybridModule} from './designer/core/module-management.mjs';const q=JSON.parse(readFileSync(0,'utf8'));if(q.action==='import')await importModule({libraryRoot:q.libraryRoot,archive:q.data});if(q.action==='change')await changeHybridModule({libraryRoot:q.libraryRoot,input:q.data});console.log(JSON.stringify(await moduleCatalogue({libraryRoot:q.libraryRoot})));'''
+  return json.loads(subprocess.check_output(['node','--input-type=module','-e',script],input=json.dumps(dict(action=action,data=data,libraryRoot=temp)),text=True,cwd=root))
+ for key in ['WSET_TEST_ASSISTANT_ZIP','WSET_TEST_TRANSLATION_RUNTIME_ZIP','WSET_TEST_ANALYTICS_ZIP']:core('import',os.environ[key])
+ with sync_playwright() as p:
+  b=p.chromium.launch(executable_path=os.environ.get('WSET_TEST_CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox']);page=b.new_page(viewport={'width':1280,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+  page.set_content('<style>'+(ui/'style.css').read_text()+(ui/'module-management.css').read_text()+'</style><main id="utility-workspace" style="box-sizing:border-box;padding:24px;background:#f4f7fc"><div class="wset-sites-tabs"><h1>Nettsteder</h1><nav><button>Mine nettsteder</button><button>Malbibliotek</button><button aria-current="page">Moduler</button></nav></div><div id="host"></div></main>')
+  page.expose_function('catalogue',lambda:core());page.expose_function('choose',lambda data:core('change',data))
+  page.evaluate('''()=>{window.api={moduleCatalog:()=>catalogue(),changeWebsiteModule:input=>choose(input)};window.toasts=[];}''');page.evaluate((ui/'module-management.js').read_text());page.evaluate('wsetModuleManagement.mount(document.getElementById("host"),{api,toast:m=>toasts.push(m)})')
+  cards=page.locator('[data-mm-library]');cards.first.wait_for();assert cards.count()==3
+  card=page.locator('[data-mm-library=website-analytics]');card.locator('.mm-details:not(.mm-more) summary').click();assert card.get_by_text('Hybridmodul (program + nettsted)',exact=True).is_visible();assert card.get_by_text('Velg en godkjent modulversjon for aktivering under nettstedinnstillinger.').is_visible();card.locator('.mm-details:not(.mm-more) summary').click()
+  for width in [1280,1040,760,600]:
+   page.set_viewport_size({'width':width,'height':900});assert page.locator('#utility-workspace').evaluate('e=>e.scrollWidth<=e.clientWidth+1'),width;sizes=cards.evaluate_all('els=>els.map(e=>{const r=e.getBoundingClientRect();return [r.width,r.height]})');assert len(set(tuple(x) for x in sizes))==1,(width,sizes)
+  page.set_viewport_size({'width':1280,'height':900});card.locator('.mm-more summary').click();card.get_by_role('button',name='Velg global versjon').click();page.wait_for_function('!document.querySelector("[data-mm-import]").disabled && document.querySelector("[data-mm-library=website-analytics] [data-mm-action=clear-website]")');assert core()['library'][2]['selectionValid'];card.locator('.mm-details:not(.mm-more) summary').click();assert card.get_by_text('Valgt hybridversjon: 1.0.1').first.is_visible();card.locator('.mm-details:not(.mm-more) summary').click();page.screenshot(path=os.environ.get('WSET_MODULE_SCREENSHOT','/tmp/w37-modules.png'));card.locator('.mm-more summary').click();card.get_by_role('button',name='Fjern versjonsvalg').click();page.wait_for_function('!document.querySelector("[data-mm-import]").disabled && !document.querySelector("[data-mm-library=website-analytics] [data-mm-action=clear-website]")');assert not core()['library'][2]['selectionValid'];assert not errors,errors;assert not page.evaluate('toasts');b.close()
+  print('PASS: three real module packages, one card grid, hybrid label and pending-integration warning, explicit select/clear, equal cards at four widths. Actual core, simulated IPC.')

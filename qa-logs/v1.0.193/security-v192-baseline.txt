@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+ok 1 - Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+  ---
+  duration_ms: 10.537437
+  type: 'test'
+  ...
+# Subtest: Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade
+ok 2 - Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade
+  ---
+  duration_ms: 396.398027
+  type: 'test'
+  ...
+# Subtest: Missing declared header rolls back policy installation and leaves existing website intact
+ok 3 - Missing declared header rolls back policy installation and leaves existing website intact
+  ---
+  duration_ms: 266.077024
+  type: 'test'
+  ...
+# Subtest: Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original
+not ok 4 - Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original
+  ---
+  duration_ms: 272.359789
+  type: 'test'
+  location: '/tmp/wset192_diag/tests/security-policy-publication-v1.0.175.test.mjs:48:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal godkjenning av installert policy mangler. Installer godkjent signert policy på nytt eller gjenopprett lokalt modulbibliotek.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    assertApprovedSecurityPolicy (file:///tmp/wset192_diag/designer/core/security-publication.mjs:92:261)
+    async securityServerPlan (file:///tmp/wset192_diag/designer/core/security-server-provision.mjs:71:102)
+    async file:///tmp/wset192_diag/designer/core/server-manager.mjs:173:128
+    async lock (file:///tmp/wset192_diag/designer/core/server-manager.mjs:55:53)
+    async TestContext.<anonymous> (file:///tmp/wset192_diag/tests/security-policy-publication-v1.0.175.test.mjs:49:58)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Signed descriptor bytes cannot be edited without invalidating signature
+ok 5 - Signed descriptor bytes cannot be edited without invalidating signature
+  ---
+  duration_ms: 155.799195
+  type: 'test'
+  ...
+# Subtest: Missing local approval prevents preserving untrusted remote extended policy
+ok 6 - Missing local approval prevents preserving untrusted remote extended policy
+  ---
+  duration_ms: 179.723153
+  type: 'test'
+  ...
+# Subtest: Post-publication missing headers are reported separately; committed content is not rolled back
+ok 7 - Post-publication missing headers are reported separately; committed content is not rolled back
+  ---
+  duration_ms: 195.537611
+  type: 'test'
+  ...
+# Subtest: Real local Apache: extended policy headers and rollback preserve static website
+ok 8 - Real local Apache: extended policy headers and rollback preserve static website # SKIP
+  ---
+  duration_ms: 0.103562
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 6
+# fail 1
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 1653.056644

@@ -1,0 +1,3 @@
+PASS: actual UI with mock IPC: status, installed-only settings, unknown module import, configure, activate, deactivate, archive, no phantom security panel.
+PASS: actual overview renderer, confirmed publication distinction, legacy tasks, create/edit/cancel/delete, filters, reminders, subtasks, project isolation, three viewport widths (mock IPC).
+PASS: actual module renderer, no report, manual action, metric, table, text escaping, refresh, legacy unaffected (mock IPC)

@@ -1,0 +1,8 @@
+﻿Klassifisering av gjenstående feil;Antall
+Manglende historisk malfixture;43
+Manglende eksport / API-kontrakt;30
+Testharness / uttrukket handler – må verifiseres;8
+Manglende modul / fil;6
+Uavklart assertion / kontrakt;5
+Feil ved testoppstart;1
+Åpen risiko: endret salgstype/kategori;1

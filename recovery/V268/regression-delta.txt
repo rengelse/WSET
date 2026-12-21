@@ -1,0 +1,1 @@
+Før siste justering: 112 historiske feil gjentas, ett nytt F29-avvik: workspaceEvents is not defined i isolert handler. Etter flytting til felles IPC-lag: 41/41 målrettede bestått inkludert F29. Full suite etter siste endring ikke kjørt.

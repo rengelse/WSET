@@ -1,0 +1,398 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 11.060482
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 1.400626
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 9.341989
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 12.896432
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 6.594891
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 3.040853
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 19.752915
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 2.926764
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 5.279063
+  type: 'test'
+  ...
+# Subtest: Windows: package verification extracts and validates the public key using the native ASAR path
+ok 10 - Windows: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 4.196979
+  type: 'test'
+  ...
+# Subtest: Windows: missing archive entry or signing key still blocks the build
+ok 11 - Windows: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 0.65405
+  type: 'test'
+  ...
+# Subtest: POSIX: package verification extracts and validates the public key using the native ASAR path
+ok 12 - POSIX: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 0.709616
+  type: 'test'
+  ...
+# Subtest: POSIX: missing archive entry or signing key still blocks the build
+ok 13 - POSIX: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 0.587695
+  type: 'test'
+  ...
+# (node:35996) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke
+ok 14 - Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke
+  ---
+  duration_ms: 4658.455184
+  type: 'test'
+  ...
+# Subtest: commercial website editing is separate from module rights and normal operation
+ok 15 - commercial website editing is separate from module rights and normal operation
+  ---
+  duration_ms: 2.02784
+  type: 'test'
+  ...
+# Subtest: automatic module activation preserves all existing configuration and never grants a missing package
+ok 16 - automatic module activation preserves all existing configuration and never grants a missing package
+  ---
+  duration_ms: 0.630922
+  type: 'test'
+  ...
+# (node:36315) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: build reads only public key from the configured local database, pins it, and refuses silent replacement
+ok 17 - build reads only public key from the configured local database, pins it, and refuses silent replacement
+  ---
+  duration_ms: 29.488282
+  type: 'test'
+  ...
+# Subtest: missing/malformed key, wrong server and unavailable key vault are rejected before first-password request
+ok 18 - missing/malformed key, wrong server and unavailable key vault are rejected before first-password request
+  ---
+  duration_ms: 1.282594
+  type: 'test'
+  ...
+# Subtest: first password accepted on server but account response rejected is classified as changed
+ok 19 - first password accepted on server but account response rejected is classified as changed
+  ---
+  duration_ms: 22.128005
+  type: 'test'
+  ...
+# Subtest: actual ULM 1.6.2: first-password change, local enrollment, restart without server contact
+ok 20 - actual ULM 1.6.2: first-password change, local enrollment, restart without server contact
+  ---
+  duration_ms: 1505.293409
+  type: 'test'
+  ...
+# Subtest: main guards the actual first-password flow before consuming it and prompts server login on partial success
+ok 21 - main guards the actual first-password flow before consuming it and prompts server login on partial success
+  ---
+  duration_ms: 6.921023
+  type: 'test'
+  ...
+# Subtest: interrupted initial-password request is marked uncertain, not confirmed
+ok 22 - interrupted initial-password request is marked uncertain, not confirmed
+  ---
+  duration_ms: 1.070026
+  type: 'test'
+  ...
+# Subtest: Empty library and project state are separate; unknown ID is only a contract candidate, not installed
+ok 23 - Empty library and project state are separate; unknown ID is only a contract candidate, not installed
+  ---
+  duration_ms: 23.29953
+  type: 'test'
+  ...
+# Subtest: One library card groups versions, metadata is declarative, discovery never attaches
+ok 24 - One library card groups versions, metadata is declarative, discovery never attaches
+  ---
+  duration_ms: 173.311347
+  type: 'test'
+  ...
+# Subtest: Assignment, enabled state and version changes isolated per project; remove preserves settings
+ok 25 - Assignment, enabled state and version changes isolated per project; remove preserves settings
+  ---
+  duration_ms: 290.252397
+  type: 'test'
+  ...
+# Subtest: Stale project identity, unknown types, bad references and incompatible engines are rejected
+ok 26 - Stale project identity, unknown types, bad references and incompatible engines are rejected
+  ---
+  duration_ms: 47.767935
+  type: 'test'
+  ...
+# Subtest: Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+ok 27 - Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+  ---
+  duration_ms: 65.194808
+  type: 'test'
+  ...
+# Subtest: Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+ok 28 - Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+  ---
+  duration_ms: 133.449594
+  type: 'test'
+  ...
+# Subtest: Seven local calendar days; property actions only, correct totals and dates
+ok 29 - Seven local calendar days; property actions only, correct totals and dates
+  ---
+  duration_ms: 2.493498
+  type: 'test'
+  ...
+# Subtest: Empty historical data is not replaced with example values or website metrics
+ok 30 - Empty historical data is not replaced with example values or website metrics
+  ---
+  duration_ms: 0.327507
+  type: 'test'
+  ...
+# Subtest: Explicit empty directories, including tests and module parents, are ignored
+ok 31 - Explicit empty directories, including tests and module parents, are ignored
+  ---
+  duration_ms: 5.550043
+  type: 'test'
+  ...
+# Subtest: Disallowed and private directory names remain rejected
+ok 32 - Disallowed and private directory names remain rejected
+  ---
+  duration_ms: 1.397665
+  type: 'test'
+  ...
+# Subtest: Nonempty directory records and symlink directory records are rejected
+ok 33 - Nonempty directory records and symlink directory records are rejected
+  ---
+  duration_ms: 0.311092
+  type: 'test'
+  ...
+# Subtest: Explicit and implicit file/directory conflicts and case collisions fail
+ok 34 - Explicit and implicit file/directory conflicts and case collisions fail
+  ---
+  duration_ms: 0.494541
+  type: 'test'
+  ...
+# Subtest: Traversal directory and inconsistent local header are rejected
+ok 35 - Traversal directory and inconsistent local header are rejected
+  ---
+  duration_ms: 0.636507
+  type: 'test'
+  ...
+# Subtest: Actual supplied project ZIP imports and re-exports without losing files
+ok 36 - Actual supplied project ZIP imports and re-exports without losing files # SKIP
+  ---
+  duration_ms: 0.155248
+  type: 'test'
+  ...
+# Subtest: Dashboard summarizes saved data and exposes no brand credentials or full site
+ok 37 - Dashboard summarizes saved data and exposes no brand credentials or full site
+  ---
+  duration_ms: 44.637527
+  type: 'test'
+  ...
+# Subtest: Local admin information persists and register rebuild does not modify website
+ok 38 - Local admin information persists and register rebuild does not modify website
+  ---
+  duration_ms: 49.994932
+  type: 'test'
+  ...
+# Subtest: Dashboard updates are validated, scoped to known ID, serialized
+ok 39 - Dashboard updates are validated, scoped to known ID, serialized
+  ---
+  duration_ms: 27.14105
+  type: 'test'
+  ...
+# Subtest: Covers use saved local raster only and reject traversal, links and non-images
+ok 40 - Covers use saved local raster only and reject traversal, links and non-images
+  ---
+  duration_ms: 26.375179
+  type: 'test'
+  ...
+# Subtest: Malformed site is flagged without failing entire dashboard
+ok 41 - Malformed site is flagged without failing entire dashboard
+  ---
+  duration_ms: 11.713607
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01 project cover and local metadata excluded from export
+ok 42 - Actual Mal 01 project cover and local metadata excluded from export # SKIP
+  ---
+  duration_ms: 0.118665
+  type: 'test'
+  ...
+# Subtest: PIN setup, salted persistent hash, project/session isolation and relock on restart
+ok 43 - PIN setup, salted persistent hash, project/session isolation and relock on restart
+  ---
+  duration_ms: 112.569124
+  type: 'test'
+  ...
+# Subtest: Inactivity expires and activity extends; incorrect PIN rate limit
+ok 44 - Inactivity expires and activity extends; incorrect PIN rate limit
+  ---
+  duration_ms: 338.451384
+  type: 'test'
+  ...
+# Subtest: Protected editing commands and full website publication; content and module operations remain available
+ok 45 - Protected editing commands and full website publication; content and module operations remain available
+  ---
+  duration_ms: 0.81922
+  type: 'test'
+  ...
+# Subtest: Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+ok 46 - Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+  ---
+  duration_ms: 21.371893
+  type: 'test'
+  ...
+# Subtest: price reduction expiration, renewal, price increase and manual badges
+ok 47 - price reduction expiration, renewal, price increase and manual badges
+  ---
+  duration_ms: 1.435428
+  type: 'test'
+  ...
+# Subtest: changing status does not convert automatic badge to permanent manual badge
+ok 48 - changing status does not convert automatic badge to permanent manual badge
+  ---
+  duration_ms: 0.453437
+  type: 'test'
+  ...
+# Subtest: durable per-project queue supports multiple homes, restart safety, target checks and failed resolution
+ok 49 - durable per-project queue supports multiple homes, restart safety, target checks and failed resolution
+  ---
+  duration_ms: 84.846108
+  type: 'test'
+  ...
+# Subtest: WSET mode publishes a confirmed price via guarded SFTP transaction and does not rewrite descriptions or IDs
+ok 50 - WSET mode publishes a confirmed price via guarded SFTP transaction and does not rewrite descriptions or IDs
+  ---
+  duration_ms: 162.916752
+  type: 'test'
+  ...
+# Subtest: In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+ok 51 - In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+  ---
+  duration_ms: 263.112309
+  type: 'test'
+  ...
+# Subtest: Transient single-file EPERM and EBUSY retry without renaming project root
+ok 52 - Transient single-file EPERM and EBUSY retry without renaming project root
+  ---
+  duration_ms: 161.38784
+  type: 'test'
+  ...
+# Subtest: Persistent EPERM on second file rolls back already changed first file and created/deleted files
+ok 53 - Persistent EPERM on second file rolls back already changed first file and created/deleted files
+  ---
+  duration_ms: 207.146376
+  type: 'test'
+  ...
+# Subtest: Locked obsolete file during removal restores any earlier changes
+ok 54 - Locked obsolete file during removal restores any earlier changes
+  ---
+  duration_ms: 176.597239
+  type: 'test'
+  ...
+# Subtest: Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+ok 55 - Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+  ---
+  duration_ms: 188.269198
+  type: 'test'
+  ...
+# Subtest: Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+ok 56 - Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+  ---
+  duration_ms: 343.166555
+  type: 'test'
+  ...
+# Subtest: Recovery refuses tampered original and retains journal
+ok 57 - Recovery refuses tampered original and retains journal
+  ---
+  duration_ms: 144.984889
+  type: 'test'
+  ...
+# Subtest: Recovery refuses unrecognized external edit rather than overwriting it
+ok 58 - Recovery refuses unrecognized external edit rather than overwriting it
+  ---
+  duration_ms: 136.755099
+  type: 'test'
+  ...
+# Subtest: Recovery refuses an injected symlink rather than following it
+ok 59 - Recovery refuses an injected symlink rather than following it
+  ---
+  duration_ms: 108.964093
+  type: 'test'
+  ...
+# Subtest: Prepared candidate changed during preview drain never alters the root
+ok 60 - Prepared candidate changed during preview drain never alters the root
+  ---
+  duration_ms: 51.524028
+  type: 'test'
+  ...
+# Subtest: Project identity cannot change; existing project and history untouched
+ok 61 - Project identity cannot change; existing project and history untouched
+  ---
+  duration_ms: 117.6108
+  type: 'test'
+  ...
+# Subtest: Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+ok 62 - Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+  ---
+  duration_ms: 106.765723
+  type: 'test'
+  ...
+# Subtest: Successful commit marker with uncleared journal is recognized after restart without rolling back
+ok 63 - Successful commit marker with uncleared journal is recognized after restart without rolling back
+  ---
+  duration_ms: 167.33931
+  type: 'test'
+  ...
+# Subtest: An externally changed backup or Publish tree is not silently overwritten during activation recovery
+ok 64 - An externally changed backup or Publish tree is not silently overwritten during activation recovery
+  ---
+  duration_ms: 179.02972
+  type: 'test'
+  ...
+1..64
+# tests 64
+# suites 0
+# pass 62
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 11734.548525

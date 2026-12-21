@@ -1,0 +1,1 @@
+PASS: actual Chromium renderer with mocked IPC; category/search/page/page size/view all keep server call count at 1; second explicit refresh preserves list and latest filter.

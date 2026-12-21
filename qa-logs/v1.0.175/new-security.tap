@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+ok 1 - Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+  ---
+  duration_ms: 8.79694
+  type: 'test'
+  ...
+# Subtest: Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade
+ok 2 - Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade
+  ---
+  duration_ms: 376.467721
+  type: 'test'
+  ...
+# Subtest: Missing declared header rolls back policy installation and leaves existing website intact
+ok 3 - Missing declared header rolls back policy installation and leaves existing website intact
+  ---
+  duration_ms: 183.950478
+  type: 'test'
+  ...
+# Subtest: Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original
+ok 4 - Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original
+  ---
+  duration_ms: 1261.165098
+  type: 'test'
+  ...
+# Subtest: Signed descriptor bytes cannot be edited without invalidating signature
+ok 5 - Signed descriptor bytes cannot be edited without invalidating signature
+  ---
+  duration_ms: 139.462886
+  type: 'test'
+  ...
+# Subtest: Missing local approval prevents preserving untrusted remote extended policy
+ok 6 - Missing local approval prevents preserving untrusted remote extended policy
+  ---
+  duration_ms: 166.148517
+  type: 'test'
+  ...
+# Subtest: Post-publication missing headers are reported separately; committed content is not rolled back
+ok 7 - Post-publication missing headers are reported separately; committed content is not rolled back
+  ---
+  duration_ms: 197.409616
+  type: 'test'
+  ...
+# Subtest: Real local Apache: extended policy headers and rollback preserve static website
+ok 8 - Real local Apache: extended policy headers and rollback preserve static website
+  ---
+  duration_ms: 297.870661
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2781.632048

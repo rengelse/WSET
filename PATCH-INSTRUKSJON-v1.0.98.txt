@@ -1,0 +1,5 @@
+WSET v1.0.98 – Property Editor Usability Refinement
+Krever komplett WSET v1.0.97.
+Avslutt WSET, pakk ut patchen over kildekodemappen og erstatt samsvarende filer.
+Patchen inneholder ingen fil-slettinger. Bygg/kjør med eksisterende WSET-arbeidsflyt.
+Bruk FULL SOURCE hvis utgangspunktet ikke er v1.0.97.

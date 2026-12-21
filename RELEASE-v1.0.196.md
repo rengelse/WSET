@@ -1,0 +1,20 @@
+# WSET v1.0.196 – Universal Deployment Performance & Execution Reliability
+
+Basis: v1.0.195. Existing settings UI, progress contract, module ZIPs and website templates remain unchanged. No new server agent, shell command, PHP endpoint, database change or module contract is required.
+
+## Changes
+- Ownership recovery verifies at most four files concurrently on the same authenticated SFTP connection. Canonical parent checks and actual SHA-256 digests are cached only within one scan (including rejected backup candidates); no size/mtime-only trust. The first matching publication anchor and index are checked before scanning the full backup. A fresh full scan is still required under the existing publication lock before activation. Errors from the connection or unsafe paths stop the operation instead of being interpreted as mismatching backups.
+- Native SFTP calculates SHA-256 from the read stream in WSET, without a temporary file for each hash. The same streaming digest is used by publication transaction checks; existing transports without that capability keep their previous read-and-hash path. Data still travels over SFTP; there is no remote hash execution. With a valid full ownership manifest, normal independent module updates do not need whole-site recovery.
+- Common SFTP transport: 25-second request deadline (including SFTP channel opening; SSH library ready timeout remains 20 seconds), 30-second transfer inactivity deadline, 300-second maximum per transfer. Ownership scans have a 300-second time budget each, checked at safe checkpoints and during streaming reads. A pending metadata operation may still need to reach its own deadline. Slow but responsive operations may take longer than these individual limits in aggregate; this is not a guaranteed total deployment duration.
+- Timeout rejects pending requests, closes the transport and requires a fresh connection. Never retry an uncertain write automatically. The publication transaction now writes its local journal before attempting the remote lock; if the connection drops at/after lock creation, preserve journal, remote lock and existing backups for inspection. Rollback still runs when safe and the connection remains usable. An interrupted activation may require manual recovery; there is no automatic reconnect/replay of an uncertain mutation.
+- Cancellation of a read-only ownership scan drains workers; active streamed hashes can be interrupted by closing the connection. Reconnect before another operation. Existing approval and non-interruptible transaction policies are retained.
+
+## Tests
+- 51/51 focused deployment/progress/reliability tests, including actual signed SEO v1.1.0, mock SSH request timeout and pending rejection, streaming hash, stalled upload, active read cancellation, four-worker concurrency, per-scan digest/parent reuse, fresh locked recheck, fatal-error propagation and journal preservation after uncertain lock creation/activation.
+- 56 passed, 0 failed, 16 skipped (older Analytics versions unavailable) in server management/publication, FTP performance, private provision, contact deployment, Analytics runtime and SEO regression suites.
+- Actual MAL-12 v1.0.64 + SEO v1.1.0 + Analytics v1.5.7 + Security v1.8.0 offline integration: 312 owned files, 626 simulated streaming hash calls, one manifest upload; SEO subsequently verified. Real network not used.
+- Packaging: 23 passed, 1 failed, 1 skipped. Failure is the absent original MAL-12 v1.0.56 test fixture, already documented in v1.0.195. Source inventory verified.
+- Real Alwaysdata SFTP, actual Smart Assistant release and Windows NSIS build not tested. No measured production speedup or exact diagnosis of the user's prior 757-second operation is claimed.
+
+## Use
+Build/install `npm run dist`. Keep project Backup directory and prior module releases. Ensure any prior operation is no longer running; reconnect SFTP. Settings → Smart Assistant → Verify server installation, then Install / repair module when appropriate. If a lock/recovery warning is shown, retain the lock and journal and inspect before another write. No full site publication is required solely for this release.

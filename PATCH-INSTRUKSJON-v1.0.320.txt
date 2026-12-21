@@ -1,0 +1,2 @@
+WSET v1.0.320 – Furniture & Rental Database Foundation
+UPDATE krever v1.0.319. Lukk WSET, sikkerhetskopier kildekode og prosjekt, pakk ut med overskriving i eksisterende kildekodemappe. Ingen filer skal slettes. Kildekode, ikke Windows-installasjonsprogram. Følg RELEASE-v1.0.320.md for utviklingsinstallasjon. Ingen serverendring skjer ved utpakking.

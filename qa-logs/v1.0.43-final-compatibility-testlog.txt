@@ -1,0 +1,366 @@
+TAP version 13
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 1 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 3.154236
+  type: 'test'
+  ...
+# (node:41158) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 2 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 97.363507
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 3 - Actual approved module, tamper rejection, no desktop/runtime files in deployment # SKIP
+  ---
+  duration_ms: 0.385773
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 4 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.165285
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 5 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.133626
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 6 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 5.103674
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 7 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.753561
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 8 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 17.285499
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 9 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 18.41839
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 10 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 11.712648
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 11 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 5.459205
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 12 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 26.40406
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 13 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 6.773456
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 14 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 7.740016
+  type: 'test'
+  ...
+# Subtest: P0: two competing saves allow exactly one commit and reject stale retry; backup is original bytes
+ok 15 - P0: two competing saves allow exactly one commit and reject stale retry; backup is original bytes
+  ---
+  duration_ms: 239.018197
+  type: 'test'
+  ...
+# Subtest: P0: captured site is immutable across async saves, snapshot represents committed bytes
+ok 16 - P0: captured site is immutable across async saves, snapshot represents committed bytes
+  ---
+  duration_ms: 170.763466
+  type: 'test'
+  ...
+# Subtest: P0: filesystem write lock rejects an independent process; stale locks are not silently removed
+ok 17 - P0: filesystem write lock rejects an independent process; stale locks are not silently removed
+  ---
+  duration_ms: 320.580624
+  type: 'test'
+  ...
+# Subtest: P0: external revision change during staging aborts commit and rolls back generated feed and images
+ok 18 - P0: external revision change during staging aborts commit and rolls back generated feed and images
+  ---
+  duration_ms: 111.178469
+  type: 'test'
+  ...
+# Subtest: Managed feed rollback restores previous XML and removes only images created by this transaction
+ok 19 - Managed feed rollback restores previous XML and removes only images created by this transaction
+  ---
+  duration_ms: 61.880433
+  type: 'test'
+  ...
+# Subtest: Copy rejects links, stages invisibly, preserves empty destination and source; good copy independent
+ok 20 - Copy rejects links, stages invisibly, preserves empty destination and source; good copy independent
+  ---
+  duration_ms: 238.995637
+  type: 'test'
+  ...
+# Subtest: Copy refuses destination junction and stale source revision
+ok 21 - Copy refuses destination junction and stale source revision
+  ---
+  duration_ms: 71.951373
+  type: 'test'
+  ...
+# Subtest: Preview refuses linked files, linked directories and runtime script aliases, keeps legitimate routes and CSP
+ok 22 - Preview refuses linked files, linked directories and runtime script aliases, keeps legitimate routes and CSP
+  ---
+  duration_ms: 116.256336
+  type: 'test'
+  ...
+# Subtest: Linked media directory cannot receive imported video or photo
+ok 23 - Linked media directory cannot receive imported video or photo
+  ---
+  duration_ms: 57.690768
+  type: 'test'
+  ...
+# Subtest: Operation gate blocks project transitions and conflicting writes while import/save is in progress and releases on errors
+ok 24 - Operation gate blocks project transitions and conflicting writes while import/save is in progress and releases on errors
+  ---
+  duration_ms: 0.65963
+  type: 'test'
+  ...
+# Subtest: Project session guard strips transport metadata and rejects an old session even after reopening the same project
+ok 25 - Project session guard strips transport metadata and rejects an old session even after reopening the same project
+  ---
+  duration_ms: 0.451459
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: save, stale revision protection and independent validated copy
+ok 26 - Actual TEMPLATE: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.055978
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: save, stale revision protection and independent validated copy
+ok 27 - Actual NORDIC: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.033267
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: save, stale revision protection and independent validated copy
+ok 28 - Actual EXCLUSIVE: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.027717
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: save, stale revision protection and independent validated copy
+ok 29 - Actual PROFESSIONAL: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.02564
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: save, stale revision protection and independent validated copy
+ok 30 - Actual COASTAL: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.024964
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: save, stale revision protection and independent validated copy
+ok 31 - Actual DYNAMIC: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.024717
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: save, stale revision protection and independent validated copy
+ok 32 - Actual EXPLORER: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.025083
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: save, stale revision protection and independent validated copy
+ok 33 - Actual CINEMATIC: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.023797
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: save, stale revision protection and independent validated copy
+ok 34 - Actual INTERACTIVE: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.026145
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: save, stale revision protection and independent validated copy
+ok 35 - Actual EDITORIAL: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.022847
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 36 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 290.928139
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 37 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 30.852375
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 38 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 164.092068
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 39 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 55.640348
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 40 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 162.624751
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 41 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 412.266525
+  type: 'test'
+  ...
+# Subtest: Confirmation broker accepts only a current explicit allowed response
+ok 42 - Confirmation broker accepts only a current explicit allowed response
+  ---
+  duration_ms: 2.863494
+  type: 'test'
+  ...
+# Subtest: Confirmation broker cancels using exact cancel index and prevents stale acceptance
+ok 43 - Confirmation broker cancels using exact cancel index and prevents stale acceptance
+  ---
+  duration_ms: 0.431593
+  type: 'test'
+  ...
+# Subtest: Confirmation send failure releases pending state and fails closed
+ok 44 - Confirmation send failure releases pending state and fails closed
+  ---
+  duration_ms: 0.545085
+  type: 'test'
+  ...
+# Subtest: Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+ok 45 - Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+  ---
+  duration_ms: 23.744076
+  type: 'test'
+  ...
+# Subtest: Fresh workspace contains no projects, templates or modules and does not require bundled website
+ok 46 - Fresh workspace contains no projects, templates or modules and does not require bundled website
+  ---
+  duration_ms: 24.484146
+  type: 'test'
+  ...
+# Subtest: No embedded listing fallback: property preview with no XML contains no sample cards
+ok 47 - No embedded listing fallback: property preview with no XML contains no sample cards
+  ---
+  duration_ms: 46.997873
+  type: 'test'
+  ...
+# Subtest: Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+ok 48 - Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+  ---
+  duration_ms: 349.3044
+  type: 'test'
+  ...
+# Subtest: Legacy shared selection survives new import unchanged, explicit reference can select old version
+ok 49 - Legacy shared selection survives new import unchanged, explicit reference can select old version
+  ---
+  duration_ms: 299.264134
+  type: 'test'
+  ...
+# Subtest: Actual template import and demo content are external; template export drops project module binding
+ok 50 - Actual template import and demo content are external; template export drops project module binding # SKIP
+  ---
+  duration_ms: 0.513162
+  type: 'test'
+  ...
+# Subtest: ZIP discovery is read-only; import approval uses exact checksum
+ok 51 - ZIP discovery is read-only; import approval uses exact checksum
+  ---
+  duration_ms: 23.073276
+  type: 'test'
+  ...
+# Subtest: Locked dirty update waits for one exact confirmation, saves before downloading and silently restarts
+ok 52 - Locked dirty update waits for one exact confirmation, saves before downloading and silently restarts
+  ---
+  duration_ms: 11.35102
+  type: 'test'
+  ...
+# Subtest: Cancel or renderer loss unlocks without saving, downloading or installing
+ok 53 - Cancel or renderer loss unlocks without saving, downloading or installing
+  ---
+  duration_ms: 2.875753
+  type: 'test'
+  ...
+# Subtest: Discard is explicit and clean updates accept install only
+ok 54 - Discard is explicit and clean updates accept install only
+  ---
+  duration_ms: 1.89044
+  type: 'test'
+  ...
+# Subtest: Failed save, busy guard and timeout do not download; stale confirmation cannot approve retry
+ok 55 - Failed save, busy guard and timeout do not download; stale confirmation cannot approve retry
+  ---
+  duration_ms: 24.853962
+  type: 'test'
+  ...
+# Subtest: Failed delivery rejects and cleans pending challenge
+ok 56 - Failed delivery rejects and cleans pending challenge
+  ---
+  duration_ms: 2.033379
+  type: 'test'
+  ...
+# Subtest: Topbar displays project context without a project switch or duplicate actions
+ok 57 - Topbar displays project context without a project switch or duplicate actions
+  ---
+  duration_ms: 9.686672
+  type: 'test'
+  ...
+# Subtest: Project management retains original import, open, copy and both archive export routes
+ok 58 - Project management retains original import, open, copy and both archive export routes
+  ---
+  duration_ms: 4.56221
+  type: 'test'
+  ...
+# Subtest: Application settings keep unique existing bindings and translations
+ok 59 - Application settings keep unique existing bindings and translations
+  ---
+  duration_ms: 2.254647
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 14
+# todo 0
+# duration_ms 1602.975765

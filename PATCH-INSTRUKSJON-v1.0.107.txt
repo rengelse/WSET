@@ -1,0 +1,4 @@
+WSET v1.0.107 – Server Workspace & Session History Refinement
+Krever komplett WSET v1.0.106.
+Avslutt WSET, pakk ut patchen over kildekodemappen og erstatt samsvarende filer.
+Ingen filslettinger. Bruk FULL SOURCE hvis utgangspunktet ikke er v1.0.106.

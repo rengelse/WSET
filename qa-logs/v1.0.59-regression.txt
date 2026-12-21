@@ -1,0 +1,355 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 8.867212
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.847565
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 10.005926
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 9.831142
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 5.518384
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 2.2999
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 14.048258
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.824004
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 3.189559
+  type: 'test'
+  ...
+# Subtest: Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+ok 10 - Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+  ---
+  duration_ms: 28.186122
+  type: 'test'
+  ...
+# Subtest: Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+ok 11 - Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+  ---
+  duration_ms: 400.329686
+  type: 'test'
+  ...
+# Subtest: Archive, restore and recycle are independent; selected hybrid cannot be archived
+ok 12 - Archive, restore and recycle are independent; selected hybrid cannot be archived
+  ---
+  duration_ms: 331.113563
+  type: 'test'
+  ...
+# Subtest: Corruption and unexpected files invalidate selection and payload access
+ok 13 - Corruption and unexpected files invalidate selection and payload access
+  ---
+  duration_ms: 93.366789
+  type: 'test'
+  ...
+# Subtest: Hybrid library rejects symlink homes, project activation and generation are fail-closed
+ok 14 - Hybrid library rejects symlink homes, project activation and generation are fail-closed
+  ---
+  duration_ms: 3.931877
+  type: 'test'
+  ...
+# Subtest: Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+ok 15 - Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+  ---
+  duration_ms: 25.111179
+  type: 'test'
+  ...
+# Subtest: Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+ok 16 - Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+  ---
+  duration_ms: 43.326609
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+ok 17 - Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine # SKIP
+  ---
+  duration_ms: 0.162154
+  type: 'test'
+  ...
+# Subtest: Signed translation update and rollback, content-bound approval and unchanged settings location
+ok 18 - Signed translation update and rollback, content-bound approval and unchanged settings location
+  ---
+  duration_ms: 327.057049
+  type: 'test'
+  ...
+# Subtest: Signed runtime rejects file tampering, wrong version and replacement of pinned version
+ok 19 - Signed runtime rejects file tampering, wrong version and replacement of pinned version
+  ---
+  duration_ms: 59.784708
+  type: 'test'
+  ...
+# Subtest: Publisher revocation and grant removal fail closed; same version with new signed contents needs new grant
+ok 20 - Publisher revocation and grant removal fail closed; same version with new signed contents needs new grant
+  ---
+  duration_ms: 127.550296
+  type: 'test'
+  ...
+# Subtest: Legacy declarative v1 module remains selectable without publisher, grant or settings migration
+ok 21 - Legacy declarative v1 module remains selectable without publisher, grant or settings migration
+  ---
+  duration_ms: 39.481548
+  type: 'test'
+  ...
+# Subtest: Actual extracted Translation Engine runtime preserves settings and translates through mocked local Ollama
+ok 22 - Actual extracted Translation Engine runtime preserves settings and translates through mocked local Ollama
+  ---
+  duration_ms: 151.100352
+  type: 'test'
+  ...
+# Subtest: Program and website scope are distinct; no program card before import and no auto-selection
+ok 23 - Program and website scope are distinct; no program card before import and no auto-selection
+  ---
+  duration_ms: 69.942127
+  type: 'test'
+  ...
+# Subtest: Global explicit version binding survives new imports, project switching and process-level re-resolution
+ok 24 - Global explicit version binding survives new imports, project switching and process-level re-resolution
+  ---
+  duration_ms: 114.010863
+  type: 'test'
+  ...
+# Subtest: Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+ok 25 - Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+  ---
+  duration_ms: 12.700341
+  type: 'test'
+  ...
+# Subtest: Project assignment and program selection are mutually exclusive
+ok 26 - Project assignment and program selection are mutually exclusive
+  ---
+  duration_ms: 18.815121
+  type: 'test'
+  ...
+# Subtest: Archive blocks selected program version, then allows archive and restore without project inventory
+ok 27 - Archive blocks selected program version, then allows archive and restore without project inventory
+  ---
+  duration_ms: 78.513434
+  type: 'test'
+  ...
+# Subtest: Discovery is read-only, checksum approval is exact, modified files fail closed
+ok 28 - Discovery is read-only, checksum approval is exact, modified files fail closed
+  ---
+  duration_ms: 42.361281
+  type: 'test'
+  ...
+# Subtest: Program library rejects symbolic link version locations and never writes through them
+ok 29 - Program library rejects symbolic link version locations and never writes through them
+  ---
+  duration_ms: 4.212018
+  type: 'test'
+  ...
+# Subtest: Actual Smart Assistant shares one catalogue and independent reference with program module
+ok 30 - Actual Smart Assistant shares one catalogue and independent reference with program module # SKIP
+  ---
+  duration_ms: 0.115144
+  type: 'test'
+  ...
+# Subtest: Actual approved module ZIP provides independent runtime, original settings and diagnostics without host runtime
+ok 31 - Actual approved module ZIP provides independent runtime, original settings and diagnostics without host runtime # SKIP
+  ---
+  duration_ms: 1.25603
+  type: 'test'
+  ...
+# Subtest: Import and selection never execute unapproved v2 code; a forged receipt and trust override cannot replace the built-in digest
+ok 32 - Import and selection never execute unapproved v2 code; a forged receipt and trust override cannot replace the built-in digest # SKIP
+  ---
+  duration_ms: 0.20634
+  type: 'test'
+  ...
+# Subtest: A future compatible runtime can be approved by independent digest without changing WSET; revocation fails closed
+ok 33 - A future compatible runtime can be approved by independent digest without changing WSET; revocation fails closed # SKIP
+  ---
+  duration_ms: 0.17281
+  type: 'test'
+  ...
+# Subtest: Contract v2 requires one bounded runtime payload and cannot introduce extra files; v1 still rejects executable code
+ok 34 - Contract v2 requires one bounded runtime payload and cannot introduce extra files; v1 still rejects executable code # SKIP
+  ---
+  duration_ms: 0.208143
+  type: 'test'
+  ...
+# Subtest: New module ID, trusted signature, dynamic catalogue/settings, update and rollback without host changes
+ok 35 - New module ID, trusted signature, dynamic catalogue/settings, update and rollback without host changes
+  ---
+  duration_ms: 315.589764
+  type: 'test'
+  ...
+# Subtest: Tampering, untrusted publisher, bad settings and missing payload rejected
+ok 36 - Tampering, untrusted publisher, bad settings and missing payload rejected
+  ---
+  duration_ms: 86.750705
+  type: 'test'
+  ...
+# Subtest: New signed security version uses same host runtime contract without pin update
+ok 37 - New signed security version uses same host runtime contract without pin update
+  ---
+  duration_ms: 1436.328011
+  type: 'test'
+  ...
+# Actual CBPM HTML pages with new module: 39
+# Subtest: Actual CBPM deployment pair: generic signed extension, manifest and package verification
+ok 38 - Actual CBPM deployment pair: generic signed extension, manifest and package verification
+  ---
+  duration_ms: 185.23852
+  type: 'test'
+  ...
+# Subtest: Contract v2: independently signed program + private data, five real lifecycle handlers
+ok 39 - Contract v2: independently signed program + private data, five real lifecycle handlers
+  ---
+  duration_ms: 209.121907
+  type: 'test'
+  ...
+# Subtest: Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+ok 40 - Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+  ---
+  duration_ms: 5.710842
+  type: 'test'
+  ...
+# Subtest: Undeclared executable outputs rejected and package mutations rolled back
+ok 41 - Undeclared executable outputs rejected and package mutations rolled back
+  ---
+  duration_ms: 103.673473
+  type: 'test'
+  ...
+# Subtest: Configuration gate, missing files, revoked trust, collision and disabled module
+ok 42 - Configuration gate, missing files, revoked trust, collision and disabled module
+  ---
+  duration_ms: 131.868925
+  type: 'test'
+  ...
+# Subtest: WebAssembly runtime denies foreign imports, bounded time and internal memory
+ok 43 - WebAssembly runtime denies foreign imports, bounded time and internal memory
+  ---
+  duration_ms: 211.730623
+  type: 'test'
+  ...
+# CBPM pages with runtime assets: 39
+# Subtest: Actual CBPM package: runtime private/public data, manifest, and direct publication plan
+ok 44 - Actual CBPM package: runtime private/public data, manifest, and direct publication plan
+  ---
+  duration_ms: 356.3805
+  type: 'test'
+  ...
+# Subtest: Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+ok 45 - Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+  ---
+  duration_ms: 322.949947
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure
+ok 46 - Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure # SKIP
+  ---
+  duration_ms: 0.153041
+  type: 'test'
+  ...
+# V2 hybrid package protected by Website Security: ALLOW_LOCAL_SCOPE
+# Subtest: Actual CBPM + approved v2 PHP module + existing Website Security: final private and public integrity
+ok 47 - Actual CBPM + approved v2 PHP module + existing Website Security: final private and public integrity
+  ---
+  duration_ms: 5323.363164
+  type: 'test'
+  ...
+# Subtest: Unknown signed module declares panels, generation metrics and manual WASM report
+ok 48 - Unknown signed module declares panels, generation metrics and manual WASM report
+  ---
+  duration_ms: 312.008372
+  type: 'test'
+  ...
+# Subtest: Project, active version, settings and action boundaries
+ok 49 - Project, active version, settings and action boundaries
+  ---
+  duration_ms: 200.337666
+  type: 'test'
+  ...
+# Subtest: Manifest rejects arbitrary HTML, commands, URLs, unauthorized output and unknown report source
+ok 50 - Manifest rejects arbitrary HTML, commands, URLs, unauthorized output and unknown report source
+  ---
+  duration_ms: 6.514061
+  type: 'test'
+  ...
+# Subtest: Invalid or foreign report entries filtered; changed settings invalidate generation reports
+ok 51 - Invalid or foreign report entries filtered; changed settings invalidate generation reports
+  ---
+  duration_ms: 112.483715
+  type: 'test'
+  ...
+# Subtest: Import is explicit and payload tampering fails even with valid ZIP CRC
+ok 52 - Import is explicit and payload tampering fails even with valid ZIP CRC
+  ---
+  duration_ms: 188.914537
+  type: 'test'
+  ...
+# Subtest: Protection, private manifest, local report, Publish/Backup, transfer and restore
+ok 53 - Protection, private manifest, local report, Publish/Backup, transfer and restore
+  ---
+  duration_ms: 1145.80676
+  type: 'test'
+  ...
+# Subtest: Critical leak blocks protection and reports without changing input
+ok 54 - Critical leak blocks protection and reports without changing input
+  ---
+  duration_ms: 924.598459
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation through WSET, security ON, Analytics false
+ok 55 - Actual CBPM offline generation through WSET, security ON, Analytics false # SKIP
+  ---
+  duration_ms: 0.13985
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation through WSET, security ON, Analytics true
+ok 56 - Actual CBPM offline generation through WSET, security ON, Analytics true # SKIP
+  ---
+  duration_ms: 0.15975
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.3.0 staged CBPM pair: protect and validate trusted publication bytes
+ok 57 - Actual Analytics 1.3.0 staged CBPM pair: protect and validate trusted publication bytes # SKIP
+  ---
+  duration_ms: 0.158468
+  type: 'test'
+  ...
+1..57
+# tests 57
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 10
+# todo 0
+# duration_ms 7644.926011

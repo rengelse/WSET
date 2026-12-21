@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: identical PINs resolve only explicit account; remembered email migrates and follows successful login
+ok 1 - identical PINs resolve only explicit account; remembered email migrates and follows successful login
+  ---
+  duration_ms: 1978.337081
+  type: 'test'
+  ...
+# Subtest: five incorrect PIN attempts persist across restart and affect only selected account
+ok 2 - five incorrect PIN attempts persist across restart and affect only selected account
+  ---
+  duration_ms: 2055.465549
+  type: 'test'
+  ...
+# Subtest: ambiguous aliases fail closed instead of selecting a different account
+ok 3 - ambiguous aliases fail closed instead of selecting a different account
+  ---
+  duration_ms: 1828.085535
+  type: 'test'
+  ...
+# Subtest: Seven local calendar days; property actions only, correct totals and dates
+ok 4 - Seven local calendar days; property actions only, correct totals and dates
+  ---
+  duration_ms: 3.841736
+  type: 'test'
+  ...
+# Subtest: Empty historical data is not replaced with example values or website metrics
+ok 5 - Empty historical data is not replaced with example values or website metrics
+  ---
+  duration_ms: 0.410299
+  type: 'test'
+  ...
+# Subtest: Legacy tasks retain exact text, completion and stable ids, without invented timestamps
+ok 6 - Legacy tasks retain exact text, completion and stable ids, without invented timestamps
+  ---
+  duration_ms: 6.420036
+  type: 'test'
+  ...
+# Subtest: Task properties round-trip, status determines checkbox, subtasks preserved
+ok 7 - Task properties round-trip, status determines checkbox, subtasks preserved
+  ---
+  duration_ms: 1.06073
+  type: 'test'
+  ...
+# Subtest: Filters include overdue open tasks, isolate hidden tasks, and exclude completed important tasks
+ok 8 - Filters include overdue open tasks, isolate hidden tasks, and exclude completed important tasks
+  ---
+  duration_ms: 0.541197
+  type: 'test'
+  ...
+# Subtest: Reminders use local calendar and ignore completed tasks
+ok 9 - Reminders use local calendar and ignore completed tasks
+  ---
+  duration_ms: 0.382778
+  type: 'test'
+  ...
+# Subtest: Invalid dates and unexpected enum values safely normalize
+ok 10 - Invalid dates and unexpected enum values safely normalize
+  ---
+  duration_ms: 0.394486
+  type: 'test'
+  ...
+# Subtest: Existing storage keys and package inventory remain compatible
+ok 11 - Existing storage keys and package inventory remain compatible
+  ---
+  duration_ms: 2.602787
+  type: 'test'
+  ...
+# Subtest: PIN setup, salted persistent hash, project/session isolation and relock on restart
+ok 12 - PIN setup, salted persistent hash, project/session isolation and relock on restart
+  ---
+  duration_ms: 166.000941
+  type: 'test'
+  ...
+# Subtest: Inactivity expires and activity extends; incorrect PIN rate limit
+ok 13 - Inactivity expires and activity extends; incorrect PIN rate limit
+  ---
+  duration_ms: 508.496097
+  type: 'test'
+  ...
+# Subtest: Protected editing commands and full website publication; content and module operations remain available
+ok 14 - Protected editing commands and full website publication; content and module operations remain available
+  ---
+  duration_ms: 0.733204
+  type: 'test'
+  ...
+# Subtest: Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+ok 15 - Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+  ---
+  duration_ms: 37.704451
+  type: 'test'
+  ...
+# Subtest: contact form settings and secret changes are protected, operational feed settings remain unlocked
+ok 16 - contact form settings and secret changes are protected, operational feed settings remain unlocked
+  ---
+  duration_ms: 0.450158
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5966.115428

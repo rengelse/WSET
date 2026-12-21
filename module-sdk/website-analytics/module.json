@@ -1,0 +1,29 @@
+{
+  "schema": "wset-hybrid-module-v1",
+  "contractVersion": 1,
+  "id": "website-analytics",
+  "name": "Website Analytics",
+  "description": "First-party traffic, real estate, AI and conversion analytics",
+  "icon": "chart",
+  "version": "1.4.0",
+  "scope": "hybrid",
+  "configKey": "websiteAnalytics",
+  "defaultEnabled": false,
+  "capabilities": [
+    "traffic",
+    "real_estate",
+    "smart_assistant",
+    "conversion"
+  ],
+  "website": {
+    "publicRoot": "website/public",
+    "privateRoot": "website/private",
+    "script": "assets/analytics/collector.js",
+    "collectEndpoint": "api/analytics/collect.php",
+    "readEndpoint": "api/analytics/report.php"
+  },
+  "application": {
+    "adapter": "website-analytics-v1",
+    "runtime": "desktop/client.mjs"
+  }
+}

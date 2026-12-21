@@ -1,0 +1,2 @@
+Oppdatering fra WSET v1.0.306 til v1.0.307 – CBPM Property Service-gjenopprettingskandidat.
+Lukk WSET. Ta sikkerhetskopi av programmappe og prosjektdata. Legg UPDATE over v1.0.306. Ingen hele filer skal slettes. Alternativt FULL SOURCE i ny programmappe. Generer nettsiden på nytt og bruk WSET direktepublisering via verifisert CBPM SFTP. Privat config.json må finnes; ingen automatiske database- eller tokenendringer. Les recovery/V307/deployment-recovery.md før publisering. Ikke bruk som CB1-produksjonsinstallasjon.

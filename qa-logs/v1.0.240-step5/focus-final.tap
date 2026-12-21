@@ -1,0 +1,859 @@
+TAP version 13
+# Subtest: approved legacy target survives deleted website manifest and an empty New folder
+ok 1 - approved legacy target survives deleted website manifest and an empty New folder
+  ---
+  duration_ms: 154.137666
+  type: 'test'
+  ...
+# Subtest: empty existing register reconnects without website manifest only after explicit approval
+ok 2 - empty existing register reconnects without website manifest only after explicit approval
+  ---
+  duration_ms: 95.984823
+  type: 'test'
+  ...
+# Subtest: repair initializes empty server paths without installing PHP or creating manifest; cancellation is non-destructive
+ok 3 - repair initializes empty server paths without installing PHP or creating manifest; cancellation is non-destructive
+  ---
+  duration_ms: 44.379666
+  type: 'test'
+  ...
+# Subtest: independent repair can approve an already complete register, and stale edits remain protected
+ok 4 - independent repair can approve an already complete register, and stale edits remain protected
+  ---
+  duration_ms: 68.970857
+  type: 'test'
+  ...
+# Subtest: independent target rejects unsafe directory links and wrong webroot
+ok 5 - independent target rejects unsafe directory links and wrong webroot
+  ---
+  duration_ms: 57.729224
+  type: 'test'
+  ...
+# Subtest: first approval creates New XML from all supported formats, fetch alone does not publish
+ok 6 - first approval creates New XML from all supported formats, fetch alone does not publish
+  ---
+  duration_ms: 154.855968
+  type: 'test'
+  ...
+# Subtest: STEP4: server preview uses exact public operator IDs, prices, visibility and approved media
+ok 7 - STEP4: server preview uses exact public operator IDs, prices, visibility and approved media
+  ---
+  duration_ms: 53.947337
+  type: 'test'
+  ...
+# Subtest: STEP5: archive preserves original XML, removes public and register projections, rejects stale revision
+ok 8 - STEP5: archive preserves original XML, removes public and register projections, rejects stale revision
+  ---
+  duration_ms: 79.04858
+  type: 'test'
+  ...
+# Subtest: source config scoped to project; rejects duplicate and validates endpoint replacement
+ok 9 - source config scoped to project; rejects duplicate and validates endpoint replacement
+  ---
+  duration_ms: 131.279511
+  type: 'test'
+  ...
+# Subtest: test only is read-only; staged mixed feed does not create public files
+ok 10 - test only is read-only; staged mixed feed does not create public files
+  ---
+  duration_ms: 65.480087
+  type: 'test'
+  ...
+# Subtest: per-property approval, category splitting, private data excluded and stable ID
+ok 11 - per-property approval, category splitting, private data excluded and stable ID
+  ---
+  duration_ms: 116.006624
+  type: 'test'
+  ...
+# Subtest: price update retains editorial text, does not publish new IDs or remove missing
+ok 12 - price update retains editorial text, does not publish new IDs or remove missing
+  ---
+  duration_ms: 84.13852
+  type: 'test'
+  ...
+# Subtest: invalid, empty and stale snapshot cannot replace approved catalogue
+ok 13 - invalid, empty and stale snapshot cannot replace approved catalogue
+  ---
+  duration_ms: 40.402298
+  type: 'test'
+  ...
+# Subtest: multi-source identity, filter and monthly rental exclusion
+ok 14 - multi-source identity, filter and monthly rental exclusion
+  ---
+  duration_ms: 49.011455
+  type: 'test'
+  ...
+# Subtest: strict v3 business rules, public IPv4 restrictions
+ok 15 - strict v3 business rules, public IPv4 restrictions
+  ---
+  duration_ms: 1.16121
+  type: 'test'
+  ...
+# Subtest: encrypted URL and Basic credentials, masked IPC view and request headers
+ok 16 - encrypted URL and Basic credentials, masked IPC view and request headers
+  ---
+  duration_ms: 26.762537
+  type: 'test'
+  ...
+# Subtest: Bearer and API-key credential replacement and removal
+ok 17 - Bearer and API-key credential replacement and removal
+  ---
+  duration_ms: 30.838038
+  type: 'test'
+  ...
+# Subtest: legacy direct URL migrates without changing source identity
+ok 18 - legacy direct URL migrates without changing source identity
+  ---
+  duration_ms: 40.607126
+  type: 'test'
+  ...
+# Subtest: credentials fail closed without secure storage, invalid headers or invalid Basic username
+ok 19 - credentials fail closed without secure storage, invalid headers or invalid Basic username
+  ---
+  duration_ms: 8.758736
+  type: 'test'
+  ...
+# Subtest: network failure messages cannot leak raw URL or authentication
+ok 20 - network failure messages cannot leak raw URL or authentication
+  ---
+  duration_ms: 31.191946
+  type: 'test'
+  ...
+# Subtest: XSD rejection blocks staging and price updates; success records schema checksum
+ok 21 - XSD rejection blocks staging and price updates; success records schema checksum
+  ---
+  duration_ms: 74.454494
+  type: 'test'
+  ...
+# Subtest: server provisioning restricts credentials to exact project HTTPS endpoint
+ok 22 - server provisioning restricts credentials to exact project HTTPS endpoint
+  ---
+  duration_ms: 9.354994
+  type: 'test'
+  ...
+# Subtest: server provisioning fails closed if runtime prerequisites missing
+ok 23 - server provisioning fails closed if runtime prerequisites missing
+  ---
+  duration_ms: 4.387741
+  type: 'test'
+  ...
+# Subtest: server snapshot pagination checks integrity and size
+ok 24 - server snapshot pagination checks integrity and size
+  ---
+  duration_ms: 4.788535
+  type: 'test'
+  ...
+# Subtest: scheduled local mode only, interval and failures preserve snapshot
+ok 25 - scheduled local mode only, interval and failures preserve snapshot
+  ---
+  duration_ms: 36.247603
+  type: 'test'
+  ...
+# Subtest: stage-only pull never rewrites server-mirrored approved price
+ok 26 - stage-only pull never rewrites server-mirrored approved price
+  ---
+  duration_ms: 58.437346
+  type: 'test'
+  ...
+# Subtest: server mirror fails closed if local approved ID is missing on server
+ok 27 - server mirror fails closed if local approved ID is missing on server
+  ---
+  duration_ms: 51.790657
+  type: 'test'
+  ...
+# Subtest: possible cross-provider duplicates marked for review, never silently merged
+ok 28 - possible cross-provider duplicates marked for review, never silently merged
+  ---
+  duration_ms: 36.891323
+  type: 'test'
+  ...
+# Subtest: saved review draft survives refresh and approval retains draft text
+ok 29 - saved review draft survives refresh and approval retains draft text
+  ---
+  duration_ms: 41.343681
+  type: 'test'
+  ...
+# Subtest: rejection persists across snapshots and does not affect same ID from another source
+ok 30 - rejection persists across snapshots and does not affect same ID from another source
+  ---
+  duration_ms: 32.895854
+  type: 'test'
+  ...
+# Subtest: stale review cannot save or reject a changed snapshot
+ok 31 - stale review cannot save or reject a changed snapshot
+  ---
+  duration_ms: 30.599473
+  type: 'test'
+  ...
+# Subtest: queue filters across all pages, counts are global and rejected view is read-only in core
+ok 32 - queue filters across all pages, counts are global and rejected view is read-only in core
+  ---
+  duration_ms: 211.676639
+  type: 'test'
+  ...
+# Subtest: disabled feed retains prior approved XML and is excluded from automatic and manual ingestion; read-only validation allowed
+ok 33 - disabled feed retains prior approved XML and is excluded from automatic and manual ingestion; read-only validation allowed
+  ---
+  duration_ms: 62.010701
+  type: 'test'
+  ...
+# Subtest: delete custom connection removes active credentials but preserves approved XML, snapshot and source identity
+ok 34 - delete custom connection removes active credentials but preserves approved XML, snapshot and source identity
+  ---
+  duration_ms: 53.995144
+  type: 'test'
+  ...
+# Subtest: explicit preset connection can be deleted; custom name is not a template; server deletion still requires verified stop
+ok 35 - explicit preset connection can be deleted; custom name is not a template; server deletion still requires verified stop
+  ---
+  duration_ms: 20.27335
+  type: 'test'
+  ...
+# Subtest: deletion removes the encrypted local connection record without needing to decrypt it
+ok 36 - deletion removes the encrypted local connection record without needing to decrypt it
+  ---
+  duration_ms: 6.699243
+  type: 'test'
+  ...
+# Subtest: v233 legacy RedSP classification is corrected without touching source identity; default preset remains available
+ok 37 - v233 legacy RedSP classification is corrected without touching source identity; default preset remains available
+  ---
+  duration_ms: 17.315189
+  type: 'test'
+  ...
+# Subtest: v233 URL rotation preserves XML, review decisions and history; invalid or unrelated feed leaves configuration untouched
+ok 38 - v233 URL rotation preserves XML, review decisions and history; invalid or unrelated feed leaves configuration untouched
+  ---
+  duration_ms: 71.874933
+  type: 'test'
+  ...
+# Subtest: v233 active server URL replacement validates before transfer and keeps old local config on failure
+ok 39 - v233 active server URL replacement validates before transfer and keeps old local config on failure
+  ---
+  duration_ms: 12.447354
+  type: 'test'
+  ...
+# Subtest: v233 delete server source requires confirmed stop; failed stop preserves connection and history; successful stop archives no credentials
+ok 40 - v233 delete server source requires confirmed stop; failed stop preserves connection and history; successful stop archives no credentials
+  ---
+  duration_ms: 11.588109
+  type: 'test'
+  ...
+# Subtest: v238 bulk across pages validates once, writes one category file, keeps approved IDs
+ok 41 - v238 bulk across pages validates once, writes one category file, keeps approved IDs
+  ---
+  duration_ms: 163.661645
+  type: 'test'
+  ...
+# Subtest: v238 bulk excludes duplicates and stale items, reports errors without losing valid approvals
+ok 42 - v238 bulk excludes duplicates and stale items, reports errors without losing valid approvals
+  ---
+  duration_ms: 50.579287
+  type: 'test'
+  ...
+# Subtest: v238 source can be reconnected with original ID after portable configuration restore
+ok 43 - v238 source can be reconnected with original ID after portable configuration restore
+  ---
+  duration_ms: 14.933921
+  type: 'test'
+  ...
+# Subtest: STEP5: XML file -> private queue, approve without public file, delete until reimport
+ok 44 - STEP5: XML file -> private queue, approve without public file, delete until reimport
+  ---
+  duration_ms: 40.723672
+  type: 'test'
+  ...
+# Subtest: STEP5: migrate legacy XML with verified empty inventory and backup; conflict does not remove file
+ok 45 - STEP5: migrate legacy XML with verified empty inventory and backup; conflict does not remove file
+  ---
+  duration_ms: 16.549234
+  type: 'test'
+  ...
+# Subtest: import queue read allowed during writer, but project transition and second writer remain blocked
+ok 46 - import queue read allowed during writer, but project transition and second writer remain blocked
+  ---
+  duration_ms: 12.501756
+  type: 'test'
+  ...
+# Subtest: direct settings transfer verifies server, stops old cron and rejects incompatible runtime
+ok 47 - direct settings transfer verifies server, stops old cron and rejects incompatible runtime
+  ---
+  duration_ms: 100.596346
+  type: 'test'
+  ...
+# Subtest: a normal verified read pins the server target; missing website manifest no longer blocks register
+ok 48 - a normal verified read pins the server target; missing website manifest no longer blocks register
+  ---
+  duration_ms: 89.672988
+  type: 'test'
+  ...
+# Subtest: empty folder: approve multiple new properties then directly publish exact selected XML, not website
+ok 49 - empty folder: approve multiple new properties then directly publish exact selected XML, not website
+  ---
+  duration_ms: 180.816838
+  type: 'test'
+  ...
+# Subtest: direct publication rejects unrelated local changes, concurrent remote changes and operator edits
+ok 50 - direct publication rejects unrelated local changes, concurrent remote changes and operator edits
+  ---
+  duration_ms: 33.871294
+  type: 'test'
+  ...
+# Subtest: mixed queue selects price/facts/new/missing across pages, updates images and facts without description loss
+ok 51 - mixed queue selects price/facts/new/missing across pages, updates images and facts without description loss
+  ---
+  duration_ms: 136.955153
+  type: 'test'
+  ...
+# Subtest: rejected local listing may return to queue, without being published
+ok 52 - rejected local listing may return to queue, without being published
+  ---
+  duration_ms: 77.338894
+  type: 'test'
+  ...
+# Subtest: bulk policy blocks ambiguous duplicates, stale drafts, restricted rows, manual image and price overrides
+ok 53 - bulk policy blocks ambiguous duplicates, stale drafts, restricted rows, manual image and price overrides
+  ---
+  duration_ms: 0.430799
+  type: 'test'
+  ...
+# Subtest: v240: stable server identity survives replacement of local profile ID and migrates old binding
+ok 54 - v240: stable server identity survives replacement of local profile ID and migrates old binding
+  ---
+  duration_ms: 51.28177
+  type: 'test'
+  ...
+# Subtest: v240: private target mapping reads a custom folder, rejects mismatched profiles and survives portable export
+ok 55 - v240: private target mapping reads a custom folder, rejects mismatched profiles and survives portable export
+  ---
+  duration_ms: 42.362777
+  type: 'test'
+  ...
+# Subtest: step2: server bulk approval makes one request, refuses stale selections and never falls back
+ok 56 - step2: server bulk approval makes one request, refuses stale selections and never falls back
+  ---
+  duration_ms: 102.615898
+  type: 'test'
+  ...
+# Subtest: step2: custom managed target and PHP recovery gate prevent conflicting SFTP writes
+ok 57 - step2: custom managed target and PHP recovery gate prevent conflicting SFTP writes
+  ---
+  duration_ms: 42.127839
+  type: 'test'
+  ...
+# Subtest: step2: explicit verified empty target changes need no full website publication; nonempty target fails closed
+ok 58 - step2: explicit verified empty target changes need no full website publication; nonempty target fails closed
+  ---
+  duration_ms: 67.194681
+  type: 'test'
+  ...
+# Subtest: kyero-3: field-group coverage on real supplier fixture
+    # Subtest: type
+    ok 1 - type
+      ---
+      duration_ms: 177.485653
+      type: 'test'
+      ...
+    # Subtest: address,postal_code,province,town
+    ok 2 - address,postal_code,province,town
+      ---
+      duration_ms: 114.81268
+      type: 'test'
+      ...
+    # Subtest: country
+    ok 3 - country
+      ---
+      duration_ms: 126.680598
+      type: 'test'
+      ...
+    # Subtest: location_detail,location_detail_1
+    ok 4 - location_detail,location_detail_1
+      ---
+      duration_ms: 114.548879
+      type: 'test'
+      ...
+    # Subtest: beds
+    ok 5 - beds
+      ---
+      duration_ms: 78.576344
+      type: 'test'
+      ...
+    # Subtest: baths
+    ok 6 - baths
+      ---
+      duration_ms: 71.22904
+      type: 'test'
+      ...
+    # Subtest: pool,pools
+    ok 7 - pool,pools
+      ---
+      duration_ms: 72.665653
+      type: 'test'
+      ...
+    # Subtest: solarium_area_m2,surface_area,terrace_m2,usable_living_area_m2
+    ok 8 - solarium_area_m2,surface_area,terrace_m2,usable_living_area_m2
+      ---
+      duration_ms: 87.975871
+      type: 'test'
+      ...
+    # Subtest: location
+    ok 9 - location
+      ---
+      duration_ms: 73.362775
+      type: 'test'
+      ...
+    # Subtest: extra_features,features
+    ok 10 - extra_features,features
+      ---
+      duration_ms: 82.728095
+      type: 'test'
+      ...
+    # Subtest: images
+    ok 11 - images
+      ---
+      duration_ms: 59.342851
+      type: 'test'
+      ...
+    # Subtest: currency,price,price_to
+    ok 12 - currency,price,price_to
+      ---
+      duration_ms: 59.663664
+      type: 'test'
+      ...
+    # Subtest: part_ownership
+    ok 13 - part_ownership
+      ---
+      duration_ms: 56.22299
+      type: 'test'
+      ...
+    # Subtest: leasehold
+    ok 14 - leasehold
+      ---
+      duration_ms: 64.683497
+      type: 'test'
+      ...
+    # Subtest: energy_rating
+    ok 15 - energy_rating
+      ---
+      duration_ms: 52.158867
+      type: 'test'
+      ...
+    # Subtest: ref
+    ok 16 - ref
+      ---
+      duration_ms: 50.241267
+      type: 'test'
+      ...
+    # Subtest: desc
+    ok 17 - desc
+      ---
+      duration_ms: 54.711508
+      type: 'test'
+      ...
+    1..17
+ok 59 - kyero-3: field-group coverage on real supplier fixture
+  ---
+  duration_ms: 1450.694474
+  type: 'test'
+  ...
+# Subtest: redsp-3: field-group coverage on real supplier fixture
+    # Subtest: type
+    ok 1 - type
+      ---
+      duration_ms: 138.854795
+      type: 'test'
+      ...
+    # Subtest: address,postal_code,province,town
+    ok 2 - address,postal_code,province,town
+      ---
+      duration_ms: 85.498128
+      type: 'test'
+      ...
+    # Subtest: country
+    ok 3 - country
+      ---
+      duration_ms: 76.703828
+      type: 'test'
+      ...
+    # Subtest: location_detail,location_detail_1
+    ok 4 - location_detail,location_detail_1
+      ---
+      duration_ms: 84.82952
+      type: 'test'
+      ...
+    # Subtest: beds
+    ok 5 - beds
+      ---
+      duration_ms: 73.637599
+      type: 'test'
+      ...
+    # Subtest: baths
+    ok 6 - baths
+      ---
+      duration_ms: 77.510663
+      type: 'test'
+      ...
+    # Subtest: pool,pools
+    ok 7 - pool,pools
+      ---
+      duration_ms: 83.311313
+      type: 'test'
+      ...
+    # Subtest: solarium_area_m2,surface_area,terrace_m2,usable_living_area_m2
+    ok 8 - solarium_area_m2,surface_area,terrace_m2,usable_living_area_m2
+      ---
+      duration_ms: 76.582615
+      type: 'test'
+      ...
+    # Subtest: location
+    ok 9 - location
+      ---
+      duration_ms: 69.605733
+      type: 'test'
+      ...
+    # Subtest: extra_features,features
+    ok 10 - extra_features,features
+      ---
+      duration_ms: 73.607358
+      type: 'test'
+      ...
+    # Subtest: images
+    ok 11 - images
+      ---
+      duration_ms: 70.339239
+      type: 'test'
+      ...
+    # Subtest: currency,price,price_to
+    ok 12 - currency,price,price_to
+      ---
+      duration_ms: 70.527677
+      type: 'test'
+      ...
+    # Subtest: part_ownership
+    ok 13 - part_ownership
+      ---
+      duration_ms: 72.928129
+      type: 'test'
+      ...
+    # Subtest: leasehold
+    ok 14 - leasehold
+      ---
+      duration_ms: 77.83698
+      type: 'test'
+      ...
+    # Subtest: costa
+    ok 15 - costa
+      ---
+      duration_ms: 75.060707
+      type: 'test'
+      ...
+    # Subtest: distance_to_beach_m,distances
+    ok 16 - distance_to_beach_m,distances
+      ---
+      duration_ms: 73.841175
+      type: 'test'
+      ...
+    # Subtest: title
+    ok 17 - title
+      ---
+      duration_ms: 65.869023
+      type: 'test'
+      ...
+    # Subtest: energy_rating
+    ok 18 - energy_rating
+      ---
+      duration_ms: 69.950913
+      type: 'test'
+      ...
+    # Subtest: ref
+    ok 19 - ref
+      ---
+      duration_ms: 73.587588
+      type: 'test'
+      ...
+    # Subtest: desc
+    ok 20 - desc
+      ---
+      duration_ms: 70.256413
+      type: 'test'
+      ...
+    1..20
+ok 60 - redsp-3: field-group coverage on real supplier fixture
+  ---
+  duration_ms: 1612.234478
+  type: 'test'
+  ...
+# Subtest: redsp-4: field-group coverage on real supplier fixture
+    # Subtest: type
+    ok 1 - type
+      ---
+      duration_ms: 92.675833
+      type: 'test'
+      ...
+    # Subtest: address,postal_code,province,town
+    ok 2 - address,postal_code,province,town
+      ---
+      duration_ms: 82.149393
+      type: 'test'
+      ...
+    # Subtest: country
+    ok 3 - country
+      ---
+      duration_ms: 98.365765
+      type: 'test'
+      ...
+    # Subtest: location_detail,location_detail_1
+    ok 4 - location_detail,location_detail_1
+      ---
+      duration_ms: 86.362918
+      type: 'test'
+      ...
+    # Subtest: beds
+    ok 5 - beds
+      ---
+      duration_ms: 85.581642
+      type: 'test'
+      ...
+    # Subtest: baths
+    ok 6 - baths
+      ---
+      duration_ms: 136.573629
+      type: 'test'
+      ...
+    # Subtest: pool,pools
+    ok 7 - pool,pools
+      ---
+      duration_ms: 85.909205
+      type: 'test'
+      ...
+    # Subtest: solarium_area_m2,surface_area,terrace_m2,usable_living_area_m2
+    ok 8 - solarium_area_m2,surface_area,terrace_m2,usable_living_area_m2
+      ---
+      duration_ms: 97.035158
+      type: 'test'
+      ...
+    # Subtest: location
+    ok 9 - location
+      ---
+      duration_ms: 91.012273
+      type: 'test'
+      ...
+    # Subtest: extra_features,features
+    ok 10 - extra_features,features
+      ---
+      duration_ms: 86.764754
+      type: 'test'
+      ...
+    # Subtest: images
+    ok 11 - images
+      ---
+      duration_ms: 78.597308
+      type: 'test'
+      ...
+    # Subtest: development_ref
+    ok 12 - development_ref
+      ---
+      duration_ms: 96.440942
+      type: 'test'
+      ...
+    # Subtest: currency,price,price_to
+    ok 13 - currency,price,price_to
+      ---
+      duration_ms: 91.501291
+      type: 'test'
+      ...
+    # Subtest: costa
+    ok 14 - costa
+      ---
+      duration_ms: 92.547006
+      type: 'test'
+      ...
+    # Subtest: location_detail_2
+    ok 15 - location_detail_2
+      ---
+      duration_ms: 74.275817
+      type: 'test'
+      ...
+    # Subtest: beds_single
+    ok 16 - beds_single
+      ---
+      duration_ms: 79.530926
+      type: 'test'
+      ...
+    # Subtest: beds_double
+    ok 17 - beds_double
+      ---
+      duration_ms: 76.469764
+      type: 'test'
+      ...
+    # Subtest: toilets_wc
+    ok 18 - toilets_wc
+      ---
+      duration_ms: 79.964819
+      type: 'test'
+      ...
+    # Subtest: floor
+    ok 19 - floor
+      ---
+      duration_ms: 85.51702
+      type: 'test'
+      ...
+    # Subtest: number_of_floors
+    ok 20 - number_of_floors
+      ---
+      duration_ms: 91.244639
+      type: 'test'
+      ...
+    # Subtest: orientation
+    ok 21 - orientation
+      ---
+      duration_ms: 95.291216
+      type: 'test'
+      ...
+    # Subtest: key_ready
+    ok 22 - key_ready
+      ---
+      duration_ms: 84.517379
+      type: 'test'
+      ...
+    # Subtest: show_house
+    ok 23 - show_house
+      ---
+      duration_ms: 84.259229
+      type: 'test'
+      ...
+    # Subtest: off_plan
+    ok 24 - off_plan
+      ---
+      duration_ms: 82.721513
+      type: 'test'
+      ...
+    # Subtest: delivery_date
+    ok 25 - delivery_date
+      ---
+      duration_ms: 89.798885
+      type: 'test'
+      ...
+    # Subtest: year_build
+    ok 26 - year_build
+      ---
+      duration_ms: 86.194806
+      type: 'test'
+      ...
+    # Subtest: months_to_deliver
+    ok 27 - months_to_deliver
+      ---
+      duration_ms: 89.310881
+      type: 'test'
+      ...
+    # Subtest: parking
+    ok 28 - parking
+      ---
+      duration_ms: 108.516176
+      type: 'test'
+      ...
+    # Subtest: distance_to_beach_m,distances
+    ok 29 - distance_to_beach_m,distances
+      ---
+      duration_ms: 120.182423
+      type: 'test'
+      ...
+    # Subtest: title
+    ok 30 - title
+      ---
+      duration_ms: 94.34119
+      type: 'test'
+      ...
+    # Subtest: category
+    ok 31 - category
+      ---
+      duration_ms: 84.535125
+      type: 'test'
+      ...
+    # Subtest: views
+    ok 32 - views
+      ---
+      duration_ms: 85.432247
+      type: 'test'
+      ...
+    # Subtest: media
+    ok 33 - media
+      ---
+      duration_ms: 90.542456
+      type: 'test'
+      ...
+    # Subtest: energy_rating
+    ok 34 - energy_rating
+      ---
+      duration_ms: 81.22007
+      type: 'test'
+      ...
+    # Subtest: ref
+    ok 35 - ref
+      ---
+      duration_ms: 83.01892
+      type: 'test'
+      ...
+    # Subtest: desc
+    ok 36 - desc
+      ---
+      duration_ms: 79.610556
+      type: 'test'
+      ...
+    1..36
+ok 61 - redsp-4: field-group coverage on real supplier fixture
+  ---
+  duration_ms: 3273.603523
+  type: 'test'
+  ...
+# Subtest: manual editorial descriptions survive; supplier descriptions and titles may change
+ok 62 - manual editorial descriptions survive; supplier descriptions and titles may change
+  ---
+  duration_ms: 185.045419
+  type: 'test'
+  ...
+# Subtest: legacy editorial text protected; operator protection closes linked groups and image choices
+ok 63 - legacy editorial text protected; operator protection closes linked groups and image choices
+  ---
+  duration_ms: 116.955291
+  type: 'test'
+  ...
+# Subtest: published restrictions, sale/rental and category transitions hide the same ID and require explicit review to restore
+ok 64 - published restrictions, sale/rental and category transitions hide the same ID and require explicit review to restore
+  ---
+  duration_ms: 492.329273
+  type: 'test'
+  ...
+# Subtest: out-of-date snapshot does not overwrite accepted facts and cannot restore a restricted record
+ok 65 - out-of-date snapshot does not overwrite accepted facts and cannot restore a restricted record
+  ---
+  duration_ms: 100.251239
+  type: 'test'
+  ...
+# Subtest: unknown supplier data stays private, internal marker injection rejected, closed group mandatory
+ok 66 - unknown supplier data stays private, internal marker injection rejected, closed group mandatory
+  ---
+  duration_ms: 71.91161
+  type: 'test'
+  ...
+# Subtest: unchanged draft text stays supplier-owned, actual edits remain manual
+ok 67 - unchanged draft text stays supplier-owned, actual edits remain manual
+  ---
+  duration_ms: 164.09853
+  type: 'test'
+  ...
+# Subtest: format transition can be reviewed after the same snapshot has already updated price
+ok 68 - format transition can be reviewed after the same snapshot has already updated price
+  ---
+  duration_ms: 136.827732
+  type: 'test'
+  ...
+1..68
+# tests 141
+# suites 0
+# pass 141
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8648.552401

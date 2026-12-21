@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+ok 1 - Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+  ---
+  duration_ms: 95.019372
+  type: 'test'
+  ...
+# Subtest: Report history is included in project backup and restore, not template ZIP or website fingerprint
+ok 2 - Report history is included in project backup and restore, not template ZIP or website fingerprint
+  ---
+  duration_ms: 304.068686
+  type: 'test'
+  ...
+# Subtest: A symbolic report directory is rejected without writing outside the project
+ok 3 - A symbolic report directory is rejected without writing outside the project
+  ---
+  duration_ms: 11.859758
+  type: 'test'
+  ...
+# Subtest: Rule-based actions reference measured results; current and prior must be adjacent and same site
+ok 4 - Rule-based actions reference measured results; current and prior must be adjacent and same site
+  ---
+  duration_ms: 23.329422
+  type: 'test'
+  ...
+# Subtest: Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+ok 5 - Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+  ---
+  duration_ms: 1.365804
+  type: 'test'
+  ...
+# Subtest: Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+ok 6 - Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+  ---
+  duration_ms: 0.539998
+  type: 'test'
+  ...
+# Subtest: All supported languages render conclusion and optional analysis toggle in PDF and Excel
+ok 7 - All supported languages render conclusion and optional analysis toggle in PDF and Excel
+  ---
+  duration_ms: 22.214333
+  type: 'test'
+  ...
+# Subtest: Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+ok 8 - Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+  ---
+  duration_ms: 40.967457
+  type: 'test'
+  ...
+# Subtest: 24 hour range ends at latest complete UTC minute, prior interval adjacent
+ok 9 - 24 hour range ends at latest complete UTC minute, prior interval adjacent
+  ---
+  duration_ms: 1.572323
+  type: 'test'
+  ...
+# Subtest: Window requires exact range and hourly totals; old reports and corrupted sums rejected
+ok 10 - Window requires exact range and hourly totals; old reports and corrupted sums rejected
+  ---
+  duration_ms: 20.006568
+  type: 'test'
+  ...
+# Subtest: Campaign ranges equal, complete and non-overlapping; zero baseline and unavailable distinct
+ok 11 - Campaign ranges equal, complete and non-overlapping; zero baseline and unavailable distinct
+  ---
+  duration_ms: 0.547109
+  type: 'test'
+  ...
+# Subtest: Notes persist, invalid and symlink files not overwritten
+ok 12 - Notes persist, invalid and symlink files not overwritten
+  ---
+  duration_ms: 20.28748
+  type: 'test'
+  ...
+# Subtest: Report contains real validated fixture data, escaped comments, and localizable heading
+ok 13 - Report contains real validated fixture data, escaped comments, and localizable heading
+  ---
+  duration_ms: 34.88916
+  type: 'test'
+  ...
+# Subtest: Feed ID normalization follows PHP filename contract
+ok 14 - Feed ID normalization follows PHP filename contract
+  ---
+  duration_ms: 0.463603
+  type: 'test'
+  ...
+# Subtest: Actual signed module imports and provisions through unchanged approved module contract
+ok 15 - Actual signed module imports and provisions through unchanged approved module contract
+  ---
+  duration_ms: 357.713443
+  type: 'test'
+  ...
+# Subtest: Project backup restores private annotations; template archive excludes annotations; website fingerprint unchanged
+ok 16 - Project backup restores private annotations; template archive excludes annotations; website fingerprint unchanged
+  ---
+  duration_ms: 205.676646
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 839.659225

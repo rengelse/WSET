@@ -1,0 +1,7 @@
+WSET v1.0.301 UPDATE — bare over v1.0.300 FULL SOURCE.
+1. Lukk WSET og ta sikkerhetskopi av programkatalogen. Behold prosjektmapper og serverdata urørt.
+2. Kontroller at package.json i PROGRAMKATALOGEN har versjon 1.0.300.
+3. Slett bare de 15 programfilene oppført i DELETE-MANIFEST-v1.0.301.txt, relativt til programroten. Ikke slett tilsvarende kundedata, prosjektfiler eller serverfiler.
+4. Pakk UPDATE ut i programroten med overskriving av de oppdaterte filene. Kontroller manifestet.
+5. Bruk støttet Node-versjon og eksisterende installasjonsprosess. Test mot CBPM utviklingsmiljø før eventuell bruk.
+FULL SOURCE i ny programmappe anbefales. Ikke installer dette som en webhotellpakke.

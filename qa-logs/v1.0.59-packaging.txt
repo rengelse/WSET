@@ -1,0 +1,3 @@
+Signing CLI: PASS (temporary test key removed).
+Source inventory: PASS
+Program resolver export: PASS

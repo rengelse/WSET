@@ -1,4 +1,5 @@
 import {validateGlobalContent} from './global-content.mjs';
+import {validateFurnitureCatalog} from '../../../core/furniture-catalog.mjs';
 import {readFileSync, existsSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {languageReport,migrateLegacyLocales} from './i18n-core.mjs';
@@ -18,7 +19,25 @@ const templateSlots={
   contact:['hero','form']
 };
 export const builtinTemplateSlots=Object.freeze(templateSlots);
-export const sectionTypes=Object.freeze(['template','hero','text','imageText','gallery','cta','services','projects','reviews','team']);
+export const sectionTypes=Object.freeze(['template','hero','text','imageText','gallery','cta','services','projects','reviews','team','divider']);
+// Optional homepage presentation settings. Canonical values are data, not CSS.
+export const dividerTones=Object.freeze(['olive','forest','gold','cream','sand','sage']);
+export const dividerHeights=Object.freeze(['24','40','56','80','104']);
+export function sectionBackgroundTones(pageId,s){
+ if(pageId!=='home'||!s||s.type==='divider'||s.type==='hero'||(s.type==='template'&&s.slot==='hero'))return [];
+ return s.type==='services'||(s.type==='template'&&s.slot==='services')?['olive','forest']:['white','cream','sand','sage'];
+}
+export function sectionPresentationErrors(pageId,s){
+ const errors=[];
+ if(s.type==='divider'){
+  if(pageId!=='home')errors.push('Divider is only supported on the homepage.');
+  if(s.dividerTone!==undefined&&!dividerTones.includes(s.dividerTone))errors.push('Invalid divider tone.');
+  if(s.dividerHeight!==undefined&&!dividerHeights.includes(s.dividerHeight))errors.push('Invalid divider height.');
+  if(s.dividerDecoration!==undefined&&typeof s.dividerDecoration!=='boolean')errors.push('Invalid divider decoration.');
+ }else if(['dividerTone','dividerHeight','dividerDecoration'].some(k=>Object.hasOwn(s,k)))errors.push('Divider settings require a divider section.');
+ if(s.sectionBackground!==undefined&&!sectionBackgroundTones(pageId,s).includes(s.sectionBackground))errors.push('Invalid section background.');
+ return errors;
+}
 export const safeAssetPath=(path)=>typeof path==='string' && imageName.test(path);
 export const safeId=(id)=>typeof id==='string'&&cleanId.test(id);
 
@@ -72,22 +91,26 @@ export function staticRoutes(site){
 function collectImagePaths(obj,paths,path=''){
   if(Array.isArray(obj))return obj.forEach((child,i)=>collectImagePaths(child,paths,`${path}[${i}]`));
   if(obj&&typeof obj==='object')return Object.entries(obj).forEach(([key,val])=>collectImagePaths(val,paths,`${path}.${key}`));
-  if(typeof obj==='string'&&obj.startsWith('/assets/'))paths.push({image:obj,at:path});
+  if(typeof obj==='string'&&obj.startsWith('/assets/')&&!/\.sitePages\[\d+\]\.sections\[\d+\]\.dynamicVideo$/.test(path))paths.push({image:obj,at:path});
 }
 /** Validate the editor project *before* a static site is generated.
  * Errors block publishing. Warnings are non-blocking but visible in preview.
  * Never silently restore a deleted page or section from the original mockup.
  */
-export function validateSiteProject(site,{root=process.cwd(),checkAssets=true}={}){
+export function validateSiteProject(site,{root=process.cwd(),checkAssets=true,independentFurniture=false}={}){
   const errors=[],warnings=[];
-  errors.push(...validateGlobalContent(site));
+  if(site?.websiteSecurity!==undefined&&(!site.websiteSecurity||typeof site.websiteSecurity.enabled!=='boolean'))errors.push('Invalid website security setting.');
+  // Independent website export validates only the website shell. Furniture
+  // packages are validated by their own later transfer operation.
+  errors.push(...validateGlobalContent(site),...(independentFurniture?[]:validateFurnitureCatalog(site)));
   const modules=validatePropertyModules(site);errors.push(...modules.errors,...validateAssistant(site));warnings.push(...modules.warnings);
   if(site?.schemaVersion!==1)errors.push('Unsupported project schemaVersion (expected 1).');
   if(site?.contactForm?.mode && !['demo','smtp'].includes(site.contactForm.mode))errors.push('Invalid contact form mode.');
+  if(site?.contactForm?.smtp && Object.keys(site.contactForm.smtp).some(k=>!['host','port','encryption','username','from','to'].includes(k)))errors.push('SMTP-konfigurasjonen må ikke inneholde passord eller ukjente felt i prosjektet.');
   if(site?.contactForm?.mode==='smtp'){
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(site.brand?.email||''))errors.push('Aktivt kontaktskjema krever en gyldig e-postadresse i Bedriftsprofil.');
     const url=site.contactForm.privacyUrl||'';
-    if(!((/^https:\/\/[^\s<>"]+$/i).test(url)||(/^\/[a-zA-Z0-9/_-]+\/$/).test(url)))
+    if(!(!url&&(site.sitePages||[]).some(p=>p.id==='privacy'&&p.enabled!==false))&&!((/^https:\/\/[^\s<>"]+$/i).test(url)||(/^\/(?!\/)[a-zA-Z0-9/_-]*$/).test(url)))
       errors.push('Aktivt kontaktskjema krever gyldig HTTPS-adresse til personvernerklæring.');
   }
   const langs=site?.languages||[],pages=site?.sitePages||[];
@@ -119,11 +142,13 @@ export function validateSiteProject(site,{root=process.cwd(),checkAssets=true}={
       if(secIds.has(s.id))errors.push(`Duplicate section ID ${s.id} on ${p.id}`);
       secIds.add(s.id);
       if(!sectionTypes.includes(s.type))errors.push(`Unknown section type '${s.type}' on ${p.id}/${s.id}`);
+      for(const error of sectionPresentationErrors(p.id,s))errors.push(`${p.id}/${s.id}: ${error}`);
       if(s.type==='template' && !templateSlots[s.source]?.includes(s.slot))errors.push(`Unknown template slot ${s.source}/${s.slot}`);
       if(s.type==='cta'&&s.target && !pages.some(x=>x.id===s.target&&x.enabled!==false))warnings.push(`${p.id}/${s.id}: CTA target '${s.target}' is unpublished.`);
       if(s.type==='gallery')for(const img of s.images||[])if(!safeAssetPath(img.src))errors.push(`Invalid gallery image path in ${p.id}/${s.id}: ${img.src}`);
       if(s.type==='imageText'&&s.image&&!safeAssetPath(s.image))errors.push(`Invalid image in ${p.id}/${s.id}: ${s.image}`);
       if(s.type==='hero'&&s.image&&!safeAssetPath(s.image))errors.push(`Invalid hero image in ${p.id}/${s.id}: ${s.image}`);
+      if(s.dynamicVideo!==undefined&&s.dynamicVideo!==''&&(typeof s.dynamicVideo!=='string'||!/^\/assets\/videos\/[a-zA-Z0-9_-]+\.(?:mp4|webm)$/.test(s.dynamicVideo)||(checkAssets&&!existsSync(resolve(root,'public',s.dynamicVideo.slice(1))))))errors.push(`Invalid or missing hero video: ${p.id}/${s.id}`);
     }
   }
   const home=pages.find(p=>p.id==='home');
@@ -146,7 +171,11 @@ export function validateSiteProject(site,{root=process.cwd(),checkAssets=true}={
         errors.push(`Disallowed HTML in ${path}. Only <br> and <em> are permitted in legacy text.`);
     }
   }
-  checkText(site);
+  checkText(independentFurniture?{...site,furnitureCatalog:undefined}:site);
+  const otherContent=independentFurniture?JSON.stringify((({furnitureCatalog,media,...rest})=>rest)(site)):'';
+  const furnitureOnly=new Set();
+  if(independentFurniture)for(const p of site.furnitureCatalog?.packages||[])for(const src of [p?.media?.cover,...(p?.media?.gallery||[]),...(p?.rooms||[]).flatMap(r=>(r.items||[]).map(i=>i.image))])
+   if(typeof src==='string'&&src.startsWith('/assets/')&&!otherContent.includes(src))furnitureOnly.add(src);
   const mediaIds=new Set();
   for(const media of site.media?.items||[]){
     if(!safeId(media.id)||mediaIds.has(media.id))errors.push(`Invalid/duplicate media id: ${media.id}`);
@@ -154,7 +183,7 @@ export function validateSiteProject(site,{root=process.cwd(),checkAssets=true}={
     if(!safeAssetPath(media.src))errors.push(`Invalid media URL: ${media.src}`);
     if(!/^project\/media\/originals\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|avif|tif|tiff|svg)$/.test(media.original||''))
       errors.push(`Invalid original media file: ${media.id}`);
-    else if(checkAssets&&!existsSync(resolve(root,media.original)))errors.push(`Missing original image for ${media.id}`);
+    else if(checkAssets&&!furnitureOnly.has(media.src)&&!existsSync(resolve(root,media.original)))errors.push(`Missing original image for ${media.id}`);
     for(const [preset,paths] of Object.entries(media.variants||{})){
       if(!['hero','card','portrait','gallery','logo','favicon'].includes(preset)||!Array.isArray(paths)||!paths.every(safeAssetPath))
         errors.push(`Invalid image renditions: ${media.id}/${preset}`);
@@ -165,19 +194,21 @@ export function validateSiteProject(site,{root=process.cwd(),checkAssets=true}={
     if(!safeId(name)||!safeAssetPath(path))errors.push(`Invalid brand image mapping: ${name} => ${path}`);
   }
   if(site.brand?.logoMode&&!['symbol-text','logo-only','text-only'].includes(site.brand.logoMode))errors.push('Invalid logo display mode.');
-  for(const name of ['logoUrl','lightLogoUrl','faviconUrl']){
+  for(const name of ['logoUrl','lightLogoUrl','footerLogoUrl','faviconUrl']){
     if(site.brand?.[name]&&!safeAssetPath(site.brand[name]))errors.push(`Invalid brand image path: ${name}`);
   }
+  for(const service of site.services||[])for(const field of ['showOnHome','showOnServices'])
+    if(Object.hasOwn(service,field)&&typeof service[field]!=='boolean')errors.push(`Invalid service visibility: ${service.id}/${field}`);
   for(const item of [...(site.services||[]),...(site.projects||[])]){
     if(item.img&&!safeId(item.img))errors.push(`Invalid media key '${item.img}'.`);
     else if(checkAssets&&item.img&&!Object.hasOwn(imgKeys,item.img)&&!existsSync(resolve(root,'public/assets',item.img+'.webp')))
       errors.push(`Missing media asset for '${item.img}'.`);
   }
   if(checkAssets){
-    const paths=[];collectImagePaths(site,paths);
+    const paths=[];collectImagePaths(independentFurniture?{...site,furnitureCatalog:undefined}:site,paths);
     for(const {image,at} of paths){
       if(!safeAssetPath(image)){errors.push(`Invalid asset path ${image} at ${at}`);continue;}
-      if(!existsSync(resolve(root,'public',image.slice(1))))errors.push(`Missing asset: ${image} at ${at}`);
+      if(!furnitureOnly.has(image)&&!existsSync(resolve(root,'public',image.slice(1))))errors.push(`Missing asset: ${image} at ${at}`);
     }
   }
   return {ok:errors.length===0,errors,warnings};

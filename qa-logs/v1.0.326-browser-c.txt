@@ -1,0 +1,1 @@
+PASS: actual published/private title separation, pending jobs, DEMO exclusion, bulk distribution and explicit withdrawal, revision payload (Chromium + simulated IPC).

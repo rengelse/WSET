@@ -1,0 +1,5 @@
+WSET v1.0.191 – Complete Universal Module Deployment & Lifecycle Management
+Komplett kildekode. Bygg med npm run dist som normalt. Ingen obligatorisk endring av maler eller modul-ZIP-er.
+Test helst på et separat webhotell eller en kontrollert kopi: Nettsteder → Moduler → Serverinstallasjon → Verifiser serverversjon → Installer / reparer modul.
+Behold tidligere signerte modul-ZIP-er slik at WSET kan attribuere eksisterende serverfiler og eventuelt tilbakeføre til forrige kompatible versjon.
+Se RELEASE-v1.0.191.md for presis kompatibilitet, begrensninger og testresultat.

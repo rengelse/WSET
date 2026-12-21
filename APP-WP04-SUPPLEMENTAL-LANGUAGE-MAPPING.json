@@ -1,0 +1,112 @@
+{
+  "static": {
+    "Skjul markører": [
+      "Hide markers",
+      "Ocultar marcadores"
+    ],
+    "Vis markører": [
+      "Show markers",
+      "Mostrar marcadores"
+    ],
+    "Solgt og reservert vises som statusmerker. Endringene publiseres først når du velger Publiser endringer.": [
+      "Sold and reserved are shown as status badges. Changes are published only when you select Publish changes.",
+      "Vendido y reservado se muestran como indicadores de estado. Los cambios solo se publican al seleccionar Publicar cambios."
+    ],
+    "Solgt og reservert vises som statusmerker. Endringene følger neste klargjøring og eksport.": [
+      "Sold and reserved are shown as status badges. Changes are included in the next preparation and export.",
+      "Vendido y reservado se muestran como indicadores de estado. Los cambios se incluyen en la próxima preparación y exportación."
+    ],
+    "Feedadressen lagres automatisk på serveren. Bruk øyet for å vise lagret adresse.": [
+      "The feed address is saved automatically on the server. Use the eye icon to show the saved address.",
+      "La dirección del feed se guarda automáticamente en el servidor. Use el icono del ojo para mostrar la dirección guardada."
+    ],
+    "Feedadressen lagres automatisk på serveren. Tomt felt beholder eksisterende adresse. Bruk øyet for å vise lagret adresse.": [
+      "The feed address is saved automatically on the server. Leaving the field blank keeps the existing address. Use the eye icon to show the saved address.",
+      "La dirección del feed se guarda automáticamente en el servidor. Dejar el campo vacío conserva la dirección existente. Use el icono del ojo para mostrar la dirección guardada."
+    ],
+    "Prisreduksjonsmerke og visningsperiode er beholdt, men avventer serverstøtte. Prisautomatikk må bekreftes på nytt etter endret leverandøroppsett.": [
+      "The reduced-price badge and display period are retained but await server support. Automatic pricing must be confirmed again after the supplier configuration changes.",
+      "Se conservan la etiqueta de precio reducido y el periodo de visualización, a la espera de compatibilidad del servidor. Debe volver a confirmarse la automatización de precios tras cambiar la configuración del proveedor."
+    ],
+    "Prisreduksjonsmerke og visningsperiode er beholdt, men avventer serverstøtte.": [
+      "The reduced-price badge and display period are retained but await server support.",
+      "Se conservan la etiqueta de precio reducido y el periodo de visualización, a la espera de compatibilidad del servidor."
+    ],
+    "For Smart Assistant 2.2 oppdateres også lagrede assistentinnstillinger via samme knapp. Kun denne modulens kompatible serverfiler oppdateres. Krever SFTP. Manglende eierskapsmanifest kan gjenopprettes fra en verifisert lokal publiseringsbackup. Endret nettsideintegrasjon kan kreve ordinær publisering.": [
+      "For Smart Assistant 2.2, the same button also updates saved assistant settings. Only compatible server files for this module are updated. Requires SFTP. A missing ownership manifest can be restored from a verified local publication backup. Changed website integration may require normal publication.",
+      "Para Smart Assistant 2.2, el mismo botón también actualiza los ajustes guardados del asistente. Solo se actualizan los archivos de servidor compatibles de este módulo. Requiere SFTP. Un manifiesto de propiedad ausente puede restaurarse desde una copia de publicación local verificada. Los cambios de integración web pueden requerir una publicación normal."
+    ],
+    "Ingen bekreftelse av live nettsted. Lokal prosjektvalidering bestått.": [
+      "No confirmation of the live website. Local project validation passed.",
+      "No hay confirmación del sitio web activo. Validación local del proyecto superada."
+    ],
+    "Ja": [
+      "Yes",
+      "Sí"
+    ],
+    "Nei": [
+      "No",
+      "No"
+    ],
+    "Property Service · Ikke kontrollert": [
+      "Property Service · Not checked",
+      "Property Service · Sin comprobar"
+    ],
+    "Property Service · Henter …": [
+      "Property Service · Retrieving …",
+      "Property Service · Obteniendo …"
+    ],
+    "Skrivebeskyttet · Siste verifiserte serverkopi": [
+      "Read-only · Last verified server copy",
+      "Solo lectura · Última copia del servidor verificada"
+    ],
+    "Webhotellet · Oppdaterer … · sist hentet": [
+      "Web host · Refreshing … · last retrieved",
+      "Alojamiento web · Actualizando … · última consulta"
+    ],
+    "Property Service · Sist lest": [
+      "Property Service · Last read",
+      "Property Service · Última lectura"
+    ]
+  },
+  "dynamic": {
+    "editor.featuredOrder": [
+      "Fremhevet: {state} · Visningsrekkefølge: {count}",
+      "Featured: {state} · Display order: {count}",
+      "Destacado: {state} · Orden de visualización: {count}",
+      ".ve-panel",
+      {
+        "state": "label",
+        "count": "count"
+      }
+    ],
+    "editor.furnitureSlug": [
+      "Nettadresse (slug): {value}",
+      "Web address (slug): {value}",
+      "Dirección web (slug): {value}",
+      ".ve-panel",
+      {
+        "value": "raw"
+      }
+    ],
+    "register.queueSelection": [
+      "{done} av {total} valgt",
+      "{done} of {total} selected",
+      "{done} de {total} seleccionados",
+      ".pm-selection-count",
+      {
+        "done": "count",
+        "total": "count"
+      }
+    ],
+    "register.queueSelectionUnknown": [
+      "{done} av – valgt",
+      "{done} of – selected",
+      "{done} de – seleccionados",
+      ".pm-selection-count",
+      {
+        "done": "count"
+      }
+    ]
+  }
+}

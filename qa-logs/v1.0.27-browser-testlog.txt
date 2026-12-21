@@ -1,0 +1,3 @@
+PASS: no active project, open/switch/delete, original import/open/copy/project ZIP/template ZIP routes, menu alignment at four widths, Escape/outside close, template library navigation/import, all three settings dialogs, NO/EN/ES, project name not translated. Chromium; simulated Electron IPC.
+PASS: dashboard cards, covers, search, filter, view, metadata editing, reveal, open, pagination, empty state and widths 1400/1040/960 (mock IPC).
+PASS: library entry points, empty state, import, filters, previews, disabled unsupported creation, cancellation, reveal and responsive layout (mock IPC).

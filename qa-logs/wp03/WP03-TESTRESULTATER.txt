@@ -1,0 +1,25 @@
+WP03 — Furniture Translation Integration
+Kildegrunnlag: komplette vedlagte WP02-arkiver WSET 1.0.349 / MAL-12 1.0.98.
+Kandidater: WSET 1.0.350 / MAL-12 1.0.99.
+Node v24.24.0; PHP CLI og fungerende Chromium mangler; produksjons-QuickJS ikke installert.
+ 
+Endelig målrettet testkjøring (136 tester):
+MAL: 55 totalt, 52 bestått, 3 feilet, 0 hoppet over.
+WSET: 81 totalt, 70 bestått, 3 feilet, 8 hoppet over.
+TOTAL: 122 bestått, 6 feilet, 8 hoppet over.
+Fem nye WP03-tester: 5/5 bestått (inkludert i total).
+ 
+Alle seks feil også reprodusert på urørte WP02-kilder:
+- MAL essence-contract: Native PHP catalogue distinguishes ... (PHP mangler).
+- MAL essence-contract: Catalogue refinement ... (gammel regex forventer cbpmPropertyTypeLabel($v,$locale) mens WP02 endret signatur).
+- MAL property-translation-wp02: real public language export is read by PHP (PHP mangler).
+- WSET furniture-editor-v325: product and cover media ... actual PHP (PHP mangler).
+- WSET furniture-private-publication-v1.0.76: STEP4 ... configured private target (PHP mangler).
+- WSET native-property-publication-v292: v294 ... 16 exact output variants (PHP lint mangler; ikke alle 16 varianter kjørt).
+ 
+Hopp over: PHP-/demo-fixtures og QuickJS-produksjonsavhengighet.
+MAL-arkiv importtest: template library, workspace, gallery, native renderer og WP03-funksjonstester kjørt mot endelig MAL-arkiv.
+WSET aktivt testinventar: 309 Node-testfiler registrert; komplett testinventar er ikke kjørt.
+ 
+Ikke verifisert: full Astro/npm build, Electron/Windows, ekte nettleserinteraksjon, PHP-kjøring, live Translation Engine, Alwaysdata og Furniture Service DB->offentlig HTML.
+Rålogger ligger under qa-logs/wp03/ i WSET-kildepakken.

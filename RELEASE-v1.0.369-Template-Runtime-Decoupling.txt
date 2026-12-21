@@ -1,0 +1,61 @@
+WSET v1.0.369 – Template Runtime Decoupling
+Baseline: WSET v1.0.368, MAL-12 v1.0.110. Only WSET updated.
+
+PURPOSE
+Eliminate the requirement to compile a new WSET release every time a compatible
+MAL changes its native PHP source. Keep the existing License Manager / ULM
+signature, license assignment, technical source validation and publication safety.
+No UI redesign, no replacement Property Service, no translation engine changes.
+
+CONTRACT
+1. License sync retains the existing verified ULM template package v1 signed
+   envelope, indexed by exact ZIP SHA-256 under .wset-template-proofs in the
+   template library. Existing identical installed ZIPs acquire the proof during
+   synchronization without re-download. No new server key, endpoint, dependency,
+   manifest format, signature format or template packaging procedure.
+2. At generation or candidate template switch, WSET revalidates the proof
+   offline against the existing authenticated license and ULM public key.
+   The exact template ID/version, archive digest and byte count must agree;
+   the archive is read and checked by the existing template library.
+3. The host derives the native PHP runtime integrity profile directly from
+   the signed archive. Verification includes all nine expected public native
+   PHP runtime source files, the fixed retired admin response, and private
+   localization. Only whole consistent raw/organized profiles or exact
+   existing host-owned Analytics/Consent transforms are accepted. No executable
+   verifier or digest supplied by editable project, renderer, or export manifest
+   can approve modified PHP. Gateway verification, the existing project source
+   inventory checks and all other export/manifest/payload guards are retained.
+4. Propagated internally through candidate build, normal generator, universal
+   assistant and furniture pipeline, Publish, direct server publication and
+   backup validation. The generator checks template identity and the server
+   publication resolves the signed reference again; the profile object is not
+   accepted from UI. Backups store only ID/version/digest and re-resolve the
+   actual signed archive before restore. Keep exact original archives and
+   cached proof files for future restores. A removed assignment, invalid proof,
+   wrong archive or mixed native runtime is rejected; no fallback to another
+   version when a signed profile has been resolved.
+5. Existing frozen reviewed PHP profiles through MAL-12 v1.0.110 are retained
+   ONLY for backwards compatibility with earlier offline installations and
+   old backups. Do not add new template version checksums to this list.
+   Missing proof plus changed native PHP requires licensed synchronization.
+6. Independent template releases remain supported for unchanged runtime ABI.
+   A deliberate change to the public/private runtime contract, export-layout
+   ABI, or host module interface may still require a coordinated WSET release.
+
+INSTALLATION
+- Replace/build WSET with this complete v1.0.369 source package as usual.
+- Leave MAL-12 v1.0.110 and Property Service unchanged.
+- Use existing License Manager publication and synchronize license/packages in
+  WSET once while online to cache proofs of assigned installed template versions.
+- Thereafter publish new MALs normally through License Manager and sync. No WSET
+  release for normal MAL PHP/CSS/HTML/JS updates compatible with the ABI.
+- Preserve old ZIPs and proof folder if backups must be restored. If a new
+  signed proof is missing, sync the exact version rather than editing files or
+  weakening the verifier.
+
+TESTING
+See bundled tests/template-runtime-decoupling-v369.test.mjs and release test
+report. Test future versions 1.0.111 and 1.0.112 are synthetic variants of the
+real 1.0.110 archive, signed with a throwaway test key only; they are not released
+MAL packages. Windows NSIS, production ULM/Property Service, PHP execution and
+real QuickJS/Astro build are not verified in this environment.

@@ -1,11 +1,10 @@
-/** One durable workspace. Migration copies verified data; no legacy source is deleted. */
+/** One durable workspace, created directly in the current layout. */
 import * as fs from 'node:fs/promises';
 import {createReadStream,constants} from 'node:fs';
 import {createHash,randomUUID} from 'node:crypto';
 import {join,resolve,relative,dirname,basename,isAbsolute,sep} from 'node:path';
 const dirs={projects:'Projects',templates:'Templates',modules:'Modules',backups:'Backups',exports:'Exports',archive:'Archive',settings:'Settings',system:'System',registry:'System/Registry',cache:'System/Cache',temp:'System/Temp',logs:'System/Logs'};
 const generated=new Set(['node_modules','.astro','dist','preview-offline']);
-const sha=s=>createHash('sha256').update(s).digest('hex');
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export const within=(root,p)=>{const r=relative(root,p);return !r||(!isAbsolute(r)&&r!=='..'&&!r.startsWith('..'+sep));};
 const exists=async p=>{try{return await fs.lstat(p);}catch(e){if(e.code==='ENOENT')return null;throw e;}};
@@ -22,36 +21,46 @@ const signature=m=>JSON.stringify([...m].sort(([a],[b])=>a.localeCompare(b)));
 async function copyOne(source,dest){const s=await fs.lstat(source);if(!s.isFile()||s.isSymbolicLink())throw Error('Utrygg fil: '+source);await fs.mkdir(dirname(dest),{recursive:true});await ordinaryDir(dirname(dest));const expected=await digest(source),old=await exists(dest);if(old){if(!old.isFile()||old.isSymbolicLink()||await digest(dest)!==expected)throw Error('Filkonflikt, ingen overskriving: '+dest);return;}const tmp=dest+'.copy-'+randomUUID();try{await fs.copyFile(source,tmp,constants.COPYFILE_EXCL);if(await digest(tmp)!==expected||await digest(source)!==expected)throw Error('Fil endret under kopiering: '+source);await fs.copyFile(tmp,dest,constants.COPYFILE_EXCL);if(await digest(dest)!==expected)throw Error('Kopikontroll feilet: '+dest);}finally{await fs.rm(tmp,{force:true});}}
 async function copyTree(source,dest,options={}){if(resolve(source)===resolve(dest))return;if(within(source,dest)||within(dest,source))throw Error('Kilde og mål overlapper: '+source);const before=await files(source,options);await fs.mkdir(dest,{recursive:true});await ordinaryDir(dest);let required=0;for(const [n,v] of before)if(!v.dir&&!await exists(join(dest,n)))required+=v.size;const free=await fs.statfs(dest);if(Number(free.bavail)*Number(free.bsize)<required)throw Error('For lite ledig diskplass: '+dest);for(const [name,v] of before){const p=join(dest,name);if(v.dir){await fs.mkdir(p,{recursive:true});await ordinaryDir(p);}else await copyOne(join(source,name),p);}if(signature(await files(source,options))!==signature(before))throw Error('Kilden ble endret under kopiering: '+source);for(const [n,v] of before){const p=join(dest,n);if(v.dir)await ordinaryDir(p);else if(await digest(p)!==v.digest)throw Error('Kopikontroll feilet: '+p);}}
 async function prepare(root){await fs.mkdir(root,{recursive:true});await ordinaryDir(root);const p=unifiedPaths(root);for(const d of Object.values(p)){await fs.mkdir(d,{recursive:true});await ordinaryDir(d);}return p;}
-function deterministicId(path){const s=sha(path);return `${s.slice(0,8)}-${s.slice(8,12)}-4${s.slice(13,16)}-a${s.slice(17,20)}-${s.slice(20,32)}`;}
-async function metaFor(root){const file=join(root,'.wset-local-project.json');const old=await json(file);if(old){if(old.schema!==1||!uuid.test(old.id))throw Error('Ugyldig prosjekt-ID: '+root);return old;}return {schema:1,id:deterministicId(root),createdAt:(await fs.stat(join(root,'project','website.json'))).birthtime.toISOString()};}
-async function copyProfile(sourceDir,destDir,oldRoot,id,newRoot){const oldFile=join(sourceDir,sha(oldRoot||'standalone')+'.json');if(!await exists(oldFile))return;const data=await json(oldFile);if(!Array.isArray(data?.profiles)||!Array.isArray(data?.history))throw Error('Ugyldige serverprofiler: '+oldFile);const rebase=p=>typeof p==='string'&&p&&isAbsolute(p)&&oldRoot&&within(oldRoot,p)?join(newRoot,relative(oldRoot,p)):p;data.profiles=data.profiles.map(p=>({...p,localRoot:rebase(p.localRoot),keyFile:rebase(p.keyFile)}));const dest=join(destDir,sha(id||'standalone')+'.json');const old=await json(dest);if(old&&JSON.stringify(old)!==JSON.stringify(data))throw Error('Konflikt i serverprofiler: '+dest);if(!old)await atomicJson(dest,data);}
-async function isProject(p){const a=await exists(join(p,'package.json')),b=await exists(join(p,'project','website.json'));return a?.isFile()&&!a.isSymbolicLink()&&b?.isFile()&&!b.isSymbolicLink();}
-async function projectChildren(base){const out=[];for(const e of await children(base)){if(e.isDirectory()&&!e.isSymbolicLink()&&!e.name.startsWith('.')&&!e.name.endsWith('.importing')){const p=join(base,e.name);if(await isProject(p))out.push(p);}}return out;}
-async function migrateBackups(source,dest,paths,id){const base=join(paths.backups,id);for(const e of await children(dirname(source))){if(!e.isDirectory()||!/^\.wset-switch-[0-9a-f-]{36}$/.test(e.name))continue;const dir=join(dirname(source),e.name),m=await json(join(dir,'transaction.json'));if(m?.root!==source||!await exists(join(dir,'original')))continue;const to=join(base,e.name);await copyTree(join(dir,'original'),join(to,'original'),{project:true});const next={...m,root:dest,projectId:id};const prior=await json(join(to,'transaction.json'));if(prior&&JSON.stringify(prior)!==JSON.stringify(next))throw Error('Konflikt i sikkerhetskopi: '+to);if(!prior)await atomicJson(join(to,'transaction.json'),next);}}
-export async function migrateLegacy({dataRoot,defaultRoot,recentFile,root}){
- const legacy=await json(join(dataRoot,'wset-workspace.json'),{root:defaultRoot,overrides:{}});const oldRoot=resolve(legacy.root||defaultRoot);const paths=await prepare(root);const warnings=[];
- const oldPath=k=>resolve(legacy.overrides?.[k]||join(oldRoot,dirs[k]));
- for(const k of ['templates','modules','backups','exports','archive']){const p=oldPath(k);if(await exists(p)&&p!==paths[k])await copyTree(p,paths[k]);}
- const oldModules=join(dataRoot,'modules');if(await exists(oldModules)&&resolve(oldModules)!==paths.modules)await copyTree(oldModules,paths.modules);
- for(const e of await children(join(dataRoot,'templates'))){if(e.isDirectory()&&!e.name.startsWith('.')){const f=join(dataRoot,'templates',e.name,'template.zip');if(await exists(f))await copyOne(f,join(paths.templates,'Migrated-'+e.name+'.zip'));}}
- const oldProfiles=join(dataRoot,'server-profiles'),newProfiles=join(paths.settings,'server-profiles');if(await exists(oldProfiles))await copyTree(oldProfiles,newProfiles);
- const translation=join(dataRoot,'wset-translation.json');if(await exists(translation))await copyOne(translation,join(paths.settings,'wset-translation.json'));
- const oldRegistry=await json(join(dataRoot,'wset-project-registry.json'),[]),recent=await json(recentFile,[]);const candidates=new Set([...await projectChildren(paths.projects),...await projectChildren(oldPath('projects')),...await projectChildren(join(dataRoot,'projects')),...(Array.isArray(oldRegistry)?oldRegistry.map(x=>x.root):[]),...(Array.isArray(recent)?recent:[])]);
- const known=new Map();for(const p of candidates){if(typeof p!=='string'||!isAbsolute(p))continue;const st=await exists(p);if(!st){warnings.push('Tidligere prosjekt ikke tilgjengelig: '+p);continue;}await ordinaryDir(p);if(!await isProject(p)){warnings.push('Tidligere prosjekt ikke gjenkjent: '+p);continue;}const source=await fs.realpath(p);if(known.has(source))continue;const meta=await metaFor(source);let dest=source;if(dirname(source)!==paths.projects){if(within(paths.archive,source)||within(paths.backups,source))throw Error('Prosjekt i arkiv eller sikkerhetskopi kan ikke migreres som aktivt: '+source);dest=join(paths.projects,basename(source));if(await exists(dest)){const dm=await json(join(dest,'.wset-local-project.json'));if(dm?.id!==meta.id)dest=join(paths.projects,basename(source)+'-'+sha(source).slice(0,10));}await copyTree(source,dest,{project:true});}
- const prior=await json(join(dest,'.wset-local-project.json'));if(prior&&prior.id!==meta.id)throw Error('Prosjekt-ID-konflikt: '+dest);if(!prior)await atomicJson(join(dest,'.wset-local-project.json'),meta);
- if([...known.values()].some(x=>x.id===meta.id&&x.root!==dest))throw Error('Duplisert prosjekt-ID: '+source);known.set(source,{root:dest,id:meta.id});await copyProfile(oldProfiles,newProfiles,source,meta.id,dest);await migrateBackups(source,dest,paths,meta.id);const oldContent=join(source,'project','backups');if(await exists(oldContent))await copyTree(oldContent,join(paths.backups,meta.id,'Content'));}
- await atomicJson(join(paths.registry,'wset-recent-projects.json'),[...new Set([...known.values()].map(x=>x.root))]);
- await atomicJson(join(paths.logs,'workspace-migration.json'),{at:new Date().toISOString(),projectCount:new Set([...known.values()].map(v=>v.id)).size,warnings});await atomicJson(marker(root),{schema:1,id:randomUUID(),createdAt:new Date().toISOString(),lastRoot:root,legacyProjectIds:Object.fromEntries([...known].map(([p,v])=>[p,v.id])),migrationWarnings:warnings});return paths;
+/** Rebuild only a genuinely deleted/empty workspace. Never adopt or replace unknown files. */
+async function recreateEmptyWorkspace(root){
+ const state=await exists(root);
+ if(state){
+  await ordinaryDir(root);
+  if((await fs.readdir(root)).length)throw Error('Arbeidsområdet mangler identitetsfil, men mappen inneholder filer: '+root+'. WSET endrer ikke eksisterende data. Gjenopprett Settings/workspace.json fra sikkerhetskopi eller velg riktig arbeidsområde.');
+ }else{
+  // A missing parent may mean a disconnected drive/redirected Documents folder.
+  // Do not manufacture a new directory tree on an unavailable volume.
+  let parent;
+  try{parent=await fs.stat(dirname(root));}catch(e){if(e.code==='ENOENT')throw Error('Arbeidsområdets overordnede mappe er ikke tilgjengelig: '+dirname(root)+'. Kontroller disk eller dokumentplassering før WSET startes.');throw e;}
+  if(!parent.isDirectory())throw Error('Arbeidsområdets overordnede sti er ikke en mappe: '+dirname(root));
+ }
+ await prepare(root);
+ const file=marker(root);
+ // Exclusive create: never overwrite a marker created by another process.
+ const info={schema:1,id:randomUUID(),createdAt:new Date().toISOString(),lastRoot:root,recreatedAt:new Date().toISOString()};
+ await fs.writeFile(file,JSON.stringify(info,null,2)+'\n',{flag:'wx',mode:0o600});
+ return info;
 }
-export async function openUnifiedWorkspace({dataRoot,defaultRoot,recentFile,approve=async()=>true,validateRoot=async()=>{}}){
- const saved=await json(pointer(dataRoot));let root;if(saved){if(saved.schema!==1||typeof saved.root!=='string'||!isAbsolute(saved.root))throw Error('Ugyldig arbeidsområdepeker.');root=saved.root;await validateRoot(root);if(!await exists(marker(root)))throw Error('Arbeidsområdet er ikke tilgjengelig: '+root);}else{const old=await json(join(dataRoot,'wset-workspace.json'));root=resolve(old?.root||defaultRoot);await validateRoot(root);if(!await exists(marker(root))){if(!await approve(root))throw Error('Migrering avbrutt. rc.54-data er uendret.');await migrateLegacy({dataRoot,defaultRoot,recentFile,root});}const checked=await json(marker(root));if(checked?.schema!==1||!uuid.test(checked.id))throw Error('Ugyldig arbeidsområde.');await atomicJson(pointer(dataRoot),{schema:1,root});}
- const m=await json(marker(root));if(m?.schema!==1||!uuid.test(m.id))throw Error('Ugyldig arbeidsområde.');await ordinaryDir(root);root=await fs.realpath(root);const paths=await updateLocation(root);return {root,paths,issues:m.migrationWarnings||[],legacyProjectIds:m.legacyProjectIds||{}};
+export async function openUnifiedWorkspace({dataRoot,defaultRoot,validateRoot=async()=>{}}){
+ const saved=await json(pointer(dataRoot));
+ if(saved&&(saved.schema!==1||typeof saved.root!=='string'||!isAbsolute(saved.root)))throw Error('Ugyldig arbeidsområdepeker.');
+ const root=resolve(saved?.root||defaultRoot);
+ await validateRoot(root);
+ let recreated=false;
+ if(!await exists(marker(root))){await recreateEmptyWorkspace(root);recreated=true;}
+ const m=await json(marker(root));
+ if(m?.schema!==1||!uuid.test(m.id))throw Error('Ugyldig arbeidsområde.');
+ await ordinaryDir(root);
+ const canonical=await fs.realpath(root);
+ const paths=await updateLocation(canonical);
+ if(!saved)await atomicJson(pointer(dataRoot),{schema:1,root:canonical});
+ return {root:canonical,paths,issues:[],recreated};
 }
 async function rebaseProfiles(paths,oldRoot,newRoot){if(!oldRoot||oldRoot===newRoot)return;const profileDir=join(paths.settings,'server-profiles');for(const e of await children(profileDir)){if(!e.isFile()||!e.name.endsWith('.json'))continue;const file=join(profileDir,e.name),data=await json(file);if(!Array.isArray(data?.profiles))continue;const rebase=v=>typeof v==='string'&&v&&isAbsolute(v)&&within(oldRoot,v)?join(newRoot,relative(oldRoot,v)):v;data.profiles=data.profiles.map(x=>({...x,localRoot:rebase(x.localRoot),keyFile:rebase(x.keyFile)}));await atomicJson(file,data);}}
 async function updateLocation(root){const m=await json(marker(root));const paths=await prepare(root);if(m.lastRoot&&m.lastRoot!==root){await rebaseProfiles(paths,m.lastRoot,root);await atomicJson(marker(root),{...m,lastRoot:root});}return paths;}
 export async function relocateWorkspace({dataRoot,root,destination,mode}){
  root=await fs.realpath(root);if(await exists(join(unifiedPaths(root).registry,'wset-switch-journal.json')))throw Error('Gjenopprett pågående maltransaksjon før flytting.');destination=resolve(destination);if(root===destination)return {root};if(within(root,destination)||within(destination,root))throw Error('Velg en mappe utenfor eksisterende arbeidsområde.');await fs.mkdir(destination,{recursive:true});await ordinaryDir(destination);
- if(mode==='attach'){const m=await json(marker(destination));if(m?.schema!==1||!uuid.test(m.id))throw Error('Mappen er ikke et rc.55-arbeidsområde.');await updateLocation(destination);}
+ if(mode==='attach'){const m=await json(marker(destination));if(m?.schema!==1||!uuid.test(m.id))throw Error('Mappen er ikke et WSET-arbeidsområde.');await updateLocation(destination);}
  else if(mode==='copy'){if((await fs.readdir(destination)).length)throw Error('Målmappen må være tom. Bruk Koble til eksisterende for et annet arbeidsområde.');const before=await files(root,{workspace:true});const bytes=[...before.values()].reduce((s,v)=>s+(v.size||0),0);const free=await fs.statfs(destination);if(Number(free.bavail)*Number(free.bsize)<bytes)throw Error('For lite ledig diskplass.');const stage=join(dirname(destination),'.wset-move-'+randomUUID());try{await copyTree(root,stage,{workspace:true});if(signature(await files(stage,{workspace:true}))!==signature(before))throw Error('Integritetskontroll feilet.');const p=unifiedPaths(stage);await prepare(stage);for(const f of ['wset-project-registry.json','wset-recent-projects.json'])await fs.rm(join(p.registry,f),{force:true});await rebaseProfiles(p,root,destination);await atomicJson(marker(stage),{...await json(marker(stage)),lastRoot:destination});if(signature(await files(root,{workspace:true}))!==signature(before))throw Error('Arbeidsområdet ble endret under flytting.');await fs.rmdir(destination);await fs.rename(stage,destination);}catch(e){await fs.rm(stage,{recursive:true,force:true});throw e;}}
  else throw Error('Ugyldig flyttevalg.');await atomicJson(pointer(dataRoot),{schema:1,root:destination});return {root:destination};
 }

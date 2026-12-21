@@ -1,0 +1,3 @@
+New failed test names: Counter({'non-test synchronisation still routes to server gateway': 1, 'both routes use same feed permission and backend enforces source policy on save and apply': 1})
+Removed: Counter()
+104 prior failures retained. New: (1) old v260 extraction test mocks requireUnifiedSupplier to make a disabled source appear enabled, which no longer substitutes the actual core helper; current direct fetch verifies source activation and new test confirms disabled source causes neither fetch nor server access. (2) old v252 static regex expects mod.assertProviderSettings(input,old) in main.cjs; validation is now in saveUnifiedSupplierSettings in core. No old tests rewritten. Both remain open, with documented contract/harness differences.

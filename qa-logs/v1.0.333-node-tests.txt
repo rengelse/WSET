@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: actual MediaELX fixture: real PHP normalizer, canonical model, public projection, security and recovery boundaries
+ok 1 - actual MediaELX fixture: real PHP normalizer, canonical model, public projection, security and recovery boundaries
+  ---
+  duration_ms: 42.664163
+  type: 'test'
+  ...
+# Subtest: actual original XML through PHP XMLReader and full MediaELX adapter
+ok 2 - actual original XML through PHP XMLReader and full MediaELX adapter # SKIP
+  ---
+  duration_ms: 0.184178
+  type: 'test'
+  ...
+# Subtest: legacy runtime retains validation; website cannot overwrite service
+ok 3 - legacy runtime retains validation; website cannot overwrite service
+  ---
+  duration_ms: 1.090059
+  type: 'test'
+  ...
+# Subtest: reviewed MAL12 native archive, no dummy XML repository
+ok 4 - reviewed MAL12 native archive, no dummy XML repository # SKIP
+  ---
+  duration_ms: 0.092029
+  type: 'test'
+  ...
+# Subtest: v293 accepts exact organized MAL12 output, rejects modified and mixed runtimes
+ok 5 - v293 accepts exact organized MAL12 output, rejects modified and mixed runtimes # SKIP
+  ---
+  duration_ms: 0.069625
+  type: 'test'
+  ...
+# Subtest: v294 real MAL12 archive + host estate/conversion/AI/central transforms: 16 exact output variants, raw guard and tamper rejection
+ok 6 - v294 real MAL12 archive + host estate/conversion/AI/central transforms: 16 exact output variants, raw guard and tamper rejection # SKIP
+  ---
+  duration_ms: 0.064438
+  type: 'test'
+  ...
+# Subtest: endpoint canonicalizes HTTPS and refuses insecure or redirected routes
+ok 7 - endpoint canonicalizes HTTPS and refuses insecure or redirected routes
+  ---
+  duration_ms: 1.769346
+  type: 'test'
+  ...
+# Subtest: handshake requires v0.4.5, development scope and exact project
+ok 8 - handshake requires v0.4.5, development scope and exact project
+  ---
+  duration_ms: 28.50302
+  type: 'test'
+  ...
+# Subtest: token remains request header; no redirect and no query secret
+ok 9 - token remains request header; no redirect and no query secret
+  ---
+  duration_ms: 0.869225
+  type: 'test'
+  ...
+# Subtest: reject route smuggling, invalid method, invalid category before transport
+ok 10 - reject route smuggling, invalid method, invalid category before transport
+  ---
+  duration_ms: 0.808883
+  type: 'test'
+  ...
+# Subtest: server failure surfaces sanitized code, no response body or secrets
+ok 11 - server failure surfaces sanitized code, no response body or secrets
+  ---
+  duration_ms: 0.853681
+  type: 'test'
+  ...
+# Subtest: transport failure never retries or falls back
+ok 12 - transport failure never retries or falls back
+  ---
+  duration_ms: 0.559126
+  type: 'test'
+  ...
+# Subtest: permissions separate read, import, publish, price and delete
+ok 13 - permissions separate read, import, publish, price and delete
+  ---
+  duration_ms: 1.281749
+  type: 'test'
+  ...
+# Subtest: native mode cannot be toggled by environment; legacy operations are removed
+ok 14 - native mode cannot be toggled by environment; legacy operations are removed
+  ---
+  duration_ms: 19.726933
+  type: 'test'
+  ...
+# Subtest: initial connection discovers the project; subsequent connection pins it
+ok 15 - initial connection discovers the project; subsequent connection pins it
+  ---
+  duration_ms: 1.972614
+  type: 'test'
+  ...
+# Subtest: encrypted account/project connection survives a new store instance and is isolated
+ok 16 - encrypted account/project connection survives a new store instance and is isolated
+  ---
+  duration_ms: 18.552166
+  type: 'test'
+  ...
+# Subtest: no plaintext key storage and no unsafe endpoint
+ok 17 - no plaintext key storage and no unsafe endpoint
+  ---
+  duration_ms: 3.623592
+  type: 'test'
+  ...
+# Subtest: scheduler only selects due active WSET-mode feeds with no active job
+ok 18 - scheduler only selects due active WSET-mode feeds with no active job
+  ---
+  duration_ms: 0.481579
+  type: 'test'
+  ...
+# Subtest: provider write permissions and license catalogue compatibility fail closed
+ok 19 - provider write permissions and license catalogue compatibility fail closed
+  ---
+  duration_ms: 0.382358
+  type: 'test'
+  ...
+# Subtest: original workspace routes are authenticated and category permissions retained
+ok 20 - original workspace routes are authenticated and category permissions retained
+  ---
+  duration_ms: 0.184238
+  type: 'test'
+  ...
+# Subtest: publication recovery endpoints require read/import access and publication permission
+ok 21 - publication recovery endpoints require read/import access and publication permission
+  ---
+  duration_ms: 0.223327
+  type: 'test'
+  ...
+# Subtest: live own edits require publication and hidden right; export read only
+ok 22 - live own edits require publication and hidden right; export read only
+  ---
+  duration_ms: 0.14589
+  type: 'test'
+  ...
+# Subtest: permanent deletion requires delete and publication permissions, not read alone
+ok 23 - permanent deletion requires delete and publication permissions, not read alone
+  ---
+  duration_ms: 0.146712
+  type: 'test'
+  ...
+# Subtest: new endpoints require scoped import or feed rights
+ok 24 - new endpoints require scoped import or feed rights
+  ---
+  duration_ms: 0.201054
+  type: 'test'
+  ...
+# Subtest: fixed profiles are category-specific and unknown profiles are rejected
+ok 25 - fixed profiles are category-specific and unknown profiles are rejected
+  ---
+  duration_ms: 0.413516
+  type: 'test'
+  ...
+# Subtest: fixed supplier writes keep identity, ignore archives and reject duplicates or stale creation
+ok 26 - fixed supplier writes keep identity, ignore archives and reject duplicates or stale creation
+  ---
+  duration_ms: 0.432955
+  type: 'test'
+  ...
+# Subtest: retired supplier lifecycle endpoints cannot reach the transport
+ok 27 - retired supplier lifecycle endpoints cannot reach the transport
+  ---
+  duration_ms: 0.472515
+  type: 'test'
+  ...
+# Subtest: feed URL reveal is configuration-only, not a general read operation
+ok 28 - feed URL reveal is configuration-only, not a general read operation
+  ---
+  duration_ms: 0.155074
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 4
+# todo 0
+# duration_ms 194.72764

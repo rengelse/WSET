@@ -1,0 +1,364 @@
+TAP version 13
+# Subtest: Rule-based actions reference measured results; current and prior must be adjacent and same site
+ok 1 - Rule-based actions reference measured results; current and prior must be adjacent and same site
+  ---
+  duration_ms: 23.305064
+  type: 'test'
+  ...
+# Subtest: Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+ok 2 - Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+  ---
+  duration_ms: 1.388654
+  type: 'test'
+  ...
+# Subtest: Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+ok 3 - Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+  ---
+  duration_ms: 0.521196
+  type: 'test'
+  ...
+# Subtest: All supported languages render conclusion and optional analysis toggle in PDF and Excel
+ok 4 - All supported languages render conclusion and optional analysis toggle in PDF and Excel
+  ---
+  duration_ms: 21.554745
+  type: 'test'
+  ...
+# Subtest: Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+ok 5 - Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+  ---
+  duration_ms: 50.33796
+  type: 'test'
+  ...
+# Subtest: Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+ok 6 - Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+  ---
+  duration_ms: 6.846014
+  type: 'test'
+  ...
+# Subtest: Header 3 succeeds and fallback only on a valid old projection without keyword series
+ok 7 - Header 3 succeeds and fallback only on a valid old projection without keyword series
+  ---
+  duration_ms: 31.469887
+  type: 'test'
+  ...
+# Subtest: Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+ok 8 - Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+  ---
+  duration_ms: 1.313731
+  type: 'test'
+  ...
+# Subtest: CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+ok 9 - CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+  ---
+  duration_ms: 1370.529372
+  type: 'test'
+  ...
+# (node:2265) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+ok 10 - SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+  ---
+  duration_ms: 59.562296
+  type: 'test'
+  ...
+# Subtest: Active scopes depend on project and Smart Assistant; disabled is not zero
+ok 11 - Active scopes depend on project and Smart Assistant; disabled is not zero
+  ---
+  duration_ms: 4.998758
+  type: 'test'
+  ...
+# Subtest: Batch updates all active scopes once with the same UTC range
+ok 12 - Batch updates all active scopes once with the same UTC range
+  ---
+  duration_ms: 0.839866
+  type: 'test'
+  ...
+# Subtest: Partial outage retains last valid snapshot, empty successful report is real zero, missing and disabled are separate
+ok 13 - Partial outage retains last valid snapshot, empty successful report is real zero, missing and disabled are separate
+  ---
+  duration_ms: 0.738995
+  type: 'test'
+  ...
+# Subtest: Cache age and mismatched period are stale even when cached successfully
+ok 14 - Cache age and mismatched period are stale even when cached successfully
+  ---
+  duration_ms: 0.306753
+  type: 'test'
+  ...
+# Subtest: Unsupported scopes are not fetched; others still synchronize
+ok 15 - Unsupported scopes are not fetched; others still synchronize
+  ---
+  duration_ms: 0.547636
+  type: 'test'
+  ...
+# Subtest: Access verification failure blocks subsequent scope network reads; cancellation propagates
+ok 16 - Access verification failure blocks subsequent scope network reads; cancellation propagates
+  ---
+  duration_ms: 0.84192
+  type: 'test'
+  ...
+# Subtest: V2 period metric values keep measured zero separate from missing data; V1 unchanged
+ok 17 - V2 period metric values keep measured zero separate from missing data; V1 unchanged
+  ---
+  duration_ms: 0.963523
+  type: 'test'
+  ...
+# Subtest: V2 rejects incomplete snapshots, unknown metrics, wrong units, invalid coverage, private labels and negative counts
+ok 18 - V2 rejects incomplete snapshots, unknown metrics, wrong units, invalid coverage, private labels and negative counts
+  ---
+  duration_ms: 0.587025
+  type: 'test'
+  ...
+# Subtest: V2 base aggregate semantics and identity validation remain intact
+ok 19 - V2 base aggregate semantics and identity validation remain intact
+  ---
+  duration_ms: 1.137906
+  type: 'test'
+  ...
+# (node:2266) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Actual local SQLite transactions: scope isolation, shared range, v2 persistence, invalid/incomplete and older response retention, security caching
+not ok 20 - Actual local SQLite transactions: scope isolation, shared range, v2 persistence, invalid/incomplete and older response retention, security caching
+  ---
+  duration_ms: 144.447648
+  type: 'test'
+  location: '/tmp/w176/tests/analytics-reporting-v1.0.124.test.mjs:21:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    14 !== 10
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 10
+  actual: 14
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w176/tests/analytics-reporting-v1.0.124.test.mjs:21:1278)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: V2 optional breakdowns validate privacy-safe categories, distinguish zero/missing and reject inconsistent coverage
+ok 21 - V2 optional breakdowns validate privacy-safe categories, distinguish zero/missing and reject inconsistent coverage
+  ---
+  duration_ms: 1.465269
+  type: 'test'
+  ...
+# (node:2298) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes
+ok 22 - Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes
+  ---
+  duration_ms: 1534.424405
+  type: 'test'
+  ...
+# Subtest: Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes
+ok 23 - Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes
+  ---
+  duration_ms: 1045.552715
+  type: 'test'
+  ...
+# Subtest: Cancellation, wrong identity, tampered runtime: never write
+ok 24 - Cancellation, wrong identity, tampered runtime: never write
+  ---
+  duration_ms: 838.465014
+  type: 'test'
+  ...
+# Subtest: Central receipt tampering blocks update
+ok 25 - Central receipt tampering blocks update
+  ---
+  duration_ms: 629.271832
+  type: 'test'
+  ...
+# Subtest: HTTPS failure restores collector and ownership; database untouched
+ok 26 - HTTPS failure restores collector and ownership; database untouched
+  ---
+  duration_ms: 659.44155
+  type: 'test'
+  ...
+# Subtest: Upload failure and concurrent config change prevent activation
+ok 27 - Upload failure and concurrent config change prevent activation
+  ---
+  duration_ms: 1018.245364
+  type: 'test'
+  ...
+# Subtest: FTPS updates, plaintext FTP fails closed
+ok 28 - FTPS updates, plaintext FTP fails closed
+  ---
+  duration_ms: 1374.108197
+  type: 'test'
+  ...
+# Subtest: Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked
+ok 29 - Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked
+  ---
+  duration_ms: 1079.031169
+  type: 'test'
+  ...
+# Subtest: Unpinned future signed 1.5.10 accepted; numeric downgrade blocked
+ok 30 - Unpinned future signed 1.5.10 accepted; numeric downgrade blocked
+  ---
+  duration_ms: 970.627559
+  type: 'test'
+  ...
+# Subtest: Signed no-migration contract permits exact source and approved PHP changes
+ok 31 - Signed no-migration contract permits exact source and approved PHP changes
+  ---
+  duration_ms: 886.967464
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: no declaration
+ok 32 - Future signed release blocked: no declaration
+  ---
+  duration_ms: 665.67393
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: wrong source
+ok 33 - Future signed release blocked: wrong source
+  ---
+  duration_ms: 644.876498
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: schema change
+ok 34 - Future signed release blocked: schema change
+  ---
+  duration_ms: 690.143747
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: broken consent contract
+ok 35 - Future signed release blocked: broken consent contract
+  ---
+  duration_ms: 548.842352
+  type: 'test'
+  ...
+# Subtest: Future signed backend can declare keyword deletion protocol without a host version pin
+ok 36 - Future signed backend can declare keyword deletion protocol without a host version pin
+  ---
+  duration_ms: 987.427817
+  type: 'test'
+  ...
+# Subtest: Historical source can be verified with only new release remaining in module library
+ok 37 - Historical source can be verified with only new release remaining in module library
+  ---
+  duration_ms: 782.614045
+  type: 'test'
+  ...
+# Subtest: Accepts distinct period counts, including overlapping new and returning visitors
+ok 38 - Accepts distinct period counts, including overlapping new and returning visitors
+  ---
+  duration_ms: 3.951159
+  type: 'test'
+  ...
+# Subtest: Accepts partial and unavailable coverage, preserving historical totals
+ok 39 - Accepts partial and unavailable coverage, preserving historical totals
+  ---
+  duration_ms: 1.464788
+  type: 'test'
+  ...
+# Subtest: Accepts earlier reports with unique visitors only, and v1 reports
+ok 40 - Accepts earlier reports with unique visitors only, and v1 reports
+  ---
+  duration_ms: 0.741348
+  type: 'test'
+  ...
+# Subtest: Rejects incomplete group, inconsistent state, totals, population, and private fields
+ok 41 - Rejects incomplete group, inconsistent state, totals, population, and private fields
+  ---
+  duration_ms: 1.315854
+  type: 'test'
+  ...
+# Subtest: Negotiates visitor extension on authenticated traffic requests, accepts old server response
+ok 42 - Negotiates visitor extension on authenticated traffic requests, accepts old server response
+  ---
+  duration_ms: 46.75405
+  type: 'test'
+  ...
+# Subtest: Negotiates the same extension for rolling 24h with checked hourly totals
+ok 43 - Negotiates the same extension for rolling 24h with checked hourly totals
+  ---
+  duration_ms: 1.278657
+  type: 'test'
+  ...
+# (node:2320) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Actual signed v1.5.7 transition, central=false, source=Website-Analytics-v1.5.5-Unrestricted-Search-Intelligence-Privacy-Filtering-MODULE.zip
+ok 44 - Actual signed v1.5.7 transition, central=false, source=Website-Analytics-v1.5.5-Unrestricted-Search-Intelligence-Privacy-Filtering-MODULE.zip
+  ---
+  duration_ms: 1565.266766
+  type: 'test'
+  ...
+# Subtest: Actual signed v1.5.7 transition, central=false, source=Website-Analytics-v1.5.6-Search-Intent-Event-Deduplication-MODULE.zip
+ok 45 - Actual signed v1.5.7 transition, central=false, source=Website-Analytics-v1.5.6-Search-Intent-Event-Deduplication-MODULE.zip
+  ---
+  duration_ms: 1203.881218
+  type: 'test'
+  ...
+# Subtest: Actual signed v1.5.7 transition, central=true, source=Website-Analytics-v1.5.5-Unrestricted-Search-Intelligence-Privacy-Filtering-MODULE.zip
+ok 46 - Actual signed v1.5.7 transition, central=true, source=Website-Analytics-v1.5.5-Unrestricted-Search-Intelligence-Privacy-Filtering-MODULE.zip
+  ---
+  duration_ms: 1132.609255
+  type: 'test'
+  ...
+# Subtest: Actual signed v1.5.7 transition, central=true, source=Website-Analytics-v1.5.6-Search-Intent-Event-Deduplication-MODULE.zip
+ok 47 - Actual signed v1.5.7 transition, central=true, source=Website-Analytics-v1.5.6-Search-Intent-Event-Deduplication-MODULE.zip
+  ---
+  duration_ms: 981.601448
+  type: 'test'
+  ...
+# Subtest: Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+ok 48 - Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+  ---
+  duration_ms: 10.710973
+  type: 'test'
+  ...
+# Subtest: Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade
+ok 49 - Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade # SKIP
+  ---
+  duration_ms: 0.171008
+  type: 'test'
+  ...
+# Subtest: Missing declared header rolls back policy installation and leaves existing website intact
+ok 50 - Missing declared header rolls back policy installation and leaves existing website intact # SKIP
+  ---
+  duration_ms: 0.119931
+  type: 'test'
+  ...
+# Subtest: Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original
+ok 51 - Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original # SKIP
+  ---
+  duration_ms: 0.160703
+  type: 'test'
+  ...
+# Subtest: Signed descriptor bytes cannot be edited without invalidating signature
+ok 52 - Signed descriptor bytes cannot be edited without invalidating signature # SKIP
+  ---
+  duration_ms: 0.121383
+  type: 'test'
+  ...
+# Subtest: Missing local approval prevents preserving untrusted remote extended policy
+ok 53 - Missing local approval prevents preserving untrusted remote extended policy # SKIP
+  ---
+  duration_ms: 0.101933
+  type: 'test'
+  ...
+# Subtest: Post-publication missing headers are reported separately; committed content is not rolled back
+ok 54 - Post-publication missing headers are reported separately; committed content is not rolled back # SKIP
+  ---
+  duration_ms: 0.207523
+  type: 'test'
+  ...
+# Subtest: Real local Apache: extended policy headers and rollback preserve static website
+ok 55 - Real local Apache: extended policy headers and rollback preserve static website # SKIP
+  ---
+  duration_ms: 0.104147
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 47
+# fail 1
+# cancelled 0
+# skipped 7
+# todo 0
+# duration_ms 14789.808904

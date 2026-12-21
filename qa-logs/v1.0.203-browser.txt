@@ -1,0 +1,1 @@
+PASS: property-only series, icons, current follow-up vs history, compact notifications, right-column connections, accessible library, preserved tasks and PIN modes (mock IPC).

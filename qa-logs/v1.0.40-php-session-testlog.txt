@@ -1,0 +1,8 @@
+PASS actual assistant PHP session + CSRF
+PASS marker without server consent rejected
+PASS invalid CSRF rejected
+PASS cross origin rejected
+PASS real consent endpoint sets session decision
+PASS immediate marker withdrawal
+PASS server withdrawal clears session decision
+7/7 checks passed; PHP built-in HTTP transport, HTTPS indication and cookie transport simulated. No database or live TLS.

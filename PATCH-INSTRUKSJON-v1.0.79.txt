@@ -1,0 +1,1 @@
+WSET v1.0.79 SOURCE PATCH. Pakk ut i roten på din eksisterende WSET v1.0.78-kildekode, med mappestruktur og overskriving av endrede filer. Dette er ikke en webhotell- eller installasjons-ZIP.

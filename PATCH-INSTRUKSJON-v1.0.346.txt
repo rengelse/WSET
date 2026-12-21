@@ -1,0 +1,2 @@
+WSET v1.0.346 – WYSIWYG Furniture Editor
+UPDATE krever v1.0.345. Lukk WSET, ta sikkerhetskopi, pakk ut i kildekodemappen og overskriv. Ingen filer skal slettes. Kjør npm run dist. Ingen serveroppdatering eller databasemigrering nødvendig. Se RELEASE-v1.0.346.md.

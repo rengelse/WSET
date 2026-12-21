@@ -1,0 +1,373 @@
+TAP version 13
+# Subtest: report probes reject missing/wrong credentials and never use the real secret
+ok 1 - report probes reject missing/wrong credentials and never use the real secret
+  ---
+  duration_ms: 31.48506
+  type: 'test'
+  ...
+# (node:10429) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unsafe API cannot populate local reports, secure API verifies and syncs
+ok 2 - unsafe API cannot populate local reports, secure API verifies and syncs
+  ---
+  duration_ms: 50.624641
+  type: 'test'
+  ...
+# Subtest: actual Analytics v1.3.0 PHP rejects missing and wrong keys before database access
+ok 3 - actual Analytics v1.3.0 PHP rejects missing and wrong keys before database access
+  ---
+  duration_ms: 89.541465
+  type: 'test'
+  ...
+# Subtest: Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+ok 4 - Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+  ---
+  duration_ms: 27.691989
+  type: 'test'
+  ...
+# Subtest: Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+ok 5 - Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+  ---
+  duration_ms: 339.06474
+  type: 'test'
+  ...
+# Subtest: Archive, restore and recycle are independent; selected hybrid cannot be archived
+ok 6 - Archive, restore and recycle are independent; selected hybrid cannot be archived
+  ---
+  duration_ms: 326.062713
+  type: 'test'
+  ...
+# Subtest: Corruption and unexpected files invalidate selection and payload access
+ok 7 - Corruption and unexpected files invalidate selection and payload access
+  ---
+  duration_ms: 98.39364
+  type: 'test'
+  ...
+# Subtest: Hybrid library rejects symlink homes, project activation and generation are fail-closed
+ok 8 - Hybrid library rejects symlink homes, project activation and generation are fail-closed
+  ---
+  duration_ms: 5.475275
+  type: 'test'
+  ...
+# Subtest: Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+ok 9 - Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+  ---
+  duration_ms: 30.592431
+  type: 'test'
+  ...
+# Subtest: Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+ok 10 - Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+  ---
+  duration_ms: 28.29098
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+ok 11 - Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine # SKIP
+  ---
+  duration_ms: 0.134612
+  type: 'test'
+  ...
+# Subtest: Empty library and project state are separate; unknown ID is only a contract candidate, not installed
+ok 12 - Empty library and project state are separate; unknown ID is only a contract candidate, not installed
+  ---
+  duration_ms: 19.947617
+  type: 'test'
+  ...
+# Subtest: One library card groups versions, metadata is declarative, discovery never attaches
+ok 13 - One library card groups versions, metadata is declarative, discovery never attaches
+  ---
+  duration_ms: 211.931365
+  type: 'test'
+  ...
+# Subtest: Assignment, enabled state and version changes isolated per project; remove preserves settings
+ok 14 - Assignment, enabled state and version changes isolated per project; remove preserves settings
+  ---
+  duration_ms: 401.494026
+  type: 'test'
+  ...
+# Subtest: Stale project identity, unknown types, bad references and incompatible engines are rejected
+ok 15 - Stale project identity, unknown types, bad references and incompatible engines are rejected
+  ---
+  duration_ms: 58.725018
+  type: 'test'
+  ...
+# Subtest: Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+ok 16 - Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+  ---
+  duration_ms: 60.615344
+  type: 'test'
+  ...
+# Subtest: Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+ok 17 - Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+  ---
+  duration_ms: 129.511848
+  type: 'test'
+  ...
+# Subtest: Program and website scope are distinct; no program card before import and no auto-selection
+ok 18 - Program and website scope are distinct; no program card before import and no auto-selection
+  ---
+  duration_ms: 74.465996
+  type: 'test'
+  ...
+# Subtest: Global explicit version binding survives new imports, project switching and process-level re-resolution
+ok 19 - Global explicit version binding survives new imports, project switching and process-level re-resolution
+  ---
+  duration_ms: 152.078052
+  type: 'test'
+  ...
+# Subtest: Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+ok 20 - Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+  ---
+  duration_ms: 10.912657
+  type: 'test'
+  ...
+# Subtest: Project assignment and program selection are mutually exclusive
+ok 21 - Project assignment and program selection are mutually exclusive
+  ---
+  duration_ms: 17.439144
+  type: 'test'
+  ...
+# Subtest: Archive blocks selected program version, then allows archive and restore without project inventory
+ok 22 - Archive blocks selected program version, then allows archive and restore without project inventory
+  ---
+  duration_ms: 83.025775
+  type: 'test'
+  ...
+# Subtest: Discovery is read-only, checksum approval is exact, modified files fail closed
+ok 23 - Discovery is read-only, checksum approval is exact, modified files fail closed
+  ---
+  duration_ms: 42.774599
+  type: 'test'
+  ...
+# Subtest: Program library rejects symbolic link version locations and never writes through them
+ok 24 - Program library rejects symbolic link version locations and never writes through them
+  ---
+  duration_ms: 5.381674
+  type: 'test'
+  ...
+# Subtest: Actual Smart Assistant shares one catalogue and independent reference with program module
+ok 25 - Actual Smart Assistant shares one catalogue and independent reference with program module # SKIP
+  ---
+  duration_ms: 0.080281
+  type: 'test'
+  ...
+# Subtest: Publish and dated backups contain exact deployment bytes, private roots and empty directories; new build removes obsolete files
+ok 26 - Publish and dated backups contain exact deployment bytes, private roots and empty directories; new build removes obsolete files
+  ---
+  duration_ms: 115.509653
+  type: 'test'
+  ...
+# Subtest: Failed validation or revision change leaves Publish and backup history untouched
+ok 27 - Failed validation or revision change leaves Publish and backup history untouched
+  ---
+  duration_ms: 61.538679
+  type: 'test'
+  ...
+# Subtest: Restore rejects wrong project and corrupted archive; no writes to current Publish
+ok 28 - Restore rejects wrong project and corrupted archive; no writes to current Publish
+  ---
+  duration_ms: 27.612198
+  type: 'test'
+  ...
+# Subtest: Publish symlink is rejected and interrupted activation recovers prior folder
+ok 29 - Publish symlink is rejected and interrupted activation recovers prior folder
+  ---
+  duration_ms: 28.469549
+  type: 'test'
+  ...
+# Subtest: FTP starts in Publish, preserves project profile scope, and creates empty workspace
+ok 30 - FTP starts in Publish, preserves project profile scope, and creates empty workspace
+  ---
+  duration_ms: 8.920943
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: offline generation → verified Publish, backup, split ZIP and restore
+ok 31 - Actual TEMPLATE: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.310638
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: offline generation → verified Publish, backup, split ZIP and restore
+ok 32 - Actual NORDIC: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.058117
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: offline generation → verified Publish, backup, split ZIP and restore
+ok 33 - Actual EXCLUSIVE: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.033159
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: offline generation → verified Publish, backup, split ZIP and restore
+ok 34 - Actual PROFESSIONAL: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.101823
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: offline generation → verified Publish, backup, split ZIP and restore
+ok 35 - Actual COASTAL: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.139951
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: offline generation → verified Publish, backup, split ZIP and restore
+ok 36 - Actual DYNAMIC: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.032569
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: offline generation → verified Publish, backup, split ZIP and restore
+ok 37 - Actual EXPLORER: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.023646
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: offline generation → verified Publish, backup, split ZIP and restore
+ok 38 - Actual CINEMATIC: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.020561
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: offline generation → verified Publish, backup, split ZIP and restore
+ok 39 - Actual INTERACTIVE: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.01992
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: offline generation → verified Publish, backup, split ZIP and restore
+ok 40 - Actual EDITORIAL: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.018858
+  type: 'test'
+  ...
+# Subtest: An explicit renderer profile reuses trusted Core rendering without registering a new ID
+ok 41 - An explicit renderer profile reuses trusted Core rendering without registering a new ID
+  ---
+  duration_ms: 19.775368
+  type: 'test'
+  ...
+# Subtest: Renderer profiles fail closed on malformed metadata, unknown profiles, cross-engine and identity remapping
+ok 42 - Renderer profiles fail closed on malformed metadata, unknown profiles, cross-engine and identity remapping
+  ---
+  duration_ms: 1.040397
+  type: 'test'
+  ...
+# Subtest: Project-specific industry survives separate profile changes and cannot authorize an invalid estate adapter
+ok 43 - Project-specific industry survives separate profile changes and cannot authorize an invalid estate adapter
+  ---
+  duration_ms: 1.708092
+  type: 'test'
+  ...
+# Subtest: Module capabilities are Core-owned and unknown concrete renderer IDs are incompatible
+ok 44 - Module capabilities are Core-owned and unknown concrete renderer IDs are incompatible
+  ---
+  duration_ms: 0.282805
+  type: 'test'
+  ...
+# Subtest: An actual Nordic archive can be imported with a new identity and explicit trusted profile; project roundtrip preserves it
+ok 45 - An actual Nordic archive can be imported with a new identity and explicit trusted profile; project roundtrip preserves it # SKIP
+  ---
+  duration_ms: 0.142254
+  type: 'test'
+  ...
+# Subtest: Actual assistant import remains inactive; explicit activation is project-scoped; aliases cannot enable universal test mode
+ok 46 - Actual assistant import remains inactive; explicit activation is project-scoped; aliases cannot enable universal test mode # SKIP
+  ---
+  duration_ms: 0.068864
+  type: 'test'
+  ...
+# Subtest: Actual approved module ZIP provides independent runtime, original settings and diagnostics without host runtime
+ok 47 - Actual approved module ZIP provides independent runtime, original settings and diagnostics without host runtime # SKIP
+  ---
+  duration_ms: 2.036827
+  type: 'test'
+  ...
+# Subtest: Import and selection never execute unapproved v2 code; a forged receipt and trust override cannot replace the built-in digest
+ok 48 - Import and selection never execute unapproved v2 code; a forged receipt and trust override cannot replace the built-in digest # SKIP
+  ---
+  duration_ms: 0.175254
+  type: 'test'
+  ...
+# Subtest: A future compatible runtime can be approved by independent digest without changing WSET; revocation fails closed
+ok 49 - A future compatible runtime can be approved by independent digest without changing WSET; revocation fails closed # SKIP
+  ---
+  duration_ms: 0.111487
+  type: 'test'
+  ...
+# Subtest: Contract v2 requires one bounded runtime payload and cannot introduce extra files; v1 still rejects executable code
+ok 50 - Contract v2 requires one bounded runtime payload and cannot introduce extra files; v1 still rejects executable code # SKIP
+  ---
+  duration_ms: 0.148233
+  type: 'test'
+  ...
+# Subtest: New module ID, trusted signature, dynamic catalogue/settings, update and rollback without host changes
+ok 51 - New module ID, trusted signature, dynamic catalogue/settings, update and rollback without host changes
+  ---
+  duration_ms: 198.26131
+  type: 'test'
+  ...
+# Subtest: Tampering, untrusted publisher, bad settings and missing payload rejected
+ok 52 - Tampering, untrusted publisher, bad settings and missing payload rejected
+  ---
+  duration_ms: 49.5555
+  type: 'test'
+  ...
+# Subtest: New signed security version uses same host runtime contract without pin update
+ok 53 - New signed security version uses same host runtime contract without pin update
+  ---
+  duration_ms: 1191.036166
+  type: 'test'
+  ...
+# Actual CBPM HTML pages with new module: 143
+# Subtest: Actual CBPM deployment pair: generic signed extension, manifest and package verification
+ok 54 - Actual CBPM deployment pair: generic signed extension, manifest and package verification
+  ---
+  duration_ms: 570.532643
+  type: 'test'
+  ...
+# Subtest: Import is explicit and payload tampering fails even with valid ZIP CRC
+ok 55 - Import is explicit and payload tampering fails even with valid ZIP CRC
+  ---
+  duration_ms: 152.935523
+  type: 'test'
+  ...
+# Subtest: Protection, private manifest, local report, Publish/Backup, transfer and restore
+ok 56 - Protection, private manifest, local report, Publish/Backup, transfer and restore
+  ---
+  duration_ms: 1292.855996
+  type: 'test'
+  ...
+# Subtest: Critical leak blocks protection and reports without changing input
+ok 57 - Critical leak blocks protection and reports without changing input
+  ---
+  duration_ms: 901.908615
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation through WSET, security ON, Analytics false
+ok 58 - Actual CBPM offline generation through WSET, security ON, Analytics false # SKIP
+  ---
+  duration_ms: 0.136977
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation through WSET, security ON, Analytics true
+ok 59 - Actual CBPM offline generation through WSET, security ON, Analytics true # SKIP
+  ---
+  duration_ms: 0.1327
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.3.0 staged CBPM pair: protect and validate trusted publication bytes
+ok 60 - Actual Analytics 1.3.0 staged CBPM pair: protect and validate trusted publication bytes
+  ---
+  duration_ms: 16954.49363
+  type: 'test'
+  ...
+1..60
+# tests 60
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 20
+# todo 0
+# duration_ms 20507.937352

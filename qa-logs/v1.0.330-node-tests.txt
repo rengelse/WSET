@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+ok 1 - v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+  ---
+  duration_ms: 53.930837
+  type: 'test'
+  ...
+# Subtest: WSET accepts v0.4.9 and retains previous compatible server versions
+ok 2 - WSET accepts v0.4.9 and retains previous compatible server versions
+  ---
+  duration_ms: 33.780025
+  type: 'test'
+  ...
+# Subtest: a real source change makes automatic WSET feed due without waiting for the old interval
+ok 3 - a real source change makes automatic WSET feed due without waiting for the old interval
+  ---
+  duration_ms: 1.114707
+  type: 'test'
+  ...
+# Subtest: both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+ok 4 - both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+  ---
+  duration_ms: 13.648793
+  type: 'test'
+  ...
+# Subtest: public JSON remains parseable even with a PHP deprecation logged during response generation
+ok 5 - public JSON remains parseable even with a PHP deprecation logged during response generation
+  ---
+  duration_ms: 24.395344
+  type: 'test'
+  ...
+# Subtest: PIN setup, salted persistent hash, project/session isolation and relock on restart
+ok 6 - PIN setup, salted persistent hash, project/session isolation and relock on restart
+  ---
+  duration_ms: 190.735569
+  type: 'test'
+  ...
+# Subtest: Inactivity expires and activity extends; incorrect PIN rate limit
+ok 7 - Inactivity expires and activity extends; incorrect PIN rate limit
+  ---
+  duration_ms: 487.472377
+  type: 'test'
+  ...
+# Subtest: Protected editing commands and full website publication; content and module operations remain available
+ok 8 - Protected editing commands and full website publication; content and module operations remain available
+  ---
+  duration_ms: 0.672117
+  type: 'test'
+  ...
+# Subtest: Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+ok 9 - Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+  ---
+  duration_ms: 19.221821
+  type: 'test'
+  ...
+# Subtest: contact form settings and secret changes are protected, operational feed settings remain unlocked
+ok 10 - contact form settings and secret changes are protected, operational feed settings remain unlocked
+  ---
+  duration_ms: 0.342178
+  type: 'test'
+  ...
+# Subtest: endpoint canonicalizes HTTPS and refuses insecure or redirected routes
+ok 11 - endpoint canonicalizes HTTPS and refuses insecure or redirected routes
+  ---
+  duration_ms: 2.400442
+  type: 'test'
+  ...
+# Subtest: handshake requires v0.4.5, development scope and exact project
+ok 12 - handshake requires v0.4.5, development scope and exact project
+  ---
+  duration_ms: 36.439879
+  type: 'test'
+  ...
+# Subtest: token remains request header; no redirect and no query secret
+ok 13 - token remains request header; no redirect and no query secret
+  ---
+  duration_ms: 1.14316
+  type: 'test'
+  ...
+# Subtest: reject route smuggling, invalid method, invalid category before transport
+ok 14 - reject route smuggling, invalid method, invalid category before transport
+  ---
+  duration_ms: 1.043068
+  type: 'test'
+  ...
+# Subtest: server failure surfaces sanitized code, no response body or secrets
+ok 15 - server failure surfaces sanitized code, no response body or secrets
+  ---
+  duration_ms: 1.112764
+  type: 'test'
+  ...
+# Subtest: transport failure never retries or falls back
+ok 16 - transport failure never retries or falls back
+  ---
+  duration_ms: 0.751557
+  type: 'test'
+  ...
+# Subtest: permissions separate read, import, publish, price and delete
+ok 17 - permissions separate read, import, publish, price and delete
+  ---
+  duration_ms: 1.547582
+  type: 'test'
+  ...
+# Subtest: native mode cannot be toggled by environment; legacy operations are removed
+ok 18 - native mode cannot be toggled by environment; legacy operations are removed
+  ---
+  duration_ms: 29.532839
+  type: 'test'
+  ...
+# Subtest: initial connection discovers the project; subsequent connection pins it
+ok 19 - initial connection discovers the project; subsequent connection pins it
+  ---
+  duration_ms: 3.306694
+  type: 'test'
+  ...
+# Subtest: encrypted account/project connection survives a new store instance and is isolated
+ok 20 - encrypted account/project connection survives a new store instance and is isolated
+  ---
+  duration_ms: 16.736795
+  type: 'test'
+  ...
+# Subtest: no plaintext key storage and no unsafe endpoint
+ok 21 - no plaintext key storage and no unsafe endpoint
+  ---
+  duration_ms: 6.114017
+  type: 'test'
+  ...
+# Subtest: scheduler only selects due active WSET-mode feeds with no active job
+ok 22 - scheduler only selects due active WSET-mode feeds with no active job
+  ---
+  duration_ms: 0.638025
+  type: 'test'
+  ...
+# Subtest: provider write permissions and license catalogue compatibility fail closed
+ok 23 - provider write permissions and license catalogue compatibility fail closed
+  ---
+  duration_ms: 0.513347
+  type: 'test'
+  ...
+# Subtest: original workspace routes are authenticated and category permissions retained
+ok 24 - original workspace routes are authenticated and category permissions retained
+  ---
+  duration_ms: 0.113692
+  type: 'test'
+  ...
+# Subtest: publication recovery endpoints require read/import access and publication permission
+ok 25 - publication recovery endpoints require read/import access and publication permission
+  ---
+  duration_ms: 0.139391
+  type: 'test'
+  ...
+# Subtest: live own edits require publication and hidden right; export read only
+ok 26 - live own edits require publication and hidden right; export read only
+  ---
+  duration_ms: 0.148575
+  type: 'test'
+  ...
+# Subtest: permanent deletion requires delete and publication permissions, not read alone
+ok 27 - permanent deletion requires delete and publication permissions, not read alone
+  ---
+  duration_ms: 0.117017
+  type: 'test'
+  ...
+# Subtest: new endpoints require scoped import or feed rights
+ok 28 - new endpoints require scoped import or feed rights
+  ---
+  duration_ms: 0.50193
+  type: 'test'
+  ...
+# Subtest: fixed profiles are category-specific and unknown profiles are rejected
+ok 29 - fixed profiles are category-specific and unknown profiles are rejected
+  ---
+  duration_ms: 0.349569
+  type: 'test'
+  ...
+# Subtest: fixed supplier writes keep identity, ignore archives and reject duplicates or stale creation
+ok 30 - fixed supplier writes keep identity, ignore archives and reject duplicates or stale creation
+  ---
+  duration_ms: 0.336629
+  type: 'test'
+  ...
+# Subtest: retired supplier lifecycle endpoints cannot reach the transport
+ok 31 - retired supplier lifecycle endpoints cannot reach the transport
+  ---
+  duration_ms: 0.27791
+  type: 'test'
+  ...
+# Subtest: feed URL reveal is configuration-only, not a general read operation
+ok 32 - feed URL reveal is configuration-only, not a general read operation
+  ---
+  duration_ms: 0.234364
+  type: 'test'
+  ...
+# Subtest: clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+ok 33 - clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+  ---
+  duration_ms: 2.545051
+  type: 'test'
+  ...
+# Subtest: reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+ok 34 - reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+  ---
+  duration_ms: 1.116069
+  type: 'test'
+  ...
+# Subtest: actual manager uses the verified transport and refuses wrong profile
+ok 35 - actual manager uses the verified transport and refuses wrong profile
+  ---
+  duration_ms: 83.222023
+  type: 'test'
+  ...
+# Subtest: worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+ok 36 - worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+  ---
+  duration_ms: 1.6717
+  type: 'test'
+  ...
+# Subtest: no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+ok 37 - no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+  ---
+  duration_ms: 2.174981
+  type: 'test'
+  ...
+# Subtest: upgrade requires verified adapter and paused property tasks, but not unrelated cron tasks
+ok 38 - upgrade requires verified adapter and paused property tasks, but not unrelated cron tasks
+  ---
+  duration_ms: 0.461909
+  type: 'test'
+  ...
+# Subtest: pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.9
+ok 39 - pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.9
+  ---
+  duration_ms: 150.472505
+  type: 'test'
+  ...
+# Subtest: SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+ok 40 - SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+  ---
+  duration_ms: 3.593628
+  type: 'test'
+  ...
+# Subtest: clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+ok 41 - clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+  ---
+  duration_ms: 32.15428
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 808.865093

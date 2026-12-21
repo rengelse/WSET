@@ -1,0 +1,6 @@
+WSET startDesignerPreview with original MAL-12 v1.0.40 source and website data:
+HTTP routes with status 200 and essence-footer-legal: 99/99
+/styles.css 200
+/project/website.json 404
+/src/lib/render-site.mjs 404
+HTTP checks, not visual browser or Electron acceptance.

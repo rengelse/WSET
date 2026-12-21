@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 1 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 3.274321
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 2 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 1.408387
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 3 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 12.134279
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 4 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 32.205466
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 5 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 152.214678
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 6 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 12.902754
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 7 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 73.857918
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 8 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 23.02627
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 9 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 53.148615
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 10 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 184.067721
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 11 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 253.478533
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 849.181206

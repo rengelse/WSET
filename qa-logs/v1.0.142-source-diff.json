@@ -1,0 +1,39 @@
+{
+  "baseline": "WSET-Editor-v1.0.141-Full-Publication-Module-Integration-Integrity-FULL-SOURCE.zip",
+  "baseline_sha256": "d736fa0ef5a00730ffad18b45ea065773a7f36e3c03452c71bfd028424858bb6",
+  "modified": [
+    "build/app-files.json",
+    "designer/core/analytics-workspace.mjs",
+    "designer/core/content-register.mjs",
+    "designer/core/preview-server.mjs",
+    "designer/core/project-archive.mjs",
+    "designer/core/project-lifecycle.mjs",
+    "designer/core/publication-asset-versions.mjs",
+    "designer/core/publication-layout-integrity.mjs",
+    "designer/core/rental-catalog.mjs",
+    "designer/core/security-publication.mjs",
+    "designer/core/server-publication.mjs",
+    "designer/core/template-contract.mjs",
+    "designer/core/template-switching.mjs",
+    "designer/core/universal-publication.mjs",
+    "designer/core/universal-runtime-reports.mjs",
+    "designer/core/universal-website-assets.mjs",
+    "designer/main.cjs",
+    "designer/ui/app-i18n.js",
+    "designer/ui/app.js",
+    "designer/ui/index.html",
+    "package.json",
+    "tests/hybrid-module-v1.test.mjs",
+    "tests/publication-integrity-v1.0.141.test.mjs"
+  ],
+  "added": [
+    "RELEASE-v1.0.142.md",
+    "designer/core/publication-markup.mjs",
+    "qa-logs/v1.0.142-full-regression.txt",
+    "qa-logs/v1.0.142-targeted-audit.txt",
+    "tests/audit-recovery-v1.0.142.test.mjs",
+    "tests/project-transaction-native-v1.0.142.test.mjs"
+  ],
+  "removed": [],
+  "unchanged": 1113
+}

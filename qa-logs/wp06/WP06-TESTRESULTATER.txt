@@ -1,0 +1,17 @@
+WP06 – Dynamic Content Localization (WSET/MAL integration)
+WSET 1.0.353 / MAL-12 1.0.102
+Baseline: verified full WP05 WSET 1.0.352 / MAL-12 1.0.101
+Date: 17.12.2026
+
+New WP06 MAL: 6 tests, 5 pass, 0 fail, 1 skipped (PHP CLI unavailable)
+New WP06 WSET: 3 tests, 3 pass, 0 fail, 0 skipped
+Targeted MAL regression: 29 tests, 25 pass, 3 fail, 1 skipped
+Targeted WSET regression: 36 tests, 25 pass, 0 fail, 11 skipped
+Total: 74 tests, 58 pass, 3 fail, 13 skipped.
+All 65 regression outcomes identical per test to WP05.
+All eight runnable new tests pass. No new regression failures.
+The three earlier failures are PHP-dependent (PHP CLI unavailable), including the advanced search suite setup. The PHP test of the new display selection is explicitly skipped.
+Project validation passed. Windows/Electron and production site/database not tested.
+Scope: WSET/MAL display and preview. The actual Property Service v0.4.12 projection is unmodified. The bundled service source and signed deployment packages, recovery hashes, database/schema, translation engine, UI CSS and standard UI catalogues are byte-identical to WP05.
+Known limitation: existing Property Service publicCatalogueTexts chooses descriptions from a fixed list and returns only the chosen and default locale parts. A manually stored title without a description or a locale outside the list can be omitted before MAL receives it. WSET native preview reads the authoritative full register, so it can correctly display the stored text. MAL selects the requested title whenever the server provides it; no local copy, alternate translator, extra endpoint or workaround added. A separate versioned Property Service upgrade and PHP/DB verification are required to address source projection fully.
+Final full audit is deferred until the planned website changes are implemented, as requested.

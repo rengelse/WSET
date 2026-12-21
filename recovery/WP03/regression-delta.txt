@@ -1,0 +1,3 @@
+New failed test names: Counter({'v233 active server URL replacement validates before transfer and keeps old local config on failure': 1, 'direct settings transfer verifies server, stops old cron and rejects incompatible runtime': 1})
+Removed: Counter()
+Two changed error-message text assertions: expected "installere" / "v1.0.72". Original tests preserved; no new behavioral failure identified in these two. 102 prior failures remain.

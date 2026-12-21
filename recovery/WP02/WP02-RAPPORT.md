@@ -1,0 +1,21 @@
+# WSET v1.0.263 – Feed Acquisition & Automation Recovery (WP02)
+
+Testkandidat, ikke produksjonsgodkjent. Baseline: original WSET v1.0.262, MAL-12 v1.0.88. PHP-endringer versjonert som MAL-12 v1.0.89. F01–F27, 58 pipelines, 132 akseptansescenarier videreført. F27 kun eventuell backup av egne annonser; prioritet P0 beholdt inntil eventuell omprioritering godkjennes. Ingen forbedringspunkter endelig lukket.
+
+## Implementert
+- F25: Manuell via feed (konfigurert URL), Automatisk via WSET og Automatisk på server. Fysisk filvelger fjernet fra UI/IPC; direkte bytes avvises i felles innhenting. Historiske filer og interne arkiv-/migreringshjelpere beholdes, ingen ny filimportvei. Serveren mottar tekniske XML-segmenter; eldre klienter kan fortsatt sende segmenter gjennom samme autentiserte protokoll. Ikke nytt filformat.
+- F05/F08: eksplisitt lagring av gamle ikke-serverstyrte kilder før ny innhenting. Ingen skjult endring ved lesing/status. Hent serverens importkø henter eksisterende grunnlag, ikke ny leverandørinnhenting. Samme kilde-ID og eierskap. Eksisterende daglig intervall beholdes, ingen ny intervallkontrakt.
+- F07/F10: WSET-planlegger registrerer siste utfall per kilde (fullført/hoppet over/feilet) og tid, uten hemmeligheter. Ugyldig lokal forsøksdato blokkerer ikke automatikk. Cron-kontroll er eksplisitt ikke feedresultat; siste vellykket feed vises separat. Feilårsaksdiagnostikk på detaljnivå fortsatt F06. Endring i metode nullstiller lokal forsøksstatus, ikke boligdata.
+- F09: PHP avviser overlappende aktive klientoverføringer for samme kildetilstand; tokenbundet abort og utløp. Planlagte/tvungne serverkjøringer får unik forsøks-ID og en 15 minutters sperre mens aktivt cron-forsøk pågår; sammenligning av kilde før commit beholdes. Klientoverføring timeout 30 min. Gamle eller endrede sesjoner kan ikke committe etter overtakelse. Faktisk fysisk samtidighet, overføring etter utløp og ukjent commitutfall verifiseres videre i WP04.
+- WSETs lokale visningscache er ikke kontinuitetsfasit. Servervalidert snapshot kan erstatte ugyldig lokal cache; autoritativ kontinuitetskontroll i PHP beholdes. Ikke ny XML-backup. RedSP-solgtstatus, restriksjoner, identitets-, pris- og publiseringsregler ikke endret.
+
+## Tester
+- WSET endelig: 1565 totalt, 1197 bestått, 102 feilet, 266 hoppet over. Baseline 1549 totalt, 1182 bestått, 101 feilet, 266 hoppet over. 16 nye tester bestått; ett tidligere bestått scenario feiler nå fordi det eksplisitt krever fysisk filimport, i strid med godkjent F25. Original beholdt og klassifisert som historisk kontrakt. Alle øvrige avvik og hoppede tester er uendret (multisett av TAP-navn).
+- Målrettet WSET: 40/40 (24 WP01 + 16 WP02). Inkl. seks metode/kategori-kombinasjoner, avvist fysisk filimport, lokal status, avbrutt segment, korrupt lokal visningscache og eldre kildeeierskap. Simulert transport og syntetisk data, ikke virkelig webhotell.
+- MAL endelig: 243 totalt, 236 bestått, 0 feilet, 7 hoppet over. 3 nye direkte PHP-komponenttester bestått. PHP-syntaks bestått for begge endrede filer.
+- Linux Node 22.16.0 under minstekrav 22.23.4; PHP 8.4.24 mangler DOM, XMLReader og cURL. Faktisk Windows/Electron, reell HTTP/cron med komplette leverandørfeeder, full godkjenning/pris/publisering er ikke gjennomført. F18/F11 fortsatt åpne. F09 delvis testet sekvensielt, ikke faktisk parallell prosess. F05/F07/F08/F09/F10/F21/F25 delverifisert; WP01 fortsatt åpen for praktisk akseptanse.
+
+## Installering
+Test i isolert prosjekt/servermål. Installer WSET FULL i ny programmappe eller UPDATE over separat kopi av eksakt v262. MAL-12 v89 FULL og UPDATE er for malens kildekode, ikke erstatning av brukerens prosjekt. For eksisterende webhotell bruk separat tofilers PHP-patch og instrukser. v88 mangler ny F09-beskyttelse; v89 må installeres for komplett WP02. Ikke overskriv XML, egne annonser, private konfigurasjoner, register eller brukerens nettsideprosjekt. Ingen opprettelse av nye cron-jobber eller endring av leverandør-URL. Rollback kun programfilene. Verifiser begge kategorier med alle tre metoder, pause/gjenoppta, Synkroniser nå og at nye boliger avventer godkjenning, samt eksisterende WP01-testliste. Ingen produksjonstest her.
+
+Neste WP03 (v264): identitet, restriksjoner, prisautomatikk, publisering og RedSP-solgtstatus, først etter praktisk test av v262/v263.

@@ -1,0 +1,437 @@
+TAP version 13
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 1 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 2.809974
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 2 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 3.768989
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 3 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 10.839325
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 4 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 32.752063
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 5 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 8.718929
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 6 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.812067
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 7 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 16.223146
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 8 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 24.149816
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 9 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 8.02815
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 10 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 3.271305
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 11 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 28.588092
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 12 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 5.567791
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 13 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 6.335423
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 14 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 15.462084
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 15 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 674.718646
+  type: 'test'
+  ...
+# Subtest: SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+ok 16 - SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+  ---
+  duration_ms: 319.55464
+  type: 'test'
+  ...
+# Subtest: SEO publication engine is explicitly approved, packaged and loadable from staged files
+ok 17 - SEO publication engine is explicitly approved, packaged and loadable from staged files
+  ---
+  duration_ms: 201.95938
+  type: 'test'
+  ...
+# Subtest: signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+ok 18 - signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+  ---
+  duration_ms: 24.885401
+  type: 'test'
+  ...
+# Subtest: encrypted key never enters generated files, project, response or result; signed deployment executes once
+ok 19 - encrypted key never enters generated files, project, response or result; signed deployment executes once
+  ---
+  duration_ms: 283.878359
+  type: 'test'
+  ...
+# Subtest: target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+ok 20 - target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+  ---
+  duration_ms: 173.176596
+  type: 'test'
+  ...
+# Subtest: wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+ok 21 - wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+  ---
+  duration_ms: 101.166115
+  type: 'test'
+  ...
+# Subtest: transport failure is sanitized and never retried
+ok 22 - transport failure is sanitized and never retried
+  ---
+  duration_ms: 74.886653
+  type: 'test'
+  ...
+# Subtest: real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+ok 23 - real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+  ---
+  duration_ms: 161.164005
+  type: 'test'
+  ...
+# Subtest: unsupported profile, unsafe account path and invalid HTTPS origin rejected
+ok 24 - unsupported profile, unsafe account path and invalid HTTPS origin rejected
+  ---
+  duration_ms: 0.521018
+  type: 'test'
+  ...
+# Subtest: post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+ok 25 - post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+  ---
+  duration_ms: 4.091894
+  type: 'test'
+  ...
+# Subtest: committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+ok 26 - committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+  ---
+  duration_ms: 108.308495
+  type: 'test'
+  ...
+# Subtest: automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+ok 27 - automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+  ---
+  duration_ms: 109.248259
+  type: 'test'
+  ...
+# Subtest: v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+ok 28 - v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+  ---
+  duration_ms: 59.85823
+  type: 'test'
+  ...
+# Subtest: v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+ok 29 - v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+  ---
+  duration_ms: 93.95902
+  type: 'test'
+  ...
+# Subtest: v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+ok 30 - v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+  ---
+  duration_ms: 17.67694
+  type: 'test'
+  ...
+# Subtest: v1.0.22 existing remote transaction lock blocks without changing any files
+ok 31 - v1.0.22 existing remote transaction lock blocks without changing any files
+  ---
+  duration_ms: 10.031975
+  type: 'test'
+  ...
+# Subtest: v1.0.22 cancellation during staging leaves old website intact and releases lock
+ok 32 - v1.0.22 cancellation during staging leaves old website intact and releases lock
+  ---
+  duration_ms: 11.935743
+  type: 'test'
+  ...
+# Subtest: v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+ok 33 - v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+  ---
+  duration_ms: 140.564855
+  type: 'test'
+  ...
+# Subtest: v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+ok 34 - v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+  ---
+  duration_ms: 83.812137
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rollback never removes a concurrent external change
+ok 35 - v1.0.22 rollback never removes a concurrent external change
+  ---
+  duration_ms: 65.599035
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+ok 36 - v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+  ---
+  duration_ms: 6.767491
+  type: 'test'
+  ...
+# Subtest: v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+ok 37 - v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+  ---
+  duration_ms: 35.486216
+  type: 'test'
+  ...
+# Subtest: v1.0.22 lockfile validation rejects external package artifacts
+ok 38 - v1.0.22 lockfile validation rejects external package artifacts
+  ---
+  duration_ms: 8.538763
+  type: 'test'
+  ...
+# Subtest: v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+ok 39 - v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+  ---
+  duration_ms: 17.530624
+  type: 'test'
+  ...
+# Subtest: v1.0.22 build artifact staging refuses symlinked output files
+ok 40 - v1.0.22 build artifact staging refuses symlinked output files
+  ---
+  duration_ms: 4.528619
+  type: 'test'
+  ...
+# Subtest: Project binding overrides outdated or missing domain and never retains a stale domain
+ok 41 - Project binding overrides outdated or missing domain and never retains a stale domain
+  ---
+  duration_ms: 4.050844
+  type: 'test'
+  ...
+# Subtest: Contract rejects unsupported binding, invalid switch, crawler agent injection, duplicate crawler groups, unsupported metadata
+ok 42 - Contract rejects unsupported binding, invalid switch, crawler agent injection, duplicate crawler groups, unsupported metadata
+  ---
+  duration_ms: 1.718755
+  type: 'test'
+  ...
+# Subtest: Static metadata is escaped, body unchanged, canonical absolute, OG image local, duplicate description per locale and exclusion handled
+ok 43 - Static metadata is escaped, body unchanged, canonical absolute, OG image local, duplicate description per locale and exclusion handled
+  ---
+  duration_ms: 6.465536
+  type: 'test'
+  ...
+# Subtest: Existing explicit crawler blocks preserved; deny selected groups, no wildcard blocking; preserve does nothing
+ok 44 - Existing explicit crawler blocks preserved; deny selected groups, no wildcard blocking; preserve does nothing
+  ---
+  duration_ms: 2.295085
+  type: 'test'
+  ...
+# Subtest: Existing explicit OG and JSON-LD are preserved, not duplicated
+ok 45 - Existing explicit OG and JSON-LD are preserved, not duplicated
+  ---
+  duration_ms: 0.968127
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 46 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 1.609514
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 47 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 36.655154
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 48 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 49.211492
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 49 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 21.051877
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 50 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 104.713337
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 51 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 19.481682
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 52 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 1.54597
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 53 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.423585
+  type: 'test'
+  ...
+# Subtest: v49 SFTP native lstat distinguishes missing paths from denied permissions; never lists parent
+ok 54 - v49 SFTP native lstat distinguishes missing paths from denied permissions; never lists parent
+  ---
+  duration_ms: 3.187351
+  type: 'test'
+  ...
+# Subtest: v1.0.107 session history: actual user sessions, multiple jobs, zero transfers and scope isolation
+ok 55 - v1.0.107 session history: actual user sessions, multiple jobs, zero transfers and scope isolation
+  ---
+  duration_ms: 51.005523
+  type: 'test'
+  ...
+# Subtest: v1.0.107 unclean termination is unknown, old transfers are not assigned fabricated session IDs
+ok 56 - v1.0.107 unclean termination is unknown, old transfers are not assigned fabricated session IDs
+  ---
+  duration_ms: 5.239167
+  type: 'test'
+  ...
+# Subtest: v1.0.107 cancellation retains session association after disconnect
+ok 57 - v1.0.107 cancellation retains session association after disconnect
+  ---
+  duration_ms: 6.828221
+  type: 'test'
+  ...
+# Subtest: v1.0.182 default directory and independent SMTP target persist per profile; old profiles and secrets preserved
+ok 58 - v1.0.182 default directory and independent SMTP target persist per profile; old profiles and secrets preserved
+  ---
+  duration_ms: 22.489938
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 59 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 336.004054
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 60 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 20.049629
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 61 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 178.887614
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 62 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 31.363865
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 63 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 119.674585
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 64 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 261.352699
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 65 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 337.157919
+  type: 'test'
+  ...
+# Subtest: v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+ok 66 - v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+  ---
+  duration_ms: 362.138868
+  type: 'test'
+  ...
+# Subtest: v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+ok 67 - v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+  ---
+  duration_ms: 350.448954
+  type: 'test'
+  ...
+# Subtest: v1.0.107 managed publication files retain the actual connection session ID
+ok 68 - v1.0.107 managed publication files retain the actual connection session ID
+  ---
+  duration_ms: 216.807389
+  type: 'test'
+  ...
+# Subtest: v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+ok 69 - v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+  ---
+  duration_ms: 239.300528
+  type: 'test'
+  ...
+# Subtest: v1.0.178 managed SMTP never replaces existing unowned configuration
+ok 70 - v1.0.178 managed SMTP never replaces existing unowned configuration
+  ---
+  duration_ms: 17.498072
+  type: 'test'
+  ...
+# WSET: automatisk modulhandling ikke fullført; kontroller modulstatus.
+# Subtest: v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+ok 71 - v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+  ---
+  duration_ms: 229.054064
+  type: 'test'
+  ...
+1..71
+# tests 71
+# suites 0
+# pass 71
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4271.565029

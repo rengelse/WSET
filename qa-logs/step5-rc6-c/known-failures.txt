@@ -1,0 +1,92 @@
+Actual Analytics handler installs both central and standalone runtime before publication
+Actual export IPC returns completed results with Smart Assistant and module metadata
+Actual export IPC succeeds without optional modules
+Actual local SQLite transactions: scope isolation, shared range, v2 persistence, invalid/incomplete and older response retention, security caching
+All supported source images in actual seed are replaced in rendered static pages and project detail pages
+Build errors do not leave completed state or a locked export
+Central Analytics cancellation, invalid origin, multiple providers and foreign configured origin never change credentials
+Copy refuses destination junction and stale source revision
+Copy rejects links, stages invisibly, preserves empty destination and source; good copy independent
+Detach shared portrait only from selected employee, preserve source, undo/redo
+Existing language catalog and JSON format round-trip; status is filled, not quality; update reaches renderer
+First-time Furniture transfer is prepared when target folder does not yet exist
+Full website exports public PHP routes but never duplicate assets/furniture
+Furniture full-export private catalog and distinct image per package use the same paths
+Furniture selection produces only selected independent package directory and image set
+Generated PHP scripts pass PHP syntax checks
+Generator uses raw check before module pipeline and only reads security result after initialization
+Incomplete generated lock prompts even when Astro exists; rejection never installs or builds
+Independent Furniture transfer reproduces exactly the full-export private files
+Install cancellation never calls generation; install confirmation reaches completion
+Linked media directory cannot receive imported video or photo
+Logo variants and non-WebP service images work without touching property data
+Logout from publishing resets the view before rendering with no active project
+Managed feed rollback restores previous XML and removes only images created by this transaction
+Merging selective upload retains unselected server packages and prevents slug conflict
+Multiple placements choose correct variants, preserve gallery captions, metadata and originals; one undo/redo
+No embedded listing fallback: property preview with no XML contains no sample cards
+P0: captured site is immutable across async saves, snapshot represents committed bytes
+P0: external revision change during staging aborts commit and rolls back generated feed and images
+P0: filesystem write lock rejects an independent process; stale locks are not silently removed
+P0: two competing saves allow exactly one commit and reject stale retry; backup is original bytes
+PHP actually reads private image and HTML fragments without public images
+Post-build report/history errors become warnings, not export failures
+Preview bridge and selection CSS served by WSET, not imported website
+Preview has local editing script and stable section IDs, public renderer does not
+Preview refuses linked files, linked directories and runtime script aliases, keeps legitimate routes and CSP
+Rejected stale reference, unsafe URL, unrelated image and incorrect logo/photo type
+Release version and all three interface language bindings remain consistent
+Required hero cannot be detached; optional before image and explicit gallery can
+Shared employee photo: specific person, all placements, and existing library image
+Sharp creates variants and preserves original, old files and project property images (optional dependency)
+Single replacement of shared implicit template image only changes the selected section
+Unused legacy image hidden from catalog, file remains, undo restores, source guard protects hard-coded assets
+Workspace assigns rendered template texts to real pages without changing the JSON pack
+actual local PHP with independently published packages, dynamic metadata, catalogue changes and failure states
+all three placements independent, whole header is a single explicit global operation
+built-in renderer selects light/dark and footer independently on all visible pages and active languages
+host furniture adapter is opt-in; old module index unchanged, new signed option adds furniture sitemap
+quick logo catalog does not confuse placement or omit footer references
+rc39 website translation status survives JSON save, source edit marks stale, manual edits classified, i18n file excludes metadata
+rc40 SEO uses existing language catalogue and guards manually edited target
+tests/analytics-decoupling-v1.0.123.test.mjs
+tests/analytics-visitor-transition-v1.5.7.test.mjs
+tests/assistant-industry-v1.test.mjs
+tests/central-consent-v2.test.mjs
+tests/contextual-rc22.test.mjs
+tests/currency-core-decoupling-v1.0.111.test.mjs
+tests/design-rc21.test.mjs
+tests/dynamic-catalog-preview-v1.test.mjs
+tests/dynamic-template-collection-v1.test.mjs
+tests/furniture-analytics-v1.4.test.mjs
+tests/furniture-carousel-v1.0.88.test.mjs
+tests/furniture-demo-v1.test.mjs
+tests/furniture-single-index-v1.0.86.test.mjs
+tests/furniture-template-parity-v1.0.74.test.mjs
+tests/global-content-rc43.test.mjs
+tests/inline-rc20.test.mjs
+tests/module-build-integration-v1.test.mjs
+tests/multi-template-qa-rc54.test.mjs
+tests/nordic-industry-merge-v1.test.mjs
+tests/nordic-modern-v1.test.mjs
+tests/publication-manifest-lifecycle-v1.0.91.test.mjs
+tests/smart-assistant-global-v1.test.mjs
+tests/template-assistant-merge-v1.test.mjs
+tests/template-compatibility-rc51.test.mjs
+tests/template-gallery-rc49.test.mjs
+tests/template-independence-v1.test.mjs
+tests/template-library-rc45.test.mjs
+tests/template-module-contract-v1.test.mjs
+tests/template-renderer-rc46.test.mjs
+tests/template-runtime-v1.0.137.test.mjs
+tests/template-switching-rc52.test.mjs
+tests/universal-media-capabilities-v2.test.mjs
+tests/universal-media-v1.test.mjs
+tests/universal-preview-language-v1.0.115.test.mjs
+tests/universal-rc23.test.mjs
+tests/universal-website-capabilities-v1.0.110.test.mjs
+tests/workspace-rc47.test.mjs
+v1.0.77 freshly deployed empty shell serves 200-compatible HTML, then picks up the separately published catalogue
+v1.0.77 original template-generated package pages are accepted only temporarily, then completely stripped
+v1.0.77 website shell is published before any furniture packages exist
+v1.0.84 new Interior namespace does not import obsolete Furniture catalogues

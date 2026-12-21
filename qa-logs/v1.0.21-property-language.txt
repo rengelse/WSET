@@ -1,0 +1,148 @@
+TAP version 13
+# Subtest: v1.0.21 distinguishes a valid empty snapshot from truncated XML and error responses
+ok 1 - v1.0.21 distinguishes a valid empty snapshot from truncated XML and error responses
+  ---
+  duration_ms: 2.379454
+  type: 'test'
+  ...
+# Subtest: v1.0.21 rejects duplicate and overlong IDs without truncating identity, decodes XML exactly once
+ok 2 - v1.0.21 rejects duplicate and overlong IDs without truncating identity, decodes XML exactly once
+  ---
+  duration_ms: 1.850936
+  type: 'test'
+  ...
+# Subtest: v1.0.21 moved and renamed source preserves identity, marks and existing category filename
+ok 3 - v1.0.21 moved and renamed source preserves identity, marks and existing category filename
+  ---
+  duration_ms: 81.444541
+  type: 'test'
+  ...
+# Subtest: v1.0.21 replacement removing IDs requires confirmation, backs up exact XML and stores audit record
+ok 4 - v1.0.21 replacement removing IDs requires confirmation, backs up exact XML and stores audit record
+  ---
+  duration_ms: 23.257021
+  type: 'test'
+  ...
+# Subtest: v1.0.21 confirmed empty source clears local preview but blocks unsupported server export
+ok 5 - v1.0.21 confirmed empty source clears local preview but blocks unsupported server export
+  ---
+  duration_ms: 62.139513
+  type: 'test'
+  ...
+# Subtest: v1.0.21 rejects new empty, malformed UTF-8, unknown types and duplicate copies without replacing original
+ok 6 - v1.0.21 rejects new empty, malformed UTF-8, unknown types and duplicate copies without replacing original
+  ---
+  duration_ms: 22.951261
+  type: 'test'
+  ...
+# Subtest: v1.0.21 legacy unknown and rental records never enter sale preview; unknown cannot be exported
+ok 7 - v1.0.21 legacy unknown and rental records never enter sale preview; unknown cannot be exported
+  ---
+  duration_ms: 18.783755
+  type: 'test'
+  ...
+# Subtest: v1.0.21 legacy incremental and remote endpoints reject unsupported empty/unknown uploads
+ok 8 - v1.0.21 legacy incremental and remote endpoints reject unsupported empty/unknown uploads
+  ---
+  duration_ms: 3.960842
+  type: 'test'
+  ...
+# Subtest: v1.0.21 source import rejects a symlinked XML directory
+ok 9 - v1.0.21 source import rejects a symlinked XML directory
+  ---
+  duration_ms: 3.793055
+  type: 'test'
+  ...
+# Subtest: v1.0.21 language contract accepts verified locales, rejects unsupported and duplicate locale pairs
+ok 10 - v1.0.21 language contract accepts verified locales, rejects unsupported and duplicate locale pairs
+  ---
+  duration_ms: 0.819197
+  type: 'test'
+  ...
+# Subtest: v1.0.21 translation chunks long fields while preserving whitespace, links and placeholders
+ok 11 - v1.0.21 translation chunks long fields while preserving whitespace, links and placeholders
+  ---
+  duration_ms: 0.663827
+  type: 'test'
+  ...
+# Subtest: v1.0.21 own listing must include its selected original and website default description
+ok 12 - v1.0.21 own listing must include its selected original and website default description
+  ---
+  duration_ms: 0.969748
+  type: 'test'
+  ...
+# Subtest: v1.0.21 possible duplicate vendor identities require explicit separate-source approval
+ok 13 - v1.0.21 possible duplicate vendor identities require explicit separate-source approval
+  ---
+  duration_ms: 25.49772
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 14 - Actual TEMPLATE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 302.918917
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 15 - Actual NORDIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 152.072937
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 16 - Actual EXCLUSIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 171.84026
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 17 - Actual PROFESSIONAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 136.961153
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 18 - Actual COASTAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 137.533856
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 19 - Actual DYNAMIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 141.103496
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 20 - Actual EXPLORER: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 139.490267
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 21 - Actual CINEMATIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 171.53896
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 22 - Actual INTERACTIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 121.034615
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 23 - Actual EDITORIAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 140.087592
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1947.890743

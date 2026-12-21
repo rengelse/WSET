@@ -1,0 +1,22 @@
+PASS: disconnected New shows actual original provider panels, all tabs, disabled writes and unknown counts; logo assets load
+PASS: disconnected Used shows independent provider and all three tabs
+PASS: compact server status; no duplicate configuration or shortcut
+PASS: failed central connection preserves full layout
+PASS: verified central configuration enables native feeds without duplicate fields
+PASS: API feed edit retains existing source URL when field blank
+PASS: price policy saved through API; unsupported badge not represented as active
+PASS: actual job history and enqueue status
+PASS: Used has independent feed selection and shares the saved connection
+PASS: failed server reads preserve all panels and remove stale confirmed counts
+PASS: reopening settings recovers using saved API connection without reconfiguration
+PASS: history transport error never displays confirmed empty history
+PASS: rejected connection-state call still renders all approved panels
+PASS: fixed supplier choices, no archive duplicates, correct feed identity, aligned panels, duplicate conflicts blocked; no destructive calls
+PASS: existing WSET shell reads register with saved connection
+PASS: original details and revision-bound editor
+PASS: original queue selection
+PASS: interrupted publication retains server plan and exposes resume in original operation strip
+PASS: resume reuses identical server plan without reselecting or publishing twice
+PASS: separate Used queue
+PASS: failed register has no XML fallback
+PASS: project change clears native data

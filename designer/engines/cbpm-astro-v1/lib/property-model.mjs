@@ -18,16 +18,17 @@ const allowedImageHost=url=>{
  * Identifiers are scoped to the source, not assumed globally unique. */
 export function normalizeKyeroRecord(raw,{sourceCode='redsp-trial'}={}){
  if(!raw||typeof raw!=='object')throw Error('Kyero entry must be an object');
- const source=keepText(sourceCode,64),externalId=keepText(raw.id,190),reference=keepText(raw.ref,120);
+ const source=String(sourceCode??'').trim(),externalId=String(raw.id??'').trim(),reference=String(raw.ref??'').trim();
+ if(externalId.length>190||reference.length>255||/[\x00-\x1f]/.test(externalId)||/[\x00-\x1f]/.test(reference))throw Error('Kyero entry has an invalid or overlong identity');
  if(!/^[a-z][a-z0-9-]{0,63}$/.test(source)||!externalId||!reference)throw Error('Kyero entry lacks a valid source, id or reference');
  const price=finiteNonnegative(raw.price);if(price===null)throw Error(`Invalid price on ${externalId}`);
- const currency=String(raw.currency??'').trim().toUpperCase();if(!/^[A-Z]{3}$/.test(currency))throw Error(`Invalid currency on ${externalId}`);
+ const currency=(String(raw.currency??'').trim()||'EUR').toUpperCase();if(!/^[A-Z]{3}$/.test(currency))throw Error(`Invalid currency on ${externalId}`);
  const latitude=raw.location?.latitude===''?NaN:Number(raw.location?.latitude??NaN),longitude=raw.location?.longitude===''?NaN:Number(raw.location?.longitude??NaN);
- const localSource=!source.startsWith('new--');
+ const localSource=!source.startsWith('new--')||source==='new--wset-egne-boliger';
  const photos=(Array.isArray(raw.images)?raw.images:[]).map((im,i)=>({
   sourceImageId:keepText(im.id??i+1,64),url:keepText(im.url,2000),
   role:(im.tags||[]).includes('floorplan')?'floorplan':'photo',order:i
- })).filter(im=>allowedImageHost(im.url)||(localSource&&isLocalPropertyImagePath(im.url)));
+ })).filter(im=>allowedImageHost(im.url)||(localSource&&isLocalPropertyImagePath(im.url)&&(source!=='new--wset-egne-boliger'||im.url.startsWith('images/'+externalId+'/'))));
  const descriptions={};for(const [locale,val] of Object.entries(raw.desc||{})){
   if(localeCode.test(locale)&&typeof val==='string'&&val.trim())descriptions[locale]=val.trim();
  }
@@ -35,7 +36,7 @@ export function normalizeKyeroRecord(raw,{sourceCode='redsp-trial'}={}){
  const location=Number.isFinite(latitude)&&Math.abs(latitude)<=90&&Number.isFinite(longitude)&&Math.abs(longitude)<=180?{latitude,longitude}:null;
  return {
   identity:{sourceCode:source,externalId,reference},
-  listing:{saleOrRent:raw.price_freq==='rent'?'rent':raw.price_freq==='sale'?'sale':'unknown',newBuild:oneOrZero(raw.new_build),type:keepText(raw.type,80),
+  listing:{saleOrRent:['rent','month','week'].includes(raw.price_freq)?'rent':raw.price_freq==='sale'?'sale':'unknown',newBuild:oneOrZero(raw.new_build),type:keepText(raw.type,80),
    city:keepText(raw.town,120),province:keepText(raw.province,120),country:keepText(raw.country,120),
    locationDetail:keepText(raw.location_detail,200),location,
    price,currency,
@@ -48,4 +49,15 @@ export function normalizeKyeroRecord(raw,{sourceCode='redsp-trial'}={}){
   },
   descriptions,images:photos,features
  };
+}
+
+/** Projected record texts: a stored title must not depend on an available body.
+ * The historical provider description fallback order is intentionally preserved. */
+export function propertyTextSelection(descriptions,locale,fallback='no'){
+ const entries=Object.entries(descriptions||{}).filter(([code,part])=>/^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$/.test(code)&&part&&typeof part==='object');
+ const texts=Object.fromEntries(entries);
+ const nonblank=v=>typeof v==='string'&&v.trim()!=='';
+ const descriptionLocale=[locale,'en',fallback,'no',...entries.map(([code])=>code)].find(code=>nonblank(texts[code]?.description))||'';
+ const title=[locale,descriptionLocale,fallback].map(code=>texts[code]?.title).find(nonblank)||'';
+ return {title,descriptionLocale,description:texts[descriptionLocale]?.description||''};
 }

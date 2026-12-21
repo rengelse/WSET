@@ -1,0 +1,33 @@
+WSET v1.0.22 final offline export and local simulated server checks
+Offline renderer/staging; Astro CLI and MapLibre placeholders; no real network or hosting.
+
+CBPM-WSET-MAL-rc.28.1-Library-Previews.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 625 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-02-Nordic-Modern-v1.0.1-Library-Previews.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 625 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-03-Exclusive-Living-v1.0.0.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 626 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-04-Professional-Services-v1.0.0.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 626 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-05-Coastal-Lifestyle-v1.0.0.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 626 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-06-Dynamic-Real-Estate-v1.0.0.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-07-Property-Explorer-v1.0.0.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-08-Cinematic-Estates-v1.0.0.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-09-Interactive-Property-v1.0.1-Import-Fix.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 630 completed entries, byte-exact public files, protected server data and category XML/status update.
+
+WSET-MAL-10-Mediterranean-Editorial-v1.0.0.zip | exit 0
+PASS: actual CBPM offline two-ZIP export, direct local-server simulation, 629 completed entries, byte-exact public files, protected server data and category XML/status update.
+

@@ -1,0 +1,3 @@
+WSET 1.0.110 – Universal Module Pricing & Preview Capabilities
+Krever komplett WSET 1.0.109. Avslutt WSET. Pakk ut over kildekodens rot og overskriv de inkluderte filene. Ingen filer skal slettes. Bruk FULL SOURCE dersom du ikke har nøyaktig 1.0.109.
+Dette er kildekode, ikke Windows-installasjonspakke. Bygg med prosjektets deklarerte Node-versjon og eksisterende npm-skript.

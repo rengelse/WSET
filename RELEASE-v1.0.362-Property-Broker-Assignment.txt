@@ -1,0 +1,41 @@
+WSET v1.0.362 – Property Broker Assignment & Employee Publication
+Baseline: WSET v1.0.361 APP-WP03. Companion: MAL-12 v1.0.106.
+Property Service v0.4.14 is bundled as a pinned, managed upgrade; no schema migration.
+ 
+Changes:
+* Property visual editor: separate Meglere card in the existing right column.
+* Default agents inherited from Rediger nettside > Eiendommer > Innstillinger.
+* Individual ordered employee references, shared by imported New, Existing and own ads.
+* Null = inherit; [] = company contact only; nonempty array = ordered IDs.
+* Old single agent_id is recognized only if agent_ids is absent. Explicit null wins.
+* Only visible, enabled, published staff from the existing project employee registry are
+  eligible. Invalid/stale selections are not silently altered on opening; remove or reset.
+* Edits on published listings use existing revision-checked workspace-edit, supplier
+  overrides survive feed refresh, existing own-draft workspace-own-save remains.
+* Host validates identifiers against current project, existing publish rights remain.
+* About employee visibility: collection:publish updates enabled, isVisible and published
+  together. For older inconsistent records, explicitly enable the employee again, save
+  the website project, generate and distribute. No blanket visibility migration.
+* App labels use existing NO/EN/ES registry, not website Translation Engine.
+* Planløsning code, translations, other UI, data schema and license remain unchanged.
+* Grouped development detail uses existing deterministic representative property;
+  individual member detail uses its own broker choices.
+ 
+Deployment:
+1. Install/build WSET 1.0.362 using existing npm run dist workflow.
+2. Save/backup server DB, pause Property Service cron jobs, close other clients.
+3. Server Manager > database/property service lifecycle > upgrade to v0.4.14.
+   Existing managed upgrade is limited to the supported CBPM development environment.
+   Installer checks old and new SHA-256 manifests, verifies schema and PHP acceptance
+   before swapping runtime, and retains prior runtime backup. Resume cron only after
+   health and version are verified.
+4. Import MAL 1.0.106, save active website project before preparing template update,
+   preview and commit. Generate and publish the new website once.
+5. Set standard agents and visibility in Rediger nettside. Individual published property
+   edits update server register through normal Publiser endringer.
+   A newly added/changed employee profile requires website distribution to update
+   the public employee directory, whereas individual assignment changes resolve live.
+ 
+Verification: see accompanying TESTRESULTATER. PHP CLI and graphical Chromium binary
+unavailable locally; actual server PHP tests and desktop Windows build pending.
+This is complete source, not a verified Windows installer or production deployment.

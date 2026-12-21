@@ -1,0 +1,5 @@
+{
+  "xmlSha256": "74c6a24377d1a2d1d3ca8563188f4a2eda667283d95936766a8ada81c3aca2a4",
+  "treesSha256": "412e7abd58d11e4d172d1b81e951bb3808a9d457bf2b4c62ae5cf0232067d56a",
+  "generator": "Python xml.etree.ElementTree, ordered property element trees; independent of PHP XMLReader"
+}

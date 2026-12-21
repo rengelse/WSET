@@ -1,0 +1,352 @@
+TAP version 13
+# Subtest: fixed, daily and cron schedules; invalid data and unsupported adapter rejected
+ok 1 - fixed, daily and cron schedules; invalid data and unsupported adapter rejected
+  ---
+  duration_ms: 13.811909
+  type: 'test'
+  ...
+# Subtest: local encrypted config scoped to identity and profile; no token in plaintext
+ok 2 - local encrypted config scoped to identity and profile; no token in plaintext
+  ---
+  duration_ms: 118.921095
+  type: 'test'
+  ...
+# Subtest: list real account tasks and SSH users; hide environment and credentials
+ok 3 - list real account tasks and SSH users; hide environment and credentials
+  ---
+  duration_ms: 156.494345
+  type: 'test'
+  ...
+# Subtest: create Existing, activate, edit and delete; reread confirms every mutation
+ok 4 - create Existing, activate, edit and delete; reread confirms every mutation
+  ---
+  duration_ms: 40.328111
+  type: 'test'
+  ...
+# Subtest: duplicate, cancelled approval, stale revision and changed project never mutate
+ok 5 - duplicate, cancelled approval, stale revision and changed project never mutate
+  ---
+  duration_ms: 5.248538
+  type: 'test'
+  ...
+# Subtest: edit existing command keeps unedited provider fields; unknown types not editable
+ok 6 - edit existing command keeps unedited provider fields; unknown types not editable
+  ---
+  duration_ms: 33.031628
+  type: 'test'
+  ...
+# Subtest: network error is sanitized; unverified writes report ambiguous result
+ok 7 - network error is sanitized; unverified writes report ambiguous result
+  ---
+  duration_ms: 1.481872
+  type: 'test'
+  ...
+# Subtest: pagination restricted to same resource; no external authorization redirect
+ok 8 - pagination restricted to same resource; no external authorization redirect
+  ---
+  duration_ms: 0.737742
+  type: 'test'
+  ...
+# Subtest: actual server manager checks account directory without requiring webroot or runtime
+ok 9 - actual server manager checks account directory without requiring webroot or runtime
+  ---
+  duration_ms: 472.712673
+  type: 'test'
+  ...
+# Subtest: parses measured scope, visible processes and worker counts; unknown does not become zero
+ok 10 - parses measured scope, visible processes and worker counts; unknown does not become zero
+  ---
+  duration_ms: 10.057764
+  type: 'test'
+  ...
+# Subtest: fixed shell probe runs on local Linux
+ok 11 - fixed shell probe runs on local Linux
+  ---
+  duration_ms: 308.945999
+  type: 'test'
+  ...
+# Subtest: snapshot inspects only runtime version, log listing and read explicit
+ok 12 - snapshot inspects only runtime version, log listing and read explicit
+  ---
+  duration_ms: 2.848742
+  type: 'test'
+  ...
+# Subtest: log access rejects traversal, non-log files, symlinks and out-of-account roots
+ok 13 - log access rejects traversal, non-log files, symlinks and out-of-account roots
+  ---
+  duration_ms: 0.794107
+  type: 'test'
+  ...
+# Subtest: cancelled requests do not initiate diagnostics
+ok 14 - cancelled requests do not initiate diagnostics
+  ---
+  duration_ms: 0.541957
+  type: 'test'
+  ...
+# Subtest: SFTP uses fixed command, no idle keepalive, cancels only probe channel
+ok 15 - SFTP uses fixed command, no idle keepalive, cancels only probe channel
+  ---
+  duration_ms: 12.048773
+  type: 'test'
+  ...
+# Subtest: idle release checks identity and refuses to close during active server I/O
+ok 16 - idle release checks identity and refuses to close during active server I/O
+  ---
+  duration_ms: 109.24683
+  type: 'test'
+  ...
+# Subtest: actual DB version is opt-in to existing read-only connection test
+ok 17 - actual DB version is opt-in to existing read-only connection test
+  ---
+  duration_ms: 1.430205
+  type: 'test'
+  ...
+# Subtest: clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+ok 18 - clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+  ---
+  duration_ms: 19.556185
+  type: 'test'
+  ...
+# Subtest: reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+ok 19 - reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+  ---
+  duration_ms: 1.372929
+  type: 'test'
+  ...
+# Subtest: actual manager uses the verified transport and refuses wrong profile
+ok 20 - actual manager uses the verified transport and refuses wrong profile
+  ---
+  duration_ms: 104.081396
+  type: 'test'
+  ...
+# Subtest: worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+ok 21 - worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+  ---
+  duration_ms: 2.169599
+  type: 'test'
+  ...
+# Subtest: no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+ok 22 - no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+  ---
+  duration_ms: 23.484714
+  type: 'test'
+  ...
+# Subtest: upgrade does not require adapter; known active tasks still block
+ok 23 - upgrade does not require adapter; known active tasks still block
+  ---
+  duration_ms: 0.621086
+  type: 'test'
+  ...
+# Subtest: pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.11
+ok 24 - pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.11
+  ---
+  duration_ms: 1044.854042
+  type: 'test'
+  ...
+# Subtest: SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+ok 25 - SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+  ---
+  duration_ms: 31.901066
+  type: 'test'
+  ...
+# Subtest: clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+ok 26 - clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+  ---
+  duration_ms: 492.23731
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 27 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 2.302337
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 28 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 116.305971
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 29 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 341.68764
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 30 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 356.826139
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 31 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 213.820389
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 32 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 57.483382
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 33 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 14.721062
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 34 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.773055
+  type: 'test'
+  ...
+# Subtest: v49 SFTP native lstat distinguishes missing paths from denied permissions; never lists parent
+ok 35 - v49 SFTP native lstat distinguishes missing paths from denied permissions; never lists parent
+  ---
+  duration_ms: 8.68435
+  type: 'test'
+  ...
+# Subtest: v1.0.107 session history: actual user sessions, multiple jobs, zero transfers and scope isolation
+ok 36 - v1.0.107 session history: actual user sessions, multiple jobs, zero transfers and scope isolation
+  ---
+  duration_ms: 172.092873
+  type: 'test'
+  ...
+# Subtest: v1.0.107 unclean termination is unknown, old transfers are not assigned fabricated session IDs
+ok 37 - v1.0.107 unclean termination is unknown, old transfers are not assigned fabricated session IDs
+  ---
+  duration_ms: 23.604732
+  type: 'test'
+  ...
+# Subtest: v1.0.107 cancellation retains session association after disconnect
+ok 38 - v1.0.107 cancellation retains session association after disconnect
+  ---
+  duration_ms: 24.729155
+  type: 'test'
+  ...
+# Subtest: v1.0.182 default directory and independent SMTP target persist per profile; old profiles and secrets preserved
+ok 39 - v1.0.182 default directory and independent SMTP target persist per profile; old profiles and secrets preserved
+  ---
+  duration_ms: 91.666601
+  type: 'test'
+  ...
+# Subtest: RC5B ordinary remote list waits behind transfer; project switch invalidates queued old-scope work
+ok 40 - RC5B ordinary remote list waits behind transfer; project switch invalidates queued old-scope work
+  ---
+  duration_ms: 400.774706
+  type: 'test'
+  ...
+# Subtest: RC6C shared scheduler holds detached transfer lease; one lifecycle row; local browsing/editor remain available
+ok 41 - RC6C shared scheduler holds detached transfer lease; one lifecycle row; local browsing/editor remain available
+  ---
+  duration_ms: 138.266827
+  type: 'test'
+  ...
+# Subtest: RC6C closing shared scheduler cancels waiting transport and keeps detached transfer visible until cleanup
+ok 42 - RC6C closing shared scheduler cancels waiting transport and keeps detached transfer visible until cleanup
+  ---
+  duration_ms: 46.210448
+  type: 'test'
+  ...
+# Subtest: v246 confirmed manual FTP can rename, remove, create and upload managed property files; sync still skips them
+ok 43 - v246 confirmed manual FTP can rename, remove, create and upload managed property files; sync still skips them
+  ---
+  duration_ms: 144.16465
+  type: 'test'
+  ...
+# Subtest: only explicit shareable profile fields, no credentials, identity or local paths
+ok 44 - only explicit shareable profile fields, no credentials, identity or local paths
+  ---
+  duration_ms: 7.471612
+  type: 'test'
+  ...
+# Subtest: validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+ok 45 - validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+  ---
+  duration_ms: 3.329805
+  type: 'test'
+  ...
+# Subtest: scope isolates account, license, service and project
+ok 46 - scope isolates account, license, service and project
+  ---
+  duration_ms: 3.470606
+  type: 'test'
+  ...
+# Subtest: local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+ok 47 - local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+  ---
+  duration_ms: 1.319527
+  type: 'test'
+  ...
+# Subtest: existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+ok 48 - existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+  ---
+  duration_ms: 96.496815
+  type: 'test'
+  ...
+# Subtest: dedicated managed client sends signed metadata action only, no configuration or supplied customer
+ok 49 - dedicated managed client sends signed metadata action only, no configuration or supplied customer
+  ---
+  duration_ms: 28.030587
+  type: 'test'
+  ...
+# Subtest: new IPC requires project admin and server management
+ok 50 - new IPC requires project admin and server management
+  ---
+  duration_ms: 1.155811
+  type: 'test'
+  ...
+# Subtest: terminal dimensions validated and correct PTY type selected
+ok 51 - terminal dimensions validated and correct PTY type selected
+  ---
+  duration_ms: 9.513619
+  type: 'test'
+  ...
+# Subtest: interactive input, ctrl+c, tab, multibyte output, stderr, resize and exit
+ok 52 - interactive input, ctrl+c, tab, multibyte output, stderr, resize and exit
+  ---
+  duration_ms: 8.191186
+  type: 'test'
+  ...
+# Subtest: independent sessions and capacity, bounded input and output flow control
+ok 53 - independent sessions and capacity, bounded input and output flow control
+  ---
+  duration_ms: 20.46987
+  type: 'test'
+  ...
+# Subtest: connection identity and late channel cleanup
+ok 54 - connection identity and late channel cleanup
+  ---
+  duration_ms: 2.016467
+  type: 'test'
+  ...
+# Subtest: large unexpected output closes only offending terminal
+ok 55 - large unexpected output closes only offending terminal
+  ---
+  duration_ms: 9.283973
+  type: 'test'
+  ...
+# Subtest: actual SFTP transport opens shell on already verified connection without new authentication
+ok 56 - actual SFTP transport opens shell on already verified connection without new authentication
+  ---
+  duration_ms: 1.67313
+  type: 'test'
+  ...
+# Subtest: manager uses existing profile and closes terminal on disconnect and project change; FTP denied
+ok 57 - manager uses existing profile and closes terminal on disconnect and project change; FTP denied
+  ---
+  duration_ms: 246.941829
+  type: 'test'
+  ...
+1..57
+# tests 57
+# suites 0
+# pass 57
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4751.141045

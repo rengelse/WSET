@@ -1,0 +1,288 @@
+TAP version 13
+# (node:26505) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 1 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 279.971773
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 2 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 123.957002
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 3 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 102.714311
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 4 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 43.788695
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 5 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 68.455409
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 6 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 85.947402
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 7 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 94.783064
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 8 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 44.446495
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 9 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 115.707828
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 10 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 93.270388
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 11 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 81.804685
+  type: 'test'
+  ...
+# Subtest: 24 hour range ends at latest complete UTC minute, prior interval adjacent
+ok 12 - 24 hour range ends at latest complete UTC minute, prior interval adjacent
+  ---
+  duration_ms: 1.216493
+  type: 'test'
+  ...
+# Subtest: Window requires exact range and hourly totals; old reports and corrupted sums rejected
+ok 13 - Window requires exact range and hourly totals; old reports and corrupted sums rejected
+  ---
+  duration_ms: 18.847657
+  type: 'test'
+  ...
+# Subtest: Campaign ranges equal, complete and non-overlapping; zero baseline and unavailable distinct
+ok 14 - Campaign ranges equal, complete and non-overlapping; zero baseline and unavailable distinct
+  ---
+  duration_ms: 0.499148
+  type: 'test'
+  ...
+# Subtest: Notes persist, invalid and symlink files not overwritten
+ok 15 - Notes persist, invalid and symlink files not overwritten
+  ---
+  duration_ms: 19.793065
+  type: 'test'
+  ...
+# Subtest: Report contains real validated fixture data, escaped comments, and localizable heading
+ok 16 - Report contains real validated fixture data, escaped comments, and localizable heading
+  ---
+  duration_ms: 27.671818
+  type: 'test'
+  ...
+# Subtest: Feed ID normalization follows PHP filename contract
+ok 17 - Feed ID normalization follows PHP filename contract
+  ---
+  duration_ms: 0.346038
+  type: 'test'
+  ...
+# Subtest: Actual signed module imports and provisions through unchanged approved module contract
+ok 18 - Actual signed module imports and provisions through unchanged approved module contract
+  ---
+  duration_ms: 386.785968
+  type: 'test'
+  ...
+# Subtest: Project backup restores private annotations; template archive excludes annotations; website fingerprint unchanged
+ok 19 - Project backup restores private annotations; template archive excludes annotations; website fingerprint unchanged
+  ---
+  duration_ms: 239.348831
+  type: 'test'
+  ...
+# Subtest: Exact published identity resolves reference, price, city, type and approved rendered image
+ok 20 - Exact published identity resolves reference, price, city, type and approved rendered image
+  ---
+  duration_ms: 3.613394
+  type: 'test'
+  ...
+# Subtest: Reject wrong ID, missing facts, duplicate summaries and inconsistent references
+ok 21 - Reject wrong ID, missing facts, duplicate summaries and inconsistent references
+  ---
+  duration_ms: 0.945025
+  type: 'test'
+  ...
+# Subtest: Rendered own-property image resolves to same origin; unsafe images ignored
+ok 22 - Rendered own-property image resolves to same origin; unsafe images ignored
+  ---
+  duration_ms: 1.81511
+  type: 'test'
+  ...
+# Subtest: Public resolver works without admin or local XML, keeps historical IDs/counts and refuses redirects or credentials
+ok 23 - Public resolver works without admin or local XML, keeps historical IDs/counts and refuses redirects or credentials
+  ---
+  duration_ms: 33.869293
+  type: 'test'
+  ...
+# Subtest: Public metadata wins over duplicate/stale local rows; unique local fallback remains labeled local
+ok 24 - Public metadata wins over duplicate/stale local rows; unique local fallback remains labeled local
+  ---
+  duration_ms: 2.12903
+  type: 'test'
+  ...
+# Subtest: Network error or invalid HTML cannot destroy statistics, subsequent refresh can resolve
+ok 25 - Network error or invalid HTML cannot destroy statistics, subsequent refresh can resolve
+  ---
+  duration_ms: 3.731421
+  type: 'test'
+  ...
+# Subtest: Malformed IDs are not looked up, origin/session isolated, refresh cache expires
+ok 26 - Malformed IDs are not looked up, origin/session isolated, refresh cache expires
+  ---
+  duration_ms: 4.920712
+  type: 'test'
+  ...
+# Subtest: Optional already-connected admin fallback accepts only exact published sale record
+ok 27 - Optional already-connected admin fallback accepts only exact published sale record
+  ---
+  duration_ms: 1.273729
+  type: 'test'
+  ...
+# Subtest: Cancellation rejects rather than committing partial report
+ok 28 - Cancellation rejects rather than committing partial report
+  ---
+  duration_ms: 2.951132
+  type: 'test'
+  ...
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+ok 29 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 162.198842
+  type: 'test'
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+ok 30 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 140.430753
+  type: 'test'
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+ok 31 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 281.628936
+  type: 'test'
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+ok 32 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 18.273888
+  type: 'test'
+  ...
+# Subtest: Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+ok 33 - Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+  ---
+  duration_ms: 75.667935
+  type: 'test'
+  ...
+# Subtest: Duplicate native ID is not auto-reassigned; missing registered website file is reported
+ok 34 - Duplicate native ID is not auto-reassigned; missing registered website file is reported
+  ---
+  duration_ms: 54.783537
+  type: 'test'
+  ...
+# Subtest: Legacy task migration preserves raw fields, survives new workspace and retains old source
+ok 35 - Legacy task migration preserves raw fields, survives new workspace and retains old source
+  ---
+  duration_ms: 135.399846
+  type: 'test'
+  ...
+# Subtest: Browser legacy import is additive, migrated task list wins including empty list
+ok 36 - Browser legacy import is additive, migrated task list wins including empty list
+  ---
+  duration_ms: 21.023988
+  type: 'test'
+  ...
+# Subtest: Task writes are scoped, malformed existing task file is not overwritten
+ok 37 - Task writes are scoped, malformed existing task file is not overwritten
+  ---
+  duration_ms: 53.798281
+  type: 'test'
+  ...
+# Subtest: Symlink task data is rejected and external data unchanged
+ok 38 - Symlink task data is rejected and external data unchanged
+  ---
+  duration_ms: 22.240576
+  type: 'test'
+  ...
+# Subtest: Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+ok 39 - Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+  ---
+  duration_ms: 80.729088
+  type: 'test'
+  ...
+# Subtest: Task changes do not change website publication fingerprint
+ok 40 - Task changes do not change website publication fingerprint
+  ---
+  duration_ms: 110.243928
+  type: 'test'
+  ...
+# Subtest: Restore folder preserves identity and tasks; copy receives a different identity
+ok 41 - Restore folder preserves identity and tasks; copy receives a different identity
+  ---
+  duration_ms: 133.854691
+  type: 'test'
+  ...
+# Subtest: Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+ok 42 - Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+  ---
+  duration_ms: 202.654061
+  type: 'test'
+  ...
+# Subtest: Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+ok 43 - Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+  ---
+  duration_ms: 137.741594
+  type: 'test'
+  ...
+# Subtest: Chosen external folder backup and recovery of native project without package.json preserve identity and tasks
+ok 44 - Chosen external folder backup and recovery of native project without package.json preserve identity and tasks
+  ---
+  duration_ms: 284.60795
+  type: 'test'
+  ...
+# Subtest: Cannot select project itself or child for backup
+ok 45 - Cannot select project itself or child for backup
+  ---
+  duration_ms: 22.327492
+  type: 'test'
+  ...
+# Subtest: Older editable project ZIP can be restored as a new identity; template archive rejected
+ok 46 - Older editable project ZIP can be restored as a new identity; template archive rejected
+  ---
+  duration_ms: 191.638472
+  type: 'test'
+  ...
+1..46
+# tests 46
+# suites 0
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1881.385391

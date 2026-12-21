@@ -1,0 +1,238 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 6.881512
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.627392
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 5.979918
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 7.895495
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 4.638785
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 5.893068
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 13.720842
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 3.037631
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 4.244814
+  type: 'test'
+  ...
+# Subtest: Windows: package verification extracts and validates the public key using the native ASAR path
+ok 10 - Windows: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 3.52979
+  type: 'test'
+  ...
+# Subtest: Windows: missing archive entry or signing key still blocks the build
+ok 11 - Windows: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 0.431458
+  type: 'test'
+  ...
+# Subtest: POSIX: package verification extracts and validates the public key using the native ASAR path
+ok 12 - POSIX: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 0.374682
+  type: 'test'
+  ...
+# Subtest: POSIX: missing archive entry or signing key still blocks the build
+ok 13 - POSIX: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 0.33324
+  type: 'test'
+  ...
+# Subtest: Only the three approved Chromium UI locales are configured
+ok 14 - Only the three approved Chromium UI locales are configured
+  ---
+  duration_ms: 1.482256
+  type: 'test'
+  ...
+# Subtest: Norwegian and Spanish variants resolve to installed packs; others fall back to English
+ok 15 - Norwegian and Spanish variants resolve to installed packs; others fall back to English
+  ---
+  duration_ms: 0.303335
+  type: 'test'
+  ...
+# Subtest: Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+ok 16 - Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+  ---
+  duration_ms: 19.757065
+  type: 'test'
+  ...
+# Subtest: Staged package validation requires exactly three nonempty real locale packs
+ok 17 - Staged package validation requires exactly three nonempty real locale packs
+  ---
+  duration_ms: 12.323123
+  type: 'test'
+  ...
+# Subtest: Regional extras are removed only from the staged Chromium locales directory
+ok 18 - Regional extras are removed only from the staged Chromium locales directory
+  ---
+  duration_ms: 7.088213
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 19 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 5.14846
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 20 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 286.899921
+  type: 'test'
+  ...
+# Subtest: SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+ok 21 - SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+  ---
+  duration_ms: 181.870603
+  type: 'test'
+  ...
+# Subtest: SEO publication engine is explicitly approved, packaged and loadable from staged files
+ok 22 - SEO publication engine is explicitly approved, packaged and loadable from staged files
+  ---
+  duration_ms: 155.311751
+  type: 'test'
+  ...
+# Subtest: groups by source and exact ref, never by common name or location
+ok 23 - groups by source and exact ref, never by common name or location
+  ---
+  duration_ms: 1.516868
+  type: 'test'
+  ...
+# Subtest: available price excludes sold, reserved, restricted and hidden; currency conflicts not combined
+ok 24 - available price excludes sold, reserved, restricted and hidden; currency conflicts not combined
+  ---
+  duration_ms: 0.365408
+  type: 'test'
+  ...
+# Subtest: manual create, assign, rename, detach and reset preserve source rows and all other site metadata
+ok 25 - manual create, assign, rename, detach and reset preserve source rows and all other site metadata
+  ---
+  duration_ms: 1.202956
+  type: 'test'
+  ...
+# Subtest: grouping before pagination, search by project or member, large group not truncated
+ok 26 - grouping before pagination, search by project or member, large group not truncated
+  ---
+  duration_ms: 10.488312
+  type: 'test'
+  ...
+# Subtest: local XML and server register share the projection, originals untouched
+ok 27 - local XML and server register share the projection, originals untouched
+  ---
+  duration_ms: 31.666787
+  type: 'test'
+  ...
+# Subtest: permission matches existing properties.edit; no website-edit right or PIN introduced
+ok 28 - permission matches existing properties.edit; no website-edit right or PIN introduced
+  ---
+  duration_ms: 0.999471
+  type: 'test'
+  ...
+# Subtest: explicit unit and variant classification never invents stock numbers
+ok 29 - explicit unit and variant classification never invents stock numbers
+  ---
+  duration_ms: 0.278137
+  type: 'test'
+  ...
+# Subtest: Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+ok 30 - Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+  ---
+  duration_ms: 18.979517
+  type: 'test'
+  ...
+# Subtest: Fresh workspace contains no projects, templates or modules and does not require bundled website
+ok 31 - Fresh workspace contains no projects, templates or modules and does not require bundled website
+  ---
+  duration_ms: 28.251218
+  type: 'test'
+  ...
+# Subtest: No embedded listing fallback: property preview with no XML contains no sample cards
+not ok 32 - No embedded listing fallback: property preview with no XML contains no sample cards
+  ---
+  duration_ms: 0.367842
+  type: 'test'
+  location: '/tmp/w235fix/tests/standalone-core-v1.test.mjs:42:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w235fix/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+ok 33 - Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+  ---
+  duration_ms: 180.861362
+  type: 'test'
+  ...
+# Subtest: Legacy shared selection survives new import unchanged, explicit reference can select old version
+ok 34 - Legacy shared selection survives new import unchanged, explicit reference can select old version
+  ---
+  duration_ms: 90.88759
+  type: 'test'
+  ...
+# Subtest: Actual template import and demo content are external; template export drops project module binding
+ok 35 - Actual template import and demo content are external; template export drops project module binding # SKIP
+  ---
+  duration_ms: 0.27302
+  type: 'test'
+  ...
+# Subtest: ZIP discovery is read-only; import approval uses exact checksum
+ok 36 - ZIP discovery is read-only; import approval uses exact checksum
+  ---
+  duration_ms: 9.801066
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 34
+# fail 1
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 784.041503

@@ -1,0 +1,6 @@
+WSET v1.0.114 — FULL SOURCE
+1. Back up source and WSET project/data folders. Extract into a clean source directory, never into project/data folders.
+2. Use existing WSET dependency installation/build workflow with supported Node version (>=22.23.4). Check application version 1.0.114.
+3. Import MAL-12 v1.0.40 and create a test project. Test homepage, area, furniture, property, contact and legal pages in Preview on desktop/mobile.
+4. Compare footer and header against the generated website for all enabled pages and languages. Test actual publish with staging/test destination only. Verify configured brand links, legal links, visibility and text editing.
+5. Preserve existing user projects and compatibility templates. See RELEASE-v1.0.114.md for limitations. No production approval is implied by this development candidate.

@@ -1,0 +1,526 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 6.600409
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.837913
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 6.221317
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 10.220665
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 5.614082
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 3.976774
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 16.517726
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 2.359056
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 6.49504
+  type: 'test'
+  ...
+# Subtest: RC4 explicit property jobs wait in FIFO, independent local work and reads remain available
+ok 10 - RC4 explicit property jobs wait in FIFO, independent local work and reads remain available
+  ---
+  duration_ms: 3.811866
+  type: 'test'
+  ...
+# Subtest: RC4 worker matches direct parse/validation, rejects malformed XML and recovers
+ok 11 - RC4 worker matches direct parse/validation, rejects malformed XML and recovers
+  ---
+  duration_ms: 338.067186
+  type: 'test'
+  ...
+# Subtest: RC4 UI uses full editor, common save, separate check column and global tray
+ok 12 - RC4 UI uses full editor, common save, separate check column and global tray
+  ---
+  duration_ms: 5.099731
+  type: 'test'
+  ...
+# Subtest: Only the three approved Chromium UI locales are configured
+ok 13 - Only the three approved Chromium UI locales are configured
+  ---
+  duration_ms: 2.145734
+  type: 'test'
+  ...
+# Subtest: Norwegian and Spanish variants resolve to installed packs; others fall back to English
+ok 14 - Norwegian and Spanish variants resolve to installed packs; others fall back to English
+  ---
+  duration_ms: 0.443599
+  type: 'test'
+  ...
+# Subtest: Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+ok 15 - Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+  ---
+  duration_ms: 29.208094
+  type: 'test'
+  ...
+# Subtest: Staged package validation requires exactly three nonempty real locale packs
+ok 16 - Staged package validation requires exactly three nonempty real locale packs
+  ---
+  duration_ms: 13.506197
+  type: 'test'
+  ...
+# Subtest: Regional extras are removed only from the staged Chromium locales directory
+ok 17 - Regional extras are removed only from the staged Chromium locales directory
+  ---
+  duration_ms: 13.201548
+  type: 'test'
+  ...
+# Subtest: compatible signed backend changes only
+ok 18 - compatible signed backend changes only
+  ---
+  duration_ms: 4.552752
+  type: 'test'
+  ...
+# Subtest: verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+ok 19 - verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+  ---
+  duration_ms: 297.255659
+  type: 'test'
+  ...
+# Subtest: missing approved runtime file repaired; modified file never overwritten
+ok 20 - missing approved runtime file repaired; modified file never overwritten
+  ---
+  duration_ms: 98.196231
+  type: 'test'
+  ...
+# Subtest: cancel before upload
+ok 21 - cancel before upload
+  ---
+  duration_ms: 22.495847
+  type: 'test'
+  ...
+# Subtest: wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+ok 22 - wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+  ---
+  duration_ms: 29.612894
+  type: 'test'
+  ...
+# Subtest: activation failure rolls back prior files and manifest
+ok 23 - activation failure rolls back prior files and manifest
+  ---
+  duration_ms: 101.710978
+  type: 'test'
+  ...
+# Subtest: corrupt upload rejected before activation
+ok 24 - corrupt upload rejected before activation
+  ---
+  duration_ms: 28.26308
+  type: 'test'
+  ...
+# Subtest: symlink rejected
+ok 25 - symlink rejected
+  ---
+  duration_ms: 19.101691
+  type: 'test'
+  ...
+# Subtest: server changed during confirmation rejected before activation
+ok 26 - server changed during confirmation rejected before activation
+  ---
+  duration_ms: 50.066733
+  type: 'test'
+  ...
+# Subtest: real signed library resolution, approval, project binding and catalogue flag
+ok 27 - real signed library resolution, approval, project binding and catalogue flag
+  ---
+  duration_ms: 219.921473
+  type: 'test'
+  ...
+# Subtest: Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+ok 28 - Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+  ---
+  duration_ms: 732.767338
+  type: 'test'
+  ...
+# Subtest: Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+ok 29 - Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair # SKIP
+  ---
+  duration_ms: 0.413293
+  type: 'test'
+  ...
+# Subtest: server manager uses verified active SFTP profile, configured account/webroot and shared lock
+ok 30 - server manager uses verified active SFTP profile, configured account/webroot and shared lock
+  ---
+  duration_ms: 62.507013
+  type: 'test'
+  ...
+# Subtest: v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+ok 31 - v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+  ---
+  duration_ms: 143.570868
+  type: 'test'
+  ...
+# Subtest: v191: public resource collision and tampered security manifest block update
+ok 32 - v191: public resource collision and tampered security manifest block update
+  ---
+  duration_ms: 27.670081
+  type: 'test'
+  ...
+# Subtest: v191: fresh self-contained server module installation, including new directories, without HTML changes
+ok 33 - v191: fresh self-contained server module installation, including new directories, without HTML changes
+  ---
+  duration_ms: 62.112694
+  type: 'test'
+  ...
+# Subtest: v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+ok 34 - v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+  ---
+  duration_ms: 63.004984
+  type: 'test'
+  ...
+# Subtest: v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+ok 35 - v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+  ---
+  duration_ms: 389.284255
+  type: 'test'
+  ...
+# Subtest: v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+ok 36 - v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+  ---
+  duration_ms: 184.004856
+  type: 'test'
+  ...
+# Subtest: v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+ok 37 - v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+  ---
+  duration_ms: 17.645228
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+ok 38 - v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+  ---
+  duration_ms: 650.881759
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account ""
+ok 39 - v193: ordinary publication -> AI verify and repair, login home with profile account ""
+  ---
+  duration_ms: 613.400282
+  type: 'test'
+  ...
+# Subtest: v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+ok 40 - v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+  ---
+  duration_ms: 6.139002
+  type: 'test'
+  ...
+# Subtest: v193: missing ownership names exact canonical account and refuses any transfer
+ok 41 - v193: missing ownership names exact canonical account and refuses any transfer
+  ---
+  duration_ms: 4.620975
+  type: 'test'
+  ...
+# Subtest: v194: public backup -> read-only preview, same-version registration, no website files uploaded
+ok 42 - v194: public backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 615.646041
+  type: 'test'
+  ...
+# Subtest: v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 43 - v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 582.092423
+  type: 'test'
+  ...
+# Subtest: v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 44 - v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 600.573536
+  type: 'test'
+  ...
+# Subtest: v194: AI update and recovered ownership commit together, no upload of unrelated pages
+ok 45 - v194: AI update and recovered ownership commit together, no upload of unrelated pages
+  ---
+  duration_ms: 551.844146
+  type: 'test'
+  ...
+# Subtest: v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+ok 46 - v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+  ---
+  duration_ms: 38.093881
+  type: 'test'
+  ...
+# Subtest: v194: corrupted backup metadata or missing local backup rejects ownership adoption
+ok 47 - v194: corrupted backup metadata or missing local backup rejects ownership adoption
+  ---
+  duration_ms: 13.179973
+  type: 'test'
+  ...
+# Subtest: v194: registration plus module update rolls back together on activation failure
+ok 48 - v194: registration plus module update rolls back together on activation failure
+  ---
+  duration_ms: 104.716495
+  type: 'test'
+  ...
+# Subtest: v194: server changes after confirmation cannot be adopted; ownership remains absent
+ok 49 - v194: server changes after confirmation cannot be adopted; ownership remains absent
+  ---
+  duration_ms: 34.180003
+  type: 'test'
+  ...
+# Subtest: v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+ok 50 - v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+  ---
+  duration_ms: 59.822177
+  type: 'test'
+  ...
+# Subtest: v194: private provisioning shares recovery without changing module or data
+ok 51 - v194: private provisioning shares recovery without changing module or data
+  ---
+  duration_ms: 32.158411
+  type: 'test'
+  ...
+# Subtest: v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+ok 52 - v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+  ---
+  duration_ms: 78.50245
+  type: 'test'
+  ...
+# Subtest: v194: managed publication fails and rolls back if ownership read-back fails at final commit
+ok 53 - v194: managed publication fails and rolls back if ownership read-back fails at final commit
+  ---
+  duration_ms: 33.417848
+  type: 'test'
+  ...
+# Subtest: v195: verify reports real runtime counters, no writes and no transfer phase
+ok 54 - v195: verify reports real runtime counters, no writes and no transfer phase
+  ---
+  duration_ms: 18.450877
+  type: 'test'
+  ...
+# Subtest: v195: update reports staging, recheck, activation, manifest verification and actual bytes
+ok 55 - v195: update reports staging, recheck, activation, manifest verification and actual bytes
+  ---
+  duration_ms: 67.780681
+  type: 'test'
+  ...
+# Subtest: v195: rollback reports only completed compensations and no false completion
+ok 56 - v195: rollback reports only completed compensations and no false completion
+  ---
+  duration_ms: 65.693936
+  type: 'test'
+  ...
+# Subtest: v195: read-only cancellation stops ownership scan without confirmation or writes
+ok 57 - v195: read-only cancellation stops ownership scan without confirmation or writes
+  ---
+  duration_ms: 13.541659
+  type: 'test'
+  ...
+# Subtest: v195: rejected confirmation and feedback observer exception cannot mutate the operation
+ok 58 - v195: rejected confirmation and feedback observer exception cannot mutate the operation
+  ---
+  duration_ms: 75.205957
+  type: 'test'
+  ...
+# Subtest: v2.2 actual signed Smart Assistant: explicit publisher transition, unchanged HTML and config-only update
+ok 59 - v2.2 actual signed Smart Assistant: explicit publisher transition, unchanged HTML and config-only update # SKIP
+  ---
+  duration_ms: 0.141363
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 60 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 6.817265
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 61 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 429.551292
+  type: 'test'
+  ...
+# Subtest: SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+ok 62 - SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+  ---
+  duration_ms: 268.985545
+  type: 'test'
+  ...
+# Subtest: SEO publication engine is explicitly approved, packaged and loadable from staged files
+ok 63 - SEO publication engine is explicitly approved, packaged and loadable from staged files
+  ---
+  duration_ms: 225.525694
+  type: 'test'
+  ...
+# Subtest: reinstall reconnects read-only, cancellation leaves no binding, local cache persists, original publisher stays unchanged
+ok 64 - reinstall reconnects read-only, cancellation leaves no binding, local cache persists, original publisher stays unchanged
+  ---
+  duration_ms: 137.096213
+  type: 'test'
+  ...
+# Subtest: two installations edit same records with original checks; stale change rejected and manifest untouched
+ok 65 - two installations edit same records with original checks; stale change rejected and manifest untouched
+  ---
+  duration_ms: 153.996551
+  type: 'test'
+  ...
+# Subtest: wrong webroot, changed fingerprint/profile and changed publisher fail closed
+ok 66 - wrong webroot, changed fingerprint/profile and changed publisher fail closed
+  ---
+  duration_ms: 49.308631
+  type: 'test'
+  ...
+# Subtest: repair only missing private directories with verified original runtime; no data rewrite
+ok 67 - repair only missing private directories with verified original runtime; no data rewrite
+  ---
+  duration_ms: 87.062605
+  type: 'test'
+  ...
+# Subtest: queued property edit cannot run against a different recovered publisher
+ok 68 - queued property edit cannot run against a different recovered publisher
+  ---
+  duration_ms: 38.861684
+  type: 'test'
+  ...
+# Subtest: recovery/repair/verify require feeds.configure; property maintenance remains independently permitted
+ok 69 - recovery/repair/verify require feeds.configure; property maintenance remains independently permitted
+  ---
+  duration_ms: 1.291857
+  type: 'test'
+  ...
+# Subtest: STEP3: two PCs share manual project and classification, reject stale edits, preserve XML and local site
+ok 70 - STEP3: two PCs share manual project and classification, reject stale edits, preserve XML and local site
+  ---
+  duration_ms: 172.752141
+  type: 'test'
+  ...
+# Subtest: STEP3: explicit one-time initialization, never merge stale local data onto existing server metadata
+ok 71 - STEP3: explicit one-time initialization, never merge stale local data onto existing server metadata
+  ---
+  duration_ms: 71.728623
+  type: 'test'
+  ...
+# Subtest: STEP3: old website ownership manifest cannot delete independently edited development data
+ok 72 - STEP3: old website ownership manifest cannot delete independently edited development data
+  ---
+  duration_ms: 5.068188
+  type: 'test'
+  ...
+# Subtest: STEP3: standalone project image upload is stored in configured Images folder, shared with PC 2 and not copied to property XML
+ok 73 - STEP3: standalone project image upload is stored in configured Images folder, shared with PC 2 and not copied to property XML
+  ---
+  duration_ms: 156.093079
+  type: 'test'
+  ...
+# Subtest: RC4 single transaction edits price, description, status and development without rewriting supplier XML
+ok 74 - RC4 single transaction edits price, description, status and development without rewriting supplier XML
+  ---
+  duration_ms: 105.918689
+  type: 'test'
+  ...
+# Subtest: RC4 combined edit rejects invalid project before activating any files
+ok 75 - RC4 combined edit rejects invalid project before activating any files
+  ---
+  duration_ms: 48.250633
+  type: 'test'
+  ...
+# Subtest: Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+ok 76 - Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+  ---
+  duration_ms: 17.268047
+  type: 'test'
+  ...
+# Subtest: Fresh workspace contains no projects, templates or modules and does not require bundled website
+ok 77 - Fresh workspace contains no projects, templates or modules and does not require bundled website
+  ---
+  duration_ms: 9.58693
+  type: 'test'
+  ...
+# Subtest: No embedded listing fallback: property preview with no XML contains no sample cards
+not ok 78 - No embedded listing fallback: property preview with no XML contains no sample cards
+  ---
+  duration_ms: 0.269216
+  type: 'test'
+  location: '/tmp/rc4/tests/standalone-core-v1.test.mjs:42:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/rc4/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+ok 79 - Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+  ---
+  duration_ms: 241.112952
+  type: 'test'
+  ...
+# Subtest: Legacy shared selection survives new import unchanged, explicit reference can select old version
+ok 80 - Legacy shared selection survives new import unchanged, explicit reference can select old version
+  ---
+  duration_ms: 162.713564
+  type: 'test'
+  ...
+# Subtest: Actual template import and demo content are external; template export drops project module binding
+ok 81 - Actual template import and demo content are external; template export drops project module binding # SKIP
+  ---
+  duration_ms: 0.365001
+  type: 'test'
+  ...
+# Subtest: ZIP discovery is read-only; import approval uses exact checksum
+ok 82 - ZIP discovery is read-only; import approval uses exact checksum
+  ---
+  duration_ms: 14.395966
+  type: 'test'
+  ...
+# Subtest: fixed local release uses standard installer names and no end-user test server selector
+ok 83 - fixed local release uses standard installer names and no end-user test server selector
+  ---
+  duration_ms: 11.557118
+  type: 'test'
+  ...
+# Subtest: local module choices persist but user sync never modifies project activation
+ok 84 - local module choices persist but user sync never modifies project activation
+  ---
+  duration_ms: 3.638403
+  type: 'test'
+  ...
+1..84
+# tests 84
+# suites 0
+# pass 80
+# fail 1
+# cancelled 0
+# skipped 3
+# todo 0
+# duration_ms 7188.22016

@@ -1,0 +1,12 @@
+# WSET v1.0.239 – Unified Property Approval & Direct Publication
+
+Based on v1.0.238. Existing licensing, navigation, property identities and project portability remain in place.
+
+- Successful verified property register reads now record an independent server target binding. A missing website publication ownership manifest does not invalidate this binding. Older unbound registers may require one explicit target confirmation; changed targets and host keys are not silently accepted. Ordinary full-site publication still requires its own ownership controls.
+- Import queue supports mixed actionable selections across pages, including new listings, drafts without stale supplier changes, prices, eligible factual changes, verified links, missing/returned listings and restoration of locally rejected entries. Ambiguous duplicates, restricted publication, manual overrides and stale drafts are protected.
+- Godkjenn og publiser: direct SFTP publication of only affected approved XML files for locally managed feeds. The verified remote and local baseline hashes and operator data must match; unrelated staged changes block direct publication. The existing publication transaction provides locking and rollback. If approval succeeded locally but upload failed, the result reports the staged state; resolve the conflict before using the existing register transfer action.
+- Supplier image and supported factual updates for local feeds preserve manual descriptions and protected fields. Not all extended V4 fields are included in the existing factual update mapping.
+- Server-managed feeds continue using individual existing PHP API operations with one batch confirmation, not a new atomic PHP batch. MAL-12 v1.0.73 does not expose all actions: image-only changes and restoration of rejected server-managed entries remain unavailable. Server-side bulk transport and full extended field updates require further coordinated work. Price/visibility changes using existing server operations may publish even when ordinary approval is selected; the confirmation explains this.
+
+## Verification
+100 Node tests passed, zero failed/skipped (94 existing selected regression tests, 6 new focused tests). Actual Chromium renderer passed mixed selection across pages with simulated IPC. SFTP tests use a simulated filesystem-backed server. Electron Builder configuration and source inventory checked. Actual Windows installer, hosting account and live PHP API not verified. Logs: qa-logs/v1.0.239.

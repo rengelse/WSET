@@ -1,0 +1,226 @@
+TAP version 13
+# Subtest: compatible signed backend changes only
+ok 1 - compatible signed backend changes only
+  ---
+  duration_ms: 3.019143
+  type: 'test'
+  ...
+# Subtest: verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+ok 2 - verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+  ---
+  duration_ms: 224.221924
+  type: 'test'
+  ...
+# Subtest: missing approved runtime file repaired; modified file never overwritten
+ok 3 - missing approved runtime file repaired; modified file never overwritten
+  ---
+  duration_ms: 46.574892
+  type: 'test'
+  ...
+# Subtest: cancel before upload
+ok 4 - cancel before upload
+  ---
+  duration_ms: 13.948402
+  type: 'test'
+  ...
+# Subtest: wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+ok 5 - wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+  ---
+  duration_ms: 35.726593
+  type: 'test'
+  ...
+# Subtest: activation failure rolls back prior files and manifest
+ok 6 - activation failure rolls back prior files and manifest
+  ---
+  duration_ms: 52.730567
+  type: 'test'
+  ...
+# Subtest: corrupt upload rejected before activation
+ok 7 - corrupt upload rejected before activation
+  ---
+  duration_ms: 25.344376
+  type: 'test'
+  ...
+# Subtest: symlink rejected
+ok 8 - symlink rejected
+  ---
+  duration_ms: 12.991311
+  type: 'test'
+  ...
+# Subtest: server changed during confirmation rejected before activation
+ok 9 - server changed during confirmation rejected before activation
+  ---
+  duration_ms: 46.796991
+  type: 'test'
+  ...
+# Subtest: real signed library resolution, approval, project binding and catalogue flag
+ok 10 - real signed library resolution, approval, project binding and catalogue flag
+  ---
+  duration_ms: 195.801135
+  type: 'test'
+  ...
+# Subtest: Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+ok 11 - Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+  ---
+  duration_ms: 751.445011
+  type: 'test'
+  ...
+# Subtest: Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+ok 12 - Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+  ---
+  duration_ms: 110.072931
+  type: 'test'
+  ...
+# Subtest: server manager uses verified active SFTP profile, configured account/webroot and shared lock
+ok 13 - server manager uses verified active SFTP profile, configured account/webroot and shared lock
+  ---
+  duration_ms: 135.053825
+  type: 'test'
+  ...
+# Subtest: v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+ok 14 - v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+  ---
+  duration_ms: 216.539363
+  type: 'test'
+  ...
+# Subtest: v191: public resource collision and tampered security manifest block update
+ok 15 - v191: public resource collision and tampered security manifest block update
+  ---
+  duration_ms: 42.544419
+  type: 'test'
+  ...
+# Subtest: v191: fresh self-contained server module installation, including new directories, without HTML changes
+ok 16 - v191: fresh self-contained server module installation, including new directories, without HTML changes
+  ---
+  duration_ms: 123.213578
+  type: 'test'
+  ...
+# Subtest: v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+ok 17 - v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+  ---
+  duration_ms: 72.271001
+  type: 'test'
+  ...
+# Subtest: v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+ok 18 - v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+  ---
+  duration_ms: 557.618028
+  type: 'test'
+  ...
+# Subtest: v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+ok 19 - v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+  ---
+  duration_ms: 270.556563
+  type: 'test'
+  ...
+# Subtest: v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+ok 20 - v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+  ---
+  duration_ms: 10.638771
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+ok 21 - v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+  ---
+  duration_ms: 735.943409
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account ""
+ok 22 - v193: ordinary publication -> AI verify and repair, login home with profile account ""
+  ---
+  duration_ms: 820.942207
+  type: 'test'
+  ...
+# Subtest: v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+ok 23 - v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+  ---
+  duration_ms: 5.28831
+  type: 'test'
+  ...
+# Subtest: v193: missing ownership names exact canonical account and refuses any transfer
+ok 24 - v193: missing ownership names exact canonical account and refuses any transfer
+  ---
+  duration_ms: 4.702916
+  type: 'test'
+  ...
+# Subtest: v194: public backup -> read-only preview, same-version registration, no website files uploaded
+ok 25 - v194: public backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 679.568879
+  type: 'test'
+  ...
+# Subtest: v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 26 - v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 728.733075
+  type: 'test'
+  ...
+# Subtest: v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 27 - v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 847.521752
+  type: 'test'
+  ...
+# Subtest: v194: AI update and recovered ownership commit together, no upload of unrelated pages
+ok 28 - v194: AI update and recovered ownership commit together, no upload of unrelated pages
+  ---
+  duration_ms: 596.301074
+  type: 'test'
+  ...
+# Subtest: v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+ok 29 - v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+  ---
+  duration_ms: 41.481298
+  type: 'test'
+  ...
+# Subtest: v194: corrupted backup metadata or missing local backup rejects ownership adoption
+ok 30 - v194: corrupted backup metadata or missing local backup rejects ownership adoption
+  ---
+  duration_ms: 13.943524
+  type: 'test'
+  ...
+# Subtest: v194: registration plus module update rolls back together on activation failure
+ok 31 - v194: registration plus module update rolls back together on activation failure
+  ---
+  duration_ms: 99.061032
+  type: 'test'
+  ...
+# Subtest: v194: server changes after confirmation cannot be adopted; ownership remains absent
+ok 32 - v194: server changes after confirmation cannot be adopted; ownership remains absent
+  ---
+  duration_ms: 28.383455
+  type: 'test'
+  ...
+# Subtest: v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+ok 33 - v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+  ---
+  duration_ms: 54.94889
+  type: 'test'
+  ...
+# Subtest: v194: private provisioning shares recovery without changing module or data
+ok 34 - v194: private provisioning shares recovery without changing module or data
+  ---
+  duration_ms: 50.425017
+  type: 'test'
+  ...
+# Subtest: v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+ok 35 - v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+  ---
+  duration_ms: 68.179638
+  type: 'test'
+  ...
+# Subtest: v194: managed publication fails and rolls back if ownership read-back fails at final commit
+ok 36 - v194: managed publication fails and rolls back if ownership read-back fails at final commit
+  ---
+  duration_ms: 32.909996
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7961.892694

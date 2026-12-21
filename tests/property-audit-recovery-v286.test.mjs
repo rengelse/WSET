@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,rm,readFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import * as feed from './legacy-reference/property-url-feeds.mjs';
+import {createProjectOperationGate} from '../designer/core/project-operation-gate.cjs';
+const xml=await readFile(new URL('./fixtures/universal-property-feeds/kyero-3.xml',import.meta.url));
+const setup=async t=>{const root=await mkdtemp(join(tmpdir(),'w286-'));t.after(()=>rm(root,{recursive:true,force:true}));const input={name:'RedSP',providerPreset:'RedSP',category:'New',mode:'server',acquisitionMode:'manual',enabled:true,url:'https://example.org/red.xml'};return {root,input,source:await feed.saveUrlSource(root,input)};};
+test('readonly supplier preflight releases property write lane and does not refetch for commit',async t=>{const {root,source}=await setup(t);const gate=createProjectOperationGate();let release,entered;const waiting=new Promise(r=>entered=r);let downloads=0;const preflight=gate.run('read',()=>feed.prepareLocalSupplierAcquisition(root,source.code,{fetcher:async()=>{downloads++;entered();return new Promise(r=>release=r);}}));await waiting;assert.equal(await gate.run('property',()=>42),42);release(xml);const preparedLocal=await preflight;const result=await gate.run('property',()=>feed.runUnifiedSupplierNow(root,source.code,{preparedLocal,fetcher:async()=>assert.fail('must not refetch'),connect:async()=>null}));assert.equal(result.serverPending,true);assert.equal(downloads,1);});
+test('source changed during download invalidates preflight without server write',async t=>{const {root,input,source}=await setup(t);let release,entered;const waiting=new Promise(r=>entered=r);const pending=feed.prepareLocalSupplierAcquisition(root,source.code,{fetcher:async()=>{entered();return new Promise(r=>release=r);}});await waiting;await feed.saveUrlSource(root,{...input,code:source.code,enabled:false});release(xml);await assert.rejects(pending,/endret under innhenting/);});
+test('source revision changed between preflight and write invalidates cached bytes',async t=>{const {root,input,source}=await setup(t);const preparedLocal=await feed.prepareLocalSupplierAcquisition(root,source.code,{fetcher:async()=>xml});await feed.saveUrlSource(root,{...input,code:source.code,area:'Alicante'});await assert.rejects(feed.runUnifiedSupplierNow(root,source.code,{preparedLocal,connect:async()=>assert.fail('must not contact server')}),/endret under innhenting/);});

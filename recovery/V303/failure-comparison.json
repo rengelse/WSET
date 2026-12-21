@@ -1,0 +1,24 @@
+{
+  "baseline": {
+    "passed": 1440,
+    "skipped": 271,
+    "failed": 55
+  },
+  "current": {
+    "passed": 1447,
+    "skipped": 271,
+    "failed": 53
+  },
+  "new_failure_identities": [],
+  "no_longer_failing_identities": [
+    [
+      "queue-category-isolation-v278.test.mjs",
+      "F66 real queue handler passes category into preflight and scoped backend, no server connection for unconfigured category"
+    ],
+    [
+      "transaction-integrity-v271.test.mjs",
+      "F22 actual main handler loop stops later price/fact and status jobs after unknown outcome"
+    ]
+  ],
+  "note": "Comparison by test file basename and test name, not causal proof. Two obsolete contracts replaced with current native transport contracts, not equivalent end-to-end coverage."
+}

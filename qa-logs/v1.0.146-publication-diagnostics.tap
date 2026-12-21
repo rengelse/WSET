@@ -1,0 +1,245 @@
+
+> wset-editor@1.0.146 test:publication-integrity
+> node --test tests/publication-integrity-v1.0.141.test.mjs tests/audit-recovery-v1.0.142.test.mjs tests/technical-stabilization-v1.0.143.test.mjs tests/asset-version-paths-v1.0.144.test.mjs tests/consent-preview-recovery-v1.0.145.test.mjs tests/publication-diagnostics-v1.0.146.test.mjs
+
+TAP version 13
+# Subtest: F03: relative entrypoints and explicit query/fragment preserve semantics while checking actual bytes
+ok 1 - F03: relative entrypoints and explicit query/fragment preserve semantics while checking actual bytes
+  ---
+  duration_ms: 9.964238
+  type: 'test'
+  ...
+# Subtest: F03: absent relative resources fail and remote references stay unchanged
+ok 2 - F03: absent relative resources fail and remote references stay unchanged
+  ---
+  duration_ms: 2.881884
+  type: 'test'
+  ...
+# Subtest: F03: reserved versions are replaced exactly once; application query order and escaped values stay intact
+ok 3 - F03: reserved versions are replaced exactly once; application query order and escaped values stay intact
+  ---
+  duration_ms: 0.47102
+  type: 'test'
+  ...
+# Subtest: F03: a missing asset leaves the entire publication and manifest unchanged
+ok 4 - F03: a missing asset leaves the entire publication and manifest unchanged
+  ---
+  duration_ms: 1.245567
+  type: 'test'
+  ...
+# Subtest: F03: numeric ampersands are not fragments; escaped fragment text remains byte-identical
+ok 5 - F03: numeric ampersands are not fragments; escaped fragment text remains byte-identical
+  ---
+  duration_ms: 0.541997
+  type: 'test'
+  ...
+# Subtest: F01/F02: semantic attributes, genuine whitespace, navigation and duplicate assets
+ok 6 - F01/F02: semantic attributes, genuine whitespace, navigation and duplicate assets
+  ---
+  duration_ms: 13.326627
+  type: 'test'
+  ...
+# Subtest: F16/F17/F18: active assets not comments, deduplicated reordered attributes, PHP heredoc
+ok 7 - F16/F17/F18: active assets not comments, deduplicated reordered attributes, PHP heredoc
+  ---
+  duration_ms: 1.451838
+  type: 'test'
+  ...
+# Subtest: F03: property-search, analytics and module assets are versioned without altering bytes
+ok 8 - F03: property-search, analytics and module assets are versioned without altering bytes
+  ---
+  duration_ms: 2.83975
+  type: 'test'
+  ...
+# Subtest: F11: protected asset mapping permits renamed assets, rejects omission and missing bytes
+ok 9 - F11: protected asset mapping permits renamed assets, rejects omission and missing bytes
+  ---
+  duration_ms: 1.28042
+  type: 'test'
+  ...
+# Subtest: F04/F10: flags and inconsistent version metadata rejected
+ok 10 - F04/F10: flags and inconsistent version metadata rejected
+  ---
+  duration_ms: 0.831774
+  type: 'test'
+  ...
+# Subtest: F09/F13: furniture publication history and portable backup names
+ok 11 - F09/F13: furniture publication history and portable backup names
+  ---
+  duration_ms: 3.344932
+  type: 'test'
+  ...
+# Subtest: F14/F15: stale register and oversized save rejected without replacing current file
+ok 12 - F14/F15: stale register and oversized save rejected without replacing current file
+  ---
+  duration_ms: 436.49735
+  type: 'test'
+  ...
+# Subtest: F19: report store rejects symlink before write
+ok 13 - F19: report store rejects symlink before write
+  ---
+  duration_ms: 6.154987
+  type: 'test'
+  ...
+# Subtest: R02: newer failed security verification cannot be overwritten by older success
+ok 14 - R02: newer failed security verification cannot be overwritten by older success
+  ---
+  duration_ms: 17.713209
+  type: 'test'
+  ...
+# Preview: Malen mangler eksplisitt WSET-malkontrakt. Ingen eldre standardmal benyttes.
+# Subtest: F08: static image does not require a renderer; pages still fail closed
+ok 15 - F08: static image does not require a renderer; pages still fail closed
+  ---
+  duration_ms: 51.401045
+  type: 'test'
+  ...
+# Subtest: Actual audited MAL-12 protected package passes without allowing missing references
+ok 16 - Actual audited MAL-12 protected package passes without allowing missing references # SKIP
+  ---
+  duration_ms: 0.109025
+  type: 'test'
+  ...
+# Subtest: F07: rental planner maps six validated demo listings to private paths, manifest last
+ok 17 - F07: rental planner maps six validated demo listings to private paths, manifest last
+  ---
+  duration_ms: 136.14773
+  type: 'test'
+  ...
+# Subtest: Preview module insertion is confined to the real head; strict publication still rejects malformed body markup
+ok 18 - Preview module insertion is confined to the real head; strict publication still rejects malformed body markup
+  ---
+  duration_ms: 3.24418
+  type: 'test'
+  ...
+# Subtest: Preview keeps strict resource checks within head and never silently accepts an invalid head
+ok 19 - Preview keeps strict resource checks within head and never silently accepts an invalid head
+  ---
+  duration_ms: 0.730741
+  type: 'test'
+  ...
+# Subtest: Actual signed consent v1.3.2 and MAL-12 v1.0.58: valid project edit, active and inactive Preview and exact signed assets
+ok 20 - Actual signed consent v1.3.2 and MAL-12 v1.0.58: valid project edit, active and inactive Preview and exact signed assets
+  ---
+  duration_ms: 1649.027871
+  type: 'test'
+  ...
+# Subtest: Actual malformed img error locates the route, source line and previous known attribute without exposing values
+ok 21 - Actual malformed img error locates the route, source line and previous known attribute without exposing values
+  ---
+  duration_ms: 5.891079
+  type: 'test'
+  ...
+# Subtest: Raw export layout validation names the document before module insertion, even without any module
+ok 22 - Raw export layout validation names the document before module insertion, even without any module
+  ---
+  duration_ms: 1.125766
+  type: 'test'
+  ...
+# Subtest: PHP paired shell error is attributed to the actual closing fragment and original PHP line
+ok 23 - PHP paired shell error is attributed to the actual closing fragment and original PHP line
+  ---
+  duration_ms: 7.355237
+  type: 'test'
+  ...
+# Subtest: Module insertion names the malformed file while Preview remains usable
+ok 24 - Module insertion names the malformed file while Preview remains usable
+  ---
+  duration_ms: 1.151686
+  type: 'test'
+  ...
+# Subtest: Resource versioning and Security parity retain the strict check and name the affected file
+ok 25 - Resource versioning and Security parity retain the strict check and name the affected file
+  ---
+  duration_ms: 5.874214
+  type: 'test'
+  ...
+# Subtest: Valid img with escaped quotes is still accepted unchanged, including the strict publication path
+ok 26 - Valid img with escaped quotes is still accepted unchanged, including the strict publication path
+  ---
+  duration_ms: 0.666715
+  type: 'test'
+  ...
+# Subtest: Content versions match actual asset bytes; repeated run is stable; PHP code is unchanged
+ok 27 - Content versions match actual asset bytes; repeated run is stable; PHP code is unchanged
+  ---
+  duration_ms: 24.540268
+  type: 'test'
+  ...
+# Subtest: Missing assets fail closed; comments and inline JS are not rewritten
+ok 28 - Missing assets fail closed; comments and inline JS are not rewritten
+  ---
+  duration_ms: 1.694384
+  type: 'test'
+  ...
+# Subtest: Actual central Analytics handler registers configuration without any standalone server plan
+ok 29 - Actual central Analytics handler registers configuration without any standalone server plan
+  ---
+  duration_ms: 4.45181
+  type: 'test'
+  ...
+# Subtest: Central Analytics cancellation, invalid origin and foreign configured origin never change credentials
+ok 30 - Central Analytics cancellation, invalid origin and foreign configured origin never change credentials
+  ---
+  duration_ms: 5.873833
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 staged archive: version all known public entrypoints and verify package hashes
+ok 31 - Actual MAL-12 staged archive: version all known public entrypoints and verify package hashes # SKIP
+  ---
+  duration_ms: 0.196977
+  type: 'test'
+  ...
+# Subtest: F20 required assets must be active and of the correct browser resource kind
+ok 32 - F20 required assets must be active and of the correct browser resource kind
+  ---
+  duration_ms: 25.21447
+  type: 'test'
+  ...
+# Subtest: F21 normalize relative and query aliases and preserve actual script semantics
+ok 33 - F21 normalize relative and query aliases and preserve actual script semantics
+  ---
+  duration_ms: 2.362731
+  type: 'test'
+  ...
+# Subtest: F22 expected dynamic shells cannot disappear as a pair or individually
+ok 34 - F22 expected dynamic shells cannot disappear as a pair or individually
+  ---
+  duration_ms: 4.767741
+  type: 'test'
+  ...
+# Subtest: F23 and F24 actual rental demo, conflict validation and actual PHP reader boundary
+ok 35 - F23 and F24 actual rental demo, conflict validation and actual PHP reader boundary
+  ---
+  duration_ms: 649.091744
+  type: 'test'
+  ...
+# Actual PHP: 2096119 input bytes, 2096119 published bytes; 6 demo rentals, 29 images and 125 boundary records returned HTTP 200.
+# Subtest: F25 content register requires an explicit target, not a legacy fallback
+ok 36 - F25 content register requires an explicit target, not a legacy fallback
+  ---
+  duration_ms: 5.675475
+  type: 'test'
+  ...
+# Subtest: F25 real native target and selected register furniture data remain independent
+ok 37 - F25 real native target and selected register furniture data remain independent
+  ---
+  duration_ms: 669.573743
+  type: 'test'
+  ...
+# Native target property.mediterranean-essence 1.0.56, no, en, es, 32 entries; trusted VM only.
+# Subtest: F26 report store rejects linked roots and destinations and preserves ordinary writes
+ok 38 - F26 report store rejects linked roots and destinations and preserves ordinary writes
+  ---
+  duration_ms: 14.949208
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 2137.731288

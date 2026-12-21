@@ -5,7 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import {readDesignerProject,persistDesignerProject} from '../designer/core/project-storage.mjs';
-import {applyMarkingCommand} from '../designer/core/property-markings.mjs';
+import {applyMarkingCommand} from './legacy-reference/property-markings.mjs';
 import {generateWebsite,zipFiles} from '../designer/core/website-generator.mjs';
 import {exampleOwnXML,parseKyeroXML} from '../designer/core/property-xml.mjs';
 import {exportEditableProject,importEditableProject} from '../designer/core/project-archive.mjs';

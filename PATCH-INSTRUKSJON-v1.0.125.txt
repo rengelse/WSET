@@ -1,0 +1,2 @@
+WSET v1.0.125 – Analytics Dashboard & Presentation
+Komplett kildekode basert på v1.0.124. Pakk ut i ny kildekodemappe, ikke i eksisterende WSET-prosjektmapper. Behold arbeidsområde og lokale statistikkdatabaser. Bruk ordinær byggeprosess med prosjektets påkrevde Node-versjon: npm install, npm test, npm run dist (Windows). Eksisterende Analytics v1-rapporter fungerer uten ny publisering. Nye v2-målinger krever produksjonssignert Analytics v1.5.0 og oppdatert publisert nettsted. Behold eksisterende privat database og konfigurasjon. Se RELEASE-v1.0.125.md.

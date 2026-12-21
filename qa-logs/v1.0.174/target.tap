@@ -1,0 +1,500 @@
+TAP version 13
+# (node:3483) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 1 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 242.419162
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 2 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 108.891818
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 3 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 113.405763
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 4 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 42.092538
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 5 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 72.317392
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 6 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 133.501237
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 7 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 97.907637
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 8 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 54.014179
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 9 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 132.318686
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 10 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 103.427536
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 11 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 78.719996
+  type: 'test'
+  ...
+# Subtest: Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database
+ok 12 - Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database # SKIP
+  ---
+  duration_ms: 0.867562
+  type: 'test'
+  ...
+# Subtest: Central installation failure rolls back and leaves private config absent
+ok 13 - Central installation failure rolls back and leaves private config absent # SKIP
+  ---
+  duration_ms: 0.131556
+  type: 'test'
+  ...
+# Subtest: Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent
+ok 14 - Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent # SKIP
+  ---
+  duration_ms: 0.170434
+  type: 'test'
+  ...
+# Subtest: Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+ok 15 - Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+  ---
+  duration_ms: 6.904421
+  type: 'test'
+  ...
+# Subtest: Header 3 succeeds and fallback only on a valid old projection without keyword series
+ok 16 - Header 3 succeeds and fallback only on a valid old projection without keyword series
+  ---
+  duration_ms: 27.437967
+  type: 'test'
+  ...
+# Subtest: Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+ok 17 - Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+  ---
+  duration_ms: 0.862179
+  type: 'test'
+  ...
+# Subtest: CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+ok 18 - CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+  ---
+  duration_ms: 1215.20165
+  type: 'test'
+  ...
+# (node:3485) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+ok 19 - SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+  ---
+  duration_ms: 39.617082
+  type: 'test'
+  ...
+# Subtest: standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database
+ok 20 - standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database # SKIP
+  ---
+  duration_ms: 0.840642
+  type: 'test'
+  ...
+# Subtest: standalone rejects foreign manifest, and rolls back failed initial transfer
+ok 21 - standalone rejects foreign manifest, and rolls back failed initial transfer # SKIP
+  ---
+  duration_ms: 0.14065
+  type: 'test'
+  ...
+# Subtest: diagnostics return only known server code and do not expose arbitrary error text
+ok 22 - diagnostics return only known server code and do not expose arbitrary error text
+  ---
+  duration_ms: 37.548326
+  type: 'test'
+  ...
+# Subtest: v49 SFTP home discovery and provisioning do not list / or parent directories
+ok 23 - v49 SFTP home discovery and provisioning do not list / or parent directories # SKIP
+  ---
+  duration_ms: 0.335991
+  type: 'test'
+  ...
+# Subtest: v49 reports the exact failed write path; leaves existing website untouched
+ok 24 - v49 reports the exact failed write path; leaves existing website untouched # SKIP
+  ---
+  duration_ms: 0.112508
+  type: 'test'
+  ...
+# Subtest: v49 refuses symlinked private storage before transferring
+ok 25 - v49 refuses symlinked private storage before transferring # SKIP
+  ---
+  duration_ms: 0.110184
+  type: 'test'
+  ...
+# (node:3528) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+ok 26 - Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes # SKIP
+  ---
+  duration_ms: 1.165645
+  type: 'test'
+  ...
+# Subtest: Legacy consent stays unchanged; cancellation performs no writes
+ok 27 - Legacy consent stays unchanged; cancellation performs no writes # SKIP
+  ---
+  duration_ms: 0.092167
+  type: 'test'
+  ...
+# Subtest: Failed HTTPS verification rolls back exact runtime and manifest
+ok 28 - Failed HTTPS verification rolls back exact runtime and manifest # SKIP
+  ---
+  duration_ms: 0.0744
+  type: 'test'
+  ...
+# Subtest: Failed staging and wrong server identity fail without data change
+ok 29 - Failed staging and wrong server identity fail without data change # SKIP
+  ---
+  duration_ms: 0.060901
+  type: 'test'
+  ...
+# Subtest: Concurrent config change during staging prevents activation
+ok 30 - Concurrent config change during staging prevents activation # SKIP
+  ---
+  duration_ms: 0.061541
+  type: 'test'
+  ...
+# Subtest: Unknown server runtime, missing identity and plaintext FTP blocked
+ok 31 - Unknown server runtime, missing identity and plaintext FTP blocked # SKIP
+  ---
+  duration_ms: 0.072909
+  type: 'test'
+  ...
+# Subtest: Existing runtime with no configured report identity is not treated as a new install
+ok 32 - Existing runtime with no configured report identity is not treated as a new install # SKIP
+  ---
+  duration_ms: 0.051336
+  type: 'test'
+  ...
+# Subtest: Absent private storage with existing runtime cannot initialize a replacement
+ok 33 - Absent private storage with existing runtime cannot initialize a replacement # SKIP
+  ---
+  duration_ms: 0.089453
+  type: 'test'
+  ...
+# Subtest: Wrong local report key is rejected before transfer
+ok 34 - Wrong local report key is rejected before transfer # SKIP
+  ---
+  duration_ms: 0.415058
+  type: 'test'
+  ...
+# Subtest: Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+ok 35 - Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database # SKIP
+  ---
+  duration_ms: 0.455899
+  type: 'test'
+  ...
+# Subtest: Diagnostics identify exact unknown runtime files without uploads
+ok 36 - Diagnostics identify exact unknown runtime files without uploads # SKIP
+  ---
+  duration_ms: 0.257253
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 37 - Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.06038
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 38 - Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.079097
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 39 - Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.071837
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 40 - Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.047561
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 41 - Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 1446.505803
+  type: 'test'
+  ...
+# Subtest: 1.5.5 verification failure rolls back exact runtime and manifest
+ok 42 - 1.5.5 verification failure rolls back exact runtime and manifest # SKIP
+  ---
+  duration_ms: 0.209452
+  type: 'test'
+  ...
+# Subtest: Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+ok 43 - Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+  ---
+  duration_ms: 1001.068923
+  type: 'test'
+  ...
+# (node:3548) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes
+ok 44 - Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes
+  ---
+  duration_ms: 1294.755899
+  type: 'test'
+  ...
+# Subtest: Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes
+ok 45 - Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes
+  ---
+  duration_ms: 1127.921655
+  type: 'test'
+  ...
+# Subtest: Cancellation, wrong identity, tampered runtime: never write
+ok 46 - Cancellation, wrong identity, tampered runtime: never write
+  ---
+  duration_ms: 604.017142
+  type: 'test'
+  ...
+# Subtest: Central receipt tampering blocks update
+ok 47 - Central receipt tampering blocks update
+  ---
+  duration_ms: 503.694329
+  type: 'test'
+  ...
+# Subtest: HTTPS failure restores collector and ownership; database untouched
+ok 48 - HTTPS failure restores collector and ownership; database untouched
+  ---
+  duration_ms: 616.882617
+  type: 'test'
+  ...
+# Subtest: Upload failure and concurrent config change prevent activation
+ok 49 - Upload failure and concurrent config change prevent activation
+  ---
+  duration_ms: 722.520629
+  type: 'test'
+  ...
+# Subtest: FTPS updates, plaintext FTP fails closed
+ok 50 - FTPS updates, plaintext FTP fails closed
+  ---
+  duration_ms: 1235.641013
+  type: 'test'
+  ...
+# Subtest: Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked
+ok 51 - Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked
+  ---
+  duration_ms: 987.547913
+  type: 'test'
+  ...
+# Subtest: Unpinned future signed 1.5.10 accepted; numeric downgrade blocked
+ok 52 - Unpinned future signed 1.5.10 accepted; numeric downgrade blocked
+  ---
+  duration_ms: 1001.336444
+  type: 'test'
+  ...
+# Subtest: Signed no-migration contract permits exact source and approved PHP changes
+ok 53 - Signed no-migration contract permits exact source and approved PHP changes
+  ---
+  duration_ms: 798.899616
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: no declaration
+ok 54 - Future signed release blocked: no declaration
+  ---
+  duration_ms: 594.613319
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: wrong source
+ok 55 - Future signed release blocked: wrong source
+  ---
+  duration_ms: 590.516645
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: schema change
+ok 56 - Future signed release blocked: schema change
+  ---
+  duration_ms: 607.224119
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: broken consent contract
+ok 57 - Future signed release blocked: broken consent contract
+  ---
+  duration_ms: 577.408618
+  type: 'test'
+  ...
+# Subtest: Future signed backend can declare keyword deletion protocol without a host version pin
+ok 58 - Future signed backend can declare keyword deletion protocol without a host version pin
+  ---
+  duration_ms: 746.443748
+  type: 'test'
+  ...
+# Subtest: Historical source can be verified with only new release remaining in module library
+ok 59 - Historical source can be verified with only new release remaining in module library
+  ---
+  duration_ms: 584.725466
+  type: 'test'
+  ...
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 60 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 3.914279
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 61 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 1.696816
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 62 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 17.297617
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 63 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 34.703786
+  type: 'test'
+  ...
+# Subtest: Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+ok 64 - Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+  ---
+  duration_ms: 1107.265024
+  type: 'test'
+  ...
+# Subtest: Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+ok 65 - Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+  ---
+  duration_ms: 771.910485
+  type: 'test'
+  ...
+# Subtest: Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore
+ok 66 - Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore # SKIP
+  ---
+  duration_ms: 0.180868
+  type: 'test'
+  ...
+# Subtest: Signed Analytics and Website Security coexist on actual CBPM export
+ok 67 - Signed Analytics and Website Security coexist on actual CBPM export # SKIP
+  ---
+  duration_ms: 0.058447
+  type: 'test'
+  ...
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 68 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 1.3409
+  type: 'test'
+  ...
+# (node:3581) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 69 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 48.357863
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 70 - Actual approved module, tamper rejection, no desktop/runtime files in deployment # SKIP
+  ---
+  duration_ms: 0.178605
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 71 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.26251
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 72 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.156682
+  type: 'test'
+  ...
+# Subtest: Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+ok 73 - Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+  ---
+  duration_ms: 20.809005
+  type: 'test'
+  ...
+# Subtest: Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+ok 74 - Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+  ---
+  duration_ms: 409.079075
+  type: 'test'
+  ...
+# Subtest: Archive, restore and recycle are independent; selected hybrid cannot be archived
+ok 75 - Archive, restore and recycle are independent; selected hybrid cannot be archived
+  ---
+  duration_ms: 160.793229
+  type: 'test'
+  ...
+# Subtest: Corruption and unexpected files invalidate selection and payload access
+ok 76 - Corruption and unexpected files invalidate selection and payload access
+  ---
+  duration_ms: 68.331998
+  type: 'test'
+  ...
+# Subtest: Hybrid library rejects symlink homes, project activation and generation are fail-closed
+ok 77 - Hybrid library rejects symlink homes, project activation and generation are fail-closed
+  ---
+  duration_ms: 4.340722
+  type: 'test'
+  ...
+# Subtest: Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+ok 78 - Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+  ---
+  duration_ms: 20.40191
+  type: 'test'
+  ...
+# Subtest: Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+ok 79 - Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+  ---
+  duration_ms: 34.024469
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+ok 80 - Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine # SKIP
+  ---
+  duration_ms: 0.17504
+  type: 'test'
+  ...
+1..80
+# tests 80
+# suites 0
+# pass 50
+# fail 0
+# cancelled 0
+# skipped 30
+# todo 0
+# duration_ms 14050.655157

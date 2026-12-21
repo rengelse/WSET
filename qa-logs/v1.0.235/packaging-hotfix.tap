@@ -1,0 +1,184 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 18.417501
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.632082
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 5.824757
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 7.317256
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 3.861549
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 1.858921
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 10.020018
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.587842
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 8.025643
+  type: 'test'
+  ...
+# Subtest: Windows: package verification extracts and validates the public key using the native ASAR path
+ok 10 - Windows: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 4.85194
+  type: 'test'
+  ...
+# Subtest: Windows: missing archive entry or signing key still blocks the build
+ok 11 - Windows: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 0.498842
+  type: 'test'
+  ...
+# Subtest: POSIX: package verification extracts and validates the public key using the native ASAR path
+ok 12 - POSIX: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 0.289386
+  type: 'test'
+  ...
+# Subtest: POSIX: missing archive entry or signing key still blocks the build
+ok 13 - POSIX: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 2.332625
+  type: 'test'
+  ...
+# Subtest: Only the three approved Chromium UI locales are configured
+ok 14 - Only the three approved Chromium UI locales are configured
+  ---
+  duration_ms: 5.562892
+  type: 'test'
+  ...
+# Subtest: Norwegian and Spanish variants resolve to installed packs; others fall back to English
+ok 15 - Norwegian and Spanish variants resolve to installed packs; others fall back to English
+  ---
+  duration_ms: 0.434094
+  type: 'test'
+  ...
+# Subtest: Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+ok 16 - Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+  ---
+  duration_ms: 30.821721
+  type: 'test'
+  ...
+# Subtest: Staged package validation requires exactly three nonempty real locale packs
+ok 17 - Staged package validation requires exactly three nonempty real locale packs
+  ---
+  duration_ms: 25.640505
+  type: 'test'
+  ...
+# Subtest: Regional extras are removed only from the staged Chromium locales directory
+ok 18 - Regional extras are removed only from the staged Chromium locales directory
+  ---
+  duration_ms: 10.833955
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 19 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 5.779719
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 20 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 310.399581
+  type: 'test'
+  ...
+# Subtest: SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+ok 21 - SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed
+  ---
+  duration_ms: 155.161271
+  type: 'test'
+  ...
+# Subtest: SEO publication engine is explicitly approved, packaged and loadable from staged files
+ok 22 - SEO publication engine is explicitly approved, packaged and loadable from staged files
+  ---
+  duration_ms: 152.028554
+  type: 'test'
+  ...
+# Subtest: groups by source and exact ref, never by common name or location
+ok 23 - groups by source and exact ref, never by common name or location
+  ---
+  duration_ms: 2.009768
+  type: 'test'
+  ...
+# Subtest: available price excludes sold, reserved, restricted and hidden; currency conflicts not combined
+ok 24 - available price excludes sold, reserved, restricted and hidden; currency conflicts not combined
+  ---
+  duration_ms: 0.504129
+  type: 'test'
+  ...
+# Subtest: manual create, assign, rename, detach and reset preserve source rows and all other site metadata
+ok 25 - manual create, assign, rename, detach and reset preserve source rows and all other site metadata
+  ---
+  duration_ms: 1.527571
+  type: 'test'
+  ...
+# Subtest: grouping before pagination, search by project or member, large group not truncated
+ok 26 - grouping before pagination, search by project or member, large group not truncated
+  ---
+  duration_ms: 8.389761
+  type: 'test'
+  ...
+# Subtest: local XML and server register share the projection, originals untouched
+ok 27 - local XML and server register share the projection, originals untouched
+  ---
+  duration_ms: 24.27654
+  type: 'test'
+  ...
+# Subtest: permission matches existing properties.edit; no website-edit right or PIN introduced
+ok 28 - permission matches existing properties.edit; no website-edit right or PIN introduced
+  ---
+  duration_ms: 1.142522
+  type: 'test'
+  ...
+# Subtest: explicit unit and variant classification never invents stock numbers
+ok 29 - explicit unit and variant classification never invents stock numbers
+  ---
+  duration_ms: 0.395065
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 816.389574

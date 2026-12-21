@@ -1,0 +1,184 @@
+TAP version 13
+# Subtest: Program and website scope are distinct; no program card before import and no auto-selection
+ok 1 - Program and website scope are distinct; no program card before import and no auto-selection
+  ---
+  duration_ms: 58.562906
+  type: 'test'
+  ...
+# Subtest: Global explicit version binding survives new imports, project switching and process-level re-resolution
+ok 2 - Global explicit version binding survives new imports, project switching and process-level re-resolution
+  ---
+  duration_ms: 179.610316
+  type: 'test'
+  ...
+# Subtest: Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+ok 3 - Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+  ---
+  duration_ms: 15.759426
+  type: 'test'
+  ...
+# Subtest: Project assignment and program selection are mutually exclusive
+ok 4 - Project assignment and program selection are mutually exclusive
+  ---
+  duration_ms: 28.647496
+  type: 'test'
+  ...
+# Subtest: Archive blocks selected program version, then allows archive and restore without project inventory
+ok 5 - Archive blocks selected program version, then allows archive and restore without project inventory
+  ---
+  duration_ms: 78.441943
+  type: 'test'
+  ...
+# Subtest: Discovery is read-only, checksum approval is exact, modified files fail closed
+ok 6 - Discovery is read-only, checksum approval is exact, modified files fail closed
+  ---
+  duration_ms: 36.117623
+  type: 'test'
+  ...
+# Subtest: Program library rejects symbolic link version locations and never writes through them
+ok 7 - Program library rejects symbolic link version locations and never writes through them
+  ---
+  duration_ms: 3.369032
+  type: 'test'
+  ...
+# Subtest: Actual Smart Assistant shares one catalogue and independent reference with program module
+ok 8 - Actual Smart Assistant shares one catalogue and independent reference with program module
+  ---
+  duration_ms: 494.176482
+  type: 'test'
+  ...
+# Subtest: Topbar displays project context without a project switch or duplicate actions
+ok 9 - Topbar displays project context without a project switch or duplicate actions
+  ---
+  duration_ms: 7.287436
+  type: 'test'
+  ...
+# Subtest: Project management retains original import, open, copy and both archive export routes
+ok 10 - Project management retains original import, open, copy and both archive export routes
+  ---
+  duration_ms: 3.522219
+  type: 'test'
+  ...
+# Subtest: Application settings keep unique existing bindings and translations
+ok 11 - Application settings keep unique existing bindings and translations
+  ---
+  duration_ms: 3.416532
+  type: 'test'
+  ...
+# Subtest: RC37 documented TranslateGemma prompt for every CBPM language pair, with Bokmål mapped to nb
+ok 12 - RC37 documented TranslateGemma prompt for every CBPM language pair, with Bokmål mapped to nb
+  ---
+  duration_ms: 1.409495
+  type: 'test'
+  ...
+# Subtest: RC37 loopback only, install, model status, persistence and translation
+ok 13 - RC37 loopback only, install, model status, persistence and translation
+  ---
+  duration_ms: 37.412478
+  type: 'test'
+  ...
+# Subtest: RC37 refuses incomplete output and concurrent jobs, offline is explicit
+ok 14 - RC37 refuses incomplete output and concurrent jobs, offline is explicit
+  ---
+  duration_ms: 4.22993
+  type: 'test'
+  ...
+# Subtest: RC37 translated descriptions roundtrip into existing Kyero XML, engine and source metadata excluded
+ok 15 - RC37 translated descriptions roundtrip into existing Kyero XML, engine and source metadata excluded
+  ---
+  duration_ms: 5.197106
+  type: 'test'
+  ...
+# Subtest: No selection means no runtime, no startup preload and no implicit fallback
+ok 16 - No selection means no runtime, no startup preload and no implicit fallback
+  ---
+  duration_ms: 48.477721
+  type: 'test'
+  ...
+# Subtest: Explicit selection preserves legacy preferences and uses one runtime for text and HTML content
+ok 17 - Explicit selection preserves legacy preferences and uses one runtime for text and HTML content
+  ---
+  duration_ms: 81.638461
+  type: 'test'
+  ...
+# Subtest: Version mismatch and tampered profile cannot use previous runtime
+ok 18 - Version mismatch and tampered profile cannot use previous runtime
+  ---
+  duration_ms: 78.720897
+  type: 'test'
+  ...
+# Subtest: Selection and configuration cannot race with in-flight content translation
+ok 19 - Selection and configuration cannot race with in-flight content translation
+  ---
+  duration_ms: 27.776186
+  type: 'test'
+  ...
+# Subtest: Profile limits model choices and can change workspace without retaining old preferences
+ok 20 - Profile limits model choices and can change workspace without retaining old preferences
+  ---
+  duration_ms: 42.809389
+  type: 'test'
+  ...
+# Subtest: download streams split UTF8/JSON records, tracks actual bytes, requires success
+ok 21 - download streams split UTF8/JSON records, tracks actual bytes, requires success
+  ---
+  duration_ms: 22.426606
+  type: 'test'
+  ...
+# Subtest: test translation displays real Ollama errors and empty output
+ok 22 - test translation displays real Ollama errors and empty output
+  ---
+  duration_ms: 2.097322
+  type: 'test'
+  ...
+# Subtest: content markup and placeholders preserved, existing language values guarded against stale edits
+ok 23 - content markup and placeholders preserved, existing language values guarded against stale edits
+  ---
+  duration_ms: 13.669705
+  type: 'test'
+  ...
+# Subtest: rc39 isolated Vulkan, CPU, CUDA environment; CUDA runner error classified
+ok 24 - rc39 isolated Vulkan, CPU, CUDA environment; CUDA runner error classified
+  ---
+  duration_ms: 1.311159
+  type: 'test'
+  ...
+# Subtest: rc39 managed runtime starts only its own process and stops on mode change
+ok 25 - rc39 managed runtime starts only its own process and stops on mode change
+  ---
+  duration_ms: 19.875053
+  type: 'test'
+  ...
+# Subtest: rc39 Ollama keep-alive, warm, ps and genuine duration metrics
+ok 26 - rc39 Ollama keep-alive, warm, ps and genuine duration metrics
+  ---
+  duration_ms: 1.641598
+  type: 'test'
+  ...
+# Subtest: rc39 CUDA failure retries Vulkan, persists settings, caches successful text only, test bypasses cache
+ok 27 - rc39 CUDA failure retries Vulkan, persists settings, caches successful text only, test bypasses cache
+  ---
+  duration_ms: 11.489421
+  type: 'test'
+  ...
+# Subtest: rc39 website translation status survives JSON save, source edit marks stale, manual edits classified, i18n file excludes metadata
+ok 28 - rc39 website translation status survives JSON save, source edit marks stale, manual edits classified, i18n file excludes metadata
+  ---
+  duration_ms: 212.051692
+  type: 'test'
+  ...
+# Subtest: rc39 property translation metadata validated and kept on draft
+ok 29 - rc39 property translation metadata validated and kept on draft
+  ---
+  duration_ms: 0.800694
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 997.04564

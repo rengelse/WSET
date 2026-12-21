@@ -1,0 +1,1 @@
+Installer komplett WSET v1.0.189 med npm run dist. Importer deretter separat SEO v1.1.0-modul. MAL-12 v1.0.64, Website Analytics v1.5.7 og Website Security v1.8.0 skal ikke oppdateres for denne endringen. Se RELEASE-v1.0.189.md for omfang og begrensninger.

@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: Archive deletion recycles only selected smart-assistant version and preserves original ZIP
+ok 1 - Archive deletion recycles only selected smart-assistant version and preserves original ZIP
+  ---
+  duration_ms: 190.182307
+  type: 'test'
+  ...
+# Subtest: Archive deletion recycles only selected translation-engine version and preserves original ZIP
+ok 2 - Archive deletion recycles only selected translation-engine version and preserves original ZIP
+  ---
+  duration_ms: 63.708939
+  type: 'test'
+  ...
+# Subtest: Website deletion refuses references in disabled, legacy or historical project data and incomplete inventory
+ok 3 - Website deletion refuses references in disabled, legacy or historical project data and incomplete inventory
+  ---
+  duration_ms: 79.437045
+  type: 'test'
+  ...
+# Subtest: Program deletion rejects a selected archived version even with a stale selection record
+ok 4 - Program deletion rejects a selected archived version even with a stale selection record
+  ---
+  duration_ms: 29.666094
+  type: 'test'
+  ...
+# Subtest: Failed recycle does not remove registry or data; malformed references never reach trash
+ok 5 - Failed recycle does not remove registry or data; malformed references never reach trash
+  ---
+  duration_ms: 41.902907
+  type: 'test'
+  ...
+# Subtest: FTP default follows active project, not stale profile, and falls back to Projects
+ok 6 - FTP default follows active project, not stale profile, and falls back to Projects
+  ---
+  duration_ms: 4.045652
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 498.178518

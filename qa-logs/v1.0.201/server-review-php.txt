@@ -1,0 +1,17 @@
+PASS: Existing reference blocks duplicate approval
+PASS: Empty references do not collide
+PASS: Majority loss rejected before price merge
+PASS: Continuity threshold accepts boundary and small feeds
+PASS: Encrypted server credentials, sanitized response
+PASS: Private file permissions
+PASS: Credential encryption round trip
+PASS: Tampered cipher rejected
+PASS: Source identity preserved
+PASS: Unsafe authentication header rejected
+PASS: Bearer authentication
+PASS: Basic authentication
+PASS: API key authentication
+PASS: Private, shared and special IP ranges blocked
+PASS: Shared transfer lock blocks archive
+PASS: Shared transfer lock held and released
+SKIP: DOM price merge and XSD tests (PHP DOM not installed)

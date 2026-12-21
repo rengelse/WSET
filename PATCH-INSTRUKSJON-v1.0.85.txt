@@ -1,0 +1,12 @@
+WSET v1.0.85 – SOURCE PATCH
+
+Utgangspunkt: WSET v1.0.84 FULL SOURCE.
+1. Ta kopi av den installerte kildekoden.
+2. Pakk ut patchen i kilderoten og erstatt filer.
+3. Kontroller package.json (versjon 1.0.85), og kjør npm test.
+4. Bygg/installer programmet på vanlig måte.
+5. Generer et nytt nettsted uten eiendommer og møbelpakker. Sjekk både ZIP, Publish og Backup.
+6. Verifiser at Property/New, Property/Existing og Interior/Furniture finnes som tomme kataloger.
+7. Kontroller at Møbelpakker → Overfør til server fungerer separat fra nettsidepublisering.
+
+Denne versjonen oppdaterer ikke nettsidemaler. Ingen Windows-installer følger med.

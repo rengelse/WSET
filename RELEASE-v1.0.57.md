@@ -1,0 +1,5 @@
+# WSET 1.0.57 – Universal Module Runtime & Lifecycle Hooks
+
+Base: v1.0.56. Adds universal module contract v2, signed bounded WebAssembly program execution, declarative generation rules, namespaced public/private JSON and explicitly approved PHP website modules. Five lifecycle hooks wired into actual generation and managed publication. Reports are structured and local; UI/report panels are next. v1 contract and legacy adapters retained. No existing template or module package changed. No new external runtime dependencies for WebAssembly; PHP backend only executes on PHP-capable webhosts. PHP server code is not sandboxed and requires independent review and per-version approval. See UNIVERSAL-MODULE-CONTRACT-v2.md for exact capabilities and limitations.
+
+Packaging: fixed source allowlist omissions from v1.0.56 and statusbar version. Source inventory and targeted regression suite verified. Full Windows installer, Electron/ASAR worker execution, production Astro build and actual webhost publication remain unverified. The CBPM test uses the real offline renderer/package scripts, not installed Astro. Test logs in qa-logs/.

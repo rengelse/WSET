@@ -1,0 +1,2 @@
+PASS: WYSIWYG modal, cancel, manual translation, selected agent, save/reopen/default and real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+PASS: real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.

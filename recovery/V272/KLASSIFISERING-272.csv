@@ -1,0 +1,14 @@
+﻿Resultat v272;Klassifisering;Antall
+Bestått;Bekreftet programfeil – korrigert;1
+Bestått;Testkontrakt korrigert;19
+Feilet;Feil ved testoppstart;1
+Feilet;Manglende eksport / API-kontrakt;30
+Feilet;Manglende historisk malfixture;43
+Feilet;Manglende modul / fil;6
+Feilet;Testharness / uttrukket handler – må verifiseres;8
+Feilet;Uavklart assertion / kontrakt;9
+Feilet;Åpen risiko: endret salgstype/kategori;1
+Hoppet over;Eksplisitt skip-begrunnelse;6
+Hoppet over;Fixture / miljøbetingelse;195
+Hoppet over;Plattformbetingelse;1
+Hoppet over;Skip-vilkår må avklares;64

@@ -1,0 +1,29 @@
+SEC-WP02 – API & Media Access Integrity
+17.12.2026 | RELEASE CANDIDATE – ikke ferdig produksjonsverifisert
+Baseline: WSET 1.0.374, MAL-12 1.0.115, Property Service 0.4.14, Website Security 1.9.0.
+Kandidater: WSET 1.0.375, Property Service 0.4.15 og Website Security 1.10.0 (usignert kildekode).
+MAL-12 1.0.115 beholdes uendret.
+
+ENDRINGER
+- Én felles mediaregel i eksisterende Property Service for modell, katalog og direkte oppslag.
+- Direkte bildelevering avviser begrensede og ikke kvalifiserte bilder; prosjektbilder må ha en gyldig publisert tilknytning.
+- Ingen nye API-ruter, API-nøkler, DB-tabeller eller UI-elementer. Eksisterende autentisering og avvisningsmekanismer beholdes.
+- WSET erklærer identifiserte API-kontrakter ved verifisert native runtime/gateway og valgt Analytics-payload.
+- Sikkerhetsmodulen skiller deklarert kontrakt, ukjent rute og manglende deklarert endepunkt. Ukjent rute rapporteres fortsatt; manglende deklarert endepunkt blokkerer. Deklarasjon er ikke bevis på autentisering.
+- WSET vedlikeholder kompatibilitet med tidligere støttede services. Oppgraderingsarkivet har pinning, lås, staging, eksisterende DB-/binding-probe og rollback.
+
+LOKALE RESULTATER
+WSET: 37 målrettede tester, 33 bestått, 0 feil, 4 hoppet over (PHP-avhengige).
+Python modul: 49/49 bestått (42 tidligere + 7 nye).
+Integrasjon: signert TESTMODUL med separat testidentitet ble kjørt i faktiske WSETs publiseringsflyt på tidligere generert MAL-12 1.0.115-fixture, med syntetisk godkjent native runtime-håndtak. Dette er ikke produksjonssignering.
+3 deklarerte API-endepunkter. API-dekning: partial. 393 versjonerte referanser, 256 offentlige filer, 27 private manifestoppføringer. 0 kritiske, 0 høye, 24 medium – i denne statiske testpakken, IKKE en sikkerhetsattest for live nettsted.
+To kjente metadatafiler flyttet privat; øvrige offentlige filer byteidentiske i audit-only. Manifest, ressursversjoner, blokkeringsmekanisme og signaturmanipulering verifisert.
+Oppgraderingsarkivets SHA-256, gammelt og nytt runtime-inventar, shell-syntaks, pakkeinventar og WSET recovery payload: PASS.
+
+GJENSTÅR FØR PRODUKSJON
+PHP og MariaDB er ikke tilgjengelig i det lokale miljøet. PHP lint, direkte PHP-akseptanse, end-to-end HTTP/DB-test av bildelevering, staging og live-test er derfor IKKE utført. Medfølgende verify-media-access.php tester de delte PHP-reglene med syntetiske fixtures; faktisk bildeendepunkt må i tillegg verifiseres på en testdatabase med tillatt, begrenset, upublisert og ikke-tilknyttet bilde, prosjektbilder og plantegninger. Verifiser også uautorisert og autorisert API, Analytics, samt eksisterende katalog og frontend.
+Full Windows npm run dist er ikke kjørt. Tidligere 7 uavklarte policyregresjoner fra auditen er ikke behandlet.
+Andre modulers/API-ruters autentisering og datafelt er ikke komplett verifisert. SEC-WP02 gir ikke garanti om full API-/mediesikkerhet.
+Original utgivers private signeringsnøkkel er ikke tilgjengelig. Bruk ordinær lisens-/moduldistribusjon etter signering med eksisterende utgiver. Ikke bruk testnøkkel. Ingen produksjonsserver er endret.
+
+WSET og Property Service må først testes i staging. Ved godkjent staging: bruk eksisterende SSH-oppgradering av 0.4.14 til 0.4.15, med DB-backup, stanset cron og lukket WSET. Arkivet er laget for den eksisterende cbpms-kontoen; ikke for en ukjent runtime. --check-package gjør bare pakkekontroll/PHP-lint; selve oppgraderingen kjører også PHP-fixture og DB-probe før aktivering. Gjenoppta cron først etter verifikasjon.

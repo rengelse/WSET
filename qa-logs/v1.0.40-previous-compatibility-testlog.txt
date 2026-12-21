@@ -1,0 +1,158 @@
+TAP version 13
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 1 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 3.188496
+  type: 'test'
+  ...
+# (node:21853) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 2 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 166.8846
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 3 - Actual approved module, tamper rejection, no desktop/runtime files in deployment
+  ---
+  duration_ms: 343.72095
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 4 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 20877.767036
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 5 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 19705.052069
+  type: 'test'
+  ...
+# Subtest: Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+ok 6 - Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+  ---
+  duration_ms: 88.37914
+  type: 'test'
+  ...
+# Subtest: Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+ok 7 - Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+  ---
+  duration_ms: 339.198884
+  type: 'test'
+  ...
+# Subtest: Archive, restore and recycle are independent; selected hybrid cannot be archived
+ok 8 - Archive, restore and recycle are independent; selected hybrid cannot be archived
+  ---
+  duration_ms: 299.751941
+  type: 'test'
+  ...
+# Subtest: Corruption and unexpected files invalidate selection and payload access
+ok 9 - Corruption and unexpected files invalidate selection and payload access
+  ---
+  duration_ms: 100.213144
+  type: 'test'
+  ...
+# Subtest: Hybrid library rejects symlink homes, project activation and generation are fail-closed
+ok 10 - Hybrid library rejects symlink homes, project activation and generation are fail-closed
+  ---
+  duration_ms: 6.363816
+  type: 'test'
+  ...
+# Subtest: Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+ok 11 - Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+  ---
+  duration_ms: 29.891281
+  type: 'test'
+  ...
+# Subtest: Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+ok 12 - Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+  ---
+  duration_ms: 62.576832
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+ok 13 - Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+  ---
+  duration_ms: 1680.418051
+  type: 'test'
+  ...
+# Subtest: Actual 1.1.0 import, exact version hashes, distinct legacy support, mixed archive rejected
+ok 14 - Actual 1.1.0 import, exact version hashes, distinct legacy support, mixed archive rejected
+  ---
+  duration_ms: 1395.293415
+  type: 'test'
+  ...
+# Subtest: Actual renderer instrumentation, explicit search form, PHP syntax and module boundary
+ok 15 - Actual renderer instrumentation, explicit search form, PHP syntax and module boundary
+  ---
+  duration_ms: 354.211131
+  type: 'test'
+  ...
+# (node:21860) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Separate scope cache retains traffic and estate history, rejects wrong scope and impossible counts
+ok 16 - Separate scope cache retains traffic and estate history, rejects wrong scope and impossible counts
+  ---
+  duration_ms: 66.39796
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 17 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 20242.344
+  type: 'test'
+  ...
+# Subtest: Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+ok 18 - Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+  ---
+  duration_ms: 35.168062
+  type: 'test'
+  ...
+# Subtest: Fresh workspace contains no projects, templates or modules and does not require bundled website
+ok 19 - Fresh workspace contains no projects, templates or modules and does not require bundled website
+  ---
+  duration_ms: 18.133477
+  type: 'test'
+  ...
+# Subtest: No embedded listing fallback: property preview with no XML contains no sample cards
+ok 20 - No embedded listing fallback: property preview with no XML contains no sample cards
+  ---
+  duration_ms: 36.508455
+  type: 'test'
+  ...
+# Subtest: Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+ok 21 - Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+  ---
+  duration_ms: 325.165775
+  type: 'test'
+  ...
+# Subtest: Legacy shared selection survives new import unchanged, explicit reference can select old version
+ok 22 - Legacy shared selection survives new import unchanged, explicit reference can select old version
+  ---
+  duration_ms: 148.047078
+  type: 'test'
+  ...
+# Subtest: Actual template import and demo content are external; template export drops project module binding
+ok 23 - Actual template import and demo content are external; template export drops project module binding
+  ---
+  duration_ms: 901.648182
+  type: 'test'
+  ...
+# Subtest: ZIP discovery is read-only; import approval uses exact checksum
+ok 24 - ZIP discovery is read-only; import approval uses exact checksum
+  ---
+  duration_ms: 8.963885
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 41498.103056

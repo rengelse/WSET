@@ -1,0 +1,1 @@
+PASS: two primary actions; three dropdown routes; overlay without layout shift; viewport 520/760/1000/1400; Escape/outside close; correct project selection, cancellation, success, restore and empty state. Simulated IPC.

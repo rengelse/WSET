@@ -1,0 +1,16 @@
+# WSET v1.0.235 — Property Development Management
+
+Based on v1.0.234. Existing property workspace layout, navigation, import, XML source files, identity, markings and permissions retained. Grouping is applied to the complete approved local catalogue or verified server register before display pagination. Automatic group keys use the immutable source code and development_ref; a shared name or location alone never merges records. New-build groups can be expanded in the register, inspected in the right-hand panel, and opened in card view. Existing single-property detail tabs and operations are retained.
+
+Operator metadata lives in project/website.json under propertyDevelopments (version 1): groups (key/name/description), assignments (property identity JSON pair, group key or null), classifications (property identity, unit or variant). Changes use existing properties.edit authorization. A null assignment explicitly disconnects a record; reset restores supplier-derived grouping. A classification is explicit and is never inferred from promotional descriptions. Counts of property records are not physical unit counts. Price ranges are based on eligible visible sale listings marked available, excluding restricted listings; mixed currencies are not aggregated. No supplier XML or record IDs are modified by grouping. Metadata is retained in normal project saves/backups and excluded from reusable template archives.
+
+## Scope / remaining
+- The WSET UI and core grouping are implemented. Manual grouping metadata is project-local, not synchronized to the webhotel or independent PCs yet. MAL-12 v1.0.73 must implement the matching publication contract and website presentation. No live website preview button for a group is included before that release.
+- Existing listings can be classified manually as variants or physical units; no fabricated inventory, no new per-unit records generated from descriptions. Common project name/description can be edited; independent project-level media management is not included. Existing property images remain on each listing, a representative image is used for group display.
+- Windows Electron production packaging and live server are not tested in this environment. Browser tests use actual renderer and core projection through simulated IPC.
+
+## Verification
+93 selected Node tests: 91 passed, 0 failed, 2 skipped (external ULS/Manager fixtures not supplied). Two Chromium harnesses passed (development workspace, existing property operation queue). Syntax checks and ZIP integrity checked. Test output and screenshot are included in qa-logs/v1.0.235. Program manifest unchanged.
+
+## Corrected source package — build inventory
+Added `designer/core/property-developments.mjs` to `build/app-files.json`. No runtime, licensing or template changes. Original source inventory failure reproduced; corrected source inventory and Electron Builder configuration load passed. Synthetic archive inventory accepts the approved module and still rejects missing/unapproved entries. Focused packaging and development tests passed. The wider run requires the external original MAL-12 v1.0.56 fixture, not supplied; that test could not run. Actual Windows NSIS build remains unverified.

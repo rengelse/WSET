@@ -22,7 +22,7 @@ for(const [name,source] of [['legacy',legacy],['updated',updated]]){
   run('node',['scripts/generate-offline-preview.mjs']);await rm(join(root,'dist'),{recursive:true,force:true});await cp(join(root,'preview-offline'),join(root,'dist'),{recursive:true});
   run('node',['scripts/stage-contact-backend.mjs']);run('node',['scripts/stage-property-backend.mjs']);run('node',['scripts/package-manual-site.mjs']);
   const pub=zipFiles(await readFile(join(root,'exports/01-WWW.zip'))),priv=zipFiles(await readFile(join(root,'exports/02-UTENFOR-WWW.zip')));verifyPropertyPublication(pub,site);
-  assert.ok(![...priv.keys()].some(k=>k.endsWith('.xml')));assert.ok(priv.has('storage/imports/New/')&&priv.has('storage/imports/Existing/'));
+  assert.ok(![...priv.keys()].some(k=>k.endsWith('.xml')));assert.ok(priv.has('storage/imports/Property/New/')&&priv.has('storage/imports/Property/Existing/'));
   if(label==='both'){
    const host=join(root,'host');await mkdir(join(host,'www'),{recursive:true});run('unzip',['-q',join(root,'exports/01-WWW.zip'),'-d',join(host,'www')]);run('unzip',['-q',join(root,'exports/02-UTENFOR-WWW.zip'),'-d',host]);
    const php=join(host,'www','no','eiendommer','index.php');assert.match(run('php',['-l',php]),/No syntax errors/);

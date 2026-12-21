@@ -1,0 +1,87 @@
+Area	Source file	Source field	Existing registry key	Norwegian	English
+furniture	src/lib/furniture-pages.mjs	demoNotice	ui.furniture.demoNotice	DEMO · Fiktiv pakke. Bilder, innhold og priser er kun eksempler – ikke et faktisk tilbud.	DEMO · Fictional package. Photos, contents and prices are examples, not a real offer.
+furniture	src/lib/furniture-pages.mjs	demoInquiry	ui.furniture.demoInquiry	Kontakt oss (DEMO)	Contact us (DEMO)
+furniture	src/lib/furniture-pages.mjs	kicker	ui.furniture.kicker	MØBLER & INTERIØR	FURNITURE & INTERIORS
+furniture	src/lib/furniture-pages.mjs	heading	ui.furniture.heading	Innflyttingsklare møbelpakker for Costa Blanca	Ready-to-move-in furniture packages for Costa Blanca
+furniture	src/lib/furniture-pages.mjs	intro	ui.furniture.intro	Gjennomtenkte møbel- og interiørpakker, tilpasset ditt nye hjem på Costa Blanca. Se hva som inngår og be om et personlig tilbud.	Thoughtfully curated furniture and interior packages for your new Costa Blanca home. Explore what is included and request a personalised quote.
+furniture	src/lib/furniture-pages.mjs	all	ui.furniture.all	Alle	All
+furniture	src/lib/furniture-pages.mjs	complete	ui.furniture.complete	Komplett	Complete
+furniture	src/lib/furniture-pages.mjs	indoor	ui.furniture.indoor	Innendørs	Indoor
+furniture	src/lib/furniture-pages.mjs	outdoor	ui.furniture.outdoor	Utendørs	Outdoor
+furniture	src/lib/furniture-pages.mjs	premium	ui.furniture.premium	Premium	Premium
+furniture	src/lib/furniture-pages.mjs	rental	ui.furniture.rental	Utleie	Rental
+furniture	src/lib/furniture-pages.mjs	other	ui.furniture.other	Annet	Other
+furniture	src/lib/furniture-pages.mjs	packages	ui.furniture.packages	møbelpakker	furniture packages
+furniture	src/lib/furniture-pages.mjs	view	ui.furniture.view	Se pakken	View package
+furniture	src/lib/furniture-pages.mjs	from	ui.furniture.from	fra	from
+furniture	src/lib/furniture-pages.mjs	price	ui.furniture.price	Pris på forespørsel	Price on request
+furniture	src/lib/furniture-pages.mjs	bedrooms	ui.furniture.bedrooms	soverom	bedrooms
+furniture	src/lib/furniture-pages.mjs	rooms	ui.furniture.rooms	rom	rooms
+furniture	src/lib/furniture-pages.mjs	included	ui.furniture.included	Innhold	Contents
+furniture	src/lib/furniture-pages.mjs	main	ui.furniture.main	Om pakken	About the package
+furniture	src/lib/furniture-pages.mjs	options	ui.furniture.options	Tilvalg	Options
+furniture	src/lib/furniture-pages.mjs	delivery	ui.furniture.delivery	Levering	Delivery
+furniture	src/lib/furniture-pages.mjs	faq	ui.furniture.faq	Spørsmål & svar	FAQ
+furniture	src/lib/furniture-pages.mjs	quote	ui.furniture.quote	Be om tilbud	Request a quote
+furniture	src/lib/furniture-pages.mjs	compare	ui.furniture.compare	Sammenlign pakker	Compare packages
+furniture	src/lib/furniture-pages.mjs	contact	ui.furniture.contact	Kontakt oss	Contact us
+furniture	src/lib/furniture-pages.mjs	details	ui.furniture.details	Komplett innredning tilpasset din bolig	Furniture for your Costa Blanca home
+furniture	src/lib/furniture-pages.mjs	installation	ui.furniture.installation	Montering	Installation
+furniture	src/lib/furniture-pages.mjs	yes	ui.furniture.yes	inkludert	included
+furniture	src/lib/furniture-pages.mjs	custom	ui.furniture.custom	Tilpasningsmuligheter	Customise
+furniture	src/lib/furniture-pages.mjs	empty	ui.furniture.empty	Her kommer møbelpakkene når de er publisert i WSET.	Packages will appear here once published in WSET.
+furniture	src/lib/furniture-pages.mjs	benefit	ui.furniture.benefit	Mer enn bare møbler	More than furniture
+furniture	src/lib/furniture-pages.mjs	benefitText	ui.furniture.benefitText	Én oversiktlig løsning fra valg av stil til en møblert bolig. Innhold, pris og leveringsvilkår avklares for hver enkelt pakke.	An easy solution from choosing your style to a furnished home. Package contents, price and delivery terms are confirmed individually.
+furniture	src/lib/furniture-pages.mjs	notSet	ui.furniture.notSet	Dette er en forespørsel – ikke en bestilling.	This is an enquiry, not an order.
+furniture	src/lib/furniture-pages.mjs	images	ui.furniture.images	Bilder	Photos
+furniture	src/lib/furniture-pages.mjs	showAll	ui.furniture.showAll	Se alle bilder	View all photos
+furniture	src/lib/furniture-pages.mjs	back	ui.furniture.back	Alle møbelpakker	All furniture packages
+furniture	src/lib/furniture-pages.mjs	style	ui.furniture.style	Designuttrykk	Style
+furniture	src/lib/furniture-pages.mjs	linked	ui.furniture.linked	Kan kombineres med bolig	Can complement a property
+furniture	src/lib/furniture-pages.mjs	property	ui.furniture.property	Boligreferanse	Property reference
+furniture	src/lib/furniture-pages.mjs	noPackages	ui.furniture.noPackages	Ingen publiserte møbelpakker ennå.	No published furniture packages yet.
+furniture	src/lib/furniture-pages.mjs	supplier	ui.furniture.supplier	Leverandør	Supplier
+furniture	src/lib/furniture-pages.mjs	content	ui.furniture.content	Dette inngår	What is included
+furniture	src/lib/furniture-pages.mjs	faqTitle	ui.furniture.faqTitle	Ofte stilte spørsmål	Frequently asked questions
+furniture	src/lib/furniture-pages.mjs	next	ui.furniture.next	Neste bilde	Next photo
+furniture	src/lib/furniture-pages.mjs	prev	ui.furniture.prev	Forrige bilde	Previous photo
+furniture	src/lib/furniture-pages.mjs	previousPackage	ui.furniture.previousPackage	Forrige møbelpakke	Previous furniture package
+furniture	src/lib/furniture-pages.mjs	nextPackage	ui.furniture.nextPackage	Neste møbelpakke	Next furniture package
+furniture	src/lib/furniture-pages.mjs	gallery	ui.furniture.gallery	Bildegalleri	Photo gallery
+furniture	src/lib/furniture-pages.mjs	close	ui.close.faa44301	Lukk	Close
+furniture	src/lib/furniture-pages.mjs	consult	ui.furniture.consult	Usikker på hvilken pakke som passer?	Need help choosing?
+furniture	src/lib/furniture-pages.mjs	consultText	ui.furniture.consultText	Fortell oss litt om boligen, så hjelper vi deg videre.	Tell us about your property and we will help you decide.
+furniture	src/lib/furniture-pages.mjs	suit	ui.furniture.suit	Passer til	Suitable for
+furniture	src/lib/furniture-pages.mjs	print	ui.furniture.print	Skriv ut / lagre som PDF	Print / save as PDF
+furniture	src/lib/furniture-pages.mjs	disclaimer	ui.furniture.disclaimer	Pris og innhold må bekreftes ved forespørsel. Endringer og lagerstatus kan påvirke endelig tilbud.	Prices and contents must be confirmed upon enquiry. Availability and substitutions can affect the final offer.
+furniture.product	src/lib/furniture-pages.mjs	lines	ui.furniture.product.lines	produkter	products
+furniture.product	src/lib/furniture-pages.mjs	pieces	ui.furniture.product.pieces	stk.	pcs
+furniture.product	src/lib/furniture-pages.mjs	qty	ui.furniture.product.qty	Antall	Quantity
+furniture.product	src/lib/furniture-pages.mjs	unit	ui.furniture.product.unit	Enhetspris	Unit price
+furniture.product	src/lib/furniture-pages.mjs	included	ui.furniture.product.included	Dette følger med	Included in this package
+furniture.product	src/lib/furniture-pages.mjs	more	ui.furniture.product.more	m.m.	and more
+furniture.toolbar	public/furniture-packages.js	heading	ui.furniture.toolbar.heading	Våre boligpakker	Our home packages
+furniture.toolbar	public/furniture-packages.js	kicker	ui.furniture.toolbar.kicker	Interiør & husholdning	Interiors & household
+furniture.toolbar	public/furniture-packages.js	complete	ui.furniture.toolbar.complete	Komplette pakker	Complete packages
+furniture.toolbar	public/furniture-packages.js	completeText	ui.furniture.toolbar.completeText	Møbler, interiør og husholdningsutstyr	Furniture, interiors and household essentials
+furniture.toolbar	public/furniture-packages.js	custom	ui.furniture.toolbar.custom	Tilpasningsmuligheter	Customisation
+furniture.toolbar	public/furniture-packages.js	customText	ui.furniture.toolbar.customText	Tilpasset boligen og dine behov	Tailored to your home and needs
+furniture.toolbar	public/furniture-packages.js	delivery	ui.furniture.toolbar.delivery	Levering og montering	Delivery and installation
+furniture.toolbar	public/furniture-packages.js	deliveryText	ui.furniture.toolbar.deliveryText	Etter avtale for den enkelte pakken	Agreed for each individual package
+furniture.room	public/furniture-packages.js	close	ui.close.faa44301	Lukk	Close
+furniture.room	public/furniture-packages.js	previous	ui.furniture.room.previous	Forrige rom	Previous room
+furniture.room	public/furniture-packages.js	next	ui.furniture.room.next	Neste rom	Next room
+furniture.room	public/furniture-packages.js	illustration	ui.furniture.room.illustration	Illustrasjon	Illustration
+furniture.room	public/furniture-packages.js	viewProducts	ui.furniture.room.viewProducts	Se produkter	View products
+furniture.enquiry	public/site.js	loading	ui.furniture.enquiry.loading	Henter møbelpakke …	Loading furniture package …
+furniture.enquiry	public/site.js	prefix	ui.furniture.enquiry.prefix	Jeg ønsker et tilbud på møbelpakken:	I would like a quote for the furniture package:
+furniture.enquiry	public/site.js	packageId	ui.furniture.enquiry.packageId	Pakke-ID:	Package ID:
+furniture.enquiry	public/site.js	error	ui.furniture.enquiry.error	Kunne ikke verifisere møbelpakken. Åpne pakken på nytt.	Could not verify this package.
+furniture.error	designer/core/furniture-private-publication.mjs	catalogue	ui.furniture.error.catalogue	Møbelkatalogen er utilgjengelig.	Furniture catalogue unavailable.
+furniture.error	designer/core/furniture-private-publication.mjs	entry	ui.furniture.error.entry	Ugyldig katalogoppføring.	Invalid catalogue entry.
+furniture.error	designer/core/furniture-private-publication.mjs	package	ui.furniture.error.package	Møbelpakken mangler.	Missing furniture package.
+furniture.error	designer/core/furniture-private-publication.mjs	id	ui.furniture.error.id	Ugyldig pakke-ID.	Invalid package ID.
+furniture.error	designer/core/furniture-private-publication.mjs	card	ui.furniture.error.card	Møbelkortet er utilgjengelig.	Furniture card unavailable.
+furniture.error	designer/core/furniture-private-publication.mjs	page	ui.furniture.error.page	Møbelsiden er utilgjengelig.	Furniture page unavailable.
+furniture.error	designer/core/furniture-search-publication.mjs	unavailable	ui.furniture.error.unavailable	Møbelpakken er utilgjengelig.	Furniture package unavailable.
+furniture.enquiry	public/site.js	propertyLine	ui.furniture.property	Boligreferanse	Property reference

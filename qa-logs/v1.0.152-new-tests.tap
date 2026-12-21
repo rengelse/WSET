@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+ok 1 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 128.821508
+  type: 'test'
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+ok 2 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 71.270592
+  type: 'test'
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+ok 3 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 155.903141
+  type: 'test'
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+ok 4 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 9.567374
+  type: 'test'
+  ...
+# Subtest: Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+ok 5 - Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+  ---
+  duration_ms: 34.600334
+  type: 'test'
+  ...
+# Subtest: Duplicate native ID is not auto-reassigned; missing registered website file is reported
+ok 6 - Duplicate native ID is not auto-reassigned; missing registered website file is reported
+  ---
+  duration_ms: 43.189735
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 561.741377

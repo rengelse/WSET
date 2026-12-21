@@ -1,0 +1,37 @@
+TAP version 13
+# Subtest: Import is explicit and payload tampering fails even with valid ZIP CRC
+ok 1 - Import is explicit and payload tampering fails even with valid ZIP CRC
+  ---
+  duration_ms: 164.124186
+  type: 'test'
+  ...
+# Subtest: Protection, private manifest, local report, Publish/Backup, transfer and restore
+not ok 2 - Protection, private manifest, local report, Publish/Backup, transfer and restore
+  ---
+  duration_ms: 1030.145885
+  type: 'test'
+  location: '/tmp/w160/w/tests/website-security-integration-v1.test.mjs:19:1'
+  failureType: 'testCodeFailure'
+  error: 'Eiendomseksport: Offentlig PHP-konfigurasjon mangler eller har ukjent format.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/w160/w/designer/core/website-generator.mjs:153:29)
+    verifyPropertyPublication (file:///tmp/w160/w/designer/core/website-generator.mjs:157:14)
+    verifyManualZips (file:///tmp/w160/w/designer/core/website-generator.mjs:114:2)
+    TestContext.<anonymous> (file:///tmp/w160/w/tests/website-security-integration-v1.test.mjs:19:836)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Critical leak blocks protection and reports without changing input
+ok 3 - Critical leak blocks protection and reports without changing input
+  ---
+  duration_ms: 990.241651
+  type: 'test'
+  ...
+# CBPM pages 144 files 196 analytics false
+# Subtest: Actual CBPM offline generation through WSET, security ON, Analytics false
+ok 4 - Actual CBPM offline generation through WSET, security ON, Analytics false
+  ---
+  duration_ms: 22178.219025
+  type: 'test'
+  ...

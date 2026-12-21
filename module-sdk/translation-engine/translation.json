@@ -1,0 +1,10 @@
+{
+  "schema": "wset-translation-profile-v1",
+  "provider": "ollama-translategemma",
+  "models": [
+    "translategemma:4b",
+    "translategemma:12b",
+    "translategemma:27b"
+  ],
+  "defaultModel": "translategemma:4b"
+}

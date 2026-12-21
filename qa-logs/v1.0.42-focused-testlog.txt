@@ -1,0 +1,239 @@
+TAP version 13
+# Subtest: parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+ok 1 - parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+  ---
+  duration_ms: 384.041075
+  type: 'test'
+  ...
+# Subtest: server connection limit gracefully falls back; retry does not send completed files
+ok 2 - server connection limit gracefully falls back; retry does not send completed files
+  ---
+  duration_ms: 54.573296
+  type: 'test'
+  ...
+# Subtest: all forces transfer; missing preserves existing; unknown equal size is not skipped
+ok 3 - all forces transfer; missing preserves existing; unknown equal size is not skipped
+  ---
+  duration_ms: 33.974848
+  type: 'test'
+  ...
+# Subtest: Publish protects existing config and storage and excludes analytics data even in all mode
+ok 4 - Publish protects existing config and storage and excludes analytics data even in all mode
+  ---
+  duration_ms: 100.314736
+  type: 'test'
+  ...
+# Subtest: sync download uses local hash and preserves prior file on transfer failure
+ok 5 - sync download uses local hash and preserves prior file on transfer failure
+  ---
+  duration_ms: 43.068173
+  type: 'test'
+  ...
+# Subtest: cancel closes all transfer sessions and no new commits after cancellation
+ok 6 - cancel closes all transfer sessions and no new commits after cancellation
+  ---
+  duration_ms: 100.42276
+  type: 'test'
+  ...
+# Subtest: small-file latency benchmark: serial vs four workers vs unchanged sync
+ok 7 - small-file latency benchmark: serial vs four workers vs unchanged sync
+  ---
+  duration_ms: 3277.493257
+  type: 'test'
+  ...
+# {"files":48,"simulatedLatencyMs":8,"serialMs":2345,"parallelMs":722,"unchangedMs":126,"serialLists":97,"parallelLists":98,"unchangedLists":2,"unchangedUploads":0}
+# Subtest: a destination changed externally during upload is not replaced
+ok 8 - a destination changed externally during upload is not replaced
+  ---
+  duration_ms: 38.235526
+  type: 'test'
+  ...
+# Subtest: server without modification times does not skip based on equal size
+ok 9 - server without modification times does not skip based on equal size
+  ---
+  duration_ms: 61.935015
+  type: 'test'
+  ...
+# Subtest: Archive deletion recycles only selected smart-assistant version and preserves original ZIP
+ok 10 - Archive deletion recycles only selected smart-assistant version and preserves original ZIP
+  ---
+  duration_ms: 487.067386
+  type: 'test'
+  ...
+# Subtest: Archive deletion recycles only selected translation-engine version and preserves original ZIP
+ok 11 - Archive deletion recycles only selected translation-engine version and preserves original ZIP
+  ---
+  duration_ms: 155.316709
+  type: 'test'
+  ...
+# Subtest: Website deletion refuses references in disabled, legacy or historical project data and incomplete inventory
+ok 12 - Website deletion refuses references in disabled, legacy or historical project data and incomplete inventory
+  ---
+  duration_ms: 181.825791
+  type: 'test'
+  ...
+# Subtest: Program deletion rejects a selected archived version even with a stale selection record
+ok 13 - Program deletion rejects a selected archived version even with a stale selection record
+  ---
+  duration_ms: 88.117453
+  type: 'test'
+  ...
+# Subtest: Failed recycle does not remove registry or data; malformed references never reach trash
+ok 14 - Failed recycle does not remove registry or data; malformed references never reach trash
+  ---
+  duration_ms: 161.696693
+  type: 'test'
+  ...
+# Subtest: FTP default follows active project, not stale profile, and falls back to Projects
+ok 15 - FTP default follows active project, not stale profile, and falls back to Projects
+  ---
+  duration_ms: 11.623512
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 16 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 1.650304
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 17 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 32.521322
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 18 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 86.516251
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 19 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 38.376559
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 20 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 115.26747
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 21 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 12.157861
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 22 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 2.612615
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 23 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.491796
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 24 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 345.636546
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 25 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 26.899351
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 26 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 92.121871
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 27 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 31.989287
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 28 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 88.76016
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 29 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 285.303534
+  type: 'test'
+  ...
+# Subtest: Legacy external projects, modules, archives, profiles and data are copied into one workspace
+ok 30 - Legacy external projects, modules, archives, profiles and data are copied into one workspace
+  ---
+  duration_ms: 231.255072
+  type: 'test'
+  ...
+# Subtest: Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+ok 31 - Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+  ---
+  duration_ms: 140.423269
+  type: 'test'
+  ...
+# Subtest: Conflicting destinations, nested moves, and migration cancellation never switch the active workspace
+ok 32 - Conflicting destinations, nested moves, and migration cancellation never switch the active workspace
+  ---
+  duration_ms: 30.688505
+  type: 'test'
+  ...
+# Subtest: Physical archive and restore preserve project identity and private files
+ok 33 - Physical archive and restore preserve project identity and private files
+  ---
+  duration_ms: 43.706772
+  type: 'test'
+  ...
+# Subtest: Migration blocks conflicting module files and preserves original files
+ok 34 - Migration blocks conflicting module files and preserves original files
+  ---
+  duration_ms: 15.946969
+  type: 'test'
+  ...
+# Subtest: Server profiles use stable project IDs across moves
+ok 35 - Server profiles use stable project IDs across moves
+  ---
+  duration_ms: 25.081776
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: save and switch backups in central workspace survive move and rollback
+ok 36 - Actual Mal 01: save and switch backups in central workspace survive move and rollback # SKIP
+  ---
+  duration_ms: 0.162872
+  type: 'test'
+  ...
+# Subtest: UI preferences and project tasks migrate from old absolute path and persist by project ID
+ok 37 - UI preferences and project tasks migrate from old absolute path and persist by project ID
+  ---
+  duration_ms: 10.463918
+  type: 'test'
+  ...
+# Subtest: Corrupt project index is recoverable from the workspace without changing identity
+ok 38 - Corrupt project index is recoverable from the workspace without changing identity
+  ---
+  duration_ms: 23.697082
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 4192.338172

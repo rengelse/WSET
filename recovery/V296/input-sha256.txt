@@ -1,0 +1,2 @@
+ddec8e6efc8bf677e8f8813e635aecafbea14107399bfdf629c14ad18a00c32f  /mnt/data/WSET-Editor-v1.0.294-Native-Runtime-Postprocessing-Validation-Hotfix-FULL-SOURCE.zip
+e05c13cbda51dbf5ab72141e8a9231ab290b36e3beafb807088b425b0fd908ef  /mnt/data/WSET-MAL-12-v1.0.96-Native-Property-Service-Integration-FULL-TEMPLATE.zip

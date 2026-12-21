@@ -1,0 +1,2 @@
+PASS: nine categories, one menu, no duplicated contact/status/save, core-backed company/contact/identity/appearance/SEO/legal/footer/assistant, global topbar save, overview status, four viewport widths. Simulated IPC.
+PASS: equal active and archived card dimensions at four widths, selected version in Details, shared styled dialog, Escape/cancel, explicit exact deletion, preserved other version, archive cancellation, reversed cancel index. Simulated IPC.

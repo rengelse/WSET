@@ -1,0 +1,7 @@
+Baseline comparison: only these existing files changed:
+designer/ui/app.js
+designer/ui/index.html
+designer/ui/project-workspace.css
+package.json
+tests/active-test-suite.json
+All other original files byte-identical. No server, runtime, backend, IPC or database files changed.

@@ -15,7 +15,7 @@ import {prepareTextPage} from '../designer/core/universal-text.mjs';
 import {validateSiteProject} from '../designer/engines/cbpm-astro-v1/lib/site-project.mjs';
 import {generateWebsite} from '../designer/core/website-generator.mjs';
 import {mediaReferences} from '../designer/core/media-references.mjs';
-const site=migrateProjectForDesigner(JSON.parse(await readFile(new URL('../designer/compat/website-seed.json',import.meta.url),'utf8')));
+const site=migrateProjectForDesigner(JSON.parse(await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8')));
 const base=legacyTemplateDescriptor('1.4.4-rc.28');
 const technical={...base,id:'property.technical-fixture',name:'Technical fixture'};
 // Test-only adapter: different root classes, record element types and header markup.

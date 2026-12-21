@@ -1,0 +1,230 @@
+{
+  "Bilder": [
+    "Images",
+    "Imágenes"
+  ],
+  "Bilder (JPG, PNG, WebP, AVIF, TIFF)": [
+    "Images (JPG, PNG, WebP, AVIF, TIFF)",
+    "Imágenes (JPG, PNG, WebP, AVIF, TIFF)"
+  ],
+  "Bytt bilde": [
+    "Replace image",
+    "Sustituir imagen"
+  ],
+  "CBPM JSON-språkfil": [
+    "CBPM JSON language file",
+    "Archivo de idioma CBPM JSON"
+  ],
+  "CSV": [
+    "CSV",
+    "CSV"
+  ],
+  "Databaseforbindelse": [
+    "Database connection",
+    "Conexión a la base de datos"
+  ],
+  "Eksporter kryptert Password Vault": [
+    "Export encrypted Password Vault",
+    "Exportar Password Vault cifrado"
+  ],
+  "Eksporter møbelpakker til privat Furniture-mappe": [
+    "Export furniture packages to private Furniture folder",
+    "Exportar paquetes de muebles a la carpeta privada Furniture"
+  ],
+  "Eksporter språkfil": [
+    "Export language file",
+    "Exportar archivo de idioma"
+  ],
+  "Gjenopprett sikkerhetskopi": [
+    "Restore backup",
+    "Restaurar copia de seguridad"
+  ],
+  "Importer CBPM-språkfil (JSON)": [
+    "Import CBPM language file (JSON)",
+    "Importar archivo de idioma CBPM (JSON)"
+  ],
+  "Importer bakgrunnsvideo": [
+    "Import background video",
+    "Importar vídeo de fondo"
+  ],
+  "Importer boligbilder": [
+    "Import property images",
+    "Importar imágenes de viviendas"
+  ],
+  "Importer foto til CBPM": [
+    "Import photo into CBPM",
+    "Importar foto a CBPM"
+  ],
+  "Importer kryptert Password Vault": [
+    "Import encrypted Password Vault",
+    "Importar Password Vault cifrado"
+  ],
+  "Importer logo uten beskjæring": [
+    "Import logo without cropping",
+    "Importar logotipo sin recortar"
+  ],
+  "Importer mal til biblioteket": [
+    "Import template into library",
+    "Importar plantilla a la biblioteca"
+  ],
+  "Importer medier": [
+    "Import media",
+    "Importar archivos multimedia"
+  ],
+  "Importer modul-ZIP": [
+    "Import module ZIP",
+    "Importar ZIP del módulo"
+  ],
+  "Importer møbelpakker med bilder (ZIP)": [
+    "Import furniture packages with images (ZIP)",
+    "Importar paquetes de muebles con imágenes (ZIP)"
+  ],
+  "Importer prosjektbilder": [
+    "Import project images",
+    "Importar imágenes del proyecto"
+  ],
+  "Importer redigerbart WSET-prosjekt eller mal": [
+    "Import editable WSET project or template",
+    "Importar proyecto o plantilla WSET editable"
+  ],
+  "Importer utleiekatalog med bilder (ZIP)": [
+    "Import rental catalogue with images (ZIP)",
+    "Importar catálogo de alquiler con imágenes (ZIP)"
+  ],
+  "Installer Property Service": [
+    "Install Property Service",
+    "Instalar Property Service"
+  ],
+  "JSON-språkfil": [
+    "JSON language file",
+    "Archivo de idioma JSON"
+  ],
+  "Koble til eksisterende WSET-arbeidsområde": [
+    "Connect to existing WSET workspace",
+    "Conectar con espacio de trabajo WSET existente"
+  ],
+  "Kryptert passordhvelv": [
+    "Encrypted password vault",
+    "Bóveda de contraseñas cifrada"
+  ],
+  "Lagre ZIP": [
+    "Save ZIP",
+    "Guardar ZIP"
+  ],
+  "Lagre komplett redigerbart prosjekt som ZIP": [
+    "Save complete editable project as ZIP",
+    "Guardar proyecto editable completo como ZIP"
+  ],
+  "Lagre original prosjekt-ZIP fra lisensserver": [
+    "Save original project ZIP from license server",
+    "Guardar ZIP original del proyecto del servidor de licencias"
+  ],
+  "Lagre privat Analytics-konfigurasjon separat": [
+    "Save private Analytics configuration separately",
+    "Guardar configuración privada de Analytics por separado"
+  ],
+  "Lagre rapportkopi": [
+    "Save report copy",
+    "Guardar copia del informe"
+  ],
+  "Lagre redigerbar mal som ZIP": [
+    "Save editable template as ZIP",
+    "Guardar plantilla editable como ZIP"
+  ],
+  "Lagre statistikkrapport (CSV)": [
+    "Save statistics report (CSV)",
+    "Guardar informe estadístico (CSV)"
+  ],
+  "Logo (SVG, PNG, JPG, WebP, AVIF)": [
+    "Logo (SVG, PNG, JPG, WebP, AVIF)",
+    "Logotipo (SVG, PNG, JPG, WebP, AVIF)"
+  ],
+  "Møbeloverføring ZIP": [
+    "Furniture transfer ZIP",
+    "ZIP de transferencia de muebles"
+  ],
+  "PHP": [
+    "PHP",
+    "PHP"
+  ],
+  "Velg lokal mappe": [
+    "Select local folder",
+    "Seleccionar carpeta local"
+  ],
+  "Velg mappe for sikkerhetskopi": [
+    "Select backup folder",
+    "Seleccionar carpeta de copia de seguridad"
+  ],
+  "Velg målprosjekt for møbelpublisering (nettsidens prosjektmappe)": [
+    "Select target project for furniture publication (website project folder)",
+    "Seleccionar proyecto de destino para publicar muebles (carpeta del sitio web)"
+  ],
+  "Velg privat SSH-nøkkel": [
+    "Select private SSH key",
+    "Seleccionar clave SSH privada"
+  ],
+  "Velg tidligere publiseringsbackup": [
+    "Select previous publication backup",
+    "Seleccionar copia de seguridad de publicación anterior"
+  ],
+  "Velg tom mappe for arbeidsområdet": [
+    "Select empty workspace folder",
+    "Seleccionar carpeta vacía para el espacio de trabajo"
+  ],
+  "Velg tom mappe for en prosjektkopi": [
+    "Select empty folder for project copy",
+    "Seleccionar carpeta vacía para la copia del proyecto"
+  ],
+  "Video (MP4, WebM, MOV, M4V, AVI, MKV)": [
+    "Video (MP4, WebM, MOV, M4V, AVI, MKV)",
+    "Vídeo (MP4, WebM, MOV, M4V, AVI, MKV)"
+  ],
+  "WSET Furniture Archive": [
+    "WSET Furniture Archive",
+    "Archivo de muebles WSET"
+  ],
+  "WSET Rental Archive": [
+    "WSET Rental Archive",
+    "Archivo de alquiler WSET"
+  ],
+  "WSET kunne ikke starte": [
+    "WSET could not start",
+    "WSET no pudo iniciarse"
+  ],
+  "WSET mal-ZIP": [
+    "WSET template ZIP",
+    "ZIP de plantilla WSET"
+  ],
+  "WSET modul ZIP": [
+    "WSET module ZIP",
+    "ZIP de módulo WSET"
+  ],
+  "WSET prosjekt": [
+    "WSET project",
+    "Proyecto WSET"
+  ],
+  "WSET prosjekt / mal ZIP": [
+    "WSET project / template ZIP",
+    "ZIP de proyecto / plantilla WSET"
+  ],
+  "WSET publiseringsbackup": [
+    "WSET publication backup",
+    "Copia de seguridad de publicación WSET"
+  ],
+  "WSET redigerbart prosjekt": [
+    "WSET editable project",
+    "Proyecto WSET editable"
+  ],
+  "WSET-sikkerhetskopi": [
+    "WSET backup",
+    "Copia de seguridad WSET"
+  ],
+  "ZIP": [
+    "ZIP",
+    "ZIP"
+  ],
+  "Åpne WSET-prosjektmappe": [
+    "Open WSET project folder",
+    "Abrir carpeta de proyecto WSET"
+  ]
+}

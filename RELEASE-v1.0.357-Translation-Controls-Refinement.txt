@@ -1,0 +1,24 @@
+TRANSLATION CONTROLS REFINEMENT & COMPLETE PROPERTY HIGHLIGHTS
+WSET v1.0.357 / MAL-12 Mediterranean Essence v1.0.105
+2026-12-17
+Baseline: WSET v1.0.356 / MAL-12 v1.0.104 (previous full source release).
+
+WSET:
+- Property editor only: existing language flags, current language states, original-language selector, translate action and language progress remain visible.
+- Oversettelsesdetaljer is a disclosure control for the selected target language; closed when a new property is opened. Its open state survives rerendering/target-language changes; original language does not offer target actions. Toggling does not modify the property or persist data.
+- Compact panel: heading with selected language, rows for Overskrift, Boligbeskrivelse and Høydepunkter; original status/details and individual translation/retry actions retained. Total filled fields uses input presence and matching count of highlights, not a guarantee of translation quality. Review available under the same existing review conditions, now inside the panel. The selected language is included in review feedback; errors and operation feedback are still visible outside the panel. No duplicate permanent explanatory line.
+- UI styles scoped to property translation panel and toolbar only. Save/discard/publication actions use existing handlers.
+- Translation Engine, automatic/manual distinction, hashes, field-level retry/confirmation, publication payloads, permissions, employee register, Property Service, database and all other functions unchanged.
+
+MAL-12:
+- Removed fixed preview limit (.slice(0,6)) and both public PHP limits (100 before display preparation and 6 after preparation).
+- Existing localized feature_text choice, provider labels, nonempty filtering, existing PHP deduplication and parking handling, fact fallback, escaping and single-column highlights design remain unchanged. This release removes presentation truncation only; does not change upstream content, source records or translation rules.
+- Proper full lists demonstrated with 1, 6, 16, 120 unique localized highlights, on no/en/es in local, server and cached preview, for all, new and resale catalogue routes.
+- No new services, APIs, schema changes or alternate translation mechanism.
+
+INSTALLATION:
+1. Save and back up the current project. Update WSET to 1.0.357 via existing source installation workflow.
+2. Import MAL-12 v1.0.105 and use existing template update workflow (save project before preparing update).
+3. Review the preview and generate/publish using the existing workflow. Open Santa Pola listing in NO, EN and ES; count and compare its actual saved highlights with the corresponding public detail. No retranslation needed merely to show already translated items.
+4. If Property Service 0.4.13 is already installed, no service upgrade is required. Retain existing Translation Engine 1.0.1. Prior floorplan update still requires 0.4.13 as originally documented if not installed.
+5. PHP runtime and real Chromium executable unavailable in local environment. Actual live PHP execution, Electron visual acceptance, actual server database and complete end-to-end production deployment remain outstanding. See test results. No system outside the workspace was modified.

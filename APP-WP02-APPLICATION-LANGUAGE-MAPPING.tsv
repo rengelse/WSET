@@ -1,0 +1,475 @@
+no	en	es
+Merker	Labels	Etiquetas
+Vis annonsen på nettstedet	Show listing on website	Mostrar anuncio en el sitio web
+Legg til fasilitet …	Add amenity …	Añadir servicio …
+Dra i håndtaket eller bruk pilene for å endre rekkefølgen. Første foto er hovedbildet. Bilder i kladden lagres på serveren og er ikke publisert.	Drag the handle or use the arrows to change the order. The first photo is the main image. Draft images are stored on the server and are not published.	Arrastre el control o use las flechas para cambiar el orden. La primera foto es la imagen principal. Las imágenes del borrador se guardan en el servidor y no están publicadas.
+Dra for å endre bilderekkefølge	Drag to reorder images	Arrastre para reordenar las imágenes
+Dra for å endre bilderekkefølge. Bruk pilknappene med tastatur.	Drag to reorder images. Use the arrow buttons with the keyboard.	Arrastre para reordenar las imágenes. Use los botones de flecha con el teclado.
+Flytt tilbake	Move back	Mover atrás
+Ingen boligbilder. Legg til foto eller plantegninger fra PC-en.	No property images. Add photos or floor plans from your PC.	No hay imágenes de la vivienda. Añada fotos o planos desde su PC.
+Forhåndsvis annonse	Preview listing	Vista previa del anuncio
+Tilbake til redigering	Back to editing	Volver a la edición
+Lokal annonsevisning – ikke en kontroll av publisert nettside.	Local listing preview – not a check of the published website.	Vista local del anuncio; no verifica el sitio web publicado.
+Søk etter adresse eller sted	Search for address or place	Buscar dirección o lugar
+Klikk i kartet eller flytt nålen for å hente nærmeste adresse. Kart og adresseoppslag krever internett.	Click the map or move the pin to find the nearest address. Maps and address lookup require internet access.	Haga clic en el mapa o mueva el marcador para buscar la dirección más cercana. El mapa y la búsqueda requieren internet.
+Velg boligposisjon	Select property location	Seleccionar ubicación de la vivienda
+Kartet er utilgjengelig. Registrer adressen og koordinatene manuelt.	The map is unavailable. Enter the address and coordinates manually.	El mapa no está disponible. Introduzca la dirección y las coordenadas manualmente.
+Adresseoppslag i Spania · © Instituto Geográfico Nacional – CartoCiudad. Adresse eller koordinater sendes ved søk eller kartvalg.	Address lookup in Spain · © Instituto Geográfico Nacional – CartoCiudad. Address or coordinates are sent when searching or selecting on the map.	Búsqueda de direcciones en España · © Instituto Geográfico Nacional – CartoCiudad. La dirección o las coordenadas se envían al buscar o seleccionar en el mapa.
+Trekk tilbake	Withdraw	Retirar
+Ingen hovedbilde	No main image	Sin imagen principal
+Neste bilde	Next image	Siguiente imagen
+Ingen boligbilder	No property images	Sin imágenes de la vivienda
+Utilgjengelig megler – standard på nettstedet	Unavailable agent – website default	Agente no disponible; opción predeterminada del sitio
+Visning på nettstedet krever at aktiv MAL støtter meglertildeling.	Display on the website requires the active template to support agent assignment.	La visualización en el sitio requiere que la plantilla activa admita la asignación de agentes.
+Individuelt meglervalg er ikke tilgjengelig for denne boligen eller tjenesteversjonen.	Individual agent selection is unavailable for this property or service version.	La selección individual de agentes no está disponible para esta vivienda o versión del servicio.
+Administrer bilder og plantegninger	Manage images and floor plans	Gestionar imágenes y planos
+Endringer i bilderekkefølge, bildetype og fjerning lagres med utkastet. Ved opplasting lagres utkastet først, som tidligere.	Changes to image order, type and removal are saved with the draft. Uploading saves the draft first, as before.	Los cambios de orden, tipo y eliminación de imágenes se guardan con el borrador. Al subir imágenes, se guarda primero el borrador, como antes.
+Boliginformasjon	Property information	Información de la vivienda
+Om boligen	About the property	Sobre la vivienda
+Trekk tilbake lokal klargjøring	Withdraw local preparation	Retirar preparación local
+Velg siden	Select page	Seleccionar página
+Henter utkast fra server …	Loading drafts from server …	Cargando borradores del servidor …
+Rediger annonse	Edit listing	Editar anuncio
+Administrativ visning av lagret kildegrunnlag. Offentlig salgsannonse påvirkes ikke.	Administrative view of saved source data. The public sales listing is unaffected.	Vista administrativa de los datos de origen guardados. No afecta al anuncio público de venta.
+Originale leverandørdata er ikke tilgjengelige for denne oppføringen.	Original supplier data is unavailable for this record.	Los datos originales del proveedor no están disponibles para este registro.
+Originale kildefelter (lagret struktur)	Original source fields (saved structure)	Campos originales (estructura guardada)
+Rediger prosjekttilknytning	Edit project association	Editar vinculación al proyecto
+Ingen beskrivelser i XML-filen.	No descriptions in the XML file.	No hay descripciones en el archivo XML.
+Rediger bolig	Edit property	Editar vivienda
+Flere eiendomsopplysninger	More property information	Más información de la vivienda
+Mer ▾	More ▾	Más ▾
+Areal og rom	Area and rooms	Superficie y habitaciones
+Salgsstatus og synlighet	Sales status and visibility	Estado de venta y visibilidad
+Viser godkjente serverbilder. Ingen bilder endres ved lagring i denne visningen.	Showing approved server images. Saving in this view does not change images.	Se muestran imágenes aprobadas del servidor. Guardar en esta vista no modifica imágenes.
+Lukk prosjektdetaljer	Close project details	Cerrar detalles del proyecto
+Slett prosjekt	Delete project	Eliminar proyecto
+Antall oppføringer er ikke nødvendigvis antall fysiske boenheter.	The number of records is not necessarily the number of physical units.	El número de registros no equivale necesariamente al número de viviendas físicas.
+Felles beskrivelse	Shared description	Descripción común
+Felles prosjektbilder	Shared project images	Imágenes comunes del proyecto
+Velg egne prosjektbilder eller bilder fra prosjektets synlige boliger. Første valgte bilde i listen blir hovedbildet.	Choose project images or images from visible properties in the project. The first selected image becomes the main image.	Seleccione imágenes del proyecto o de sus viviendas visibles. La primera imagen seleccionada será la principal.
+Rediger prosjekt	Edit project	Editar proyecto
+Last opp prosjektbilder	Upload project images	Subir imágenes del proyecto
+Henter eiendommer direkte fra server …	Loading properties directly from server …	Cargando propiedades directamente del servidor …
+Søk referanse, sted, prosjekt eller boligtype	Search reference, location, project or property type	Buscar referencia, ubicación, proyecto o tipo de vivienda
+Velg bolig	Select property	Seleccionar vivienda
+Vis oppføringer	Show records	Mostrar registros
+Kunne ikke hente eiendommer	Could not load properties	No se pudieron cargar las propiedades
+Eiendom / prosjekt	Property / development	Propiedad / promoción
+Overfør lokale boligprosjekter til server	Transfer local developments to server	Transferir promociones locales al servidor
+Serverbasert eiendomsregister	Server-based property register	Registro inmobiliario en servidor
+Henter boligdetaljer …	Loading property details …	Cargando detalles de la vivienda …
+Ingen bilder tilgjengelig.	No images available.	No hay imágenes disponibles.
+Norsk beskrivelse	Norwegian description	Descripción en noruego
+Bolig i importkø	Property in import queue	Vivienda en cola de importación
+Denne kilden kan ikke behandles før ny serverkontroll.	This source cannot be processed until the server is checked again.	No se puede procesar esta fuente hasta realizar una nueva comprobación del servidor.
+Publisering er sperret av leverandørens rettigheter eller tidligere publiseringssperre.	Publication is blocked by supplier rights or a previous publication restriction.	La publicación está bloqueada por los derechos del proveedor o una restricción anterior.
+Leverandørdata er eldre eller har uavklart format. Oppdatering er sperret.	Supplier data is older or its format is unresolved. Updating is blocked.	Los datos del proveedor son anteriores o tienen un formato sin resolver. La actualización está bloqueada.
+Leverandørdata er endret siden utkastet ble lagret. Kontroller før godkjenning.	Supplier data has changed since the draft was saved. Review before approval.	Los datos del proveedor han cambiado desde que se guardó el borrador. Revise antes de aprobar.
+Mulige duplikater i importkø	Possible duplicates in import queue	Posibles duplicados en la cola de importación
+Avklar de andre oppføringene før godkjenning.	Resolve the other records before approval.	Resuelva los demás registros antes de aprobar.
+Mulige eksisterende boliger	Possible existing properties	Posibles viviendas existentes
+Koble til eksisterende bolig	Link to existing property	Vincular a una vivienda existente
+Bruk leverandørpris	Use supplier price	Usar precio del proveedor
+Avvist i dette prosjektet. Ingen publisering.	Rejected in this project. Not published.	Rechazado en este proyecto. Sin publicación.
+Rediger beskrivelse	Edit description	Editar descripción
+Lagre som utkast	Save as draft	Guardar como borrador
+Søk i importkø	Search import queue	Buscar en la cola de importación
+Alle leverandører	All suppliers	Todos los proveedores
+Boligtype	Property type	Tipo de vivienda
+Prøv igjen	Try again	Reintentar
+Oppdaterer importkø …	Refreshing import queue …	Actualizando la cola de importación …
+Neste ›	Next ›	Siguiente ›
+Importkø	Import queue	Cola de importación
+Åpne Server Manager → Databaser og tjenester for å konfigurere og kontrollere Property Service.	Open Server Manager → Databases and services to configure and check Property Service.	Abra Server Manager → Bases de datos y servicios para configurar y comprobar Property Service.
+Velg alle synlige boliger	Select all visible properties	Seleccionar todas las viviendas visibles
+Sist gyldige data kan vises, men antall og nye handlinger er ikke bekreftet.	Last valid data may be shown, but counts and new actions are not confirmed.	Pueden mostrarse los últimos datos válidos, pero los recuentos y las nuevas acciones no están confirmados.
+Oppføringer	Records	Registros
+Flere prosjektmedlemmer finnes på serveren. Medlemspaginering gjenstår i denne kandidaten.	More development members exist on the server. Pagination is not yet available in this candidate.	Hay más viviendas de la promoción en el servidor. La paginación aún no está disponible en esta versión candidata.
+Boligopplysninger	Property details	Datos de la vivienda
+Privat mediefil – direkte visning gjenstår.	Private media file – direct display is not yet available.	Archivo multimedia privado; visualización directa aún no disponible.
+Ingen medier.	No media.	Sin archivos multimedia.
+Ingen beskrivelser.	No descriptions.	Sin descripciones.
+Boligdetaljer	Property details	Detalles de la vivienda
+Lagre utkast	Save draft	Guardar borrador
+Kontroller plan	Check plan	Comprobar plan
+Tidligere innhenting beholdes i historikken. Antallet for gjeldende adresse er ikke bekreftet.	Previous retrievals are retained in history. The count for the current address is not confirmed.	Las recuperaciones anteriores se conservan en el historial. El recuento de la dirección actual no está confirmado.
+Leverandørprofiler er utgangspunkt for oppsett. URL og tilgang må oppgis av leverandøren.	Supplier profiles provide a starting point for setup. The supplier must provide the URL and access.	Los perfiles de proveedores sirven como punto de partida. El proveedor debe facilitar la URL y el acceso.
+Vis eller skjul feedadresse	Show or hide feed address	Mostrar u ocultar la dirección del feed
+Ingen – direkte URL	None – direct URL	Ninguno; URL directa
+Flere ikke-arkiverte poster for denne leverandøren. Ingen endringer kan lagres før serverdata er avklart.	Multiple non-archived records for this supplier. Changes cannot be saved until the server data is resolved.	Hay varios registros sin archivar para este proveedor. No se pueden guardar cambios hasta resolver los datos del servidor.
+Oppdater priser	Update prices	Actualizar precios
+30 dager	30 days	30 días
+Worker på serveren behandler innhentingsjobber. Kontroller at serverens planlagte worker kjører for begge kategorier.	The server worker processes retrieval jobs. Check that the scheduled worker is running for both categories.	El proceso del servidor gestiona las tareas de recuperación. Compruebe que el proceso programado se ejecuta para ambas categorías.
+Dato og tid	Date and time	Fecha y hora
+Historikk er ikke tilgjengelig. Ingen serverhistorikk er bekreftet.	History is unavailable. No server history is confirmed.	El historial no está disponible. No se ha confirmado ningún historial del servidor.
+Ingen registrerte jobber.	No recorded jobs.	No hay tareas registradas.
+Publiserte møbelpakker	Published furniture packages	Paquetes de muebles publicados
+Velg møbelpakker som skal overføres	Select furniture packages to transfer	Seleccionar paquetes de muebles para transferir
+Velg møbelpakker	Select furniture packages	Seleccionar paquetes de muebles
+Publisert	Published	Publicado
+Ingen pakker er klare for publisering. Velg status «Publisert» og en aktiv leverandør.	No packages are ready for publication. Choose Published status and an active supplier.	No hay paquetes listos para publicar. Seleccione el estado Publicado y un proveedor activo.
+Ingen produkter registrert.	No products registered.	No hay productos registrados.
+Dette følger med	Included	Incluido
+Ingen bilder registrert.	No images registered.	No hay imágenes registradas.
+Status og DEMO-merking styres i pakken. DEMO påvirker ikke publiseringsstatus.	Status and DEMO marking are managed in the package. DEMO does not affect publication status.	El estado y la marca DEMO se gestionan en el paquete. DEMO no afecta al estado de publicación.
+Valgt møbelpakke	Selected furniture package	Paquete de muebles seleccionado
+Rediger pakke	Edit package	Editar paquete
+Til utkast	Move to draft	Pasar a borrador
+Gjenopprett	Restore	Restaurar
+Publiserte	Published	Publicados
+Søk i møbelregisteret	Search furniture register	Buscar en el registro de muebles
+Søk pakke eller leverandør	Search package or supplier	Buscar paquete o proveedor
+Ingen møbelpakker samsvarer med filtrene.	No furniture packages match the filters.	Ningún paquete de muebles coincide con los filtros.
+Ingen pakker samsvarer med filtrene.	No packages match the filters.	Ningún paquete coincide con los filtros.
+Møbelregister	Furniture register	Registro de muebles
+Lagre pakken før direkte bildeimport.	Save the package before importing images directly.	Guarde el paquete antes de importar imágenes directamente.
+Ingen bilder i pakken.	No images in the package.	No hay imágenes en el paquete.
+Legg til bilder	Add images	Añadir imágenes
+Dra bildene for å endre rekkefølge.	Drag images to change their order.	Arrastre las imágenes para cambiar el orden.
+Dra for å flytte produkt	Drag to move product	Arrastre para mover el producto
++ Legg til rom	+ Add room	+ Añadir habitación
+Ingen rom lagt inn.	No rooms added.	No se han añadido habitaciones.
++ Legg til produkt	+ Add product	+ Añadir producto
+Velg eller skriv romnavn	Choose or enter room name	Seleccione o escriba el nombre de la habitación
+Antall	Quantity	Cantidad
+Ingen produkter i dette rommet. Velg «Legg til produkt» for å begynne.	No products in this room. Choose Add product to begin.	No hay productos en esta habitación. Seleccione Añadir producto para comenzar.
+Legg til et rom for å registrere produkter.	Add a room to register products.	Añada una habitación para registrar productos.
+Språk med alle originalfelt utfylt (ikke nødvendigvis kontrollert)	Languages with all source fields filled (not necessarily reviewed)	Idiomas con todos los campos originales completados (no necesariamente revisados)
+Tilbake	Back	Volver
+Lagre pakke	Save package	Guardar paquete
+Lagre jobb til database	Save job to database	Guardar tarea en la base de datos
+Pakkepris er uavhengig av enhetsprisene.	The package price is independent of unit prices.	El precio del paquete es independiente de los precios unitarios.
+Publiseringsstatus styres som før fra møbelregisteret.	Publication status is managed from the furniture register as before.	El estado de publicación se gestiona desde el registro de muebles como antes.
+Tilvalg og tilpasninger	Options and customisations	Opciones y personalizaciones
+Beskriv alternative møbler, farger eller materialer som kan velges i tillegg.	Describe alternative furniture, colours or materials available as options.	Describa muebles, colores o materiales alternativos disponibles como opciones.
++ Legg til tilvalg	+ Add option	+ Añadir opción
+Tilvalg er beskrivelser, ikke en automatisk priskalkulator.	Options are descriptions, not an automatic price calculator.	Las opciones son descripciones, no una calculadora automática de precios.
+F.eks. Alternativt stoff til sofa	E.g. Alternative sofa fabric	P. ej., tejido alternativo para el sofá
+Ingen tilvalg registrert.	No options registered.	No hay opciones registradas.
+Levering og montering	Delivery and assembly	Entrega y montaje
+Hva kunden kan forvente, leveringsvilkår og praktisk gjennomføring.	What the customer can expect, delivery terms and practical arrangements.	Qué puede esperar el cliente, condiciones de entrega y aspectos prácticos.
+Spørsmål og svar	Questions and answers	Preguntas y respuestas
+Hvert spørsmål og svar lagres separat, også ved flerspråklig redigering.	Each question and answer is saved separately, including when editing multiple languages.	Cada pregunta y respuesta se guarda por separado, también al editar varios idiomas.
++ Nytt spørsmål	+ New question	+ Nueva pregunta
+Ingen spørsmål registrert.	No questions registered.	No hay preguntas registradas.
+Innholdsspråk	Content language	Idioma del contenido
+Leverandører	Suppliers	Proveedores
+Leverandørene opprettes én gang og kan brukes i flere møbelpakker.	Suppliers are created once and can be used in several furniture packages.	Los proveedores se crean una vez y pueden usarse en varios paquetes de muebles.
++ Ny leverandør	+ New supplier	+ Nuevo proveedor
+Registrerte leverandører	Registered suppliers	Proveedores registrados
+Lagre leverandør	Save supplier	Guardar proveedor
+Ingen leverandører lagt til.	No suppliers added.	No se han añadido proveedores.
+Slett leverandør	Delete supplier	Eliminar proveedor
+Forhåndsvis pakke	Preview package	Vista previa del paquete
+← Tilbake til redigering	← Back to editing	← Volver a la edición
+Lokal forhåndsvisning av utkastet – ikke publisert.	Local draft preview – not published.	Vista previa local del borrador; no publicado.
+Rom og produkter	Rooms and products	Habitaciones y productos
+← Tilbake	← Back	← Volver
+Innholdsforhåndsvisning	Content preview	Vista previa del contenido
+Dette viser pakketabellen uten å publisere utkast. Publiserte pakker kan også åpnes på nettsiden i Designer.	This shows the package table without publishing drafts. Published packages can also be opened on the website in Designer.	Muestra la tabla del paquete sin publicar borradores. Los paquetes publicados también se pueden abrir en el sitio web en Designer.
+Rediger pakken	Edit package	Editar paquete
+Innhold ikke oppgitt.	Content not specified.	Contenido no indicado.
+Ingen tilvalg registrert	No options registered	No hay opciones registradas
+Vis publisert pakke i Designer	Show published package in Designer	Mostrar paquete publicado en Designer
+Denne pakken er ikke offentlig publisert.	This package is not publicly published.	Este paquete no está publicado públicamente.
+Ny leverandør	New supplier	Nuevo proveedor
+Publiser pakke	Publish package	Publicar paquete
+MØBLER & INTERIØR	FURNITURE & INTERIORS	MUEBLES E INTERIORES
+Viser MAL-12-referanse. Aktiv mal har ikke en gjenbrukbar editorkontrakt.	Showing MAL-12 reference. The active template has no reusable editor contract.	Se muestra la referencia MAL-12. La plantilla activa no tiene un contrato de edición reutilizable.
+Serveren er ikke tilgjengelig. Dette er et midlertidig, ulagret utkast. Koble til og installer tjenesten før lagring.	The server is unavailable. This is a temporary unsaved draft. Connect and install the service before saving.	El servidor no está disponible. Este es un borrador temporal sin guardar. Conéctese e instale el servicio antes de guardar.
+Ingen pakkebilder	No package images	Sin imágenes del paquete
+Publiserte utleieboliger	Published rental properties	Viviendas de alquiler publicadas
+Denne malen har ikke en utleieeditorkontrakt ennå. Viser MAL-12-referanse.	This template has no rental editor contract yet. Showing MAL-12 reference.	Esta plantilla aún no tiene un contrato de edición de alquileres. Se muestra la referencia MAL-12.
+Pris (fra)	Price (from)	Precio (desde)
+Oppdatert	Updated	Actualizado
+Søk i register	Search register	Buscar en el registro
+Kontrollerer serverregister …	Checking server register …	Comprobando el registro del servidor …
+Manuelle oversettelser beholdes.	Manual translations are preserved.	Se conservan las traducciones manuales.
+Behold eventuelle <em>- og <br>-markeringer i teksten.	Keep any <em> and <br> markup in the text.	Conserve las marcas <em> y <br> del texto.
+Referansespråket brukes som original ved automatisk oversettelse. JSON og språkstatus bruker prosjektets kildespråk.	The reference language is the source for automatic translation. JSON and language status use the project's source language.	El idioma de referencia se usa como origen de la traducción automática. JSON y el estado de idioma usan el idioma de origen del proyecto.
+Stopp etter aktiv tekst	Stop after current text	Detener después del texto actual
+Identisk med original	Identical to source	Idéntico al original
+Mangler	Missing	Faltantes
+Oversett på nytt	Retranslate	Volver a traducir
+Et høydepunkt må oversettes til nøyaktig ett tekstpunkt.	A highlight must be translated into exactly one text item.	Un punto destacado debe traducirse en exactamente un elemento de texto.
+Ugyldig eller for lang oversettelse.	Invalid or excessively long translation.	Traducción no válida o demasiado larga.
+Kontroller oversettelsene før publisering.	Review translations before publication.	Revise las traducciones antes de publicar.
+Endringene publiseres først når du velger Publiser endringer.	Changes are published only when you choose Publish changes.	Los cambios solo se publican al seleccionar Publicar cambios.
+Endringene følger neste klargjøring og eksport.	Changes will be included in the next preparation and export.	Los cambios se incluirán en la próxima preparación y exportación.
+Areal og detaljer	Area and details	Superficie y detalles
+Salgsstatus og merking	Sales status and labels	Estado de venta y etiquetas
+Møblert	Furnished	Amueblado
+Maks 6000 tegn for fasiliteter.	Maximum 6000 characters for amenities.	Máximo 6000 caracteres para servicios.
+Lagre og forhåndsvis	Save and preview	Guardar y previsualizar
+Lagret på server	Saved on server	Guardado en el servidor
+Publisert bolig	Published property	Vivienda publicada
+Pris ikke registrert	Price not registered	Precio no registrado
+Søker …	Searching …	Buscando …
+Adresse / område	Address / area	Dirección / zona
+Nærmeste adresse hentet fra kartposisjon.	Nearest address retrieved from map location.	Dirección más cercana obtenida de la posición en el mapa.
+Adresseopplysninger hentet fra søket.	Address information retrieved from search.	Datos de dirección obtenidos de la búsqueda.
+Ingen adresse funnet. Kartposisjonen er beholdt. Registrer adressen manuelt.	No address found. Map location is preserved. Enter the address manually.	No se encontró ninguna dirección. Se conserva la posición en el mapa. Introduzca la dirección manualmente.
+Henter nærmeste adresse …	Finding nearest address …	Buscando la dirección más cercana …
+Utleie (ikke publiserbar)	Rental (cannot be published)	Alquiler (no publicable)
+Klargjort for eksport	Prepared for export	Preparado para exportar
+Den siste klargjorte versjonen er med i lokal XML. Kladdendringer må klargjøres på nytt.	The last prepared version is included in local XML. Draft changes must be prepared again.	La última versión preparada está incluida en el XML local. Los cambios del borrador deben prepararse de nuevo.
+Oppdater klargjort annonse	Update prepared listing	Actualizar anuncio preparado
+Klargjør for publisering	Prepare for publication	Preparar para publicar
+Rediger boliginformasjon	Edit property information	Editar información de la vivienda
+Høydepunkter på valgt språk (ett per linje)	Highlights in selected language (one per line)	Destacados en el idioma seleccionado (uno por línea)
+Status og merking	Status and labels	Estado y etiquetas
+Rediger boligbeskrivelse	Edit property description	Editar descripción de la vivienda
+Rediger høydepunkter	Edit highlights	Editar destacados
+Tilbake til annonser	Back to listings	Volver a los anuncios
+Rediger boligannonse	Edit property listing	Editar anuncio de vivienda
+Ulagrede bolig­endringer	Unsaved property changes	Cambios de vivienda sin guardar
+Klargjort lokalt · Server ikke kontrollert	Prepared locally · Server not checked	Preparado localmente · Servidor no comprobado
+Lukk redigeringsdialogen først.	Close the editing dialog first.	Cierre primero el diálogo de edición.
+Vent til kladden er lagret.	Wait until the draft is saved.	Espere a que se guarde el borrador.
+Lagre utkast eller velg Forkast før du bytter arbeidsområde.	Save the draft or choose Discard before switching workspace.	Guarde el borrador o seleccione Descartar antes de cambiar de área de trabajo.
+Oversett høydepunktene til nytt originalspråk først.	Translate the highlights into the new source language first.	Traduzca primero los destacados al nuevo idioma de origen.
+Fullfør pågående oversettelse eller lagring.	Finish the current translation or save operation.	Complete la traducción o guardado en curso.
+Vent til adresseoppslaget er ferdig.	Wait for the address lookup to finish.	Espere a que termine la búsqueda de dirección.
+Utkastets status kan ikke bekreftes. Åpne annonsen på nytt.	The draft status cannot be confirmed. Reopen the listing.	No se puede confirmar el estado del borrador. Vuelva a abrir el anuncio.
+Forrige lagring er ikke bekreftet. Åpne utkastet på nytt før det forkastes.	The previous save is not confirmed. Reopen the draft before discarding it.	El guardado anterior no está confirmado. Vuelva a abrir el borrador antes de descartarlo.
+Forkaste endringene og lukke editoren? Publisert bolig beholdes.	Discard changes and close the editor? The published property is preserved.	¿Descartar los cambios y cerrar el editor? Se conserva la vivienda publicada.
+Forkaste og slette dette upubliserte utkastet permanent? Handlingen kan ikke angres.	Discard and permanently delete this unpublished draft? This cannot be undone.	¿Descartar y eliminar permanentemente este borrador no publicado? Esta acción no se puede deshacer.
+Forkaste denne nye annonsen uten å lagre?	Discard this new listing without saving?	¿Descartar este nuevo anuncio sin guardar?
+Slett utkast	Delete draft	Eliminar borrador
+Lagre utkast og legg til minst ett boligfoto før publisering.	Save the draft and add at least one property photo before publishing.	Guarde el borrador y añada al menos una foto de la vivienda antes de publicar.
+Ingen treff. Prøv en mer presis adresse eller velg i kartet.	No results. Try a more precise address or select on the map.	Sin resultados. Pruebe una dirección más precisa o seleccione en el mapa.
+Økonomi	Financial details	Datos económicos
+Byggeår	Year built	Año de construcción
+Kjøkken	Kitchen	Cocina
+Nøkkelferdig	Key-ready	Llave en mano
+Måneder til levering	Months until delivery	Meses hasta la entrega
+Kystområde	Coastal area	Zona costera
+Område	Area	Zona
+Avstand til strand	Distance to beach	Distancia a la playa
+Avstand til flyplass (m)	Distance to airport (m)	Distancia al aeropuerto (m)
+Avstand til golf (m)	Distance to golf (m)	Distancia al golf (m)
+Avstand til tjenester (m)	Distance to amenities (m)	Distancia a servicios (m)
+Ekstern bolig-ID	External property ID	ID externo de vivienda
+Referanse fra kilde	Source reference	Referencia de origen
+Prosjektreferanse fra kilde	Source development reference	Referencia de promoción de origen
+Leverandørens oppdateringstidspunkt	Supplier update time	Fecha de actualización del proveedor
+Leverandørens annonseadresse	Supplier listing URL	URL del anuncio del proveedor
+Intern bolig-ID	Internal property ID	ID interno de vivienda
+Feil registrert	Error recorded	Error registrado
+Ikke knyttet til et prosjekt.	Not linked to a development.	No está vinculado a una promoción.
+Oppføringstype	Record type	Tipo de registro
+Vis på nettstedet	Show on website	Mostrar en el sitio web
+Selvstendig bolig	Standalone property	Vivienda independiente
+Tilhører eksisterende prosjekt	Belongs to existing development	Pertenece a una promoción existente
+Bruk leverandørens prosjekttilknytning	Use supplier's development association	Usar la vinculación a la promoción del proveedor
+Velg prosjekt eller oppgi prosjektnavn.	Select a development or enter its name.	Seleccione una promoción o indique su nombre.
+Ingen endringer.	No changes.	Sin cambios.
+Registrerte oppføringer	Registered records	Registros inscritos
+Til salgs (oppføringer)	For sale (records)	En venta (registros)
+Vis utvalg	Show selection	Mostrar selección
+Ingen boliger i serverregisteret	No properties in the server register	No hay viviendas en el registro del servidor
+Mulig duplikat i importkø	Possible duplicate in import queue	Posible duplicado en la cola de importación
+Godkjent – ikke publisert	Approved – not published	Aprobado; no publicado
+Publisering ikke bekreftet	Publication not confirmed	Publicación no confirmada
+Ingen validert XML-feed er tilgjengelig.	No validated XML feed is available.	No hay ningún feed XML validado disponible.
+Ingen XML-feed er aktivert.	No XML feed is enabled.	No hay ningún feed XML activado.
+Ingen XML-feed er konfigurert.	No XML feed is configured.	No hay ningún feed XML configurado.
+Ny	New	Nuevo
+Nåværende pris	Current price	Precio actual
+Ingen automatisk sletting eller statusendring.	No automatic deletion or status change.	Sin eliminación ni cambio de estado automático.
+Skjul bolig	Hide property	Ocultar vivienda
+Vis bolig igjen	Show property again	Volver a mostrar vivienda
+Prisforskjellen vises for kontroll.	The price difference is shown for review.	La diferencia de precio se muestra para revisión.
+I kø	Queued	En cola
+Mangler i feed	Missing from feed	Falta en el feed
+Eiendomsregister: oppdaterer fra webhotellet	Property register: refreshing from web host	Registro inmobiliario: actualizando desde el alojamiento
+Slett valgte	Delete selected	Eliminar selección
+Slett bolig	Delete property	Eliminar vivienda
+En publisering pågår.	A publication is in progress.	Hay una publicación en curso.
+Handlingen støttes ikke i dette registeret.	The action is not supported in this register.	La acción no está admitida en este registro.
+Ubekreftet fravær kan ikke endre salgsstatus.	Unconfirmed absence cannot change sales status.	La ausencia no confirmada no puede cambiar el estado de venta.
+Leverandører administreres under Innkommende feeder.	Suppliers are managed under Incoming feeds.	Los proveedores se gestionan en Feeds entrantes.
+Oppdater visning	Refresh view	Actualizar vista
+Oppdater register	Refresh register	Actualizar registro
+Eiendomsregister: ikke tilkoblet	Property register: not connected	Registro inmobiliario: no conectado
+Registerrekkefølge	Register order	Orden del registro
+Køstatus ikke bekreftet – hent leverandørdata.	Queue status not confirmed – retrieve supplier data.	Estado de la cola sin confirmar; obtenga los datos del proveedor.
+Ingen ubehandlede eiendommer	No unprocessed properties	No hay propiedades pendientes de procesar
+Køtype	Queue type	Tipo de cola
+Ny pris	New price	Nuevo precio
+Velg kvalifiserte boliger fra én leverandør om gangen.	Select eligible properties from one supplier at a time.	Seleccione viviendas aptas de un proveedor cada vez.
+Ingen aktive leverandører.	No active suppliers.	No hay proveedores activos.
+Innhenting bestilt · behandles på serveren.	Retrieval requested · processed on the server.	Recuperación solicitada · se procesa en el servidor.
+Endre status	Change status	Cambiar estado
+Registerstatus kunne ikke bekreftes.	Register status could not be confirmed.	No se pudo confirmar el estado del registro.
+Historikk kunne ikke bekreftes.	History could not be confirmed.	No se pudo confirmar el historial.
+Adresse endret – ikke lagret	Address changed – not saved	Dirección modificada; sin guardar
+Henter leverandørfeed ved behov.	Retrieves supplier feed on demand.	Recupera el feed del proveedor cuando se solicita.
+Mens prosjektet er åpent i WSET.	While the project is open in WSET.	Mientras el proyecto esté abierto en WSET.
+Automatisk på server	Automatic on server	Automático en el servidor
+Uavhengig av PC-en; krever serverworker.	Independent of the PC; requires a server worker.	Independiente del PC; requiere un proceso en el servidor.
+Navn på kilde	Source name	Nombre de la fuente
+Kunne ikke lagre – endringene er beholdt.	Could not save – changes are preserved.	No se pudo guardar; se conservan los cambios.
+Lagringsstatus ikke bekreftet	Save status not confirmed	Estado de guardado no confirmado
+Koble til Property Service for å administrere leverandører. Serverdata er ikke bekreftet.	Connect to Property Service to manage suppliers. Server data is not confirmed.	Conéctese a Property Service para gestionar proveedores. Los datos del servidor no están confirmados.
+Koble til Property Service før du endrer serverinnstillinger.	Connect to Property Service before changing server settings.	Conéctese a Property Service antes de cambiar la configuración del servidor.
+Leverandøren kan ikke konfigureres. Kontroller serverdata.	The supplier cannot be configured. Check server data.	No se puede configurar el proveedor. Compruebe los datos del servidor.
+Oppgi HTTPS-adresse til leverandøren.	Enter the supplier's HTTPS address.	Introduzca la dirección HTTPS del proveedor.
+Feedadressen kan ikke være tom.	The feed address cannot be empty.	La dirección del feed no puede estar vacía.
+Konfigurer leverandøren først.	Configure the supplier first.	Configure primero el proveedor.
+Prisinnstillingen er ikke kontrollert.	The price setting has not been verified.	La configuración del precio no se ha verificado.
+Lagret, men kunne ikke hente oppdatert serverstatus.	Saved, but could not retrieve updated server status.	Guardado, pero no se pudo obtener el estado actualizado del servidor.
+Oppgrader Property Service til v0.4.9 for å vise lagret adresse.	Upgrade Property Service to v0.4.9 to view the saved address.	Actualice Property Service a v0.4.9 para ver la dirección guardada.
+Feedinnstillingene er endret. Åpne siden på nytt.	Feed settings have changed. Reopen the page.	La configuración del feed ha cambiado. Vuelva a abrir la página.
+Resultat: Status ikke bekreftet	Result: status not confirmed	Resultado: estado no confirmado
+Status ikke bekreftet	Status not confirmed	Estado no confirmado
+Pris på forespørsel	Price on request	Precio a consultar
+Erstatte utdaterte oversettelser, også manuelt redigerte?	Replace outdated translations, including manually edited ones?	¿Sustituir traducciones desactualizadas, incluidas las editadas manualmente?
+Erstatte eksisterende oversettelser på alle aktive målspråk?	Replace existing translations in all active target languages?	¿Sustituir las traducciones existentes en todos los idiomas de destino activos?
+Publiser valgte pakker til Furniture-databasen. DEMO utelates. Hele den lokale arbeidskopien synkroniseres etter bekreftelse.	Publish selected packages to the Furniture database. DEMO is excluded. The entire local working copy is synchronised after confirmation.	Publique los paquetes seleccionados en la base de datos Furniture. Se excluyen los DEMO. La copia de trabajo local completa se sincroniza tras la confirmación.
+Velg én, flere eller alle publiserte pakker. Andre pakker på serveren blir ikke slettet.	Select one, several or all published packages. Other packages on the server will not be deleted.	Seleccione uno, varios o todos los paquetes publicados. Los demás paquetes del servidor no se eliminarán.
+Publiser valgte til database	Publish selected to database	Publicar selección en base de datos
+Klargjør valgte pakker i FTP	Prepare selected packages in FTP	Preparar paquetes seleccionados en FTP
+Maksimalt 80 galleribilder per møbelpakke.	Maximum 80 gallery images per furniture package.	Máximo 80 imágenes de galería por paquete de muebles.
+Velg et gyldig bilde fra mediebiblioteket.	Select a valid image from the media library.	Seleccione una imagen válida de la biblioteca multimedia.
+Ny møbelpakke	New furniture package	Nuevo paquete de muebles
+Rediger møbelpakke	Edit furniture package	Editar paquete de muebles
+Velg leverandør	Select supplier	Seleccionar proveedor
+Kontaktperson / rådgiver	Contact person / advisor	Persona de contacto / asesor
+Høydepunkter · ett per linje	Highlights · one per line	Destacados · uno por línea
+Rediger leverandør	Edit supplier	Editar proveedor
+Logo fra mediebibliotek	Logo from media library	Logotipo de la biblioteca multimedia
+Velg en leverandør under Grunnopplysninger.	Select a supplier under Basic information.	Seleccione un proveedor en Información básica.
+Registrer først en leverandør under Leverandører.	Register a supplier under Suppliers first.	Registre primero un proveedor en Proveedores.
+Importfilen må være mindre enn 1,5 MB.	The import file must be smaller than 1.5 MB.	El archivo de importación debe tener menos de 1,5 MB.
+Importleseren er ikke tilgjengelig.	The import reader is unavailable.	El lector de importación no está disponible.
+Filen inneholder ingen møbelpakker.	The file contains no furniture packages.	El archivo no contiene paquetes de muebles.
+Kilde-ID må bestå av små bokstaver, tall, punktum, understrek eller bindestrek.	Source ID must contain lowercase letters, digits, periods, underscores or hyphens.	El ID de origen debe contener minúsculas, números, puntos, guiones bajos o guiones.
+Velg et gyldig produktbilde fra mediebiblioteket.	Select a valid product image from the media library.	Seleccione una imagen de producto válida de la biblioteca multimedia.
+Importer møbelfeed	Import furniture feed	Importar feed de muebles
+Kopier møbelpakke	Copy furniture package	Copiar paquete de muebles
+Arkiver møbelpakke	Archive furniture package	Archivar paquete de muebles
+Publisert versjon beholdes uendret frem til ny distribusjon.	The published version remains unchanged until the next distribution.	La versión publicada permanece intacta hasta la próxima distribución.
+Privat arbeidsversjon. Distribuer fra Annonser etter lagring.	Private working version. Distribute from Listings after saving.	Versión de trabajo privada. Distribuya desde Anuncios después de guardar.
+Pris ikke oppgitt	Price not specified	Precio no indicado
+Rådgiver-ID	Advisor ID	ID del asesor
+Visningsrekkefølge	Display order	Orden de visualización
+Spørsmål	Question	Pregunta
++ Spørsmål	+ Question	+ Pregunta
+På forespørsel	On request	A consultar
+Velg / opprett leverandør	Select / create supplier	Seleccionar / crear proveedor
+Gyldig fra	Valid from	Válido desde
+Opprett møbelpakke	Create furniture package	Crear paquete de muebles
+Administrer bilder	Manage images	Gestionar imágenes
+Rediger pakkeopplysninger	Edit package details	Editar datos del paquete
+Kunne ikke lese bilde.	Could not read image.	No se pudo leer la imagen.
+Velg JPEG, PNG, WebP eller AVIF (maks 15 MB per bilde).	Choose JPEG, PNG, WebP or AVIF (max 15 MB per image).	Seleccione JPEG, PNG, WebP o AVIF (máx. 15 MB por imagen).
+Maks 81 galleribilder og 80 MB bilder per pakke.	Max 81 gallery images and 80 MB of images per package.	Máximo 81 imágenes de galería y 80 MB de imágenes por paquete.
+Lagringsutfallet er ukjent. Oppdater registeret.	The save outcome is unknown. Refresh the register.	Se desconoce el resultado del guardado. Actualice el registro.
+Arbeidsversjonen er lagret i databasen. Distribuer fra Annonser når pakken er klar.	The working version is saved in the database. Distribute from Listings when the package is ready.	La versión de trabajo está guardada en la base de datos. Distribuya desde Anuncios cuando el paquete esté listo.
+Møbelpakken er publisert i databasen.	The furniture package is published in the database.	El paquete de muebles está publicado en la base de datos.
+Forkast ulagrede endringer? Publisert pakke og lagret arbeidsversjon beholdes.	Discard unsaved changes? The published package and saved working version are preserved.	¿Descartar los cambios sin guardar? Se conservan el paquete publicado y la versión de trabajo guardada.
+Forkast den nye møbelpakken?	Discard the new furniture package?	¿Descartar el nuevo paquete de muebles?
+Sletting kunne ikke bekreftes. Oppdater registeret.	Deletion could not be confirmed. Refresh the register.	No se pudo confirmar la eliminación. Actualice el registro.
+Ordinær bolig	Regular property	Vivienda ordinaria
+Rediger utleiebolig	Edit rental property	Editar vivienda de alquiler
+Rediger boligopplysninger	Edit property details	Editar datos de la vivienda
+Rediger leiepris	Edit rental price	Editar precio de alquiler
+Velg JPG, PNG, WEBP eller AVIF (maks 15 MB per bilde).	Choose JPG, PNG, WEBP or AVIF (max 15 MB per image).	Seleccione JPG, PNG, WEBP o AVIF (máx. 15 MB por imagen).
+Maks 51 bilder og 80 MB bilder per bolig.	Max 51 images and 80 MB of images per property.	Máximo 51 imágenes y 80 MB de imágenes por vivienda.
+Arbeidsversjonen er lagret i databasen. Fullfør den før distribusjon.	The working version is saved in the database. Complete it before distribution.	La versión de trabajo está guardada en la base de datos. Complétela antes de distribuir.
+Forkast ulagrede endringer? Publisert bolig og lagret arbeidsversjon beholdes.	Discard unsaved changes? The published property and saved working version are preserved.	¿Descartar los cambios sin guardar? Se conservan la vivienda publicada y la versión de trabajo guardada.
+Sletting kunne ikke bekreftes. Oppdater registeret før ny handling.	Deletion could not be confirmed. Refresh the register before taking another action.	No se pudo confirmar la eliminación. Actualice el registro antes de otra acción.
+Møbelpakkedetaljer	Furniture package details	Detalles del paquete de muebles
+Utleieboligdetaljer	Rental property details	Detalles de la vivienda de alquiler
+Klar til publisering	Ready to publish	Listo para publicar
+Møbelpakke	Furniture package	Paquete de muebles
+Registeret kunne ikke leses.	The register could not be read.	No se pudo leer el registro.
+Oversett alle språk	Translate all languages	Traducir todos los idiomas
+Alle møbelpakker	All furniture packages	Todos los paquetes de muebles
+Alle utleieboliger	All rental properties	Todas las viviendas de alquiler
+Ingen publiserte møbelpakker i serverregisteret	No published furniture packages in the server register	No hay paquetes de muebles publicados en el registro del servidor
+Ingen upubliserte møbelpakker i serverregisteret	No unpublished furniture packages in the server register	No hay paquetes de muebles sin publicar en el registro del servidor
+Ingen publiserte utleieboliger i serverregisteret	No published rental properties in the server register	No hay viviendas de alquiler publicadas en el registro del servidor
+Ingen upubliserte utleieboliger i serverregisteret	No unpublished rental properties in the server register	No hay viviendas de alquiler sin publicar en el registro del servidor
+Søk referanse, navn eller leverandør	Search reference, name or supplier	Buscar referencia, nombre o proveedor
+Søk referanse, navn eller sted	Search reference, name or location	Buscar referencia, nombre o lugar
+Kontrollerer register …	Checking register …	Comprobando el registro …
+Endringer venter	Changes pending	Cambios pendientes
+Ingen leveringsinformasjon.	No delivery information.	Sin información de entrega.
+Levering inkludert:	Delivery included:	Entrega incluida:
+‹ Forrige	‹ Previous	‹ Anterior
+Om pakken	About the package	Sobre el paquete
+Husregler	House rules	Normas de la casa
+Pris per natt	Price per night	Precio por noche
+Komplett	Complete	Completo
+Boligtyper (én kode per linje)	Property types (one code per line)	Tipos de vivienda (un código por línea)
+Eiendomsreferanser (én per linje)	Property references (one per line)	Referencias inmobiliarias (una por línea)
+Vælg	Select	Seleccionar
+Standard (nettstedets oppsett)	Default (website configuration)	Predeterminado (configuración del sitio)
+Originalteksten er endret	The source text has changed	El texto original ha cambiado
+Eksisterende	Existing	Existente
+Utdatert	Outdated	Desactualizado
+Åpne boligen på nytt.	Reopen the property.	Vuelva a abrir la vivienda.
+Gyldig pris og valuta kreves.	A valid price and currency are required.	Se requiere un precio y una moneda válidos.
+Bilder på publiserte boliger er skrivebeskyttet i denne tjenesten.	Images of published properties are read-only in this service.	Las imágenes de viviendas publicadas son de solo lectura en este servicio.
+Meglertildeling støttes ikke for denne boligen.	Agent assignment is not supported for this property.	No se admite la asignación de agentes para esta vivienda.
+Ugyldig forhåndsvisning	Invalid preview	Vista previa no válida
+Utkastregisteret er endret. Oppdater registeret.	The draft register has changed. Refresh the register.	El registro de borradores ha cambiado. Actualice el registro.
+Utkastet må åpnes på nytt.	The draft must be reopened.	Debe volver a abrirse el borrador.
+Publisert bolig kan ikke lagres som et isolert utkast med denne tjenesteversjonen. Ingen endringer er skrevet.	A published property cannot be saved as an isolated draft with this service version. No changes were written.	Una vivienda publicada no puede guardarse como borrador aislado con esta versión del servicio. No se ha escrito ningún cambio.
+Property Service støtter ikke meglertildeling. Ingen endringer er skrevet.	Property Service does not support agent assignment. No changes were written.	Property Service no admite la asignación de agentes. No se ha escrito ningún cambio.
+Kun salgsannonser støttes.	Only sales listings are supported.	Solo se admiten anuncios de venta.
+Forrige lagring er ikke bekreftet. Åpne utkastet på nytt før ytterligere endringer.	The previous save is not confirmed. Reopen the draft before further changes.	El guardado anterior no está confirmado. Vuelva a abrir el borrador antes de realizar más cambios.
+Lagre utkastet først.	Save the draft first.	Guarde primero el borrador.
+Kun upubliserte utkast kan forkastes. Åpne utkastet på nytt.	Only unpublished drafts can be discarded. Reopen the draft.	Solo se pueden descartar borradores no publicados. Vuelva a abrir el borrador.
+Slettingen er ikke bekreftet.	Deletion is not confirmed.	La eliminación no está confirmada.
+Redigering av publiserte egne boliger er midlertidig sperret: Property Service mangler separat arbeidsversjon. Ingen endringer er gjort.	Editing published own listings is temporarily blocked: Property Service lacks a separate working version. No changes were made.	La edición de anuncios propios publicados está bloqueada temporalmente: Property Service no dispone de una versión de trabajo separada. No se han realizado cambios.
+Boligen er endret. Oppdater registeret.	The property has changed. Refresh the register.	La vivienda ha cambiado. Actualice el registro.
+Åpne og hent boligdetaljer først.	Open and retrieve property details first.	Abra y obtenga primero los detalles de la vivienda.
+Køstatus gjelder feil kategori.	Queue status belongs to the wrong category.	El estado de la cola corresponde a una categoría incorrecta.
+Importkøen gjelder feil kategori.	The import queue belongs to the wrong category.	La cola de importación corresponde a una categoría incorrecta.
+Kildedata er endret. Oppdater køen.	Source data has changed. Refresh the queue.	Los datos de origen han cambiado. Actualice la cola.
+Importkøen er endret. Oppdater køen.	The import queue has changed. Refresh the queue.	La cola de importación ha cambiado. Actualice la cola.
+Serverens utvalg avviker. Oppdater køen.	The server selection differs. Refresh the queue.	La selección del servidor es diferente. Actualice la cola.
+Publiseringsplanen tilhører en annen kategori.	The publication plan belongs to another category.	El plan de publicación pertenece a otra categoría.
+Prosjekt eller kategori endret. Planen beholdes på serveren.	Project or category changed. The plan is retained on the server.	El proyecto o la categoría ha cambiado. El plan se conserva en el servidor.
+Utvalget er foreldet. Oppdater køen.	The selection is outdated. Refresh the queue.	La selección está desactualizada. Actualice la cola.
+Publiseringsplanen avviker fra godkjent utvalg.	The publication plan differs from the approved selection.	El plan de publicación difiere de la selección aprobada.
+Publisering ikke bekreftet. Kontroller og gjenoppta samme plan.	Publication not confirmed. Check and resume the same plan.	Publicación no confirmada. Compruebe y reanude el mismo plan.
+Ubekreftet fravær kan ikke behandles automatisk.	Unconfirmed absence cannot be processed automatically.	La ausencia no confirmada no puede procesarse automáticamente.
+Duplikat må avklares.	The duplicate must be resolved.	Debe resolverse el duplicado.
+Slettingen er ikke bekreftet. Kontroller registeret.	Deletion is not confirmed. Check the register.	La eliminación no está confirmada. Compruebe el registro.
+Utleie · ikke i salgskatalog	Rental · not in sales catalogue	Alquiler · no está en el catálogo de ventas
+Sist lest	Last read	Última lectura
+Ingen beskrivelse. Klikk på blyanten for å legge til tekst.	No description. Click the pencil to add text.	Sin descripción. Haga clic en el lápiz para añadir texto.
+Ingen beskrivelse på valgt språk.	No description in the selected language.	No hay descripción en el idioma seleccionado.
+Ingen kort beskrivelse.	No short description.	Sin descripción breve.
+Ingen kort beskrivelse er registrert.	No short description has been registered.	No se ha registrado una descripción breve.
+Rediger Om pakken	Edit About the package	Editar Sobre el paquete
+Rediger tilvalg	Edit options	Editar opciones
+Rediger levering	Edit delivery	Editar entrega
+Rediger spørsmål og svar	Edit questions and answers	Editar preguntas y respuestas
+Rediger status og merking	Edit status and labels	Editar estado y etiquetas
+Rediger romgruppe	Edit room group	Editar grupo de habitaciones
+Romgruppe	Room group	Grupo de habitaciones
++ Romgruppe	+ Room group	+ Grupo de habitaciones
+Rediger fakta	Edit facts	Editar datos
+Rediger fasiliteter	Edit amenities	Editar servicios
+Rediger beliggenhet	Edit location	Editar ubicación
+Rediger husregler	Edit house rules	Editar normas de la casa
+Opprett utleiebolig	Create rental property	Crear vivienda de alquiler
+Forkaste ulagrede endringer i utleiejobben?	Discard unsaved changes in the rental task?	¿Descartar los cambios sin guardar de la tarea de alquiler?
+Ugyldig editorrespons.	Invalid editor response.	Respuesta del editor no válida.
+Fra-pris (EUR / natt)	Starting price (EUR / night)	Precio desde (EUR / noche)
+Vanlige fasiliteter	Common amenities	Servicios habituales
+natt	night	noche
+fra	from	desde
+soverom	bedrooms	dormitorios
+← Tilbake til publiserte møbelpakker	← Back to published furniture packages	← Volver a los paquetes de muebles publicados
+← Tilbake til publiserte utleieboliger	← Back to published rental properties	← Volver a las viviendas de alquiler publicadas
+← Tilbake til annonser	← Back to listings	← Volver a los anuncios
+Ingen beliggenhet oppgitt.	No location specified.	Ubicación no indicada.
+Ingen husregler.	No house rules.	Sin normas de la casa.
+Legg til egne boligbilder i boligredigeringen	Add your own property images in the property editor	Añada sus propias imágenes en el editor de viviendas
+Videoen kan ikke spilles av. Importer originalen på nytt for automatisk optimalisering.	The video cannot be played. Import the original again for automatic optimisation.	No se puede reproducir el vídeo. Vuelva a importar el original para optimizarlo automáticamente.

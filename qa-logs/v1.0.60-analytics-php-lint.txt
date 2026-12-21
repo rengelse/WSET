@@ -1,0 +1,10 @@
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/maintenance.php
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/core.php
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/bootstrap.php
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/storage.php
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/store.php
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/assistant.php
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/conversion.php
+No syntax errors detected in module-sdk/website-analytics/website/private/app/analytics/config.example.php
+No syntax errors detected in module-sdk/website-analytics/website/public/api/analytics/report.php
+No syntax errors detected in module-sdk/website-analytics/website/public/api/analytics/collect.php

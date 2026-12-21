@@ -1,0 +1,2 @@
+WSET v1.0.304 – UPDATE
+Kun over v1.0.303. Stopp WSET. Ta backup. Pakk ut UPDATE i programkatalogen (ikke prosjektmappen). Ingen filslettinger i denne versjonen. Verifiser SHA-256-manifestet. Ingen endring av MAL-12, database eller server. Testkandidat, ikke produksjonsgodkjent.

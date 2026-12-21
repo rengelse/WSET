@@ -1,0 +1,14 @@
+[
+  {
+    "file": "tests/account-redesign-v229.test.mjs",
+    "reason": "Existing account-bound PIN security policy: require authenticated revoke; test bridge, authenticated handler and reject legacy forget on enrollment. Account-bound PIN component tests remain unchanged."
+  },
+  {
+    "file": "tests/topbar-refinement-v228.test.mjs",
+    "reason": "Preserve additional existing licensed Password Vault entry and logout cache clearing; assert reset ordering at actual call site, not adjacency of obsolete statements."
+  },
+  {
+    "file": "tests/separated-property-feeds-v252.test.mjs",
+    "reason": "F05/F21/F33: verify actual delegated save policy before mutation, and apply handler separately; no production change."
+  }
+]

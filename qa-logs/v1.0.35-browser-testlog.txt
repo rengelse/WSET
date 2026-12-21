@@ -1,0 +1,1 @@
+PASS: image selection, cancel, slideshow, MP4/WebM real frame extraction, filter, selected video player, four widths, import selection, clear, undo, gallery add, logo picker; real core commands, simulated IPC and transport.

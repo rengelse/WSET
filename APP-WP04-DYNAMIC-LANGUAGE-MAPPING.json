@@ -1,0 +1,234 @@
+{
+  "analytics.markerDays": [
+    "{count} dager før / etter",
+    "{count} days before / after",
+    "{count} días antes / después",
+    ".wa-dashboard,.wa-marker-form",
+    {
+      "count": "count"
+    }
+  ],
+  "analytics.markerDelete": [
+    "Vil du slette markøren «{name}»? Analysedata beholdes.",
+    "Delete the marker “{name}”? Analytics data is preserved.",
+    "¿Eliminar el marcador «{name}»? Se conservan los datos de análisis.",
+    ".wa-dashboard,.wa-modal",
+    {
+      "name": "raw"
+    }
+  ],
+  "analytics.markerTiming": [
+    "{date} · {count} dager før / etter",
+    "{date} · {count} days before / after",
+    "{date} · {count} días antes / después",
+    ".wa-foot",
+    {
+      "date": "raw",
+      "count": "count"
+    }
+  ],
+  "analytics.markerTimingNote": [
+    "{date} · {count} dager før / etter · {description}",
+    "{date} · {count} days before / after · {description}",
+    "{date} · {count} días antes / después · {description}",
+    ".wa-foot",
+    {
+      "date": "raw",
+      "count": "count",
+      "description": "raw"
+    }
+  ],
+  "analytics.top30": [
+    "Topp 30 av {count}",
+    "Top 30 of {count}",
+    "30 primeros de {count}",
+    ".wa-foot",
+    {
+      "count": "count"
+    }
+  ],
+  "analytics.mapLocations": [
+    "{mode} · {done} av {total} områder kartfestet. Omtrentlige områdeposisjoner, ikke boligadresser.",
+    "{mode} · {done} of {total} areas mapped. Approximate area locations, not property addresses.",
+    "{mode} · {done} de {total} zonas ubicadas en el mapa. Ubicaciones aproximadas de zonas, no direcciones de propiedades.",
+    ".wa-foot",
+    {
+      "mode": "label",
+      "done": "count",
+      "total": "count"
+    }
+  ],
+  "analytics.areaMeasurements": [
+    "{period} · Separate målinger. Områdesider identifiseres fra prosjektets sidehierarki. Historiske områder uten sikker geografisk kobling beholdes i tabellen.",
+    "{period} · Separate measurements. Area pages are identified from the project page hierarchy. Historical areas without a reliable geographic link remain in the table.",
+    "{period} · Mediciones separadas. Las páginas de zonas se identifican a partir de la jerarquía de páginas del proyecto. Las zonas históricas sin una vinculación geográfica fiable se conservan en la tabla.",
+    ".wa-foot",
+    {
+      "period": "raw"
+    }
+  ],
+  "analytics.searchCount": [
+    "{count} registrerte fritekstsøk. Personvernfiltrerte søk vises ikke som tekst. Andel av registrerte søkeord; treff totalt er summen av søkeresultater. Historisk dekning kan være ufullstendig.",
+    "{count} recorded free-text searches. Privacy-filtered searches are not displayed as text. Share of recorded search terms; total hits are the sum of search results. Historical coverage may be incomplete.",
+    "{count} búsquedas de texto libre registradas. Las búsquedas filtradas por privacidad no se muestran como texto. Proporción de términos de búsqueda registrados; el total de coincidencias es la suma de resultados. La cobertura histórica puede ser incompleta.",
+    ".wa-foot",
+    {
+      "count": "count"
+    }
+  ],
+  "analytics.searchPeriod": [
+    "{period} · Kun registrerte søk etter samtykke. Unike søk og kombinasjoner av filtre måles ikke.",
+    "{period} · Only searches recorded after consent. Unique searches and filter combinations are not measured.",
+    "{period} · Solo búsquedas registradas tras el consentimiento. No se miden búsquedas únicas ni combinaciones de filtros.",
+    ".wa-foot",
+    {
+      "period": "raw"
+    }
+  ],
+  "analytics.propertyViews": [
+    "{count} boligvisninger · Andel innenfor hver kategori. Fordelingene er uavhengige.",
+    "{count} property views · Share within each category. Distributions are independent.",
+    "{count} visitas a propiedades · Proporción dentro de cada categoría. Las distribuciones son independientes.",
+    ".wa-foot",
+    {
+      "count": "count"
+    }
+  ],
+  "analytics.assistantPeriod": [
+    "{period} · Samtykkebaserte hendelser, ikke unike personer. Ingen rå samtaletekst. Sammenligning teller inkluderte boligobjekter, ikke unike sammenligningsøkter.",
+    "{period} · Consent-based events, not unique people. No raw conversation text. Comparison counts included properties, not unique comparison sessions.",
+    "{period} · Eventos basados en consentimiento, no personas únicas. No se incluye el texto original de las conversaciones. La comparación cuenta las propiedades incluidas, no sesiones únicas de comparación.",
+    ".wa-foot",
+    {
+      "period": "raw"
+    }
+  ],
+  "analytics.furnitureEnquiries": [
+    "{state} · Bekreftede møbelhenvendelser: {count}",
+    "{state} · Confirmed furniture enquiries: {count}",
+    "{state} · Consultas de muebles confirmadas: {count}",
+    ".wa-foot",
+    {
+      "state": "label",
+      "count": "raw"
+    }
+  ],
+  "analytics.furniturePeriod": [
+    "{period} · Tilbudsklikk er ikke bekreftede forespørsler. Karusellvisning alene teller ikke som åpning. Samtykkebaserte hendelser, ikke unike personer.",
+    "{period} · Quote clicks are not confirmed enquiries. Carousel views alone do not count as opens. Consent-based events, not unique people.",
+    "{period} · Los clics en presupuestos no son consultas confirmadas. Ver un carrusel no equivale a abrirlo. Eventos basados en consentimiento, no personas únicas.",
+    ".wa-foot",
+    {
+      "period": "raw"
+    }
+  ],
+  "analytics.confirmedProperty": [
+    "Bekreftede boligforespørsler ({count})",
+    "Confirmed property enquiries ({count})",
+    "Consultas inmobiliarias confirmadas ({count})",
+    ".wa-chart-head",
+    {
+      "count": "count"
+    }
+  ],
+  "analytics.sessionSubmission": [
+    "Økter med innsending: {count}",
+    "Sessions with submission: {count}",
+    "Sesiones con envío: {count}",
+    ".wa-usage-values",
+    {
+      "count": "raw"
+    }
+  ],
+  "analytics.eligibleSessions": [
+    "Kvalifiserte økter: {count}",
+    "Eligible sessions: {count}",
+    "Sesiones aptas: {count}",
+    ".wa-usage-values",
+    {
+      "count": "raw"
+    }
+  ],
+  "analytics.conversionPeriod": [
+    "{period} · Kontaktklikk er kontaktforsøk, ikke bekreftede henvendelser. SMTP-aksept er ikke bekreftet levering. Samtykkebaserte hendelser, ikke unike personer.",
+    "{period} · Contact clicks are contact attempts, not confirmed enquiries. SMTP acceptance is not confirmed delivery. Consent-based events, not unique people.",
+    "{period} · Los clics de contacto son intentos de contacto, no consultas confirmadas. La aceptación SMTP no confirma la entrega. Eventos basados en consentimiento, no personas únicas.",
+    ".wa-foot",
+    {
+      "period": "raw"
+    }
+  ],
+  "editor.teamPortrait": [
+    "Dette portrettet tilhører kun {name}, ikke hele teamseksjonen.",
+    "This portrait belongs only to {name}, not the entire team section.",
+    "Este retrato pertenece solo a {name}, no a toda la sección del equipo.",
+    ".team-portrait-panel",
+    {
+      "name": "raw"
+    }
+  ],
+  "editor.languageCount": [
+    "{done} / {total} oversettelser",
+    "{done} / {total} translations",
+    "{done} / {total} traducciones",
+    ".language-progress",
+    {
+      "done": "count",
+      "total": "count"
+    }
+  ],
+  "editor.languageHeading": [
+    "SPRÅK · {name}",
+    "LANGUAGE · {name}",
+    "IDIOMA · {name}",
+    ".group-head",
+    {
+      "name": "raw"
+    }
+  ],
+  "editor.pageSections": [
+    "Seksjoner på {name}",
+    "Sections on {name}",
+    "Secciones de {name}",
+    ".sidebar-sections",
+    {
+      "name": "raw"
+    }
+  ],
+  "overview.issueCount": [
+    "Vis alle {count} kontrollpunkter",
+    "Show all {count} checks",
+    "Mostrar las {count} comprobaciones",
+    ".ov-show-issues",
+    {
+      "count": "count"
+    }
+  ],
+  "module.servicesReview": [
+    "Konfigurerte tjenester som må vurderes: {services}",
+    "Configured services to review: {services}",
+    "Servicios configurados que deben revisarse: {services}",
+    ".mm-ws-group",
+    {
+      "services": "raw"
+    }
+  ],
+  "furniture.quantityLabel": [
+    "Antall {count}",
+    "Quantity {count}",
+    "Cantidad {count}",
+    "[data-item-quantity]",
+    {
+      "count": "count"
+    }
+  ],
+  "server.otherPropertyTasks": [
+    "Andre eiendomsoppgaver funnet: {tasks}. Avklar dem i Planlagte oppgaver.",
+    "Other property tasks found: {tasks}. Resolve them in Scheduled tasks.",
+    "Se encontraron otras tareas inmobiliarias: {tasks}. Resuélvalas en Tareas programadas.",
+    ".fm-db-error",
+    {
+      "tasks": "raw"
+    }
+  ]
+}

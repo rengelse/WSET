@@ -1,0 +1,2 @@
+Oppdatering fra WSET v1.0.304 til v1.0.305 (testkandidat).
+Lukk WSET, ta sikkerhetskopi av programmappe og legg UPDATE over eksisterende programfiler. Ingen filslettinger. Ikke overskriv prosjekt- eller kundedata. Ingen endringer på Alwaysdata, MariaDB, MAL-12 eller Property Service. Se recovery/V305/acceptance-matrix.md før produksjonsbruk.

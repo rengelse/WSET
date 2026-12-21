@@ -1,0 +1,172 @@
+TAP version 13
+# Subtest: all assigned projects appear before sync, but local and revoked projects do not
+ok 1 - all assigned projects appear before sync, but local and revoked projects do not
+  ---
+  duration_ms: 1.904077
+  type: 'test'
+  ...
+# Subtest: new version, failed sync and missing package retain local version without implying removal
+ok 2 - new version, failed sync and missing package retain local version without implying removal
+  ---
+  duration_ms: 0.441082
+  type: 'test'
+  ...
+# Subtest: stale installed status without a visible local copy is pending
+ok 3 - stale installed status without a visible local copy is pending
+  ---
+  duration_ms: 0.195373
+  type: 'test'
+  ...
+# Subtest: version validation matches server contract
+ok 4 - version validation matches server contract
+  ---
+  duration_ms: 0.762514
+  type: 'test'
+  ...
+# Subtest: signed project chunks stream to disk, verify SHA-256, and remove incomplete files
+ok 5 - signed project chunks stream to disk, verify SHA-256, and remove incomplete files
+  ---
+  duration_ms: 107.810764
+  type: 'test'
+  ...
+# Subtest: employee content permission matrix and backend route separation
+ok 6 - employee content permission matrix and backend route separation
+  ---
+  duration_ms: 8.81824
+  type: 'test'
+  ...
+# Subtest: module permission matrix: assigned, configure, manage, analytics read independent
+ok 7 - module permission matrix: assigned, configure, manage, analytics read independent
+  ---
+  duration_ms: 6.822695
+  type: 'test'
+  ...
+# Subtest: project module configuration survives user changes and licence sync, including missing packages
+ok 8 - project module configuration survives user changes and licence sync, including missing packages
+  ---
+  duration_ms: 2.516535
+  type: 'test'
+  ...
+# Subtest: new manifest rights are opt-in and all old IDs preserved
+ok 9 - new manifest rights are opt-in and all old IDs preserved
+  ---
+  duration_ms: 0.317336
+  type: 'test'
+  ...
+# Subtest: ULS import preserves old rights and supports staff/admin differentiation
+ok 10 - ULS import preserves old rights and supports staff/admin differentiation # SKIP
+  ---
+  duration_ms: 0.182744
+  type: 'test'
+  ...
+# Subtest: Manager import preserves old rights and supports staff/admin differentiation
+ok 11 - Manager import preserves old rights and supports staff/admin differentiation # SKIP
+  ---
+  duration_ms: 0.107982
+  type: 'test'
+  ...
+# Subtest: clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+ok 12 - clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+  ---
+  duration_ms: 1.90706
+  type: 'test'
+  ...
+# Subtest: reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+ok 13 - reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+  ---
+  duration_ms: 0.763015
+  type: 'test'
+  ...
+# Subtest: actual manager uses the verified transport and refuses wrong profile
+ok 14 - actual manager uses the verified transport and refuses wrong profile
+  ---
+  duration_ms: 25.333945
+  type: 'test'
+  ...
+# Subtest: worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+ok 15 - worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+  ---
+  duration_ms: 1.517401
+  type: 'test'
+  ...
+# Subtest: no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+ok 16 - no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+  ---
+  duration_ms: 0.638678
+  type: 'test'
+  ...
+# Subtest: upgrade requires verified adapter and paused property tasks, but not unrelated cron tasks
+ok 17 - upgrade requires verified adapter and paused property tasks, but not unrelated cron tasks
+  ---
+  duration_ms: 0.495353
+  type: 'test'
+  ...
+# Subtest: pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.8
+ok 18 - pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.8
+  ---
+  duration_ms: 178.391322
+  type: 'test'
+  ...
+# Subtest: SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+ok 19 - SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+  ---
+  duration_ms: 7.882695
+  type: 'test'
+  ...
+# Subtest: clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+ok 20 - clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+  ---
+  duration_ms: 42.41849
+  type: 'test'
+  ...
+# Subtest: only explicit shareable profile fields, no credentials, identity or local paths
+ok 21 - only explicit shareable profile fields, no credentials, identity or local paths
+  ---
+  duration_ms: 1.841873
+  type: 'test'
+  ...
+# Subtest: validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+ok 22 - validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+  ---
+  duration_ms: 0.456105
+  type: 'test'
+  ...
+# Subtest: scope isolates account, license, service and project
+ok 23 - scope isolates account, license, service and project
+  ---
+  duration_ms: 0.914152
+  type: 'test'
+  ...
+# Subtest: local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+ok 24 - local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+  ---
+  duration_ms: 1.104567
+  type: 'test'
+  ...
+# Subtest: existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+ok 25 - existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+  ---
+  duration_ms: 14.663057
+  type: 'test'
+  ...
+# Subtest: dedicated managed client sends signed metadata action only, no configuration or supplied customer
+ok 26 - dedicated managed client sends signed metadata action only, no configuration or supplied customer
+  ---
+  duration_ms: 31.501487
+  type: 'test'
+  ...
+# Subtest: new IPC requires project admin and server management
+ok 27 - new IPC requires project admin and server management
+  ---
+  duration_ms: 1.108923
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 555.233582

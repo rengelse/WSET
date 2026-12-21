@@ -1,0 +1,34 @@
+PASS real-estate public ZIP and manifest hashes
+PASS real-estate private paths excluded
+PASS real-estate private ZIP
+PASS real-estate exported adapter
+PASS real-estate 11 exported locales
+PASS real-estate published service list
+PASS real-estate partial service question
+PASS real-estate contextual service follow-up
+PASS real-estate contact offers no submission
+PASS real-estate switch to English
+PASS real-estate English evidence
+PASS estate XML-derived fixture search
+PASS estate viewer selection controls follow-up
+PASS estate enquiry carries selected ID
+PASS estate enquiry carries selected reference
+PASS estate rejects unlisted viewer hint
+PASS estate original search numbering preserved
+private URL HTTP 200 redirect http://127.0.0.1:39737/app/assistant/snapshot/universal-runtime.json
+PASS real-estate private runtime not served
+PASS generic-business public ZIP and manifest hashes
+PASS generic-business private paths excluded
+PASS generic-business private ZIP
+PASS generic-business exported adapter
+PASS generic-business 11 exported locales
+PASS generic-business published service list
+PASS generic-business partial service question
+PASS generic-business contextual service follow-up
+PASS generic-business contact offers no submission
+PASS generic-business switch to English
+PASS generic-business English evidence
+PASS generic-business no real-estate fallback or browser adapter override
+private URL HTTP 200 redirect http://127.0.0.1:34623/app/assistant/snapshot/universal-runtime.json
+PASS generic-business private runtime not served
+31 exported-site acceptance checks passed

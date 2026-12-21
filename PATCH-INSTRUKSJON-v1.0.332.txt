@@ -1,0 +1,3 @@
+WSET v1.0.332 – Native MediaELX Integration & Feed Reliability
+UPDATE requires WSET v1.0.331. Close WSET, take backup, extract with overwrite. No files removed.
+Property Service v0.4.11 must be installed from v0.4.10, using Server Manager or the separate server ZIP. Pause relevant cron jobs, close WSET, wait for worker completion and take database backup. The server package checks the actual XML-M fixture before activating the candidate runtime. Resume existing jobs after verification. See RELEASE-v1.0.332.md.

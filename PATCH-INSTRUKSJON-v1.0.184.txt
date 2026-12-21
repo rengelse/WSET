@@ -1,0 +1,3 @@
+WSET v1.0.184 – Universal SEO Contract & Publication Integration
+Pakk ut komplett kildekode i egen mappe. Bygg som vanlig med npm install og npm run dist (Node-versjon iht. package.json).
+Ingen endring i eksisterende prosjektdata, Analytics, Security eller nettsidemal kreves. Ny SEO-kapabilitet er inaktiv uten en godkjent modul. Ikke endre produksjonsindeksering før korrekt domene og modul er konfigurert. Se UNIVERSAL-SEARCH-PUBLICATION-v1.0.184.md og RELEASE-v1.0.184.md.

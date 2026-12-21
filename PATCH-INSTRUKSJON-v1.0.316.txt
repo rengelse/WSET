@@ -1,0 +1,1 @@
+UPDATE v1.0.316 installeres over v1.0.315. Lukk WSET, ta backup og overskriv programfilene, eller bruk FULL SOURCE i ny mappe. Ingen filslettinger eller nye npm-avhengigheter. Property Service v0.4.8 og MAL-12 v1.0.96 beholdes. Ingen endring på Alwaysdata, database eller cron under installasjon. Se RELEASE-v1.0.316.md for oppsett av API-nøkkel og akseptansetest.

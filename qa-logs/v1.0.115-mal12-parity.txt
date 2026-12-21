@@ -1,0 +1,15 @@
+
+> wset-mediterranean-essence@1.0.41 verify:parity
+> node scripts/verify-wset-parity.mjs
+
+PASS: actual WSET template-library import, project creation, update eligibility and 26 reviewed hashes.
+Generated 108 static pages from project/website.json.
+Generated 108 static pages from project/website.json.
+PASS: 99 raw renders and 198 offline/structured shell checks.
+PASS: imported active locales and route count preserved.
+PASS: 198 real HTTP documents in project and gallery preview; header/footer link order identical.
+PASS: project preview CSS/JS and source access checks.
+PASS: 93 edited route/footer checks against actual WSET global publication transform; disabled routes return 404.
+PASS: 132 multilingual preview routes after real project save/reopen; four active website languages, one disabled, German default; no UI-language restriction. Translation completeness not certified.
+Gallery furniture assets: [["/furniture-packages.css",200],["/furniture-packages.js",200]]
+Integration checks complete. Astro/PHP/Electron/FTP are NOT verified.

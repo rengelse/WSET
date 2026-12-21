@@ -1,0 +1,2 @@
+WSET v1.0.319 – Shared Project Configuration Integration
+Krever v1.0.318 som grunnlag for UPDATE. Lukk WSET og sikkerhetskopier før utpakking. Pakk ut med overskriving i eksisterende kildekodemappe. Ingen filer skal slettes. Ingen endring av lisensserver, Property Service, database eller eksisterende prosjektfiler. Se RELEASE-v1.0.319.md. Kildekode, ikke Windows-installasjonsprogram.

@@ -1,0 +1,25 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+import {mkdtemp,rm,readFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {generateKeyPairSync} from 'node:crypto';
+import {applyLicensedActivation,readModuleChoices,writeModuleChoice} from '../designer/core/universal-module-deployment.mjs';
+const require=createRequire(import.meta.url);
+const {config,validateReleaseConfig}=require('../designer/core/release-license-config.cjs');
+const {createAccountPreferences}=require('../designer/core/account-preferences.cjs');
+test('fixed local and production releases use standard installer names and no end-user test server selector',async t=>{
+ const root=await mkdtemp(join(tmpdir(),'wset222-'));t.after(()=>rm(root,{recursive:true,force:true}));
+ const key=generateKeyPairSync('ed25519').publicKey.export({type:'spki',format:'der'}).toString('base64url');
+ const local=validateReleaseConfig({channel:'local',service:'http://127.0.0.1:8790',moduleTrust:{},offlineSigningKey:key});
+ const pref=createAccountPreferences(root,{isEncryptionAvailable:()=>true},()=>{},2,local);
+ assert.equal(local.channel,'local');assert.equal(local.testMode,false);assert.equal(pref.settings().service,'http://127.0.0.1:8790');assert.throws(()=>pref.setService('https://another.example'),/fastsatt/);
+ const production=createAccountPreferences(root,{isEncryptionAvailable:()=>true},()=>{},2,config);assert.equal(config.channel,'production');assert.equal(config.testMode,false);assert.equal(production.settings().service,'https://cbpms.alwaysdata.net');assert.throws(()=>production.setService(local.service),/fastsatt/);
+ assert.throws(()=>validateReleaseConfig({channel:'local',service:'http://192.168.1.1:8790',moduleTrust:{},offlineSigningKey:key}));
+ assert.throws(()=>validateReleaseConfig({channel:'production',service:local.service,moduleTrust:{},offlineSigningKey:key}));
+ assert.equal(validateReleaseConfig({channel:'production',service:'https://license.example',moduleTrust:{},offlineSigningKey:key}).testMode,false);
+ const build=require('../electron-builder.cjs');assert.equal(build.directories.output,'dist');assert.equal(build.win.artifactName,'WSET-Setup-${version}.${ext}');
+ const html=await readFile(new URL('../designer/ui/index.html',import.meta.url),'utf8'),main=await readFile(new URL('../designer/main.cjs',import.meta.url),'utf8');assert.doesNotMatch(html,/name="forceOnline"|id="wa-config-dialog"|id="wa-login-settings"/);assert.doesNotMatch(main,/input\?\.forceOnline/);assert.match(main,/const local=await offline\.login/);
+});
+test('local module choices persist but user sync never modifies project activation',async t=>{const root=await mkdtemp(join(tmpdir(),'wset222-mod-'));t.after(()=>rm(root,{recursive:true,force:true}));const file=join(root,'choices.json');const site={smartAssistant:{enabled:true,endpoint:'/keep'},websiteAnalytics:{enabled:false},universalModules:{'currency-pricing':{enabled:true,settings:{base:'EUR'}}}};await writeModuleChoice(file,'smart-assistant',false);const choices=await readModuleChoices(file);assert.deepEqual(applyLicensedActivation(site,['smart-assistant'],[{id:'smart-assistant',status:'installed'}],choices),site);assert.deepEqual(applyLicensedActivation(site,[],[],choices),site);});

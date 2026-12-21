@@ -1,0 +1,27 @@
+"""Actual WSET card and configuration dialog, with mocked authorised IPC (no Ollama)."""
+from pathlib import Path
+import os,re
+from playwright.sync_api import sync_playwright
+ui=Path(__file__).resolve().parents[1]/'designer/ui'
+html=(ui/'index.html').read_text()
+assert 'id="translation-settings-open"' not in html
+assert html.count('id="translation-settings-dialog"')==1
+dialog=re.search(r'<dialog id="translation-settings-dialog"[\s\S]*?</dialog>',html).group(0)
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.environ.get('WSET_TEST_CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox']);page=b.new_page(viewport={'width':1280,'height':900});page.set_default_timeout(4000);errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ page.set_content('<style>'+(ui/'style.css').read_text()+(ui/'module-management.css').read_text()+'</style><main id="utility-workspace" style="padding:24px;background:#f4f7fc"><div id="host"></div></main>'+dialog)
+ page.evaluate('''()=>{const a={id:'smart-assistant',version:'2.0.0',checksum:'a'.repeat(64)},v={id:'translation-engine',version:'1.0.1',checksum:'b'.repeat(64)};window.sel=null;window.calls=[];let settings={model:'translategemma:12b',hardware:'auto',keepAlive:'15m',preload:true,cache:true,fallback:true};window.cbpm={moduleCatalog:async()=>({library:[{id:a.id,name:'Smart Assistant',description:'AI-assistent for nettstedet',icon:'bot',scope:'website',versions:[a]},{id:v.id,name:'Translation Engine',description:'Lokal oversettelsesmotor',icon:'languages',scope:'application',versions:[v],selection:sel,selectionValid:!!sel,runtimeCompatible:!!sel,integrationReady:true}],archived:[],items:[],issues:[]}),changeProgramModule:async x=>{sel=x.action==='select'?x.ref:null;calls.push(x.action)},translationStatus:async()=>{if(!sel)throw Error('Velg en kompatibel Translation Engine-versjon');return {...settings,available:true,installed:true,models:['translategemma:4b','translategemma:12b'],moduleVersion:'1.0.1',provider:'ollama-translategemma',mode:'external',running:{size:3300000000,sizeVram:2640000000}}},translationConfigure:async patch=>{settings={...settings,...patch};calls.push('configure');if(patch.provider)calls.push('provider')},translationWarm:async()=>calls.push('warm'),translationDownloadOllama:async()=>calls.push('ollama'),translationInstall:async()=>{calls.push('install');return {installed:true}},translationDownloadStatus:async()=>null,translate:async x=>{calls.push('translate');return {text:'La vivienda tiene tres dormitorios y piscina privada.',metrics:{loadMs:1200,evalMs:1600,tokensPerSecond:18.5}}}};}''')
+ for name in ['translation-settings.js','module-management.js']:page.evaluate((ui/name).read_text())
+ page.evaluate('wsetModuleManagement.mount(document.getElementById("host"),{api:cbpm,toast:m=>window.lastToast=m})')
+ trans=page.locator('[data-mm-library=translation-engine]');trans.wait_for();assert page.locator('[data-mm-library]').count()==2;assert trans.locator('[data-mm-action=configure]').count()==0;assert page.locator('[data-mm-library=smart-assistant] [data-mm-action=configure]').count()==0
+ trans.locator('.mm-more summary').click();trans.locator('[data-mm-action=select-program]').click();trans.locator('[data-mm-action=configure]').wait_for();trans.locator('[data-mm-action=configure]').click();page.locator('#translation-settings-dialog').wait_for();page.wait_for_function('!document.querySelector("#tr-model").disabled');assert page.locator('#tr-model').input_value()=='translategemma:12b';assert page.locator('#tr-keep').input_value()=='15m';assert page.locator('#tr-model option[value="translategemma:27b"]').evaluate('e=>e.disabled');assert page.locator('#tr-preload').is_checked()
+ assert page.locator('#tr-provider').input_value()=='ollama-translategemma';assert page.locator('#tr-module-version').inner_text()=='Translation Engine v1.0.1';page.locator('#tr-provider').dispatch_event('change');page.wait_for_function('calls.includes("provider")&&!document.querySelector("#tr-model").disabled');
+ for control,call in [('tr-warm','warm'),('tr-download','ollama'),('tr-install','install')]:
+  page.locator('#'+control).click();page.wait_for_function(f'calls.includes("{call}")&&!document.querySelector("#tr-model").disabled');
+ page.locator('#tr-keep').select_option('5m');page.wait_for_function('calls.includes("configure")&&!document.querySelector("#tr-model").disabled');assert page.locator('#tr-test-details').get_attribute('open') is not None;page.locator('#tr-test').click();page.wait_for_function('document.querySelector("#tr-output").value==="La vivienda tiene tres dormitorios y piscina privada."');
+ assert page.locator('#tr-provider').is_visible();assert page.locator('#tr-test').is_visible();assert page.locator('#translation-title').is_visible();
+ if os.environ.get('WSET_MODULE_SCREENSHOT'):page.screenshot(path=os.environ['WSET_MODULE_SCREENSHOT'])
+ page.locator('#tr-close').click()
+ trans.locator('.mm-more summary').click();trans.locator('[data-mm-action=clear-program]').click();page.wait_for_function('sel===null&&!document.querySelector("[data-mm-import]").disabled');assert trans.locator('[data-mm-action=configure]').count()==0;assert not errors,errors
+ print('PASS: single module grid, no topbar translation entry, explicit version selection, configuration via module card, legacy preferences, profile model limits, mocked test translation, clear selection.')
+ b.close()

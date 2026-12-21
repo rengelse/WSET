@@ -1,0 +1,54 @@
+[
+  {
+    "file": "tests/automatic-price-integrity-v249.test.mjs",
+    "reason": "F25/D10 no user file acquisition; active unified queue preflight and acquire branch, original archived"
+  },
+  {
+    "file": "tests/publication-phase-v1.0.139.test.mjs",
+    "reason": "Current security asset ownership predicate replaces securityPlan boolean; preserve order and layout assertions"
+  },
+  {
+    "file": "tests/rc5b-resource-scheduler.test.mjs",
+    "reason": "Separate current property and supplier polling, retain gate and identity assertions"
+  },
+  {
+    "file": "tests/furniture-transfer-action-v1.0.78.test.mjs",
+    "reason": "F29 property publication replaced old local transfer; furniture private publication remains independently tested"
+  },
+  {
+    "file": "tests/helpers/native-test-renderer.mjs",
+    "reason": "Remove misleading historical version requirement; does not alter test logic."
+  },
+  {
+    "file": "tests/furniture-demo-v1.test.mjs",
+    "reason": "Current project-owned renderer, retain all four data and markup checks"
+  },
+  {
+    "file": "tests/inline-rc20.test.mjs",
+    "reason": "Retain five inline editing checks against actual native renderer rather than removed Core renderer"
+  },
+  {
+    "file": "tests/contextual-rc22.test.mjs",
+    "reason": "Retain three contextual style/edit checks using native renderer context"
+  },
+  {
+    "file": "tests/furniture-template-parity-v1.0.74.test.mjs",
+    "reason": "Use native renderer only for rendering test; preserve media and navigation checks unchanged"
+  },
+  {
+    "file": "tests/furniture-carousel-v1.0.88.test.mjs",
+    "reason": "Use actual current renderer, no Core-synthesized shell; retain PHP and carousel checks"
+  },
+  {
+    "file": "tests/furniture-single-index-v1.0.86.test.mjs",
+    "reason": "Archive removed Core shell synthesis and old homepage fallback expectations; native page required, verify PHP route, manifest and fail closed"
+  },
+  {
+    "file": "tests/design-rc21.test.mjs",
+    "reason": "Native renderer replaces Core dynamic-site, retain typography, public archive and CSP requirements"
+  },
+  {
+    "file": "tests/template-independence-v1.test.mjs",
+    "reason": "Retire layout-v1 migration and Core rendering contract; current native layout validation, unknown identity and update gate. Actual archive/transaction security covered by universal-template-v117, unified-rendering-v1.0.138, project-transaction and template-in-place suites; historic migration parity not claimed."
+  }
+]

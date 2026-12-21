@@ -1,0 +1,21 @@
+import {mockPropertyCommit} from './prepared-property-transport-fixture.mjs';
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,mkdir,rm,readFile,writeFile,lstat,readdir,copyFile,rename,unlink,rmdir} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join,dirname} from 'node:path';
+import {createHash} from 'node:crypto';
+import {readServerRegister,recoverServerRegister,cacheServerRegister,loadServerRegister,writeServerMarking,writeServerFields,writeServerDevelopment,filterServerRegister,repairRegisterDirectories} from './legacy-reference/property-server-register.mjs';
+import {readPublicationOwnership,ownershipPlan} from '../designer/core/publication-transaction.mjs';
+
+import access from '../designer/core/unified-access.cjs';
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const put=async(p,b)=>{await mkdir(dirname(p),{recursive:true});await writeFile(p,b);};
+const xml=Buffer.from('<root><kyero><feed_version>3</feed_version></kyero><property><id>abc</id><ref>Nabc</ref><price>350000</price><currency>EUR</currency><price_freq>sale</price_freq><type>Villa</type><town>Orihuela</town><desc><no>Original</no></desc></property></root>');
+const profile={id:'profile',protocol:'sftp',host:'example.test',port:22,username:'owner',fingerprint:'SHA256:example'};
+const session=()=>{const stat=async p=>{try{const v=await lstat(p);return {type:v.isDirectory()?'directory':v.isFile()?'file':'link',size:v.size,modified:v.mtime.toISOString()};}catch(e){if(e.code==='ENOENT')return undefined;throw e;}};return {propertyCommit:mockPropertyCommit,lstat:stat,realpath:async p=>p,list:async p=>Promise.all((await readdir(p)).map(async n=>({name:n,...await stat(join(p,n))}))),download:(a,b)=>copyFile(a,b),upload:async(a,b,cb)=>{await copyFile(a,b);cb?.((await lstat(b)).size);},hashFile:async p=>{const b=await readFile(p);return {sha256:hash(b),size:b.length};},mkdir:p=>mkdir(p),rename,unlink,rmdir,isOpen:()=>true};};
+const fixture=fn=>async()=>{const root=await mkdtemp(join(tmpdir(),'wset232-'));try{const account=join(root,'host'),web=join(account,'www'),priv=join(account,'storage/imports/Property'),manifest=join(account,'.wset-publication-ownership.json'),runtime=Buffer.from('<?php // existing runtime');await mkdir(web,{recursive:true});await mkdir(join(priv,'Existing'),{recursive:true});await put(join(priv,'New','legacy.xml'),xml);await put(join(account,'app/properties/cbpm-repository.php'),runtime);await put(join(account,'storage/property/operators.json'),JSON.stringify({format:2,nextId:1,ids:{},decisions:{}}));const bytes=Buffer.from(JSON.stringify({schema:1,owner:'original',web,files:{'app/properties/cbpm-repository.php':hash(runtime)}}));await put(manifest,bytes);const target={session:session(),account,web,profile,profileId:profile.id,journalDir:join(root,'journal')};await fn({root,target,manifest,bytes,priv});}finally{await rm(root,{recursive:true,force:true});}};
+const recover=(t,id='new-pc')=>recoverServerRegister(t,id,async()=>true);
+const reopen=(t,d)=>readServerRegister({...t,owner:d.owner,recovery:d.recovery});
+test('Transient operators.json size mismatch restarts full verified register read',fixture(async({target})=>{const original=target.session.lstat;let injected=0;target.session.lstat=async p=>{const stat=await original(p);if(p.endsWith('/operators.json')&&stat&&injected===0){injected++;return {...stat,size:stat.size+1};}return stat;};const d=await readServerRegister({...target,owner:'original'});assert.equal(injected,1);assert.equal(d.records.length,1);assert.ok(d.operatorSha); }));
+test('Persistent size mismatch remains fail-closed after one retry',fixture(async({target})=>{const original=target.session.lstat;let count=0;target.session.lstat=async p=>{const stat=await original(p);if(p.endsWith('/operators.json')&&stat){count++;return {...stat,size:stat.size+1};}return stat;};await assert.rejects(readServerRegister({...target,owner:'original'}),/Størrelseskontroll av serverfil feilet/);assert.equal(count,2); }));

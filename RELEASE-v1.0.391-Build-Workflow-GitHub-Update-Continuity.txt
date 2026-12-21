@@ -1,0 +1,49 @@
+WSET v1.0.391 – Build Workflow & GitHub Update Continuity
+21.12.2026 / Baseline: WSET v1.0.390 FULL SOURCE (SHA-256:
+238e41e4952fc7329829cff74e3763d49a922f324d5857d55fb66d7e783c9eda).
+
+Endringene i programutgivelsen er begrenset til versjonsnummer og programoppdatering.
+I byggekonfigurasjonen
+er kravet om Windows Authenticode-kodesignering frikoblet fra lisensservermodus.
+Vanlig npm run dist (og dist:win) beholder den gamle prosessen:
+  - konfigurer og kontroller betrodd offentlig lisensnøkkel
+  - bygg NSIS x64 med electron-builder, uten obligatorisk sertifikat
+  - verifiser installasjonsfil, latest.yml, SHA-512, filstørrelse og blockmap
+  - ingen automatisk opplasting eller publisering
+
+Kjør npm run dist i kildekoderoten på Windows. Installer og utgivelsesfiler
+skal ligge i dist:
+  WSET-Setup-1.0.391.exe
+  WSET-Setup-1.0.391.exe.blockmap
+  latest.yml
+
+GitHub: rengelse/WSET, tag v1.0.391, offentlig ordinær release (ikke draft
+eller prerelease), Set as latest release. Bruk de tre filene fra samme bygg.
+v1.0.390 hadde GitHub-oppdatering deaktivert direkte i hovedprosessen, også i
+installert produksjonsutgave. I v1.0.391 er den aktiv for pakket Windows-
+produksjonsutgave. Lokal/test- og utviklingsutgaver forblir deaktivert.
+Ettersom v1.0.390 ikke kan hente oppdateringen, må denne utgaven installeres
+manuelt én gang. Senere oppdateringer skal gå via GitHub på vanlig måte.
+Den eksisterende oppdateringsmotoren, filnavn, konto-/lisensrettigheter, kontroll av format,
+versjon, SHA-512 og størrelse, installasjonsidentitet og bevaring av eksisterende
+prosjekt- og appdata er uendret fra v1.0.390.
+
+npm run dist:production er den eksplisitte, sertifikatkrevende, signerte
+produksjonsbyggeprosessen. Den setter signeringskravet kun for sitt eget
+byggeprosesserom og beholder samme dist, GitHub-kanal og lisensprofil.
+Bruk et gyldig Windows-kodesigneringssertifikat dersom signering er ønsket.
+Vanlig dist kan bygge uten sertifikat; dette betyr ikke at installasjonen er
+Authenticode-signert. Dersom eldre installasjoner har satt et krav om en
+spesifikk sertifikatutsteder, må oppdateringen fortsatt tilfredsstille det
+kravet. Ikke deaktiver operativsystemets signaturkontroll.
+
+Lisensprofil (uendret): https://cbpms.alwaysdata.net, channel production,
+SHA-256 av den offentlige ULS-nøkkelen:
+2da9d80ccd63a1eea78c3d4965b23a31e19c3291ebd85e7d166b58468205bc0f.
+Ingen endring av ULS, Alwaysdata, GitHub-konfigurasjon, MAL eller LPM er
+nødvendig. Offlinefunksjoner og alle andre deler av WSET er uendret.
+
+QA: se TESTRESULTATER-v1.0.391.txt. npm-livssyklus, byggekonfigurasjon,
+oppdateringsmetadata, faktisk dialoglogikk og releaseverifisering er testet med syntetisk
+electron-builder-fixture. En faktisk Windows/NSIS-installasjon og en live
+GitHub-oppdatering må fortsatt verifiseres på Windows etter lokal bygging.

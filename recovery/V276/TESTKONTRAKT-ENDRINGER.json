@@ -1,0 +1,22 @@
+[
+  {
+    "file": "tests/analytics-decoupling-v1.0.123.test.mjs",
+    "reason": "Removed Core furniture shell synthesis replaced by current native renderer fixture; original assertions and external fixture requirements retained."
+  },
+  {
+    "file": "tests/central-consent-v2.test.mjs",
+    "reason": "Removed Core furniture shell synthesis replaced by current native renderer fixture; original assertions and external fixture requirements retained."
+  },
+  {
+    "file": "tests/furniture-analytics-v1.4.test.mjs",
+    "reason": "Removed Core furniture shell synthesis replaced by current native renderer fixture; original assertions and external fixture requirements retained."
+  },
+  {
+    "file": "tests/publication-manifest-lifecycle-v1.0.91.test.mjs",
+    "reason": "Current native renderer and complete current layout fixture replace removed Core shell; checks ordered validation stages and manifest lifecycle."
+  },
+  {
+    "file": "tests/template-runtime-v1.0.137.test.mjs",
+    "reason": "Preserve generic runtime ownership and missing/empty API checks, including the still-implemented guard for legacy rental API references. Historical .52/.53 repair and demo scenarios archived; not acceptance of future independent rental module."
+  }
+]

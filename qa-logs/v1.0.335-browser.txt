@@ -1,0 +1,15 @@
+PASS: actual PHP-normalized MediaELX fixture displayed in published register and Used import queue; zero vs missing, source IDs, private URL, supplier language values; no writes. Simulated IPC.
+PASS: real property register navigation, private details and readiness, incomplete selection blocked, selected publish with expected revision, draft reopen/save/back, HTTP 404 not empty register, new editor available. Simulated IPC only.
+PASS: three top-level tabs and separate category selector
+PASS: New 1061 selected in one selection request
+PASS: page change and exclusion
+PASS: filtered selection
+PASS: Used 57 selected independently
+PASS: stale selection rejected without partial selection
+PASS: publish from Handlinger retains selected category and row
+PASS: New snapshot and lazy thumbnail rendered while fetch request pending
+PASS: Existing opens while New fetch pending
+PASS: late New acquisition does not replace Existing
+PASS: Existing snapshot selectable despite acquisition error; category buttons start content
+PASS: status probe timeout does not revoke confirmed selection
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=False

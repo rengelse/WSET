@@ -1,0 +1,1 @@
+PASS: single module grid, no topbar translation entry, explicit version selection, configuration via module card, legacy preferences, profile model limits, mocked test translation, clear selection.

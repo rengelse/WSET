@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 1 - furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 86.169017
+  type: 'test'
+  ...
+# Subtest: furniture fails closed on revision conflict and invalid distribution acknowledgement
+ok 2 - furniture fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 3.600162
+  type: 'test'
+  ...
+# Subtest: furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 3 - furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 87.195719
+  type: 'test'
+  ...
+# Subtest: furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 4 - furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 62.391973
+  type: 'test'
+  ...
+# Subtest: rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 5 - rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 2.156398
+  type: 'test'
+  ...
+# Subtest: rentals fails closed on revision conflict and invalid distribution acknowledgement
+ok 6 - rentals fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 1.81902
+  type: 'test'
+  ...
+# Subtest: rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 7 - rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 77.551725
+  type: 'test'
+  ...
+# Subtest: rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 8 - rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 23.26672
+  type: 'test'
+  ...
+# Subtest: new package and supplier from an empty remote register, no local manifest or cover required for draft
+ok 9 - new package and supplier from an empty remote register, no local manifest or cover required for draft
+  ---
+  duration_ms: 10.920487
+  type: 'test'
+  ...
+# Subtest: opening selected package downloads only unique selected images, validates hash and returns actual public state
+ok 10 - opening selected package downloads only unique selected images, validates hash and returns actual public state
+  ---
+  duration_ms: 2.35079
+  type: 'test'
+  ...
+# Subtest: editing one package keeps all other records, supplier and media; does not distribute; preserves disabled translations
+ok 11 - editing one package keeps all other records, supplier and media; does not distribute; preserves disabled translations
+  ---
+  duration_ms: 1.897317
+  type: 'test'
+  ...
+# Subtest: product and cover media uploaded once by content hash and full planned catalogue accepted by PHP validator
+ok 12 - product and cover media uploaded once by content hash and full planned catalogue accepted by PHP validator
+  ---
+  duration_ms: 106.596206
+  type: 'test'
+  ...
+# Subtest: reject stale revision, identity collision, invalid media, DEMO/status changes and duplicate supplier before upload
+ok 13 - reject stale revision, identity collision, invalid media, DEMO/status changes and duplicate supplier before upload
+  ---
+  duration_ms: 5.556388
+  type: 'test'
+  ...
+# Subtest: existing DEMO identity cannot be silently converted; published status cannot be altered in editor
+ok 14 - existing DEMO identity cannot be silently converted; published status cannot be altered in editor
+  ---
+  duration_ms: 0.353512
+  type: 'test'
+  ...
+# Subtest: IPC input allowlist and project-bound wiring; visual editor uses no local or FTP operations
+ok 15 - IPC input allowlist and project-bound wiring; visual editor uses no local or FTP operations
+  ---
+  duration_ms: 16.260379
+  type: 'test'
+  ...
+# Subtest: actual supplied furniture DEMO opens with original media, and single edit preserves other packages and DEMO flag
+ok 16 - actual supplied furniture DEMO opens with original media, and single edit preserves other packages and DEMO flag # SKIP
+  ---
+  duration_ms: 0.227883
+  type: 'test'
+  ...
+# Subtest: empty database creates native draft identity without catalogue files
+ok 17 - empty database creates native draft identity without catalogue files
+  ---
+  duration_ms: 10.230578
+  type: 'test'
+  ...
+# Subtest: open only selected record and verified images; published state distinct
+ok 18 - open only selected record and verified images; published state distinct
+  ---
+  duration_ms: 7.027073
+  type: 'test'
+  ...
+# Subtest: single record edit preserves every other record, media and publication
+ok 19 - single record edit preserves every other record, media and publication
+  ---
+  duration_ms: 2.83497
+  type: 'test'
+  ...
+# Subtest: new record image content-addressed; old references preserved; new record not distributed
+ok 20 - new record image content-addressed; old references preserved; new record not distributed
+  ---
+  duration_ms: 7.933237
+  type: 'test'
+  ...
+# Subtest: stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+ok 21 - stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+  ---
+  duration_ms: 1.551026
+  type: 'test'
+  ...
+# Subtest: editor requests reject arbitrary input and malformed revision
+ok 22 - editor requests reject arbitrary input and malformed revision
+  ---
+  duration_ms: 0.460824
+  type: 'test'
+  ...
+# Subtest: actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+ok 23 - actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+  ---
+  duration_ms: 61.80517
+  type: 'test'
+  ...
+# Subtest: rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 24 - rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 82.704225
+  type: 'test'
+  ...
+# Subtest: rentals older runtime is rejected explicitly, not silently used to save drafts
+ok 25 - rentals older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 47.307796
+  type: 'test'
+  ...
+# Subtest: furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 26 - furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 65.166974
+  type: 'test'
+  ...
+# Subtest: furniture older runtime is rejected explicitly, not silently used to save drafts
+ok 27 - furniture older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 0.990081
+  type: 'test'
+  ...
+# Subtest: own property draft endpoint accepts empty private content; publication validation remains strict
+ok 28 - own property draft endpoint accepts empty private content; publication validation remains strict
+  ---
+  duration_ms: 30.715248
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 1147.598552

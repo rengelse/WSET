@@ -1,0 +1,190 @@
+TAP version 13
+# Subtest: RC6-E uses existing locked catalogue marking data without another metadata reader
+ok 1 - RC6-E uses existing locked catalogue marking data without another metadata reader
+  ---
+  duration_ms: 1.894108
+  type: 'test'
+  ...
+# Subtest: RC6-E rejects unknown locked catalogue rather than bypassing marking validation
+ok 2 - RC6-E rejects unknown locked catalogue rather than bypassing marking validation
+  ---
+  duration_ms: 0.672005
+  type: 'test'
+  ...
+# Subtest: RC6-E preserves older catalogue marking adapter
+ok 3 - RC6-E preserves older catalogue marking adapter
+  ---
+  duration_ms: 0.227586
+  type: 'test'
+  ...
+# Subtest: RC6-E actual MAL package: all three publication runtime files compile idempotently
+ok 4 - RC6-E actual MAL package: all three publication runtime files compile idempotently
+  ---
+  duration_ms: 795.660632
+  type: 'test'
+  ...
+# Subtest: RC36 supplier status scoped by source and ID, rejects invalid values, exports only managed category
+ok 5 - RC36 supplier status scoped by source and ID, rejects invalid values, exports only managed category
+  ---
+  duration_ms: 2.103656
+  type: 'test'
+  ...
+# Subtest: RC36 same identity retained after supplier refresh; XML untouched; hidden filtered from preview and sidecar exported
+ok 6 - RC36 same identity retained after supplier refresh; XML untouched; hidden filtered from preview and sidecar exported
+  ---
+  duration_ms: 178.048009
+  type: 'test'
+  ...
+# Subtest: RC36 own listing markings are published only on prepare; register update also synchronizes draft and approved snapshot
+ok 7 - RC36 own listing markings are published only on prepare; register update also synchronizes draft and approved snapshot
+  ---
+  duration_ms: 5.305953
+  type: 'test'
+  ...
+# Subtest: RC36 explicit address search, no implicit first selection, valid coordinate results, cache and errors
+ok 8 - RC36 explicit address search, no implicit first selection, valid coordinate results, cache and errors
+  ---
+  duration_ms: 31.109575
+  type: 'test'
+  ...
+# Subtest: RC36 refuses incompatible PHP template rather than silently exporting unmarked runtime
+ok 9 - RC36 refuses incompatible PHP template rather than silently exporting unmarked runtime
+  ---
+  duration_ms: 0.553715
+  type: 'test'
+  ...
+# Subtest: In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+ok 10 - In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+  ---
+  duration_ms: 692.690781
+  type: 'test'
+  ...
+# Subtest: Transient single-file EPERM and EBUSY retry without renaming project root
+ok 11 - Transient single-file EPERM and EBUSY retry without renaming project root
+  ---
+  duration_ms: 356.128687
+  type: 'test'
+  ...
+# Subtest: Persistent EPERM on second file rolls back already changed first file and created/deleted files
+ok 12 - Persistent EPERM on second file rolls back already changed first file and created/deleted files
+  ---
+  duration_ms: 243.381048
+  type: 'test'
+  ...
+# Subtest: Locked obsolete file during removal restores any earlier changes
+ok 13 - Locked obsolete file during removal restores any earlier changes
+  ---
+  duration_ms: 227.667045
+  type: 'test'
+  ...
+# Subtest: Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+ok 14 - Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+  ---
+  duration_ms: 193.392998
+  type: 'test'
+  ...
+# Subtest: Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+ok 15 - Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+  ---
+  duration_ms: 395.640267
+  type: 'test'
+  ...
+# Subtest: Recovery refuses tampered original and retains journal
+ok 16 - Recovery refuses tampered original and retains journal
+  ---
+  duration_ms: 248.268804
+  type: 'test'
+  ...
+# Subtest: Recovery refuses unrecognized external edit rather than overwriting it
+ok 17 - Recovery refuses unrecognized external edit rather than overwriting it
+  ---
+  duration_ms: 272.934265
+  type: 'test'
+  ...
+# Subtest: Recovery refuses an injected symlink rather than following it
+ok 18 - Recovery refuses an injected symlink rather than following it
+  ---
+  duration_ms: 288.741222
+  type: 'test'
+  ...
+# Subtest: Prepared candidate changed during preview drain never alters the root
+ok 19 - Prepared candidate changed during preview drain never alters the root
+  ---
+  duration_ms: 74.747963
+  type: 'test'
+  ...
+# Subtest: Project identity cannot change; existing project and history untouched
+ok 20 - Project identity cannot change; existing project and history untouched
+  ---
+  duration_ms: 421.538944
+  type: 'test'
+  ...
+# Subtest: Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+ok 21 - Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+  ---
+  duration_ms: 224.449658
+  type: 'test'
+  ...
+# Subtest: Successful commit marker with uncleared journal is recognized after restart without rolling back
+ok 22 - Successful commit marker with uncleared journal is recognized after restart without rolling back
+  ---
+  duration_ms: 181.586807
+  type: 'test'
+  ...
+# Subtest: An externally changed backup or Publish tree is not silently overwritten during activation recovery
+ok 23 - An externally changed backup or Publish tree is not silently overwritten during activation recovery
+  ---
+  duration_ms: 169.599147
+  type: 'test'
+  ...
+# Subtest: Version precedence: numeric rc, nested rc, release, major/minor, no lexical trap
+ok 24 - Version precedence: numeric rc, nested rc, release, major/minor, no lexical trap
+  ---
+  duration_ms: 4.138438
+  type: 'test'
+  ...
+# Subtest: Recommend newest supported same-ID version; name changes cannot affect order
+ok 25 - Recommend newest supported same-ID version; name changes cannot affect order
+  ---
+  duration_ms: 16.25692
+  type: 'test'
+  ...
+# Subtest: Missing current archive, project ahead, unsupported and incomplete catalogue are distinguished
+ok 26 - Missing current archive, project ahead, unsupported and incomplete catalogue are distinguished
+  ---
+  duration_ms: 1.831789
+  type: 'test'
+  ...
+# Subtest: Conflicting or equal-precedence alias versions are not suggested
+ok 27 - Conflicting or equal-precedence alias versions are not suggested
+  ---
+  duration_ms: 1.68512
+  type: 'test'
+  ...
+# Subtest: Update guard rejects same version, downgrade and different identity
+ok 28 - Update guard rejects same version, downgrade and different identity
+  ---
+  duration_ms: 1.236529
+  type: 'test'
+  ...
+# Subtest: Real folder sync: new archive, removal, version conflict, unchanged projects and original ZIP
+ok 29 - Real folder sync: new archive, removal, version conflict, unchanged projects and original ZIP
+  ---
+  duration_ms: 6112.265804
+  type: 'test'
+  ...
+# Subtest: Real template update uses existing staged transaction, records update, rollback restores version
+ok 30 - Real template update uses existing staged transaction, records update, rollback restores version # SKIP Production QuickJS dependency unavailable
+  ---
+  duration_ms: 0.622621
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 6648.720265

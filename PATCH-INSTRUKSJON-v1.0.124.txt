@@ -1,0 +1,2 @@
+WSET v1.0.124 – Universal Analytics Reporting & Synchronization
+Komplett kildekode basert på v1.0.123. Pakk ut som ny kildekodemappe (ikke overskriv prosjektmapper eller brukerdata). Behold eksisterende WSET-arbeidsområde og lokal statistikkdatabase. Bruk ordinær WSET bygge-/releaseprosess (npm install, npm test, npm run dist på Windows med påkrevd Node-versjon). Ingen ny Analytics-modul, maloppdatering, nøkkel eller publisering kreves for å bruke eksisterende v1-rapporter. Se RELEASE-v1.0.124.md. Nye v2-måltall krever fremtidig produsent og visning.

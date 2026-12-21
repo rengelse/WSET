@@ -1,0 +1,4 @@
+Rental editor browser: PASS (simulated IPC).
+Unrestricted drafts browser: PASS rental and furniture.
+Rental publication handler browser: PASS.
+Two adapted legacy scripts: not completed in parallel run.

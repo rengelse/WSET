@@ -1,0 +1,2 @@
+124 JavaScript runtime source files passed node --check.
+154 application manifest entries exist.

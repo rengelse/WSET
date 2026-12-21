@@ -1,0 +1,11 @@
+WSET v1.0.86 – SOURCE PATCH
+
+Utgangspunkt: WSET v1.0.85 FULL SOURCE.
+1. Ta en kopi av eksisterende WSET-kildekode.
+2. Pakk ut SOURCE PATCH i roten av WSET-kildekoden og erstatt filene.
+3. Kontroller package.json (1.0.86), kjør npm test og bygg normal Windows-distribusjon.
+4. Generer en ny nettside med Møbler og interiør aktivert. Kontroller at Publish/www/no/mobler-interior/index.php finnes, og at index.html IKKE finnes i samme mappe.
+5. Kontroller at PHP-leseren åpnes via /no/mobler-interior/ på webhotellet. Publiser en møbelpakke separat og verifiser katalog, detaljside og bilder.
+6. Kontroller SEO/noindex, SMTP og endelig webhotellkonfigurasjon før produksjon.
+
+Dette er kildekode og ikke en ferdig Windows-installer.

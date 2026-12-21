@@ -1,0 +1,67 @@
+WSET Editor 1.0.361 — APP-WP03
+Server Manager, Settings & Module Translation Integration
+17 December 2026
+
+Baseline: complete WSET 1.0.360 source package, SHA-256
+b7e938fd82ca5616c088306536a93bb824f82d4c6b709c9c1e6ea055b07924e3
+
+Scope:
+- Existing WSET application language register now contains 2,519 exact static
+  messages (+561), 135 scoped parameterized messages (+50), and the same
+  54 existing server-profile-specific entries. Every existing static and
+  named message and all prior profile entries were preserved byte-for-byte
+  as register values. Application languages remain Norwegian, English and
+  Spanish. APP-WP03-APPLICATION-LANGUAGE-MAPPING.tsv lists exact additions.
+- Reviewed Server Manager and FTP, database/service installation, scheduled
+  tasks, diagnostics, SSH, settings and module administration, Translation
+  Engine administration, account and Password Vault, template/project
+  administration, updates, and built-in analytics presentation labels.
+- The isolated database credentials dialog now loads the same existing
+  app-i18n.js and receives the selected application language through its
+  existing local IPC context. It does not write application language prefs.
+  The credential submit contract, validation, CSP and isolated partition
+  are retained.
+- 32 native open/save dialog calls use the app language for their custom
+  titles and file-filter names. 56 labels are projected from the central
+  registry at release time (native-dialog-labels.json). No runtime second
+  translator, no external API, no changes to extensions, paths or dialog
+  behavior. scripts/refresh-native-dialog-labels.cjs refreshes the reviewed
+  projection after registry changes; the APP-WP03 test checks parity.
+- Parameterized controls cover transfer counts, session history, schedule
+  labels, database heading, module selection counts, update state, vault
+  filter counts, and analytics summaries. Raw filenames, user-selected
+  server/profile names, usernames, project names, commands, release notes,
+  and user content are preserved at the reviewed presentation points.
+- Explicit canonical values for task categories and vault categories retain
+  saved identifiers in every application language. Vault's visible Server
+  Manager option maps to the existing backend category Server / FTP.
+- No CSS changes; no MAL template, published website language, website data,
+  Translation Engine, property-service code, backend, authentication,
+  entitlement, deployment pipeline, module contracts or credentials storage
+  changes. Version and application packaging inventory updated.
+
+Verification:
+- 6 new APP-WP03 tests pass, included in 208-test regression run.
+- 192 pass, 8 fail, 8 skipped across the selected regression suite. All eight
+  failures were reproduced with matching test names against unchanged 1.0.360:
+  one PHP executable missing in upgrade verification and seven Property
+  Service database probe INVALID_PROBE failures in server publication/install
+  tests. These existing failures are not suppressed or modified.
+- Packaging: 31 pass, 0 fail, 1 skipped. Source inventory accepted.
+- Existing native template compatibility profiles and tamper rejection tested
+  with MAL-12 fixtures. No changes to native runtime.
+- No live Windows/Electron, installer build, real server or production
+  deployment tested. No working Chromium or PHP executable in test environment.
+  Optional signed module/fixture tests skipped where fixtures unavailable.
+- Remote/provider errors and third-party module labels unknown to the built-in
+  register are not arbitrarily translated. OS-controlled file-dialog chrome
+  remains OS/Electron-controlled.
+- APP-WP04: residual language coverage / full three-language UI acceptance,
+  including external module manifests, actual installed Windows application,
+  provider error paths and real server verification.
+
+Run:
+  npm run test:app-language-wp03
+  npm run test:app-language-wp01
+  npm run test:app-language-wp02
+  npm run test:packaging

@@ -1,0 +1,9 @@
+# WSET v1.0.222 – Unified Authentication & Production License Configuration
+
+Base: v1.0.221. License & Product Manager v1.7.4 and the program manifest are unchanged.
+
+- One login form. The fixed `local` deployment configuration uses http://127.0.0.1:8790. Valid local password/PIN login does not call the server. Password login automatically uses the configured server when no usable local activation exists or the locally cached password no longer matches; local throttling and clock rollback checks are not bypassed. No UI server selector or force-online checkbox. Password change explicitly authenticates against the fixed server.
+- `npm run dist` prepares the pinned public key from the existing local LPM database, then builds `dist/WSET-Setup-1.0.222.exe`. No private key is copied. External production deployment still requires HTTPS, a pinned public key, and code signing. Local builds are not production-approved for other PCs; localhost addresses the machine running WSET.
+- Existing per-project activation switches for Smart Assistant, Analytics, Website Security, and universal website modules restored. First installation remains automatic. Explicit local choices are recorded atomically per project in the existing local workspace Settings directory (licensed-module-choices-*.json). Sync and package updates respect manual OFF. Revocation still disables access. Existing module code, project schema, publishing engine, and FTP are unchanged. Historic disabled flags without an explicit choice record cannot be distinguished from the original default OFF; the first licensed activation uses ON as before. Module activation settings follow the original website publishing workflow; the switch does not itself republish the site.
+
+Upgrade: backup workspace, unpack, npm install, npm run dist. Keep existing LPM database and workspace. No reimport of the program manifest needed.

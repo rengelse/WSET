@@ -1,0 +1,668 @@
+TAP version 13
+# (node:9637) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 1 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 306.294963
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 2 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 129.681169
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 3 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 112.890915
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 4 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 69.592442
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 5 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 68.465177
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 6 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 109.161572
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 7 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 153.338049
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 8 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 107.146458
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 9 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 156.227242
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 10 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 182.872855
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 11 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 93.27464
+  type: 'test'
+  ...
+# Subtest: Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database
+ok 12 - Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database
+  ---
+  duration_ms: 1712.868263
+  type: 'test'
+  ...
+# Subtest: Central installation failure rolls back and leaves private config absent
+ok 13 - Central installation failure rolls back and leaves private config absent
+  ---
+  duration_ms: 567.508986
+  type: 'test'
+  ...
+# Subtest: Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent
+ok 14 - Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent
+  ---
+  duration_ms: 413.022593
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 15 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 7.209911
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 16 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.762849
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 17 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 8.160492
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 18 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 15.10256
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 19 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 7.76373
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 20 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 7.363352
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 21 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 17.224624
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 22 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.904596
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 23 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 6.010126
+  type: 'test'
+  ...
+# Subtest: Legacy tasks retain exact text, completion and stable ids, without invented timestamps
+ok 24 - Legacy tasks retain exact text, completion and stable ids, without invented timestamps
+  ---
+  duration_ms: 3.458145
+  type: 'test'
+  ...
+# Subtest: Task properties round-trip, status determines checkbox, subtasks preserved
+ok 25 - Task properties round-trip, status determines checkbox, subtasks preserved
+  ---
+  duration_ms: 0.952424
+  type: 'test'
+  ...
+# Subtest: Filters include overdue open tasks, isolate hidden tasks, and exclude completed important tasks
+ok 26 - Filters include overdue open tasks, isolate hidden tasks, and exclude completed important tasks
+  ---
+  duration_ms: 0.320162
+  type: 'test'
+  ...
+# Subtest: Reminders use local calendar and ignore completed tasks
+ok 27 - Reminders use local calendar and ignore completed tasks
+  ---
+  duration_ms: 0.331099
+  type: 'test'
+  ...
+# Subtest: Invalid dates and unexpected enum values safely normalize
+ok 28 - Invalid dates and unexpected enum values safely normalize
+  ---
+  duration_ms: 0.337718
+  type: 'test'
+  ...
+# Subtest: Existing storage keys and package inventory remain compatible
+ok 29 - Existing storage keys and package inventory remain compatible
+  ---
+  duration_ms: 2.011487
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 30 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 9.520699
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 31 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 412.346574
+  type: 'test'
+  ...
+# Subtest: Explicit empty directories, including tests and module parents, are ignored
+ok 32 - Explicit empty directories, including tests and module parents, are ignored
+  ---
+  duration_ms: 6.687795
+  type: 'test'
+  ...
+# Subtest: Disallowed and private directory names remain rejected
+ok 33 - Disallowed and private directory names remain rejected
+  ---
+  duration_ms: 1.393778
+  type: 'test'
+  ...
+# Subtest: Nonempty directory records and symlink directory records are rejected
+ok 34 - Nonempty directory records and symlink directory records are rejected
+  ---
+  duration_ms: 0.448314
+  type: 'test'
+  ...
+# Subtest: Explicit and implicit file/directory conflicts and case collisions fail
+ok 35 - Explicit and implicit file/directory conflicts and case collisions fail
+  ---
+  duration_ms: 0.56498
+  type: 'test'
+  ...
+# Subtest: Traversal directory and inconsistent local header are rejected
+ok 36 - Traversal directory and inconsistent local header are rejected
+  ---
+  duration_ms: 0.620324
+  type: 'test'
+  ...
+# Subtest: Actual supplied project ZIP imports and re-exports without losing files
+ok 37 - Actual supplied project ZIP imports and re-exports without losing files # SKIP
+  ---
+  duration_ms: 0.118298
+  type: 'test'
+  ...
+# Subtest: Dashboard summarizes saved data and exposes no brand credentials or full site
+ok 38 - Dashboard summarizes saved data and exposes no brand credentials or full site
+  ---
+  duration_ms: 53.006816
+  type: 'test'
+  ...
+# Subtest: Local admin information persists and register rebuild does not modify website
+ok 39 - Local admin information persists and register rebuild does not modify website
+  ---
+  duration_ms: 47.063893
+  type: 'test'
+  ...
+# Subtest: Dashboard updates are validated, scoped to known ID, serialized
+ok 40 - Dashboard updates are validated, scoped to known ID, serialized
+  ---
+  duration_ms: 37.191028
+  type: 'test'
+  ...
+# Subtest: Covers use saved local raster only and reject traversal, links and non-images
+ok 41 - Covers use saved local raster only and reject traversal, links and non-images
+  ---
+  duration_ms: 27.242481
+  type: 'test'
+  ...
+# Subtest: Malformed site is flagged without failing entire dashboard
+ok 42 - Malformed site is flagged without failing entire dashboard
+  ---
+  duration_ms: 10.532507
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01 project cover and local metadata excluded from export
+ok 43 - Actual Mal 01 project cover and local metadata excluded from export # SKIP
+  ---
+  duration_ms: 0.143706
+  type: 'test'
+  ...
+# Subtest: Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+ok 44 - Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+  ---
+  duration_ms: 88.070744
+  type: 'test'
+  ...
+# Subtest: Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+ok 45 - Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+  ---
+  duration_ms: 49.086441
+  type: 'test'
+  ...
+# Subtest: Failed or ineffective recycle operation never falls back to permanent removal
+ok 46 - Failed or ineffective recycle operation never falls back to permanent removal
+  ---
+  duration_ms: 38.833907
+  type: 'test'
+  ...
+# Subtest: Duplicate identity blocks deletion
+ok 47 - Duplicate identity blocks deletion
+  ---
+  duration_ms: 26.803155
+  type: 'test'
+  ...
+# Subtest: Reject project with linked project directory before trash
+ok 48 - Reject project with linked project directory before trash
+  ---
+  duration_ms: 11.874762
+  type: 'test'
+  ...
+# Subtest: Actual template project can be deleted and restored from simulated recycle bin without changing template
+ok 49 - Actual template project can be deleted and restored from simulated recycle bin without changing template # SKIP
+  ---
+  duration_ms: 0.168734
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 50 - Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 1.080206
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 51 - Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.216045
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 52 - Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.104567
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 53 - Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.106421
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 54 - Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.113661
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 55 - Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.115604
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 56 - Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.110566
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 57 - Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.104287
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 58 - Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.338539
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 59 - Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes # SKIP
+  ---
+  duration_ms: 0.400202
+  type: 'test'
+  ...
+# Subtest: content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+ok 60 - content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+  ---
+  duration_ms: 160.652261
+  type: 'test'
+  ...
+# Subtest: ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+ok 61 - ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+  ---
+  duration_ms: 4.350337
+  type: 'test'
+  ...
+# Subtest: backup checksum mismatch rejected even with freshly recalculated ZIP CRC
+ok 62 - backup checksum mismatch rejected even with freshly recalculated ZIP CRC # SKIP
+  ---
+  duration_ms: 0.068973
+  type: 'test'
+  ...
+# Subtest: cleanup preserves references, originals and old model history; quarantine recoverable
+ok 63 - cleanup preserves references, originals and old model history; quarantine recoverable # SKIP
+  ---
+  duration_ms: 0.025318
+  type: 'test'
+  ...
+# Subtest: interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+ok 64 - interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+  ---
+  duration_ms: 40.805464
+  type: 'test'
+  ...
+# Subtest: explicit crash recovery will not remove live process lock; recovers dead process lock
+ok 65 - explicit crash recovery will not remove live process lock; recovers dead process lock
+  ---
+  duration_ms: 68.110887
+  type: 'test'
+  ...
+# Subtest: Legacy task migration preserves raw fields, survives new workspace and retains old source
+ok 66 - Legacy task migration preserves raw fields, survives new workspace and retains old source
+  ---
+  duration_ms: 163.40237
+  type: 'test'
+  ...
+# Subtest: Browser legacy import is additive, migrated task list wins including empty list
+ok 67 - Browser legacy import is additive, migrated task list wins including empty list
+  ---
+  duration_ms: 32.16555
+  type: 'test'
+  ...
+# Subtest: Task writes are scoped, malformed existing task file is not overwritten
+ok 68 - Task writes are scoped, malformed existing task file is not overwritten
+  ---
+  duration_ms: 54.520334
+  type: 'test'
+  ...
+# Subtest: Symlink task data is rejected and external data unchanged
+ok 69 - Symlink task data is rejected and external data unchanged
+  ---
+  duration_ms: 29.311985
+  type: 'test'
+  ...
+# Subtest: Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+ok 70 - Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+  ---
+  duration_ms: 82.212869
+  type: 'test'
+  ...
+# Subtest: Task changes do not change website publication fingerprint
+ok 71 - Task changes do not change website publication fingerprint
+  ---
+  duration_ms: 94.9268
+  type: 'test'
+  ...
+# Subtest: Restore folder preserves identity and tasks; copy receives a different identity
+ok 72 - Restore folder preserves identity and tasks; copy receives a different identity
+  ---
+  duration_ms: 214.410549
+  type: 'test'
+  ...
+# Subtest: Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+ok 73 - Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+  ---
+  duration_ms: 223.5643
+  type: 'test'
+  ...
+# Subtest: Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+ok 74 - Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+  ---
+  duration_ms: 177.297726
+  type: 'test'
+  ...
+# Subtest: Signed module: install on empty webroot, repair, preserve website, restore absent original
+ok 75 - Signed module: install on empty webroot, repair, preserve website, restore absent original
+  ---
+  duration_ms: 1458.761392
+  type: 'test'
+  ...
+# Subtest: Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+ok 76 - Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+  ---
+  duration_ms: 988.146585
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: fail500
+ok 77 - Failed live verification rolls back all changes: fail500
+  ---
+  duration_ms: 1286.033694
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: wronghost
+ok 78 - Failed live verification rolls back all changes: wronghost
+  ---
+  duration_ms: 929.275069
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: unprotected
+ok 79 - Failed live verification rolls back all changes: unprotected
+  ---
+  duration_ms: 1017.802944
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: noheaders
+ok 80 - Failed live verification rolls back all changes: noheaders
+  ---
+  duration_ms: 943.021076
+  type: 'test'
+  ...
+# Subtest: Unknown directives, linked files and externally modified policy fail closed
+ok 81 - Unknown directives, linked files and externally modified policy fail closed
+  ---
+  duration_ms: 989.305711
+  type: 'test'
+  ...
+# Subtest: First website publication after install preserves protection and rollback retains new website baseline
+ok 82 - First website publication after install preserves protection and rollback retains new website baseline
+  ---
+  duration_ms: 1215.522818
+  type: 'test'
+  ...
+# Subtest: Asset ownership: audit-only security keeps host-versioned assets byte-identical
+ok 83 - Asset ownership: audit-only security keeps host-versioned assets byte-identical
+  ---
+  duration_ms: 1691.740571
+  type: 'test'
+  ...
+# Subtest: Actual exported website: core-versioned HTML/PHP resources and audit-only preservation
+ok 84 - Actual exported website: core-versioned HTML/PHP resources and audit-only preservation # SKIP
+  ---
+  duration_ms: 0.234592
+  type: 'test'
+  ...
+# Subtest: Actual local Apache/PHP with exported website: independent installation and exact rollback
+ok 85 - Actual local Apache/PHP with exported website: independent installation and exact rollback # SKIP
+  ---
+  duration_ms: 0.055123
+  type: 'test'
+  ...
+# Subtest: Empty webroot: expected disabling and restoring directory listing is permitted
+ok 86 - Empty webroot: expected disabling and restoring directory listing is permitted
+  ---
+  duration_ms: 1108.180721
+  type: 'test'
+  ...
+# Subtest: A real indexed website must not unexpectedly become forbidden
+ok 87 - A real indexed website must not unexpectedly become forbidden
+  ---
+  duration_ms: 915.798059
+  type: 'test'
+  ...
+# Subtest: v1.0.84 creates a clean workspace without importing obsolete external projects or modules
+ok 88 - v1.0.84 creates a clean workspace without importing obsolete external projects or modules
+  ---
+  duration_ms: 48.367883
+  type: 'test'
+  ...
+# Subtest: Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+ok 89 - Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+  ---
+  duration_ms: 167.710605
+  type: 'test'
+  ...
+# Subtest: Conflicting and nested workspace moves do not change the active workspace
+ok 90 - Conflicting and nested workspace moves do not change the active workspace
+  ---
+  duration_ms: 19.235284
+  type: 'test'
+  ...
+# Subtest: Physical archive and restore preserve project identity and private files
+ok 91 - Physical archive and restore preserve project identity and private files
+  ---
+  duration_ms: 31.579676
+  type: 'test'
+  ...
+# Subtest: v1.0.84 existing outside modules never migrate into a new workspace
+ok 92 - v1.0.84 existing outside modules never migrate into a new workspace
+  ---
+  duration_ms: 11.252382
+  type: 'test'
+  ...
+# Subtest: Server profiles use stable project IDs across moves
+ok 93 - Server profiles use stable project IDs across moves
+  ---
+  duration_ms: 13.016302
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: save and switch backups in central workspace survive move and rollback
+ok 94 - Actual Mal 01: save and switch backups in central workspace survive move and rollback # SKIP
+  ---
+  duration_ms: 0.336535
+  type: 'test'
+  ...
+# Subtest: v1.0.84 UI preferences save directly by stable project ID without import/migration
+ok 95 - v1.0.84 UI preferences save directly by stable project ID without import/migration
+  ---
+  duration_ms: 4.18077
+  type: 'test'
+  ...
+# Subtest: Corrupt project index is recoverable from the workspace without changing identity
+ok 96 - Corrupt project index is recoverable from the workspace without changing identity
+  ---
+  duration_ms: 21.671214
+  type: 'test'
+  ...
+# Subtest: A workspace deleted after a successful launch is recreated with its complete folder structure
+ok 97 - A workspace deleted after a successful launch is recreated with its complete folder structure
+  ---
+  duration_ms: 46.449056
+  type: 'test'
+  ...
+# Subtest: Existing workspace data and metadata are not overwritten, and missing subfolders are repaired
+ok 98 - Existing workspace data and metadata are not overwritten, and missing subfolders are repaired
+  ---
+  duration_ms: 15.849163
+  type: 'test'
+  ...
+# Subtest: Missing marker in a nonempty workspace refuses unsafe reinitialization
+ok 99 - Missing marker in a nonempty workspace refuses unsafe reinitialization
+  ---
+  duration_ms: 18.650505
+  type: 'test'
+  ...
+# Subtest: An existing but empty folder may be initialized without deleting its contents
+ok 100 - An existing but empty folder may be initialized without deleting its contents
+  ---
+  duration_ms: 21.033345
+  type: 'test'
+  ...
+# Subtest: A malformed existing marker is not overwritten
+ok 101 - A malformed existing marker is not overwritten
+  ---
+  duration_ms: 21.042017
+  type: 'test'
+  ...
+# Subtest: A workspace missing together with its parent is not recreated on an unavailable path
+ok 102 - A workspace missing together with its parent is not recreated on an unavailable path
+  ---
+  duration_ms: 13.164245
+  type: 'test'
+  ...
+# Subtest: operation lifecycle identifies, cancels only its own request, removes after actual completion and prevents new work during close
+ok 103 - operation lifecycle identifies, cancels only its own request, removes after actual completion and prevents new work during close
+  ---
+  duration_ms: 2.625283
+  type: 'test'
+  ...
+# Subtest: critical writes are not cancelled
+ok 104 - critical writes are not cancelled
+  ---
+  duration_ms: 1.090949
+  type: 'test'
+  ...
+# Subtest: network diagnostics distinguish DNS, TLS, timeouts, auth and cancellation
+ok 105 - network diagnostics distinguish DNS, TLS, timeouts, auth and cancellation
+  ---
+  duration_ms: 0.835445
+  type: 'test'
+  ...
+# (node:9821) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cancelled analytics fetch preserves last successful SQLite cache
+ok 106 - cancelled analytics fetch preserves last successful SQLite cache
+  ---
+  duration_ms: 61.315032
+  type: 'test'
+  ...
+# Subtest: missing password prompt credentials persist only after successful connection, transient secrets are not persisted
+ok 107 - missing password prompt credentials persist only after successful connection, transient secrets are not persisted
+  ---
+  duration_ms: 17.671664
+  type: 'test'
+  ...
+# Subtest: shutdown cancels supported work but waits for critical write and saves before closing
+ok 108 - shutdown cancels supported work but waits for critical write and saves before closing
+  ---
+  duration_ms: 6.521857
+  type: 'test'
+  ...
+# Subtest: waiting for a non-cancellable write can be abandoned without killing it
+ok 109 - waiting for a non-cancellable write can be abandoned without killing it
+  ---
+  duration_ms: 11.058682
+  type: 'test'
+  ...
+1..109
+# tests 109
+# suites 0
+# pass 91
+# fail 0
+# cancelled 0
+# skipped 18
+# todo 0
+# duration_ms 14745.847114

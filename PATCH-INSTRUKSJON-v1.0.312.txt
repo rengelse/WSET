@@ -1,0 +1,1 @@
+UPDATE v1.0.312 installeres over v1.0.311. Lukk WSET, ta backup og overskriv programfiler, eller bruk FULL SOURCE i ny programmappe. Ingen filslettinger. Oppgrader eksisterende server med WSET-Property-Service-v0.4.6-UPDATE.zip; se recovery/V312/server-update.md. Ingen ny MAL-12 eller databaseinitialisering.

@@ -1,0 +1,49 @@
+WP07 – Preview & Publication Parity
+WSET v1.0.354 / MAL-12 v1.0.103
+Dato: 17.12.2026
+
+KILDEGRUNNLAG
+WP06 WSET v1.0.353: SHA256 87f13c9d79e32bf86b3498ce99ba6dc7ead57a7261305024d7442a468cc18603
+WP06 MAL-12 v1.0.102: SHA256 d2afacc2caaffcf4aaeb9d111ff1dc664eaf74e5417c8e9cde705e9a2fbc95fd
+Begge kildearkiver kontrollert mot WP06-SHA256.txt før utpakking.
+
+NYE WP07-TESTER – SAMME TESTER FØR OG ETTER RETTELSEN
+                                    WP06                 WP07
+WSET native preview                 0/1 bestått           1/1 bestått
+MAL PHP-shell/locale/rute             1/3 bestått           3/3 bestått
+Totalt                               1/4 bestått           4/4 bestått
+Tre avvik reprodusert og korrigert; sikkerhetskontroll av ugyldig locale består begge.
+Testene dekker samme eksisterende register, fem WSET-sider, eiendomsforhåndsvisning,
+tre faktiske genererte PHP-sheller, generert locale JSON, manuelle verdier, blanke
+verdier, ikke-destruktiv innlesing, gyldig regional locale og deaktivert språk.
+PHP-shell-staging benytter testplassholdere for MapLibre-filer (kopiering, ikke kartkjøring).
+
+REGRESJON – IDENTISK UTFALL PER TEST I WP06 OG WP07
+                                    Testet  Bestått  Feil  Hoppet over
+MAL (10 testfiler)                       78      74     3          1
+WSET (9 testfiler)                       55      37     0         18
+SUM                                      133     111     3         19
+Ingen nye regresjonsfeil. Ordinær/strukturert offline preview test sammenligner
+alle 99 statiske ruter i seed-prosjektet. WP01–WP06 relevante tester inngår.
+Tidligere 3 MAL-feil (også reprodusert på WP06):
+- Native PHP catalogue distinguishes empty database ...: PHP mangler.
+- WP02 real public language export is read by PHP ...: PHP mangler.
+- Catalogue refinement is scoped ...: gammel statisk assertion forventer
+  cbpmPropertyTypeLabel($v,$locale), før registerargumentet fra tidligere WP.
+19 tidligere hoppet over: PHP, Sharp, manglende eksterne malfixtures og
+signerte/sikkerhetsrelaterte testfixtures. Ingen endring i disse utfallene.
+
+MAL SOURCE CONTRACT PREFLIGHT: PASS
+Reell MAL v1.0.103 ZIP brukt i WSET malbibliotek-/galleri-/workspace-tester:
+18 tester – 17 bestått, 0 feil, 1 hoppet over (produksjons-QuickJS mangler).
+MAL-arkivet verifisert mot komplett WP06-filsett og faktisk pakket innhold.
+WSET-arkivet kontrolleres tilsvarende; SHA256 leveres separat.
+
+AVGRENSNING
+Node v24.24.0, faktisk native MAL-renderer kjørt i WSETs etablerte test-VM.
+PHP, produksjons-QuickJS/Electron, full Astro-bygging og live Alwaysdata-publisering
+ikke kjørt i dette miljøet. Property Service v0.4.12 sin tidligere dokumenterte
+begrensning i offentlig projeksjon av språkfelt er ikke korrigert i WP07.
+Ingen endring i Translation Engine, CSS, UI-layout, registerkatalogene,
+databaser, server-runtime eller eksisterende manuelt oversatte prosjekttekster.
+Full sluttkontroll etter øvrig nettsideutvikling, som avtalt.

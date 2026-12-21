@@ -1,0 +1,36 @@
+TAP version 13
+# Subtest: Actual 1.1.0 import, exact version hashes, distinct legacy support, mixed archive rejected
+ok 1 - Actual 1.1.0 import, exact version hashes, distinct legacy support, mixed archive rejected
+  ---
+  duration_ms: 694.998809
+  type: 'test'
+  ...
+# Subtest: Actual renderer instrumentation, explicit search form, PHP syntax and module boundary
+ok 2 - Actual renderer instrumentation, explicit search form, PHP syntax and module boundary
+  ---
+  duration_ms: 251.700062
+  type: 'test'
+  ...
+# (node:19100) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Separate scope cache retains traffic and estate history, rejects wrong scope and impossible counts
+ok 3 - Separate scope cache retains traffic and estate history, rejects wrong scope and impossible counts
+  ---
+  duration_ms: 60.267861
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 4 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 19742.453586
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20946.711225

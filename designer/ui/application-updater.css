@@ -1,1 +1,14 @@
 .app-version{font-size:11px;color:#617387;white-space:nowrap;flex:none}.topbar .app-update-alert{color:#146341;border-color:#b5d7c8;background:#f1faf5;flex:none}.app-update-alert[hidden],#app-update-dialog [hidden]{display:none!important}#app-update-dialog{width:min(580px,calc(100vw - 40px));max-height:85vh}.app-update-body{padding:22px;display:grid;gap:12px}.app-update-body p{margin:0}.app-update-body pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto;background:#f4f7fa;padding:12px;border-radius:6px;font:inherit}.app-update-body progress{width:100%}@media(max-width:1170px){.topbar .app-version{font-size:10px}.topbar .app-update-alert{padding:6px;font-size:10px}}
+
+/* v1.0.6 – confirmation stays within the existing WSET dialog. */
+#app-update-dialog{padding:0;border:1px solid #d8e3ef;border-radius:12px;color:#213c56;background:#fff;box-sizing:border-box;overflow:auto}
+.app-update-overview,.app-update-confirm{display:grid;gap:14px;min-width:0}
+.app-update-version-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center}
+.app-update-version-row>div{display:grid;gap:5px;border:1px solid #d8e3ef;border-radius:8px;background:#f4f7fc;padding:12px;overflow-wrap:anywhere}
+.app-update-version-row>div:last-child{background:#eef5ff;border-color:#b8d1f4;color:#1769d2}
+.app-update-version-row span{font-size:12px;color:#526b81}.app-update-version-row strong{font-size:17px}.app-update-version-row .app-update-arrow{font-size:19px}
+.app-update-confirm-message{display:grid;gap:6px}.app-update-confirm-message h3{font-size:17px;color:#173b58;margin:0}.app-update-confirm-message p,.app-update-safe{font-size:13px;line-height:1.5}
+.app-update-safe{border:1px solid #d8e3ef;background:#f4f7fc;border-radius:8px;padding:12px;color:#526b81}
+.app-update-confirm-actions{flex-wrap:wrap;justify-content:flex-end;border-top:1px solid #d8e3ef;padding-top:14px}
+
+#app-update-dialog .dialog-title{align-items:center;gap:12px}#app-update-dialog .dialog-title h2{font:700 21px/1.25 Inter,'Segoe UI',sans-serif;color:#173b58;margin:0}#app-update-dialog .dialog-actions{margin-top:0}#app-update-dialog .btn{min-height:36px}

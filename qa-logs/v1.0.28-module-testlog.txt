@@ -1,0 +1,160 @@
+TAP version 13
+# Subtest: Project binding is the build source: import does not attach, enable pins, latest library version never replaces selection
+ok 1 - Project binding is the build source: import does not attach, enable pins, latest library version never replaces selection
+  ---
+  duration_ms: 335.029872
+  type: 'test'
+  ...
+# Subtest: Missing or modified selected module fails closed, but disabled projects build without it
+ok 2 - Missing or modified selected module fails closed, but disabled projects build without it
+  ---
+  duration_ms: 187.205041
+  type: 'test'
+  ...
+# Subtest: Build resolution preserves legacy binding and validates renderer/module compatibility
+ok 3 - Build resolution preserves legacy binding and validates renderer/module compatibility
+  ---
+  duration_ms: 142.991903
+  type: 'test'
+  ...
+# Subtest: Actual project selection is saved and reopened with exact Smart Assistant v2.0.0 binding
+ok 4 - Actual project selection is saved and reopened with exact Smart Assistant v2.0.0 binding
+  ---
+  duration_ms: 1097.382625
+  type: 'test'
+  ...
+# Subtest: Empty library and project state are separate; known module adapter only
+ok 5 - Empty library and project state are separate; known module adapter only
+  ---
+  duration_ms: 27.064245
+  type: 'test'
+  ...
+# Subtest: One library card groups versions, metadata is declarative, discovery never attaches
+ok 6 - One library card groups versions, metadata is declarative, discovery never attaches
+  ---
+  duration_ms: 289.390811
+  type: 'test'
+  ...
+# Subtest: Assignment, enabled state and version changes isolated per project; remove preserves settings
+ok 7 - Assignment, enabled state and version changes isolated per project; remove preserves settings
+  ---
+  duration_ms: 166.591078
+  type: 'test'
+  ...
+# Subtest: Stale project identity, unknown types, bad references and incompatible engines are rejected
+ok 8 - Stale project identity, unknown types, bad references and incompatible engines are rejected
+  ---
+  duration_ms: 29.731177
+  type: 'test'
+  ...
+# Subtest: Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+ok 9 - Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+  ---
+  duration_ms: 49.048483
+  type: 'test'
+  ...
+# Subtest: Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+ok 10 - Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+  ---
+  duration_ms: 91.434011
+  type: 'test'
+  ...
+# Subtest: Program and website scope are distinct; no program card before import and no auto-selection
+ok 11 - Program and website scope are distinct; no program card before import and no auto-selection
+  ---
+  duration_ms: 107.13543
+  type: 'test'
+  ...
+# Subtest: Global explicit version binding survives new imports, project switching and process-level re-resolution
+ok 12 - Global explicit version binding survives new imports, project switching and process-level re-resolution
+  ---
+  duration_ms: 227.334415
+  type: 'test'
+  ...
+# Subtest: Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+ok 13 - Program packages cannot declare executable files, commands, endpoints, website deployment or unsupported models
+  ---
+  duration_ms: 13.534431
+  type: 'test'
+  ...
+# Subtest: Project assignment and program selection are mutually exclusive
+ok 14 - Project assignment and program selection are mutually exclusive
+  ---
+  duration_ms: 19.097722
+  type: 'test'
+  ...
+# Subtest: Archive blocks selected program version, then allows archive and restore without project inventory
+ok 15 - Archive blocks selected program version, then allows archive and restore without project inventory
+  ---
+  duration_ms: 142.910282
+  type: 'test'
+  ...
+# Subtest: Discovery is read-only, checksum approval is exact, modified files fail closed
+ok 16 - Discovery is read-only, checksum approval is exact, modified files fail closed
+  ---
+  duration_ms: 83.818037
+  type: 'test'
+  ...
+# Subtest: Program library rejects symbolic link version locations and never writes through them
+ok 17 - Program library rejects symbolic link version locations and never writes through them
+  ---
+  duration_ms: 29.766068
+  type: 'test'
+  ...
+# Subtest: Actual Smart Assistant shares one catalogue and independent reference with program module
+ok 18 - Actual Smart Assistant shares one catalogue and independent reference with program module
+  ---
+  duration_ms: 1423.376529
+  type: 'test'
+  ...
+# Subtest: Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+ok 19 - Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+  ---
+  duration_ms: 31.684789
+  type: 'test'
+  ...
+# Subtest: Fresh workspace contains no projects, templates or modules and does not require bundled website
+ok 20 - Fresh workspace contains no projects, templates or modules and does not require bundled website
+  ---
+  duration_ms: 30.643855
+  type: 'test'
+  ...
+# Subtest: No embedded listing fallback: property preview with no XML contains no sample cards
+ok 21 - No embedded listing fallback: property preview with no XML contains no sample cards
+  ---
+  duration_ms: 39.073703
+  type: 'test'
+  ...
+# Subtest: Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+ok 22 - Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+  ---
+  duration_ms: 379.241673
+  type: 'test'
+  ...
+# Subtest: Legacy shared selection survives new import unchanged, explicit reference can select old version
+ok 23 - Legacy shared selection survives new import unchanged, explicit reference can select old version
+  ---
+  duration_ms: 407.926173
+  type: 'test'
+  ...
+# Subtest: Actual template import and demo content are external; template export drops project module binding
+ok 24 - Actual template import and demo content are external; template export drops project module binding
+  ---
+  duration_ms: 739.595223
+  type: 'test'
+  ...
+# Subtest: ZIP discovery is read-only; import approval uses exact checksum
+ok 25 - ZIP discovery is read-only; import approval uses exact checksum
+  ---
+  duration_ms: 9.156932
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2614.035648

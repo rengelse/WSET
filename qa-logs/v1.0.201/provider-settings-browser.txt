@@ -1,0 +1,1 @@
+PASS: production feed settings renderer with mocked IPC — presets, credentials, activation, mode cards, history filters, local files and server stop.

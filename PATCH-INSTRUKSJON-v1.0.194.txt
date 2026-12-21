@@ -1,0 +1,6 @@
+WSET v1.0.194 – Server Ownership Recovery & Universal Deployment Verification
+Komplett kildekode. Bygg med npm run dist.
+Behold prosjektets eksisterende Backup-mappe. Ikke publiser nettstedet på nytt for testen.
+Innstillinger > Smart Assistant > Verifiser serverinstallasjon > Installer / reparer modul.
+Ved manglende manifest og verifisert backup registreres nettstedet uten full opplasting.
+Ingen moduler eller nettsidemaler endret. Se RELEASE-v1.0.194.md og qa-logs/v1.0.194.

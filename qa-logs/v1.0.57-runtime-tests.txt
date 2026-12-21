@@ -1,0 +1,53 @@
+TAP version 13
+# Subtest: Contract v2: independently signed program + private data, five real lifecycle handlers
+ok 1 - Contract v2: independently signed program + private data, five real lifecycle handlers
+  ---
+  duration_ms: 204.853587
+  type: 'test'
+  ...
+# Subtest: Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+ok 2 - Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+  ---
+  duration_ms: 4.163417
+  type: 'test'
+  ...
+# Subtest: Undeclared executable outputs rejected and package mutations rolled back
+ok 3 - Undeclared executable outputs rejected and package mutations rolled back
+  ---
+  duration_ms: 69.406957
+  type: 'test'
+  ...
+# Subtest: Configuration gate, missing files, revoked trust, collision and disabled module
+ok 4 - Configuration gate, missing files, revoked trust, collision and disabled module
+  ---
+  duration_ms: 79.24434
+  type: 'test'
+  ...
+# Subtest: WebAssembly runtime denies foreign imports, bounded time and internal memory
+ok 5 - WebAssembly runtime denies foreign imports, bounded time and internal memory
+  ---
+  duration_ms: 181.939935
+  type: 'test'
+  ...
+# CBPM pages with runtime assets: 143
+# Subtest: Actual CBPM package: runtime private/public data, manifest, and direct publication plan
+ok 6 - Actual CBPM package: runtime private/public data, manifest, and direct publication plan
+  ---
+  duration_ms: 723.840743
+  type: 'test'
+  ...
+# Subtest: Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+ok 7 - Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+  ---
+  duration_ms: 246.086304
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1614.775573

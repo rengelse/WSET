@@ -1,0 +1,2 @@
+WSET v1.0.179 – SMTP Package Inventory Hotfix
+Pakk ut komplett kildekode i en ren byggemappe. Installer avhengigheter med npm install ved behov, deretter npm run dist. For eksisterende v1.0.178-kildemappe kan de fire endrede filene overskrives; ingen prosjektdata endres.

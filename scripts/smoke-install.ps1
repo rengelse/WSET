@@ -35,7 +35,9 @@ if ((Snapshot) -ne $before) { throw 'Rejected legacy install changed workspace' 
 Run-Checked $installer @('/S')
 $exe=Join-Path $program 'WSET.exe'
 if (-not (Test-Path $exe)) { throw 'Installed executable missing' }
-Run-Checked $exe @('--wset-packaging-smoke')
+foreach($locale in 'en-US','nb-NO','es-ES','de-DE') {
+  Run-Checked $exe @('--wset-packaging-smoke',"--lang=$locale")
+}
 # Reinstall exactly the same build to exercise the NSIS replacement path, not the future updater.
 Run-Checked $installer @('/S')
 Run-Checked $exe @('--wset-packaging-smoke')

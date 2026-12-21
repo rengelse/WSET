@@ -1,0 +1,1 @@
+PASS: empty server register → native package/supplier creation, rooms, products and images, pricing, languages, tabs and preview; save, distribution, edit published with old public version preserved, remount/unsaved guard (Chromium + simulated IPC).

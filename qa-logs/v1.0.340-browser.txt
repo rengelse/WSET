@@ -1,0 +1,2 @@
+PASS: actual WSET shell, navigation, profile/contact consolidation, preserved hidden data, 50/50 branding, legal controls, SMTP shortcut, responsive layout.
+PASS: New/Existing supplier isolation, URL and policy autosave, two sync cards, history status and pagination.

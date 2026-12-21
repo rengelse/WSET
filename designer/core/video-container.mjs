@@ -1,0 +1,16 @@
+// Bounded structural validation, not a codec decoder. No external processes.
+function boxes(b,start=0,end=b.length){
+ const out=[];let p=start;
+ while(p<end){if(end-p<8)throw Error('MP4 box');let size=b.readUInt32BE(p),head=8;const type=b.toString('ascii',p+4,p+8);if(size===1){if(end-p<16)throw Error('MP4 box');const n=b.readBigUInt64BE(p+8);if(n>BigInt(end-p))throw Error('MP4 size');size=Number(n);head=16;}else if(size===0)size=end-p;if(size<head||p+size>end||out.length>100000)throw Error('MP4 size');out.push({type,start:p+head,end:p+size});p+=size;}
+ return out;
+}
+function mp4(b){const top=boxes(b),moov=top.find(x=>x.type==='moov');if(!top.some(x=>x.type==='ftyp'&&x.end-x.start>=8)||!moov||!top.some(x=>x.type==='mdat'&&x.end>x.start))return false;
+ return boxes(b,moov.start,moov.end).filter(x=>x.type==='trak').some(t=>boxes(b,t.start,t.end).filter(x=>x.type==='mdia').some(m=>{const md=boxes(b,m.start,m.end);return md.some(x=>x.type==='hdlr'&&x.end-x.start>=12&&b.toString('ascii',x.start+8,x.start+12)==='vide')&&md.some(x=>x.type==='minf'&&boxes(b,x.start,x.end).some(y=>y.type==='stbl'&&boxes(b,y.start,y.end).some(z=>z.type==='stsd'&&z.end-z.start>=16&&b.readUInt32BE(z.start+4)>0)));}));}
+function vint(b,p,end,id=false){if(p>=end)throw Error('EBML EOF');let mask=128,n=1;while(mask&&!(b[p]&mask)){mask>>=1;n++;}if(!mask||n>(id?4:8)||p+n>end)throw Error('EBML size');let value=BigInt(id?b[p]:b[p]&(mask-1));for(let i=1;i<n;i++)value=value*256n+BigInt(b[p+i]);return {n,value,unknown:!id&&value===(1n<<BigInt(7*n))-1n};}
+function elements(b,start,end){const out=[];let p=start;while(p<end){const id=vint(b,p,end,true);p+=id.n;const size=vint(b,p,end);p+=size.n;const code=Number(id.value);if(size.unknown&&code!==0x18538067&&code!==0x1f43b675)throw Error('EBML unknown size');const len=size.unknown?end-p:Number(size.value);if(!Number.isSafeInteger(len)||len<0||p+len>end||out.length>100000)throw Error('EBML length');out.push({id:code,start:p,end:p+len});p+=len;}return out;}
+function webm(b){const top=elements(b,0,b.length),header=top.find(x=>x.id===0x1a45dfa3),seg=top.find(x=>x.id===0x18538067);if(!header||!seg||!elements(b,header.start,header.end).some(x=>x.id===0x4282&&b.toString('ascii',x.start,x.end)==='webm'))return false;
+ const children=elements(b,seg.start,seg.end),tracks=children.find(x=>x.id===0x1654ae6b);if(!tracks)return false;
+ const videoTracks=new Set();for(const t of elements(b,tracks.start,tracks.end).filter(x=>x.id===0xae)){const fields=elements(b,t.start,t.end),type=fields.find(x=>x.id===0x83),codec=fields.find(x=>x.id===0x86),number=fields.find(x=>x.id===0xd7);if(type&&type.end-type.start===1&&b[type.start]===1&&codec&&/^V_(?:VP8|VP9|AV1)$/.test(b.toString('ascii',codec.start,codec.end))&&number&&number.end-number.start>0&&number.end-number.start<=4)videoTracks.add(b.readUIntBE(number.start,number.end-number.start));}
+ const block=x=>{if(x.end-x.start<5)return false;const track=vint(b,x.start,x.end);return videoTracks.has(Number(track.value))&&x.end-x.start>track.n+3;};
+ return videoTracks.size>0&&children.some(c=>c.id===0x1f43b675&&elements(b,c.start,c.end).some(x=>x.id===0xa3?block(x):x.id===0xa0&&elements(b,x.start,x.end).some(y=>y.id===0xa1&&block(y))));}
+export function validVideoContainer(bytes,ext){try{return ext==='.mp4'?mp4(bytes):ext==='.webm'?webm(bytes):false;}catch{return false;}}

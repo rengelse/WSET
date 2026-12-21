@@ -1,0 +1,849 @@
+TAP version 13
+# (node:17208) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+ok 1 - Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes # SKIP
+  ---
+  duration_ms: 1.902768
+  type: 'test'
+  ...
+# Subtest: Legacy consent stays unchanged; cancellation performs no writes
+ok 2 - Legacy consent stays unchanged; cancellation performs no writes # SKIP
+  ---
+  duration_ms: 0.144212
+  type: 'test'
+  ...
+# Subtest: Failed HTTPS verification rolls back exact runtime and manifest
+ok 3 - Failed HTTPS verification rolls back exact runtime and manifest # SKIP
+  ---
+  duration_ms: 0.116462
+  type: 'test'
+  ...
+# Subtest: Failed staging and wrong server identity fail without data change
+ok 4 - Failed staging and wrong server identity fail without data change # SKIP
+  ---
+  duration_ms: 0.105525
+  type: 'test'
+  ...
+# Subtest: Concurrent config change during staging prevents activation
+ok 5 - Concurrent config change during staging prevents activation # SKIP
+  ---
+  duration_ms: 0.117574
+  type: 'test'
+  ...
+# Subtest: Unknown server runtime, missing identity and plaintext FTP blocked
+ok 6 - Unknown server runtime, missing identity and plaintext FTP blocked # SKIP
+  ---
+  duration_ms: 0.119516
+  type: 'test'
+  ...
+# Subtest: Existing runtime with no configured report identity is not treated as a new install
+ok 7 - Existing runtime with no configured report identity is not treated as a new install # SKIP
+  ---
+  duration_ms: 0.139365
+  type: 'test'
+  ...
+# Subtest: Absent private storage with existing runtime cannot initialize a replacement
+ok 8 - Absent private storage with existing runtime cannot initialize a replacement # SKIP
+  ---
+  duration_ms: 0.117824
+  type: 'test'
+  ...
+# Subtest: Wrong local report key is rejected before transfer
+ok 9 - Wrong local report key is rejected before transfer # SKIP
+  ---
+  duration_ms: 0.335115
+  type: 'test'
+  ...
+# Subtest: Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+ok 10 - Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database # SKIP
+  ---
+  duration_ms: 0.446118
+  type: 'test'
+  ...
+# Subtest: Diagnostics identify exact unknown runtime files without uploads
+ok 11 - Diagnostics identify exact unknown runtime files without uploads # SKIP
+  ---
+  duration_ms: 0.200876
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 12 - Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.075081
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 13 - Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.063203
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 14 - Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.057465
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 15 - Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.062602
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 16 - Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.064165
+  type: 'test'
+  ...
+# Subtest: 1.5.5 verification failure rolls back exact runtime and manifest
+ok 17 - 1.5.5 verification failure rolls back exact runtime and manifest # SKIP
+  ---
+  duration_ms: 0.076894
+  type: 'test'
+  ...
+# Subtest: Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+ok 18 - Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only # SKIP
+  ---
+  duration_ms: 0.068542
+  type: 'test'
+  ...
+# (node:17209) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes
+ok 19 - Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes # SKIP
+  ---
+  duration_ms: 34.297557
+  type: 'test'
+  ...
+# Subtest: Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes
+ok 20 - Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes # SKIP
+  ---
+  duration_ms: 0.157002
+  type: 'test'
+  ...
+# Subtest: Cancellation, wrong identity, tampered runtime: never write
+ok 21 - Cancellation, wrong identity, tampered runtime: never write # SKIP
+  ---
+  duration_ms: 0.195849
+  type: 'test'
+  ...
+# Subtest: Central receipt tampering blocks update
+ok 22 - Central receipt tampering blocks update # SKIP
+  ---
+  duration_ms: 0.113477
+  type: 'test'
+  ...
+# Subtest: HTTPS failure restores collector and ownership; database untouched
+ok 23 - HTTPS failure restores collector and ownership; database untouched # SKIP
+  ---
+  duration_ms: 0.11468
+  type: 'test'
+  ...
+# Subtest: Upload failure and concurrent config change prevent activation
+ok 24 - Upload failure and concurrent config change prevent activation # SKIP
+  ---
+  duration_ms: 0.125305
+  type: 'test'
+  ...
+# Subtest: FTPS updates, plaintext FTP fails closed
+ok 25 - FTPS updates, plaintext FTP fails closed # SKIP
+  ---
+  duration_ms: 0.105415
+  type: 'test'
+  ...
+# Subtest: Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked
+ok 26 - Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked # SKIP
+  ---
+  duration_ms: 0.109071
+  type: 'test'
+  ...
+# Subtest: Unpinned future signed 1.5.10 accepted; numeric downgrade blocked
+ok 27 - Unpinned future signed 1.5.10 accepted; numeric downgrade blocked # SKIP
+  ---
+  duration_ms: 0.342716
+  type: 'test'
+  ...
+# Subtest: Signed no-migration contract permits exact source and approved PHP changes
+ok 28 - Signed no-migration contract permits exact source and approved PHP changes # SKIP
+  ---
+  duration_ms: 0.622188
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: no declaration
+ok 29 - Future signed release blocked: no declaration # SKIP
+  ---
+  duration_ms: 0.320313
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: wrong source
+ok 30 - Future signed release blocked: wrong source # SKIP
+  ---
+  duration_ms: 0.151153
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: schema change
+ok 31 - Future signed release blocked: schema change # SKIP
+  ---
+  duration_ms: 0.114329
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: broken consent contract
+ok 32 - Future signed release blocked: broken consent contract # SKIP
+  ---
+  duration_ms: 0.089332
+  type: 'test'
+  ...
+# Subtest: Future signed backend can declare keyword deletion protocol without a host version pin
+ok 33 - Future signed backend can declare keyword deletion protocol without a host version pin # SKIP
+  ---
+  duration_ms: 0.093999
+  type: 'test'
+  ...
+# Subtest: Historical source can be verified with only new release remaining in module library
+ok 34 - Historical source can be verified with only new release remaining in module library # SKIP
+  ---
+  duration_ms: 0.113447
+  type: 'test'
+  ...
+# Subtest: compatible signed backend changes only
+ok 35 - compatible signed backend changes only
+  ---
+  duration_ms: 6.59441
+  type: 'test'
+  ...
+# Subtest: verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+ok 36 - verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+  ---
+  duration_ms: 787.325452
+  type: 'test'
+  ...
+# Subtest: missing approved runtime file repaired; modified file never overwritten
+ok 37 - missing approved runtime file repaired; modified file never overwritten
+  ---
+  duration_ms: 315.369508
+  type: 'test'
+  ...
+# Subtest: cancel before upload
+ok 38 - cancel before upload
+  ---
+  duration_ms: 102.643802
+  type: 'test'
+  ...
+# Subtest: wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+ok 39 - wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+  ---
+  duration_ms: 70.475464
+  type: 'test'
+  ...
+# Subtest: activation failure rolls back prior files and manifest
+ok 40 - activation failure rolls back prior files and manifest
+  ---
+  duration_ms: 114.96234
+  type: 'test'
+  ...
+# Subtest: corrupt upload rejected before activation
+ok 41 - corrupt upload rejected before activation
+  ---
+  duration_ms: 52.716653
+  type: 'test'
+  ...
+# Subtest: symlink rejected
+ok 42 - symlink rejected
+  ---
+  duration_ms: 28.490305
+  type: 'test'
+  ...
+# Subtest: server changed during confirmation rejected before activation
+ok 43 - server changed during confirmation rejected before activation
+  ---
+  duration_ms: 43.867461
+  type: 'test'
+  ...
+# Subtest: real signed library resolution, approval, project binding and catalogue flag
+ok 44 - real signed library resolution, approval, project binding and catalogue flag
+  ---
+  duration_ms: 311.783128
+  type: 'test'
+  ...
+# Subtest: Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+ok 45 - Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+  ---
+  duration_ms: 1402.603092
+  type: 'test'
+  ...
+# Subtest: Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+ok 46 - Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+  ---
+  duration_ms: 110.877828
+  type: 'test'
+  ...
+# Subtest: server manager uses verified active SFTP profile, configured account/webroot and shared lock
+ok 47 - server manager uses verified active SFTP profile, configured account/webroot and shared lock
+  ---
+  duration_ms: 113.953978
+  type: 'test'
+  ...
+# Subtest: v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+ok 48 - v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+  ---
+  duration_ms: 325.155915
+  type: 'test'
+  ...
+# Subtest: v191: public resource collision and tampered security manifest block update
+ok 49 - v191: public resource collision and tampered security manifest block update
+  ---
+  duration_ms: 61.575161
+  type: 'test'
+  ...
+# Subtest: v191: fresh self-contained server module installation, including new directories, without HTML changes
+ok 50 - v191: fresh self-contained server module installation, including new directories, without HTML changes
+  ---
+  duration_ms: 86.522871
+  type: 'test'
+  ...
+# Subtest: v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+ok 51 - v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+  ---
+  duration_ms: 77.108765
+  type: 'test'
+  ...
+# Subtest: v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+ok 52 - v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+  ---
+  duration_ms: 622.723384
+  type: 'test'
+  ...
+# Subtest: v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+ok 53 - v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+  ---
+  duration_ms: 371.871395
+  type: 'test'
+  ...
+# Subtest: v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+ok 54 - v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+  ---
+  duration_ms: 13.843717
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+ok 55 - v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+  ---
+  duration_ms: 1047.683547
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account ""
+ok 56 - v193: ordinary publication -> AI verify and repair, login home with profile account ""
+  ---
+  duration_ms: 719.224758
+  type: 'test'
+  ...
+# Subtest: v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+ok 57 - v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+  ---
+  duration_ms: 8.283543
+  type: 'test'
+  ...
+# Subtest: v193: missing ownership names exact canonical account and refuses any transfer
+ok 58 - v193: missing ownership names exact canonical account and refuses any transfer
+  ---
+  duration_ms: 7.084924
+  type: 'test'
+  ...
+# Subtest: v194: public backup -> read-only preview, same-version registration, no website files uploaded
+ok 59 - v194: public backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 952.350505
+  type: 'test'
+  ...
+# Subtest: v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 60 - v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 821.232047
+  type: 'test'
+  ...
+# Subtest: v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 61 - v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 869.944749
+  type: 'test'
+  ...
+# Subtest: v194: AI update and recovered ownership commit together, no upload of unrelated pages
+ok 62 - v194: AI update and recovered ownership commit together, no upload of unrelated pages
+  ---
+  duration_ms: 760.32668
+  type: 'test'
+  ...
+# Subtest: v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+ok 63 - v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+  ---
+  duration_ms: 51.364486
+  type: 'test'
+  ...
+# Subtest: v194: corrupted backup metadata or missing local backup rejects ownership adoption
+ok 64 - v194: corrupted backup metadata or missing local backup rejects ownership adoption
+  ---
+  duration_ms: 14.206809
+  type: 'test'
+  ...
+# Subtest: v194: registration plus module update rolls back together on activation failure
+ok 65 - v194: registration plus module update rolls back together on activation failure
+  ---
+  duration_ms: 88.006398
+  type: 'test'
+  ...
+# Subtest: v194: server changes after confirmation cannot be adopted; ownership remains absent
+ok 66 - v194: server changes after confirmation cannot be adopted; ownership remains absent
+  ---
+  duration_ms: 38.150828
+  type: 'test'
+  ...
+# Subtest: v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+ok 67 - v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+  ---
+  duration_ms: 88.189588
+  type: 'test'
+  ...
+# Subtest: v194: private provisioning shares recovery without changing module or data
+ok 68 - v194: private provisioning shares recovery without changing module or data
+  ---
+  duration_ms: 45.805955
+  type: 'test'
+  ...
+# Subtest: v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+ok 69 - v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+  ---
+  duration_ms: 91.360637
+  type: 'test'
+  ...
+# Subtest: v194: managed publication fails and rolls back if ownership read-back fails at final commit
+ok 70 - v194: managed publication fails and rolls back if ownership read-back fails at final commit
+  ---
+  duration_ms: 38.395264
+  type: 'test'
+  ...
+# Subtest: v195: verify reports real runtime counters, no writes and no transfer phase
+ok 71 - v195: verify reports real runtime counters, no writes and no transfer phase
+  ---
+  duration_ms: 38.257661
+  type: 'test'
+  ...
+# Subtest: v195: update reports staging, recheck, activation, manifest verification and actual bytes
+ok 72 - v195: update reports staging, recheck, activation, manifest verification and actual bytes
+  ---
+  duration_ms: 80.885481
+  type: 'test'
+  ...
+# Subtest: v195: rollback reports only completed compensations and no false completion
+ok 73 - v195: rollback reports only completed compensations and no false completion
+  ---
+  duration_ms: 103.793804
+  type: 'test'
+  ...
+# Subtest: v195: read-only cancellation stops ownership scan without confirmation or writes
+ok 74 - v195: read-only cancellation stops ownership scan without confirmation or writes
+  ---
+  duration_ms: 17.665015
+  type: 'test'
+  ...
+# Subtest: v195: rejected confirmation and feedback observer exception cannot mutate the operation
+ok 75 - v195: rejected confirmation and feedback observer exception cannot mutate the operation
+  ---
+  duration_ms: 67.780374
+  type: 'test'
+  ...
+# Subtest: signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+ok 76 - signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+  ---
+  duration_ms: 47.448031
+  type: 'test'
+  ...
+# Subtest: encrypted key never enters generated files, project, response or result; signed deployment executes once
+ok 77 - encrypted key never enters generated files, project, response or result; signed deployment executes once
+  ---
+  duration_ms: 447.526804
+  type: 'test'
+  ...
+# Subtest: target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+ok 78 - target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+  ---
+  duration_ms: 382.884536
+  type: 'test'
+  ...
+# Subtest: wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+ok 79 - wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+  ---
+  duration_ms: 155.749911
+  type: 'test'
+  ...
+# Subtest: transport failure is sanitized and never retried
+ok 80 - transport failure is sanitized and never retried
+  ---
+  duration_ms: 183.204803
+  type: 'test'
+  ...
+# Subtest: real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+ok 81 - real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+  ---
+  duration_ms: 216.359706
+  type: 'test'
+  ...
+# Subtest: unsupported profile, unsafe account path and invalid HTTPS origin rejected
+ok 82 - unsupported profile, unsafe account path and invalid HTTPS origin rejected
+  ---
+  duration_ms: 1.127524
+  type: 'test'
+  ...
+# Subtest: post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+ok 83 - post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+  ---
+  duration_ms: 6.39737
+  type: 'test'
+  ...
+# Subtest: committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+ok 84 - committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+  ---
+  duration_ms: 469.49923
+  type: 'test'
+  ...
+# Subtest: automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+ok 85 - automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+  ---
+  duration_ms: 345.210847
+  type: 'test'
+  ...
+# Subtest: Signed module: install on empty webroot, repair, preserve website, restore absent original
+not ok 86 - Signed module: install on empty webroot, repair, preserve website, restore absent original
+  ---
+  duration_ms: 386.505586
+  type: 'test'
+  location: '/tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:35:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/wset195/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/wset195/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/wset195/designer/core/server-manager.mjs:189:128
+    async lock (file:///tmp/wset195/designer/core/server-manager.mjs:73:53)
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:35:150)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+not ok 87 - Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+  ---
+  duration_ms: 191.184565
+  type: 'test'
+  location: '/tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:36:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/wset195/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/wset195/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/wset195/designer/core/server-manager.mjs:189:128
+    async lock (file:///tmp/wset195/designer/core/server-manager.mjs:73:53)
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:36:398)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Failed live verification rolls back all changes: fail500
+ok 88 - Failed live verification rolls back all changes: fail500
+  ---
+  duration_ms: 212.379463
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: wronghost
+ok 89 - Failed live verification rolls back all changes: wronghost
+  ---
+  duration_ms: 373.069944
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: unprotected
+ok 90 - Failed live verification rolls back all changes: unprotected
+  ---
+  duration_ms: 541.562385
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: noheaders
+ok 91 - Failed live verification rolls back all changes: noheaders
+  ---
+  duration_ms: 332.599853
+  type: 'test'
+  ...
+# Subtest: Unknown directives, linked files and externally modified policy fail closed
+not ok 92 - Unknown directives, linked files and externally modified policy fail closed
+  ---
+  duration_ms: 199.907519
+  type: 'test'
+  location: '/tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:38:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /ukjente/. Input:
+    
+    'Error: Website Security: lokal policygodkjenning mangler.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  stack: |-
+    fail (file:///tmp/wset195/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/wset195/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/wset195/designer/core/server-manager.mjs:189:128
+    async lock (file:///tmp/wset195/designer/core/server-manager.mjs:73:53)
+    async waitForActual (node:assert:566:5)
+    async Function.rejects (node:assert:687:25)
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:38:183)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:38:183)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: First website publication after install preserves protection and rollback retains new website baseline
+not ok 93 - First website publication after install preserves protection and rollback retains new website baseline
+  ---
+  duration_ms: 166.9297
+  type: 'test'
+  location: '/tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:39:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/wset195/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/wset195/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/wset195/designer/core/server-manager.mjs:189:128
+    async lock (file:///tmp/wset195/designer/core/server-manager.mjs:73:53)
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:39:156)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Asset ownership: audit-only security keeps host-versioned assets byte-identical
+ok 94 - Asset ownership: audit-only security keeps host-versioned assets byte-identical
+  ---
+  duration_ms: 1427.403657
+  type: 'test'
+  ...
+# Subtest: Actual exported website: core-versioned HTML/PHP resources and audit-only preservation
+ok 95 - Actual exported website: core-versioned HTML/PHP resources and audit-only preservation # SKIP
+  ---
+  duration_ms: 0.31846
+  type: 'test'
+  ...
+# Subtest: Actual local Apache/PHP with exported website: independent installation and exact rollback
+ok 96 - Actual local Apache/PHP with exported website: independent installation and exact rollback # SKIP
+  ---
+  duration_ms: 0.063734
+  type: 'test'
+  ...
+# Subtest: Empty webroot: expected disabling and restoring directory listing is permitted
+not ok 97 - Empty webroot: expected disabling and restoring directory listing is permitted
+  ---
+  duration_ms: 202.217152
+  type: 'test'
+  location: '/tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:52:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/wset195/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/wset195/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/wset195/designer/core/server-manager.mjs:189:128
+    async lock (file:///tmp/wset195/designer/core/server-manager.mjs:73:53)
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:52:174)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: A real indexed website must not unexpectedly become forbidden
+not ok 98 - A real indexed website must not unexpectedly become forbidden
+  ---
+  duration_ms: 165.158831
+  type: 'test'
+  location: '/tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:53:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /HTTP-status/. Input:
+    
+    'Error: Website Security: lokal policygodkjenning mangler.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  stack: |-
+    fail (file:///tmp/wset195/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/wset195/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/wset195/designer/core/server-manager.mjs:189:128
+    async lock (file:///tmp/wset195/designer/core/server-manager.mjs:73:53)
+    async waitForActual (node:assert:566:5)
+    async Function.rejects (node:assert:687:25)
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:53:200)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (file:///tmp/wset195/tests/security-independent-provision-v1.0.149.test.mjs:53:200)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Project binding overrides outdated or missing domain and never retains a stale domain
+ok 99 - Project binding overrides outdated or missing domain and never retains a stale domain
+  ---
+  duration_ms: 5.26608
+  type: 'test'
+  ...
+# Subtest: Contract rejects unsupported binding, invalid switch, crawler agent injection, duplicate crawler groups, unsupported metadata
+ok 100 - Contract rejects unsupported binding, invalid switch, crawler agent injection, duplicate crawler groups, unsupported metadata
+  ---
+  duration_ms: 1.265146
+  type: 'test'
+  ...
+# Subtest: Static metadata is escaped, body unchanged, canonical absolute, OG image local, duplicate description per locale and exclusion handled
+ok 101 - Static metadata is escaped, body unchanged, canonical absolute, OG image local, duplicate description per locale and exclusion handled
+  ---
+  duration_ms: 10.905892
+  type: 'test'
+  ...
+# Subtest: Existing explicit crawler blocks preserved; deny selected groups, no wildcard blocking; preserve does nothing
+ok 102 - Existing explicit crawler blocks preserved; deny selected groups, no wildcard blocking; preserve does nothing
+  ---
+  duration_ms: 1.846225
+  type: 'test'
+  ...
+# Subtest: Existing explicit OG and JSON-LD are preserved, not duplicated
+ok 103 - Existing explicit OG and JSON-LD are preserved, not duplicated
+  ---
+  duration_ms: 0.93566
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 104 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 353.626163
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 105 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 20.745231
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 106 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 216.190515
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 107 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 27.601126
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 108 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 114.818456
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 109 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 381.902481
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 110 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 317.268052
+  type: 'test'
+  ...
+# Subtest: v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+ok 111 - v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+  ---
+  duration_ms: 261.795545
+  type: 'test'
+  ...
+# Subtest: v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+ok 112 - v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+  ---
+  duration_ms: 266.324464
+  type: 'test'
+  ...
+# Subtest: v1.0.107 managed publication files retain the actual connection session ID
+ok 113 - v1.0.107 managed publication files retain the actual connection session ID
+  ---
+  duration_ms: 279.441132
+  type: 'test'
+  ...
+# Subtest: v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+ok 114 - v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+  ---
+  duration_ms: 334.805359
+  type: 'test'
+  ...
+# Subtest: v1.0.178 managed SMTP never replaces existing unowned configuration
+ok 115 - v1.0.178 managed SMTP never replaces existing unowned configuration
+  ---
+  duration_ms: 11.204652
+  type: 'test'
+  ...
+# WSET: automatisk modulhandling ikke fullført; kontroller modulstatus.
+# Subtest: v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+ok 116 - v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+  ---
+  duration_ms: 286.44686
+  type: 'test'
+  ...
+# Subtest: Explicit production transforms only active static routes and preserves body, title and other robots directives
+ok 117 - Explicit production transforms only active static routes and preserves body, title and other robots directives
+  ---
+  duration_ms: 6.568141
+  type: 'test'
+  ...
+# Subtest: Default preserve is byte-neutral; unsafe domains, routes, file conflicts and ambiguous metadata fail closed
+ok 118 - Default preserve is byte-neutral; unsafe domains, routes, file conflicts and ambiguous metadata fail closed
+  ---
+  duration_ms: 1.419495
+  type: 'test'
+  ...
+# Subtest: Only signed declared permission in late hook, no arbitrary paths or WASM SEO grants
+ok 119 - Only signed declared permission in late hook, no arbitrary paths or WASM SEO grants
+  ---
+  duration_ms: 3.12426
+  type: 'test'
+  ...
+# Subtest: Signed ZIP import, actual module selection, late finalization, hashes and rollback
+ok 120 - Signed ZIP import, actual module selection, late finalization, hashes and rollback
+  ---
+  duration_ms: 128.691677
+  type: 'test'
+  ...
+# Subtest: Late hook is after furniture and consent and before protection and validation; preview does not call it
+ok 121 - Late hook is after furniture and consent and before protection and validation; preview does not call it
+  ---
+  duration_ms: 1.983687
+  type: 'test'
+  ...
+# Subtest: Provider-neutral crawler rules and root dynamic sitemap aliases are bounded
+ok 122 - Provider-neutral crawler rules and root dynamic sitemap aliases are bounded
+  ---
+  duration_ms: 2.835864
+  type: 'test'
+  ...
+1..122
+# tests 122
+# suites 0
+# pass 80
+# fail 6
+# cancelled 0
+# skipped 36
+# todo 0
+# duration_ms 11376.654629

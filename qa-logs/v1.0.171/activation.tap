@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: Transient EPERM/EBUSY on the exact project rename retries after preview drain; actual directories move and history survives
+ok 1 - Transient EPERM/EBUSY on the exact project rename retries after preview drain; actual directories move and history survives
+  ---
+  duration_ms: 72.702533
+  type: 'test'
+  ...
+# Subtest: Persistent EPERM on first move leaves source intact and removes only inactive stage
+ok 2 - Persistent EPERM on first move leaves source intact and removes only inactive stage
+  ---
+  duration_ms: 38.656512
+  type: 'test'
+  ...
+# Subtest: Candidate rename failure rolls back the complete original, including existing Publish
+ok 3 - Candidate rename failure rolls back the complete original, including existing Publish
+  ---
+  duration_ms: 24.765209
+  type: 'test'
+  ...
+# Subtest: Failed rollback retains journal and both trees; restart restores original with retry
+ok 4 - Failed rollback retains journal and both trees; restart restores original with retry
+  ---
+  duration_ms: 34.929668
+  type: 'test'
+  ...
+# Subtest: Crash after candidate rename: committed tree is recognized, original retained
+ok 5 - Crash after candidate rename: committed tree is recognized, original retained
+  ---
+  duration_ms: 35.047086
+  type: 'test'
+  ...
+# Subtest: Ambiguous new root during rollback never overwritten; journal and original remain
+ok 6 - Ambiguous new root during rollback never overwritten; journal and original remain
+  ---
+  duration_ms: 29.581867
+  type: 'test'
+  ...
+# Subtest: Drain failure and changed source after pause do not reach any rename
+ok 7 - Drain failure and changed source after pause do not reach any rename
+  ---
+  duration_ms: 18.363099
+  type: 'test'
+  ...
+# Subtest: Changed source during preview suspension invalidates the candidate before journal or rename
+ok 8 - Changed source during preview suspension invalidates the candidate before journal or rename
+  ---
+  duration_ms: 18.082804
+  type: 'test'
+  ...
+# Subtest: EXDEV is not retried or silently replaced by copy/delete
+ok 9 - EXDEV is not retried or silently replaced by copy/delete
+  ---
+  duration_ms: 23.799167
+  type: 'test'
+  ...
+# Subtest: Rename never replaces an existing directory
+ok 10 - Rename never replaces an existing directory
+  ---
+  duration_ms: 12.289199
+  type: 'test'
+  ...
+# Subtest: Recovery refuses changed original without deleting journal
+ok 11 - Recovery refuses changed original without deleting journal
+  ---
+  duration_ms: 27.773752
+  type: 'test'
+  ...
+# Subtest: Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+ok 12 - Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+  ---
+  duration_ms: 33.867422
+  type: 'test'
+  ...
+# Subtest: Preview drain timeout fails closed, and can be resumed/retried
+ok 13 - Preview drain timeout fails closed, and can be resumed/retried
+  ---
+  duration_ms: 52.417668
+  type: 'test'
+  ...
+# Subtest: Actual preview with active video stream is suspended, then serves old origin again
+ok 14 - Actual preview with active video stream is suspended, then serves old origin again
+  ---
+  duration_ms: 87.297621
+  type: 'test'
+  ...
+# Subtest: Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+ok 15 - Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+  ---
+  duration_ms: 2.244348
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+ok 16 - Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+  ---
+  duration_ms: 3633.298411
+  type: 'test'
+  ...
+# Subtest: Candidate edited during preview drain is rejected, not treated as validated
+ok 17 - Candidate edited during preview drain is rejected, not treated as validated
+  ---
+  duration_ms: 17.44386
+  type: 'test'
+  ...
+# Subtest: History changed during first rename is preserved by rollback instead of activating stale candidate
+ok 18 - History changed during first rename is preserved by rollback instead of activating stale candidate
+  ---
+  duration_ms: 23.284476
+  type: 'test'
+  ...
+# Subtest: Native Windows: child process holds project working directory; retry after process releases it
+ok 19 - Native Windows: child process holds project working directory; retry after process releases it # SKIP
+  ---
+  duration_ms: 0.212214
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 4354.028121

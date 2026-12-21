@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/tmp/w328/tests/visual-property-editor-v253-browser.py", line 9, in <module>
+    pg.locator('[data-pd-language=en]').click();assert pg.locator('[data-pd-field="title:en"]').input_value()=='en Mitt hus';pg.locator('[data-pd-field="desc:en"]').fill('My custom description');pg.locator('[data-pd-language=no]').click();pg.locator('[data-pd-field="desc:no"]').fill('Endret hus');pg.locator('[data-pd-translate=all]').click();pg.wait_for_function("document.querySelector('[data-pd-lang-state=es]').textContent==='Utfylt'");pg.locator('[data-pd-language=en]').click();assert pg.locator('[data-pd-field="desc:en"]').input_value()=='My custom description';assert pg.locator('[data-pd-lang-state=en]').inner_text()=='Kontroller';pg.locator('[data-pd-language-review]').click();pg.locator('[data-pd-language=no]').click();pg.locator('[data-pd-preview]').first.click();pg.locator('.pd-native-preview').wait_for();assert '/__wset-draft-listing/1234/wset-' in pg.locator('.pd-native-preview').get_attribute('src');assert pg.evaluate('saved.length')==1;assert pg.evaluate('published.length')==0;pg.locator('[data-pd-edit]').click();pg.locator('[data-pd-publish]').click();pg.wait_for_function('published.length===1');assert pg.evaluate('published[0][1].length')==1;assert pg.evaluate('saved.at(-1).multilingual') is True;assert pg.evaluate('saved.at(-1).data.desc.en')=='My custom description'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18080, in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 710, in wait_for
+    await self._frame.wait_for_selector(
+        self._selector, strict=True, timeout=timeout, state=state
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(".pd-native-preview") to be visible
+

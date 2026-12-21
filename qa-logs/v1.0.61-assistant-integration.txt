@@ -1,0 +1,42 @@
+TAP version 13
+# Subtest: Actual Smart Assistant source: signed updates, compatibility, approval, rollback and unchanged project
+ok 1 - Actual Smart Assistant source: signed updates, compatibility, approval, rollback and unchanged project
+  ---
+  duration_ms: 1857.681676
+  type: 'test'
+  ...
+# Subtest: Reject modified signatures, missing signatures, legacy replacement and revoked approvals
+ok 2 - Reject modified signatures, missing signatures, legacy replacement and revoked approvals
+  ---
+  duration_ms: 552.923919
+  type: 'test'
+  ...
+# Subtest: Signed assistant source changes preserve Analytics patch ABI without relaxing legacy hash or anchor checks
+ok 3 - Signed assistant source changes preserve Analytics patch ABI without relaxing legacy hash or anchor checks
+  ---
+  duration_ms: 65.957638
+  type: 'test'
+  ...
+# Actual signed Assistant + Analytics CBPM pages: 14
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security false
+ok 4 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security false
+  ---
+  duration_ms: 3601.10712
+  type: 'test'
+  ...
+# Actual signed Assistant + Analytics CBPM pages: 14
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true
+ok 5 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true
+  ---
+  duration_ms: 7239.624832
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13422.555444

@@ -1,0 +1,2 @@
+PASS: real WSET navigation and full-width analytics tab; navigation cancels exact sync; operation indicator and cancellation; WSET close confirmation (simulated Electron IPC).
+PASS: missing password prompt on test and connect, cancellation, explicit remember choice, successful connection UI (simulated Electron IPC).

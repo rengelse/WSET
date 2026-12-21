@@ -1,0 +1,6 @@
+WSET v1.0.138 - UTVIKLINGSKANDIDAT, IKKE ENDELIG GODKJENT
+Pakk FULL-SOURCE ZIP ut i en ny, tom kildekodemappe. Ikke overskriv v1.0.137.
+Behold prosjektmapper, modulbibliotek, malbibliotek og brukerdata adskilt.
+Se RELEASE-v1.0.138.md og qa-logs/v1.0.138/.
+Bruk npm install og npm run test:architecture med aktuell Node-versjon fra package.json.
+Full historisk testpakke er ikke godkjent. Ikke bruk til ordinær publisering før MAL-12 v1.0.56 og komplett integrasjonskontroll.

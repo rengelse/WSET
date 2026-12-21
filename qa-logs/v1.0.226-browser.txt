@@ -1,0 +1,3 @@
+PASS mixed license, status refresh, two managed transfers, revocation closes dialog, PIN cannot grant content rights (mock IPC)
+PASS: PIN-protected languages, consistent publication layout, lock stays on publication, contact form group (mock IPC)
+PASS: restricted managed connection and four content publications (mock IPC)

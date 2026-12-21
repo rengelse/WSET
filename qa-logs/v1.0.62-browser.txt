@@ -1,0 +1,1 @@
+PASS: actual overview renderer, confirmed publication distinction, legacy tasks, create/edit/cancel/delete, filters, reminders, subtasks, project isolation, three viewport widths (mock IPC).

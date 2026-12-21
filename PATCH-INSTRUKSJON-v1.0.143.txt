@@ -1,0 +1,7 @@
+WSET v1.0.143 – Technical Stabilization & Publication Integrity
+
+Komplett FULL-SOURCE, testkandidat. Behold v1.0.142 og eksisterende prosjektbackup. Pakk ut i ny kildemappe; ikke overskriv aktive prosjekter, moduler eller nettmalbibliotek. Bygg med prosjektets eksisterende pakke-/byggemetode og deklarert Node-versjon. Ingen ferdig Windows-installer er generert her.
+
+Test først et kopiert nettsted. Gjennomfør Preview, full ZIP-generering, utleiekatalog og separat møbeloverføring. For Lokalt innhold -> Møbelpakker velg den faktiske prosjektmappen til mål-nettstedet; WSET bruker målmalen til fragmentene, men leser katalog og medier fra registeret. Kontroller målprosjekt og serverprofil før overføring. Ikke last opp WSET-OVERFORING.json eller LES-MEG.txt til webhotellet. Bruk testwebhotell.
+
+Les RELEASE-v1.0.143.md og separat bevispakke. 46 historiske importfeil og 137 skips er fortsatt åpne i komplett fixturkjøring. Ikke produksjonsgodkjent.

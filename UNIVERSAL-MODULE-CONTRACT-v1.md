@@ -1,0 +1,22 @@
+# Universal Module Architecture – contract v1 (WSET 1.0.56)
+
+## Scope
+This first generic contract supports signed browser-side JS/CSS resources and declarative website settings, with a hook before final security/manifest validation. No module ID is registered in Core for this contract. A module cannot run desktop code or add arbitrary UI HTML, IPC, server processes, private PHP or OS permissions. Existing assistant, analytics, translation and website-security adapters remain compatible. The security adapter separately accepts future publisher-signed releases of its existing Python protocol. General program runtimes, hybrid server/API contracts, isolated execution, after-publication hooks and report panels are not yet implemented.
+
+## Package
+`modules/<id>/module.json`, `modules/<id>/signature.json`, and listed `assets/*.js` or `assets/*.css`. One manifest, no extra files; IDs are lowercase 3–61 characters, start with a letter and use letters/digits/hyphens, excluding reserved legacy IDs. Versions are x.y.z. Example manifest:
+
+```json
+{"schema":"wset-universal-module-v1","contractVersion":1,"id":"example-banner","version":"1.0.0","name":"Example banner","description":"Independent website extension","icon":"puzzle","settings":[{"id":"label","label":"Label","type":"text","default":"Hello"},{"id":"visible","label":"Visible","type":"boolean","default":true}],"assets":["assets/banner.js","assets/banner.css"]}
+```
+
+Settings only boolean or plain text, max 500 characters. **All values are public. Never store secrets here.** WSET adds the assets and settings JSON under `/assets/wset-modules/<id>/`, and inserts stylesheet/deferred script tags in static HTML pages with a head. The root redirect and dynamic PHP pages are not extended. JS may use fetch to read the module's settings JSON. The module must handle errors, consent, CSP and its own browser behavior. The host validates file collisions and updates the existing publication manifest. Module resources do not modify editable project files; each new export is rebuilt. Old remotely uploaded assets must be removed via the existing controlled publication cleanup, not arbitrary recursive deletion.
+
+## Signing & trust
+The signature is Ed25519 of UTF-8 JSON array `[[relativeFilename, sha256(bytes)], ...]` sorted lexically by filename, excluding signature.json. Signature file schema `wset-ed25519-v1`, base64 DER SPKI `publicKey`, base64 `signature`. The publisher fingerprint is SHA-256 of canonical DER SPKI. The key is NOT trusted just because it is present in a ZIP. On first import, verify the fingerprint through an independent trusted channel and explicitly approve the publisher for the specific module ID. Future releases signed with that same approved key do not need a Core update. The local registry `Modules/publisher-trust.json` is outside all packages; remove a module ID or publisher to revoke subsequent resolution/import (not code already running or published). The release contains no signing private key. Developers may use `node scripts/sign-module.mjs keygen /safe/key.pem` and `node scripts/sign-module.mjs sign /module/source /safe/key.pem /out/module.zip`. Keep private keys outside workspace and backup securely; losing a key requires new publisher approval. A signature confirms provenance and integrity, not safety of code. Only approve independently reviewed publishers. The Python security adapter runs as the current OS user, not a sandbox.
+
+## Lifecycle
+Import through Nettsteder → Moduler; explicitly select a global version in Mer. Open an active website, expand Nettstedinnstillinger in the module card, configure, activate and click Bruk innstillinger. Save the website normally; then generate. A new module is inactive until enabled. Import does not change selected version; select a different version to update/rollback. Archived versions remain recoverable; active global version cannot be archived or deleted. Missing or untrusted modules block generation. Changes in selected module refs invalidate the previous direct-publication evidence. Legacy contracts continue to operate unchanged except security's added signed version path.
+
+## Compatibility and verification
+Tests synthesize a new ID and new versions after host source is fixed; verify signing, trust, settings, generation hook, version update/rollback, tampering and revocation. A previous CBPM export is used to test actual HTML package compatibility. No Windows installer, full Astro generation with the new extension, PHP or live server test is implied by these tests.

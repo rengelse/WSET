@@ -1,0 +1,17 @@
+# Universal post-publication action contract (WSET 1.0.186)
+
+Existing signed universal-v2 modules remain unchanged unless they opt in to the new capability. A signed manifest may declare `privateProvisioning.postPublish` with exactly two properties:
+
+```json
+{"enabledSetting":"automatic_submission","action":"submit-batch"}
+```
+
+The setting must be a visible boolean with default `false`. The action must be a declared private provisioning action with an `ok` result field. The manifest must include `server.post-publication` in its exact permission list and an `afterPublish` UI panel containing a messages block. Existing private provisioning, backend approval and signing requirements continue to apply. No direct shell commands, executable desktop UI, or arbitrary action IDs are accepted from the renderer. One automated action per participating module per managed website publication. The user can opt out via the module setting; the existing publication confirmation lists the exact requested actions and public origin.
+
+The host invokes the action only after a committed website transaction without recovery, after legacy hooks and existing security verification steps. The callback receives the actual authenticated SFTP session and final transfer plan, not an untrusted renderer target. It requires the original active project, its unchanged saved revision and settings, unchanged configured HTTPS origin, exact selected module version, publisher and backend approval, and pinned server host key. If Website Security is enabled, the existing post-publication policy/header check must report verified; this check is not a complete security audit. Private deployment verification rechecks ownership, backend bytes, module data and the server lock before using existing project/version/target-scoped encrypted credentials. No secrets are added to the generated files, public module settings or report. Origin is read from the existing project dashboard domain, not guessed from the FTP host; the existing server profile has no public domain field.
+
+The local module report records an attempt before an external side effect. It records reported success, reported error, skipped or uncertain outcomes without raw error strings, and only bounded numeric/boolean fields declared by the signed action. A report-write failure prevents an attempt. It is not a persistent remote job queue or an automatic retry engine; ambiguous outcomes are never retried within that publication. Modules must themselves implement idempotency, durable submission history and safe retry policy across subsequent publications. Existing private manual actions remain available. An automatic action failure does not roll back a committed site. A fresh report may need the user to reopen the module control panel.
+
+Only managed website publication using verified SFTP with PHP CLI supports automatic private actions. FTP/FTPS, local generation, manual file transfer, property-only transfers, rejected confirmations and rolled-back or recovery-required publication do not run them. The existing SSH CLI timeout is 30 seconds per invocation. Long-running provider work must be designed as bounded batches or a separately approved server-side workflow. WSET does not run these actions while closed.
+
+SEO v0.3.0 does not declare the new capability. SEO v0.4.0 will need to add the opt-in setting, appropriate action, automatic key provisioning and its own provider-specific verification and deduplication. No SEO-specific action is embedded in Core.

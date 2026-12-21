@@ -1,0 +1,3 @@
+# WSET v1.0.306 – Complete Architecture Consolidation & Release Candidate
+Kandidat for praktisk aksept i CBPM; ikke endelig produksjonsgodkjent.
+Native operasjoner og planlagt feedarbeid er integrert i felles operasjonskø. Tilgang kontrolleres ved kjøring; foreldede IPC-klassifiseringer og seks døde køhjelpere er fjernet. Native kontroll: 75/75; fem Chromium-skript og tre PHP-testfiler bestått. Full Node: 1507 pass, 42 fail, 272 skip. Ingen nye feilidentiteter mot V305. Se recovery/V306/acceptance-matrix.md, remaining-test-failures.csv, skipped-tests.csv og komplette logger for åpne funn og praktisk aksept. Ingen endringer i MAL-12, Property Service, MariaDB eller CB1.

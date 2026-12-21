@@ -2,9 +2,6 @@
 import {copyFile,mkdir,readFile} from 'node:fs/promises';
 import {join,resolve} from 'node:path';
 import {createHash} from 'node:crypto';
-import seed from '../compat/website-seed.json' with {type:'json'};
-
-const demos=seed.team.filter(member=>member.isSample===true);
 const assetName=portrait=>{
  const match=/^\/assets\/(demo-team-[a-z0-9-]+\.webp)$/.exec(portrait||'');
  if(!match)throw Error('Ukjent demobilde.');
@@ -14,6 +11,8 @@ const checksum=b=>createHash('sha256').update(b).digest('hex');
 
 export async function installDemoTeam({root,templateRoot,site}={}){
  if(!root||!templateRoot||!site)throw Error('Mangler prosjekt eller mal.');
+ const seed=JSON.parse(await readFile(join(templateRoot,'project','website.json'),'utf8'));
+ const demos=(seed.team||[]).filter(member=>member.isSample===true);
  const next=structuredClone(site);
  next.team??=[];
  const additions=demos.filter(demo=>!next.team.some(record=>record.id===demo.id));

@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: rc40 new company fields are optional and survive project JSON without touching other data
+ok 1 - rc40 new company fields are optional and survive project JSON without touching other data
+  ---
+  duration_ms: 13.389784
+  type: 'test'
+  ...
+# Subtest: rc40 existing branding, contact, privacy and assistant contracts preserved
+ok 2 - rc40 existing branding, contact, privacy and assistant contracts preserved
+  ---
+  duration_ms: 5.547232
+  type: 'test'
+  ...
+# Subtest: rc40 SEO uses existing language catalogue and guards manually edited target
+not ok 3 - rc40 SEO uses existing language catalogue and guards manually edited target
+  ---
+  duration_ms: 0.230131
+  type: 'test'
+  location: '/mnt/data/wset_audit/tests/settings-workspace-rc40.test.mjs:12:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/wset_audit/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 2
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 142.012108

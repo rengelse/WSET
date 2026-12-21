@@ -1,0 +1,6 @@
+{
+  "channel": "production",
+  "service": "https://cbpms.alwaysdata.net",
+  "moduleTrust": {},
+  "offlineSigningKey": "MCowBQYDK2VwAyEAhFOp2FhKNSFflJjWPrPHAcxsrgltdUxuIrDGj0tJlBc"
+}

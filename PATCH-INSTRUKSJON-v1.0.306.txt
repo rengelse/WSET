@@ -1,0 +1,2 @@
+Oppdatering fra WSET v1.0.305 til v1.0.306 (kandidat for praktisk aksept, ikke produksjonsgodkjent).
+Lukk WSET. Ta sikkerhetskopi av programmappe og prosjektdata. Legg UPDATE over eksisterende programfiler. Ingen hele filer skal slettes. Ikke overskriv prosjekt- eller kundedata. Alternativt bruk FULL SOURCE i en ny programmappe. Ingen server- eller databaseendring er nødvendig. Les recovery/V306/acceptance-matrix.md før bruk.

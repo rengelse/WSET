@@ -33,7 +33,7 @@ test('Actual supplied project ZIP imports and re-exports without losing files',{
   const archive=process.env.WSET_TEST_PROJECT_ZIP,entries=readSafeProjectZipEntries(await readFile(archive));
   const imported=await importEditableProject({archive,projectsDir:join(temp,'projects')});
   for(const f of entries.filter(f=>f.name!=='wset-project.json'))assert.deepEqual(await readFile(join(imported.root,f.name)),f.bytes,f.name);
-  const original=await readDesignerProject(imported.root);assert.equal(original.site.languages.length,11);
+  const original=await readDesignerProject(imported.root);const archived=JSON.parse(entries.find(f=>f.name==='project/website.json').bytes.toString());assert.deepEqual(original.site.languages,archived.languages);assert.equal(original.site.defaultLanguage,archived.defaultLanguage);
   const destination=join(temp,'roundtrip.zip');await exportEditableProject({root:imported.root,destination});
   const reopened=await importEditableProject({archive:destination,projectsDir:join(temp,'reopened')});
   assert.deepEqual((await readDesignerProject(reopened.root)).site,original.site);

@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateOfficialKyero,KYERO_XSD_URL} from '../designer/core/kyero-schema.mjs';
+import {buildPartnerFeed} from './legacy-reference/kyero-partner-export.mjs';
+import {applyPropertyDraftCommand} from './legacy-reference/property-drafts.mjs';
+import {setMarking,ownSource} from './legacy-reference/property-markings.mjs';
+import {parseTree} from '../designer/core/property-xml.mjs';
+import {writeZip} from '../designer/core/project-archive.mjs';
+const checksum='a'.repeat(64),loadSchema=async()=>({schema:'fixture',sha256:checksum});
+test('schema adapter sends exact XML and schema, accepts only positive validator result',async()=>{const bytes=Buffer.from('<root/>');const r=await validateOfficialKyero(bytes,{loadSchema,loadValidator:async()=>async args=>{assert.equal(args.xml[0].contents,'<root/>');assert.equal(args.schema[0].contents,'fixture');return {valid:true};}});assert.equal(r.schemaSha256,checksum);assert.equal(KYERO_XSD_URL,'https://feeds.kyero.com/assets/kyeroV3.0.xsd');});
+test('invalid result sanitized, DTD rejected before schema retrieval',async()=>{await assert.rejects(validateOfficialKyero(Buffer.from('<root/>'),{loadSchema,loadValidator:async()=>async()=>({valid:false,errors:[{message:'PRIVATE password',loc:{lineNumber:4}}]})}),e=>e.message.includes('Linjer: 4')&&!e.message.includes('PRIVATE'));await assert.rejects(validateOfficialKyero(Buffer.from('<!DOCTYPE root><root/>'),{loadSchema:async()=>assert.fail('must not load')}),/DOCTYPE/);});
+const photo={file:'a1234567-abcd-1234-abcd-123456789abc.webp',name:'house.jpg',width:100,height:100,role:'photo'};
+const seed={defaultLanguage:'no',languages:[{code:'no'},{code:'en'},{code:'xx'}]};
+const data={type:'Villa',town:'Rojales',province:'Alicante',country:'Spain',price:'449000',currency:'EUR',price_freq:'sale',beds:'3',built:'142',desc:{no:'Hus & hage',en:'Home',xx:'not Kyero'},photos:[photo]};
+const make=(s,action='prepare')=>applyPropertyDraftCommand(s,{action:'property-draft:'+action,data});
+const fake={origin:'https://cb1.no',root:'/not-read',slug:'partner-one',validate:async b=>{parseTree(b.toString());return {schemaSha256:checksum};},readImage:async()=>Buffer.from('mock webp'),convert:async()=>Buffer.from('mock jpeg')};
+test('partner feed only available prepared own listings, stable date, absolute image URL, supported languages',async()=>{let s=make(make(make(seed),'save'));const eligible=s.propertyDrafts.items[0],reserved=s.propertyDrafts.items[2];setMarking(s,ownSource,reserved.id,{status:'reserved'});const r=await buildPartnerFeed({...fake,site:s});assert.equal(r.count,1);assert.equal(r.url,'https://cb1.no/feeds/partner-one/properties.xml');const xml=r.entries.at(-1).bytes.toString();assert.ok(xml.includes(eligible.id));assert.ok(!xml.includes(reserved.id));assert.ok(!xml.includes('not Kyero'));assert.match(xml,/<date>\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}<\/date>/);assert.ok(xml.includes('https://cb1.no/feeds/partner-one/images/'));assert.ok(xml.includes('.jpg</url>'));assert.ok(!xml.includes('<plot>'));assert.equal(r.entries.length,2);assert.ok(writeZip(r.entries).length>0);});
+test('partner export fails closed for schema errors, unsafe slug, and no available listings',async()=>{const site=make(seed);await assert.rejects(buildPartnerFeed({...fake,site,slug:'../bad'}),/feednavn/);await assert.rejects(buildPartnerFeed({...fake,site,validate:async()=>{throw Error('invalid schema');}}),/invalid schema/);await assert.rejects(buildPartnerFeed({...fake,site,validate:async()=>({})}),/validering/);setMarking(site,ownSource,site.propertyDrafts.items[0].id,{status:'sold'});await assert.rejects(buildPartnerFeed({...fake,site}),/Ingen tilgjengelige/);});

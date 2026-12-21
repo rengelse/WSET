@@ -1,0 +1,65 @@
+WSET v1.0.359 – APP-WP01 – Application Language Registry & Dynamic Messages
+2026-12-17
+Baseline: WSET v1.0.358 Packaging Integrity Hotfix.
+MAL remains v1.0.105. No new MAL, Property Service or Translation Engine package.
+
+MAL UPDATE ROOT CAUSE
+The WSET native Property Service publication allowlist only knew the v1.0.96
+and v1.0.98 runtime families. Reproduced the user's exact raw MAL export
+checksum exception with the actual MAL v1.0.105 source and its organizer,
+including all three reported public hashes and the private localization error.
+Verified PHP runtime and organizer bytes against the delivered MAL v1.0.105 ZIP.
+Fix: add three complete reviewed profiles (v1.0.102–103, v1.0.104, v1.0.105),
+including private localization, original and reorganized listing.php, and
+16 exact WSET analytics/AI/conversion/central-consent variants per profile.
+The v1.0.96 and v1.0.98 profiles and strict SHA-256 checks are unchanged.
+No trust in arbitrary template-supplied hashes. Mixed, modified, missing and
+unauthorized runtime/gateway/service changes continue to fail.
+MAL 1.0.98–1.0.105 raw/organized profile checks: 16/16 passed.
+Current runtime/legacy exact checksum tests: 3/3 passed.
+Host variant matrix: 16 variants passed for each of .98, .102, .104, .105;
+mixed-profile negative checks using actual .98 and .105 passed.
+Gateway/publication recovery: 6 passed, 0 failed, 2 skipped (PHP/service fixtures).
+
+APP-WP01
+Added 363 ordinary texts (1121 -> 1484), retaining all previously registered
+values byte-for-byte as JSON values. All 132 unique verified static audit
+texts (136 occurrences) now return reviewed EN/ES values. Static candidates
+from index.html and app.js covered, except a deliberately unchanged SMTP
+example domain/port. Additional verified texts from later workspaces reside in
+the existing register; detailed workspace integration remains APP-WP02/03.
+35 explicitly defined named UI message templates, using exact source matching
+scoped to the relevant WSET controls; formatMessage API for explicit callers.
+The nine representative observed/constructed dynamic patterns are tested.
+Source-language name/reference inputs are kept as originally configured; only
+WSET-owned message wording is translated. Site language data is untouched.
+A common locale/number/date formatter and in-place bindings for selected
+overview/dashboard/task dates are introduced. No app-wide DOM rebuild,
+input synthesis or change to website content or currency. Other workspaces
+must migrate their existing date/number presentation in the remaining WPs.
+Existing DOM exclusion widened to include explicit language-workspace literal
+content; project names and selected account data protected from translation.
+
+TESTS
+- Focused integration/regression suite: 76 passed, 0 failed, 6 skipped.
+  Includes 5 APP-WP01 tests (132 exact bilingual samples, 9 dynamic patterns,
+  NO->EN->ES->NO, preservation, formatting), 2 native runtime profile tests,
+  task/topbar/account, property translation controls, native property
+  functionality, publication ownership, template activation and preview tests.
+- npm run test:packaging (current MAL native fixture): 31 passed, 0 failed,
+  1 skipped (external template import/demo fixture).
+- Direct Electron-builder configuration loaded successfully; explicit
+  packaging inventory unchanged; all 6 bundled Property Service upgrade
+  archives verified byte-identical to v1.0.358.
+- Two old template compatibility/switching RC51/RC52 tests import the removed
+  legacyRenderer export. Both fail identically on v1.0.358 and v1.0.359,
+  classified review-required already in the active test manifest; not counted
+  as passed or fixed. No test was weakened to conceal this.
+- PHP lint, actual server deployment, full Astro build and Windows
+  Electron/NSIS installer and interactive end-to-end template switch were
+  not executed in this environment. Tests verify the precise failing
+  raw-export guard and actual WSET host pipeline, not a completed installation.
+  User verification: install WSET v1.0.359, reopen the project, prepare and
+  commit the same MAL v1.0.105 update again. No server update or database edit.
+
+NEXT: APP-WP02 – Property, Furniture, Rental & Editor Integration.

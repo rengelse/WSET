@@ -1,6 +1,8 @@
-import {stat,readFile,writeFile,copyFile,mkdir,rm,rename} from 'node:fs/promises';
-import {resolve,join,extname,basename} from 'node:path';
+import {stat,readFile,writeFile,copyFile,rm,rename} from 'node:fs/promises';
+import {join,extname,basename} from 'node:path';
 import {randomUUID} from 'node:crypto';
+import {safeProjectPath} from './safe-project-path.mjs';
+import {entityRoot,ensureEntityFolders} from './entity-media-storage.mjs';
 
 const types=new Set(['.jpg','.jpeg','.png','.webp','.avif','.tif','.tiff']);
 const sizes={hero:[640,1280,1920],card:[420,840,1260],portrait:[360,720,1080],gallery:[480,960,1440]};
@@ -9,20 +11,20 @@ const LIMIT=30*1024*1024;
 
 /** Produce a cropped, progressive WebP set per placement while preserving the
  * untouched original in project/media/originals. No external upload service. */
-export async function importProjectImage({root,source,focusX=50,focusY=50,sharpModule}={}){
+export async function importProjectImage({root,source,focusX=50,focusY=50,sharpModule,entity=null}={}){
  if(!root||!source||!types.has(extname(source).toLowerCase()))throw Error('Bruk JPG, PNG, WebP, AVIF eller TIFF. SVG kan ikke importeres som foto.');
  const info=await stat(source);
  if(!info.isFile()||info.size>LIMIT)throw Error('Bilde må være en fil under 30 MB.');
- const sharp=(sharpModule||await import('sharp')).default||sharpModule;
+ const module=sharpModule||await import('sharp');const sharp=module.default||module;
  if(typeof sharp!=='function')throw Error('Bildebehandling er ikke tilgjengelig. Installer npm-avhengighetene.');
  const meta=await sharp(source,{limitInputPixels:45_000_000}).metadata();
  if(!meta.width||!meta.height||meta.pages>1||meta.width*meta.height>45_000_000)throw Error('Ugyldig eller for stort/animert bilde.');
  const id='photo-'+randomUUID().slice(0,12);
  const originalFile=`${id}${extname(source).toLowerCase()}`;
- const originalPath=join(root,'project','media','originals',originalFile);
- const assetsDir=join(root,'public','assets');
- await mkdir(join(root,'project','media','originals'),{recursive:true});
- await mkdir(assetsDir,{recursive:true});
+ const originDir=entity?`${await ensureEntityFolders(root,entity.kind==='furniture'?'furniture':'invalid',entity.id)}/images/originals`:'project/media/originals';
+ const originals=await safeProjectPath(root,originDir,{kind:'directory',create:true});
+ const assetsDir=await safeProjectPath(root,'public/assets',{kind:'directory',create:true});
+ const originalPath=join(originals,originalFile);
  const created=[];
  try{
   await copyFile(source,originalPath);created.push(originalPath);
@@ -50,48 +52,22 @@ export async function importProjectImage({root,source,focusX=50,focusY=50,sharpM
   const master=join(assetsDir,id+'.webp');
   await copyFile(join(assetsDir,src.split('/').at(-1)),master);
   created.push(master);
-  return {id,src:'/assets/'+id+'.webp',original:'project/media/originals/'+originalFile,
+  return {id,src:'/assets/'+id+'.webp',original:originDir+'/'+originalFile,...(entity?{entity:{kind:'furniture',id:entity.id}}:{}),
    originalName:basename(source),width:w,height:h,focusX:Math.round(fx*100),focusY:Math.round(fy*100),variants,variantWidths};
  }catch(error){
   await Promise.all(created.map(path=>rm(path,{force:true}).catch(()=>{})));
   throw error;
  }
 }
-/** Recompute derivatives when an editor changes the focal point. The untouched
- * original is the source; derivative files are atomically replaced per file. */
+/** Copy-on-write derivatives. Old revisions remain valid for undo/redo/discard. */
 export async function reframeProjectImage({root,item,focusX,focusY,sharpModule}={}){
- if(!item||!/^project\/media\/originals\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|avif|tif|tiff)$/.test(item.original||''))
+ if(!item||!/^project\/media\/(?:originals|furniture\/[a-z0-9_-]{1,100}\/images\/originals)\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|avif|tif|tiff)$/i.test(item.original||''))
   throw Error('Dette bildet har ingen lagret original. Importer en ny fil i stedet.');
- const sharp=(sharpModule||await import('sharp')).default||sharpModule;
- const original=resolve(root,item.original);
- const oriented=await sharp(original,{limitInputPixels:45_000_000}).rotate().toBuffer({resolveWithObject:true});
- const w=oriented.info.width,h=oriented.info.height;
- const fx=Math.max(0,Math.min(100,Number(focusX)||0))/100,fy=Math.max(0,Math.min(100,Number(focusY)||0))/100;
- const pending=[];
- try{
-  const variantWidths={};
-  for(const [preset,paths] of Object.entries(item.variants||{})){
-   const ratio=ratios[preset];if(!ratio||paths.length!==3)throw Error('Ugyldig bildevariant.');
-   variantWidths[preset]=[];
-   const cropW=Math.min(w,Math.round(h*ratio)),cropH=Math.min(h,Math.round(w/ratio));
-   const left=Math.round(Math.max(0,Math.min(w-cropW,w*fx-cropW/2)));
-   const top=Math.round(Math.max(0,Math.min(h-cropH,h*fy-cropH/2)));
-   for(let i=0;i<paths.length;i++){
-    const target=resolve(root,'public',paths[i].slice(1));
-    const temp=target+'.'+randomUUID()+'.webp';
-    const result=await sharp(oriented.data).extract({left,top,width:cropW,height:cropH})
-     .resize({width:Math.min(sizes[preset][i],cropW),withoutEnlargement:true})
-     .webp({quality:preset==='hero'?80:77,effort:4}).toFile(temp);
-    pending.push({temp,target});variantWidths[preset].push(result.width);
-   }
-  }
-  // Master is a copy of the largest gallery rendition.
-  const gallery=pending.find(x=>x.target.endsWith(item.variants.gallery?.at(-1)?.split('/').at(-1)||'~~'));
-  if(gallery){const target=resolve(root,'public',item.src.slice(1)),temp=target+'.'+randomUUID()+'.webp';
-    await copyFile(gallery.temp,temp);pending.push({temp,target});}
-  for(const {temp,target} of pending)await rename(temp,target);
-  return {...item,focusX:Math.round(fx*100),focusY:Math.round(fy*100),variantWidths};
- }finally{await Promise.all(pending.map(x=>rm(x.temp,{force:true}).catch(()=>{})))}
+ const original=await safeProjectPath(root,item.original);
+ const updated=await importProjectImage({root,source:original,focusX,focusY,sharpModule,entity:item.entity});
+ // New derivatives reference the existing immutable original. Keep no duplicate.
+ await rm(await safeProjectPath(root,updated.original),{force:true});
+ return {...item,...updated,id:item.id,original:item.original,originalName:item.originalName,kind:item.kind};
 }
 
 /** Brand logo pipeline: no fixed-ratio photo crops. Retain transparency and original file. */
@@ -101,7 +77,7 @@ export async function importProjectLogo({root,source,sharpModule}={}){
   throw Error('Logo må være SVG, PNG, JPG, WebP eller AVIF.');
  const info=await stat(source);
  if(!info.isFile()||info.size>8*1024*1024)throw Error('Logoen må være under 8 MB.');
- const sharp=(sharpModule||await import('sharp')).default||sharpModule;
+ const module=sharpModule||await import('sharp');const sharp=module.default||module;
  if(typeof sharp!=='function')throw Error('Bildebehandling er ikke tilgjengelig. Kjør npm install.');
  if(ext==='.svg'){
   const text=(await readFile(source)).toString('utf8');
@@ -113,8 +89,7 @@ export async function importProjectLogo({root,source,sharpModule}={}){
  const meta=await img.metadata();
  if(!meta.width||!meta.height||meta.pages>1||meta.width*meta.height>20_000_000)throw Error('Ugyldig eller for stor logo.');
  const id='logo-'+randomUUID().slice(0,12);
- const originals=join(root,'project','media','originals'),assets=join(root,'public','assets');
- await mkdir(originals,{recursive:true});await mkdir(assets,{recursive:true});
+ const originals=await safeProjectPath(root,'project/media/originals',{kind:'directory',create:true}),assets=await safeProjectPath(root,'public/assets',{kind:'directory',create:true});
  const originalFilename=id+ext;
  const originalPath=join(originals,originalFilename);
  const created=[];

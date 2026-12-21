@@ -1,0 +1,10 @@
+02bf9e735b049d7a8226b184eaa87dac4d6f302bfe91a7da7bdfffa5da5662cb  PATCH-INSTRUKSJON-v1.0.333.txt
+63b95f6d9bfe0d43928cb50feeac6f485adc09de7e00b245bc9de9912b46f9a6  RELEASE-v1.0.333.md
+7275988158b782cefc64b1cdaa1451762ac31cc93d8796466221ff0656aa6d32  designer/ui/index.html
+9a609fd0501354a515332d10db4524fc744c8aaed5c5a42703d63582a9a3468d  designer/ui/property-manager.js
+279f316b5a29bc0505632a3739a21ac5903c65f3b24e508dbea0d1de6353390b  package.json
+c3437e4222bd439e17ec7be5b588633a73e452032e1d2258da171033cdab9d24  qa-logs/v1.0.333-extended-browser.txt
+b06df9ca1ceb7bcc7d0b11f456cb5e1d81f6570e27c99364f4329b6d0f983a39  qa-logs/v1.0.333-node-tests.txt
+a226b1399f1939a21027a2e23de19f67b69589fa18471669c9899d731736859e  qa-logs/v1.0.333-own-browser.txt
+fee4222328659c41ace1b37ee4a94c14de26160cd3cbf1b2369fdc1123ea843b  qa-logs/v1.0.333-package-check.txt
+9e3ede238dd122db14dadb8f3ae8c2e11bf96f3a8dfdd00032ce1a8edfffdf1f  tests/extended-property-v333-browser.py

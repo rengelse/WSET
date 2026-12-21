@@ -1,0 +1,2349 @@
+
+> wset-editor@1.0.26 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 7.220294
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.857968
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 16.732766
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 14.514798
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 5.411109
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 2.231789
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 9.952313
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 5.478019
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 4.650009
+  type: 'test'
+  ...
+# Subtest: RC numeric ordering and stable versions; reject unknown or malformed tags
+ok 10 - RC numeric ordering and stable versions; reject unknown or malformed tags
+  ---
+  duration_ms: 2.298879
+  type: 'test'
+  ...
+# Subtest: manifest must match exact release and single expected installer/hash/size
+ok 11 - manifest must match exact release and single expected installer/hash/size
+  ---
+  duration_ms: 0.726254
+  type: 'test'
+  ...
+# Subtest: check is read-only; approved download, progress, preparation and silent restart
+ok 12 - check is read-only; approved download, progress, preparation and silent restart
+  ---
+  duration_ms: 5.781527
+  type: 'test'
+  ...
+# Subtest: cancel, busy and failed save block download, release lock
+ok 13 - cancel, busy and failed save block download, release lock
+  ---
+  duration_ms: 0.658083
+  type: 'test'
+  ...
+# Subtest: download errors and failed preparation never install; retry requires new check
+ok 14 - download errors and failed preparation never install; retry requires new check
+  ---
+  duration_ms: 0.769728
+  type: 'test'
+  ...
+# Subtest: missing release, network errors and development mode do not download
+ok 15 - missing release, network errors and development mode do not download
+  ---
+  duration_ms: 0.866681
+  type: 'test'
+  ...
+# Subtest: check and install cannot overlap; installer error unlocks
+ok 16 - check and install cannot overlap; installer error unlocks
+  ---
+  duration_ms: 13.836325
+  type: 'test'
+  ...
+# Subtest: resume marker lives only in runtime; exact version, workspace and project identity required
+ok 17 - resume marker lives only in runtime; exact version, workspace and project identity required
+  ---
+  duration_ms: 26.999524
+  type: 'test'
+  ...
+# Subtest: Identity opt-in, five presets, legacy fallback and original deployment contract
+ok 18 - Identity opt-in, five presets, legacy fallback and original deployment contract
+  ---
+  duration_ms: 29.823629
+  type: 'test'
+  ...
+# Subtest: Localized texts, shortcut explicit empty/default, timing and save/reload
+ok 19 - Localized texts, shortcut explicit empty/default, timing and save/reload
+  ---
+  duration_ms: 27.919324
+  type: 'test'
+  ...
+# Subtest: Validation rejects unsafe or unsupported identity settings
+ok 20 - Validation rejects unsafe or unsupported identity settings
+  ---
+  duration_ms: 16.679513
+  type: 'test'
+  ...
+# Subtest: Avatar assignment, references, detach and public field allowlist
+ok 21 - Avatar assignment, references, detach and public field allowlist
+  ---
+  duration_ms: 8.884523
+  type: 'test'
+  ...
+# Subtest: Assistant copy participates in existing translation catalogue
+ok 22 - Assistant copy participates in existing translation catalogue
+  ---
+  duration_ms: 9.559753
+  type: 'test'
+  ...
+# Subtest: Public archive patch preserves routes and original API; rewrites avatar and hashes; no effect if disabled
+ok 23 - Public archive patch preserves routes and original API; rewrites avatar and hashes; no effect if disabled
+  ---
+  duration_ms: 27.142896
+  type: 'test'
+  ...
+# Subtest: Original published archive: update all existing public configurations and verify hashes
+ok 24 - Original published archive: update all existing public configurations and verify hashes # SKIP
+  ---
+  duration_ms: 0.356738
+  type: 'test'
+  ...
+# Subtest: Original module import and actual offline HTTP preview
+ok 25 - Original module import and actual offline HTTP preview # SKIP
+  ---
+  duration_ms: 0.181758
+  type: 'test'
+  ...
+# Subtest: Missing-only translation supports shortcut labels/messages and rejects stale or existing targets
+ok 26 - Missing-only translation supports shortcut labels/messages and rejects stale or existing targets
+  ---
+  duration_ms: 30.179825
+  type: 'test'
+  ...
+# Subtest: Explicit profiles, category resolution, legacy default and exact version gate
+ok 27 - Explicit profiles, category resolution, legacy default and exact version gate
+  ---
+  duration_ms: 135.585298
+  type: 'test'
+  ...
+# Subtest: Capability switches preserve module/identity and cannot disable conversation
+ok 28 - Capability switches preserve module/identity and cannot disable conversation
+  ---
+  duration_ms: 63.714479
+  type: 'test'
+  ...
+# Subtest: Only evidenced published records and language scope; private plan and public configuration
+ok 29 - Only evidenced published records and language scope; private plan and public configuration
+  ---
+  duration_ms: 94.533425
+  type: 'test'
+  ...
+# Subtest: Services use actual rendered content, no sample/hidden service or unrendered item
+ok 30 - Services use actual rendered content, no sample/hidden service or unrendered item
+  ---
+  duration_ms: 106.976053
+  type: 'test'
+  ...
+# Subtest: Missing public route, runtime, wrong language, invalid project or missing avatar fail closed
+ok 31 - Missing public route, runtime, wrong language, invalid project or missing avatar fail closed
+  ---
+  duration_ms: 344.489958
+  type: 'test'
+  ...
+# Subtest: Identity final asset resolution, only active locales and empty shortcut arrays
+ok 32 - Identity final asset resolution, only active locales and empty shortcut arrays
+  ---
+  duration_ms: 38.738627
+  type: 'test'
+  ...
+# Subtest: Universal descriptor prevents direct FTP publishing
+ok 33 - Universal descriptor prevents direct FTP publishing
+  ---
+  duration_ms: 59.568972
+  type: 'test'
+  ...
+# Subtest: Only the three approved Chromium UI locales are configured
+ok 34 - Only the three approved Chromium UI locales are configured
+  ---
+  duration_ms: 1.742426
+  type: 'test'
+  ...
+# Subtest: Norwegian and Spanish variants resolve to installed packs; others fall back to English
+ok 35 - Norwegian and Spanish variants resolve to installed packs; others fall back to English
+  ---
+  duration_ms: 0.3383
+  type: 'test'
+  ...
+# Subtest: Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+ok 36 - Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+  ---
+  duration_ms: 28.082344
+  type: 'test'
+  ...
+# Subtest: Staged package validation requires exactly three nonempty real locale packs
+ok 37 - Staged package validation requires exactly three nonempty real locale packs
+  ---
+  duration_ms: 13.538574
+  type: 'test'
+  ...
+# Subtest: Regional extras are removed only from the staged Chromium locales directory
+ok 38 - Regional extras are removed only from the staged Chromium locales directory
+  ---
+  duration_ms: 6.910476
+  type: 'test'
+  ...
+# Subtest: Actual Coastal Lifestyle imports with three covers, localized hero and editable search; AI publication gate unchanged
+ok 39 - Actual Coastal Lifestyle imports with three covers, localized hero and editable search; AI publication gate unchanged
+  ---
+  duration_ms: 933.592805
+  type: 'test'
+  ...
+# Subtest: Individual underline and fractional size remain isolated, valid and resettable
+ok 40 - Individual underline and fractional size remain isolated, valid and resettable
+  ---
+  duration_ms: 60.247379
+  type: 'test'
+  ...
+# Subtest: Only uniquely mapped actual buttons accept individual background and radius
+ok 41 - Only uniquely mapped actual buttons accept individual background and radius
+  ---
+  duration_ms: 110.210846
+  type: 'test'
+  ...
+# Subtest: Context text edit preserves canonical target and associated style; stale expected text rejected
+ok 42 - Context text edit preserves canonical target and associated style; stale expected text rejected
+  ---
+  duration_ms: 23.043521
+  type: 'test'
+  ...
+# Subtest: Legacy project has no CSS changes; default publication archive byte identical
+ok 43 - Legacy project has no CSS changes; default publication archive byte identical
+  ---
+  duration_ms: 627.564631
+  type: 'test'
+  ...
+# Subtest: Global and section typography persist, cascade and are reset independently
+ok 44 - Global and section typography persist, cascade and are reset independently
+  ---
+  duration_ms: 31.525435
+  type: 'test'
+  ...
+# Subtest: Individual style tracks edited canonical text and section order, rejects ambiguity and invalid input
+ok 45 - Individual style tracks edited canonical text and section order, rejects ambiguity and invalid input
+  ---
+  duration_ms: 49.790941
+  type: 'test'
+  ...
+# Subtest: Preview maps supported element and serves same CSS under strict CSP
+ok 46 - Preview maps supported element and serves same CSS under strict CSP
+  ---
+  duration_ms: 69.979262
+  type: 'test'
+  ...
+# Subtest: Publication adapts only scoped static HTML and stylesheet, keeps PHP, manifest and directory
+ok 47 - Publication adapts only scoped static HTML and stylesheet, keeps PHP, manifest and directory
+  ---
+  duration_ms: 1976.759304
+  type: 'test'
+  ...
+# Subtest: Incompatible exported markup fails instead of styling wrong element
+ok 48 - Incompatible exported markup fails instead of styling wrong element
+  ---
+  duration_ms: 12.73827
+  type: 'test'
+  ...
+# Subtest: Video import accepts bounded local format, rejects unsafe paths and mismatched signatures
+ok 49 - Video import accepts bounded local format, rejects unsafe paths and mismatched signatures
+  ---
+  duration_ms: 25.02824
+  type: 'test'
+  ...
+# Subtest: Mal 06 ZIP: three covers, video, same stable sections, editable catalogue and safety gate
+ok 50 - Mal 06 ZIP: three covers, video, same stable sections, editable catalogue and safety gate
+  ---
+  duration_ms: 795.169543
+  type: 'test'
+  ...
+# Subtest: Ten registered renderers expose capabilities; unknown IDs remain blocked; registered profiles support universal test export
+ok 51 - Ten registered renderers expose capabilities; unknown IDs remain blocked; registered profiles support universal test export
+  ---
+  duration_ms: 1.931064
+  type: 'test'
+  ...
+# Subtest: All ten archives coexist with valid covers and renderable projects
+ok 52 - All ten archives coexist with valid covers and renderable projects
+  ---
+  duration_ms: 4229.982323
+  type: 'test'
+  ...
+# Subtest: property-explorer: editing, preview, local video and AI isolation
+ok 53 - property-explorer: editing, preview, local video and AI isolation
+  ---
+  duration_ms: 1716.250175
+  type: 'test'
+  ...
+# Subtest: cinematic-estates: editing, preview, local video and AI isolation
+ok 54 - cinematic-estates: editing, preview, local video and AI isolation
+  ---
+  duration_ms: 1939.545277
+  type: 'test'
+  ...
+# Subtest: interactive-property: editing, preview, local video and AI isolation
+ok 55 - interactive-property: editing, preview, local video and AI isolation
+  ---
+  duration_ms: 1686.53539
+  type: 'test'
+  ...
+# Subtest: mediterranean-editorial: editing, preview, local video and AI isolation
+ok 56 - mediterranean-editorial: editing, preview, local video and AI isolation
+  ---
+  duration_ms: 1389.531576
+  type: 'test'
+  ...
+# Subtest: Actual Exclusive template: registered, covers, independent project, editable hero, existing AI gate
+ok 57 - Actual Exclusive template: registered, covers, independent project, editable hero, existing AI gate
+  ---
+  duration_ms: 648.877467
+  type: 'test'
+  ...
+# Subtest: Actual Nordic preview release has three valid preview images and retains the Nordic identity
+ok 58 - Actual Nordic preview release has three valid preview images and retains the Nordic identity
+  ---
+  duration_ms: 305.377648
+  type: 'test'
+  ...
+# Subtest: Windows-invalid names are rejected by the ZIP reader and writer on every platform
+ok 59 - Windows-invalid names are rejected by the ZIP reader and writer on every platform
+  ---
+  duration_ms: 5.605907
+  type: 'test'
+  ...
+# Subtest: Local project path resolver enforces Windows-portable names, even on Linux
+ok 60 - Local project path resolver enforces Windows-portable names, even on Linux
+  ---
+  duration_ms: 13.716467
+  type: 'test'
+  ...
+# Subtest: Project duplication excludes case variants of private files and history without altering original
+ok 61 - Project duplication excludes case variants of private files and history without altering original
+  ---
+  duration_ms: 361.678658
+  type: 'test'
+  ...
+# Subtest: rc43 old projects unchanged, hide demo in every language and property shell
+ok 62 - rc43 old projects unchanged, hide demo in every language and property shell
+  ---
+  duration_ms: 158.26861
+  type: 'test'
+  ...
+# Subtest: rc43 footer text is localized, empty is intentional, copyright and CTA independent
+ok 63 - rc43 footer text is localized, empty is intentional, copyright and CTA independent
+  ---
+  duration_ms: 34.366605
+  type: 'test'
+  ...
+# Subtest: rc43 legal documents render independently and company data updates without duplicate storage
+ok 64 - rc43 legal documents render independently and company data updates without duplicate storage
+  ---
+  duration_ms: 16.041183
+  type: 'test'
+  ...
+# Subtest: rc43 rejects arbitrary paths, invalid locale, HTML and invalid flags
+ok 65 - rc43 rejects arbitrary paths, invalid locale, HTML and invalid flags
+  ---
+  duration_ms: 7.641236
+  type: 'test'
+  ...
+# Subtest: rc43 language registry, translation and import respect existing protection and explicit text
+ok 66 - rc43 language registry, translation and import respect existing protection and explicit text
+  ---
+  duration_ms: 12.714846
+  type: 'test'
+  ...
+# Subtest: rc43 public archive patches real old HTML and PHP shell, updates hashes, preserves others
+ok 67 - rc43 public archive patches real old HTML and PHP shell, updates hashes, preserves others
+  ---
+  duration_ms: 15.055427
+  type: 'test'
+  ...
+# Subtest: rc43 no-op header change can publish without requiring HTML differences
+ok 68 - rc43 no-op header change can publish without requiring HTML differences
+  ---
+  duration_ms: 12.90711
+  type: 'test'
+  ...
+# Subtest: Edit highlighted hero text without losing markup or other languages; safe literal input
+ok 69 - Edit highlighted hero text without losing markup or other languages; safe literal input
+  ---
+  duration_ms: 35.441744
+  type: 'test'
+  ...
+# Subtest: Rental template card is canonical, translated independently, safe, and keeps stable target ID
+ok 70 - Rental template card is canonical, translated independently, safe, and keeps stable target ID
+  ---
+  duration_ms: 25.097472
+  type: 'test'
+  ...
+# Subtest: Custom button and text update actual fields, not HTML overrides
+ok 71 - Custom button and text update actual fields, not HTML overrides
+  ---
+  duration_ms: 22.177906
+  type: 'test'
+  ...
+# Subtest: Service edit updates record, never template override; forged target and wrong locale rejected
+ok 72 - Service edit updates record, never template override; forged target and wrong locale rejected
+  ---
+  duration_ms: 18.719554
+  type: 'test'
+  ...
+# Subtest: Duplicate template text not offered as direct edit; public renderer has no inline metadata
+ok 73 - Duplicate template text not offered as direct edit; public renderer has no inline metadata
+  ---
+  duration_ms: 34.414205
+  type: 'test'
+  ...
+# Subtest: Language reorder and settings preserve source, active status, messages and undo
+ok 74 - Language reorder and settings preserve source, active status, messages and undo
+  ---
+  duration_ms: 20.813258
+  type: 'test'
+  ...
+# Subtest: Existing language catalog and JSON format round-trip; status is filled, not quality; update reaches renderer
+ok 75 - Existing language catalog and JSON format round-trip; status is filled, not quality; update reaches renderer
+  ---
+  duration_ms: 57.155093
+  type: 'test'
+  ...
+# Subtest: Preview serves recognized language flags and refuses unknown/private and symlink paths
+ok 76 - Preview serves recognized language flags and refuses unknown/private and symlink paths
+  ---
+  duration_ms: 86.60521
+  type: 'test'
+  ...
+# Subtest: Workspace assigns rendered template texts to real pages without changing the JSON pack
+ok 77 - Workspace assigns rendered template texts to real pages without changing the JSON pack
+  ---
+  duration_ms: 54.548409
+  type: 'test'
+  ...
+# Subtest: Detach shared portrait only from selected employee, preserve source, undo/redo
+ok 78 - Detach shared portrait only from selected employee, preserve source, undo/redo
+  ---
+  duration_ms: 93.758344
+  type: 'test'
+  ...
+# Subtest: Required hero cannot be detached; optional before image and explicit gallery can
+ok 79 - Required hero cannot be detached; optional before image and explicit gallery can
+  ---
+  duration_ms: 14.819182
+  type: 'test'
+  ...
+# Subtest: Unused legacy image hidden from catalog, file remains, undo restores, source guard protects hard-coded assets
+ok 80 - Unused legacy image hidden from catalog, file remains, undo restores, source guard protects hard-coded assets
+  ---
+  duration_ms: 206.165352
+  type: 'test'
+  ...
+# Subtest: Single replacement of shared implicit template image only changes the selected section
+ok 81 - Single replacement of shared implicit template image only changes the selected section
+  ---
+  duration_ms: 57.681672
+  type: 'test'
+  ...
+# Subtest: Shared employee photo: specific person, all placements, and existing library image
+ok 82 - Shared employee photo: specific person, all placements, and existing library image
+  ---
+  duration_ms: 30.400862
+  type: 'test'
+  ...
+# Subtest: Multiple placements choose correct variants, preserve gallery captions, metadata and originals; one undo/redo
+ok 83 - Multiple placements choose correct variants, preserve gallery captions, metadata and originals; one undo/redo
+  ---
+  duration_ms: 42.631243
+  type: 'test'
+  ...
+# Subtest: All supported source images in actual seed are replaced in rendered static pages and project detail pages
+ok 84 - All supported source images in actual seed are replaced in rendered static pages and project detail pages
+  ---
+  duration_ms: 1349.406909
+  type: 'test'
+  ...
+# Subtest: Rejected stale reference, unsafe URL, unrelated image and incorrect logo/photo type
+ok 85 - Rejected stale reference, unsafe URL, unrelated image and incorrect logo/photo type
+  ---
+  duration_ms: 33.775957
+  type: 'test'
+  ...
+# Subtest: Logo variants and non-WebP service images work without touching property data
+ok 86 - Logo variants and non-WebP service images work without touching property data
+  ---
+  duration_ms: 28.655193
+  type: 'test'
+  ...
+# Subtest: Sharp creates variants and preserves original, old files and project property images (optional dependency)
+ok 87 - Sharp creates variants and preserves original, old files and project property images (optional dependency) # SKIP Sharp not installed
+  ---
+  duration_ms: 1.391067
+  type: 'test'
+  ...
+# Subtest: Dynamic catalog detects actual files, excludes derivative duplicates, assigns categories from references
+ok 88 - Dynamic catalog detects actual files, excludes derivative duplicates, assigns categories from references
+  ---
+  duration_ms: 66.15007
+  type: 'test'
+  ...
+# Subtest: Custom categories persist, support many-to-many and can be renamed or removed without changing images
+ok 89 - Custom categories persist, support many-to-many and can be renamed or removed without changing images
+  ---
+  duration_ms: 101.532045
+  type: 'test'
+  ...
+# Subtest: Only unused registered entries can be removed, without touching other content
+ok 90 - Only unused registered entries can be removed, without touching other content
+  ---
+  duration_ms: 169.425113
+  type: 'test'
+  ...
+# Subtest: Catalog scans only flat website assets; private XML files, property images and nested media are excluded
+ok 91 - Catalog scans only flat website assets; private XML files, property images and nested media are excluded
+  ---
+  duration_ms: 54.546216
+  type: 'test'
+  ...
+# Subtest: Replacement preserves ID and manual categories, rebinds variants without mutating original state
+ok 92 - Replacement preserves ID and manual categories, rebinds variants without mutating original state
+  ---
+  duration_ms: 7.985364
+  type: 'test'
+  ...
+# Subtest: Project binding is the build source: import does not attach, enable pins, latest library version never replaces selection
+ok 93 - Project binding is the build source: import does not attach, enable pins, latest library version never replaces selection
+  ---
+  duration_ms: 140.913485
+  type: 'test'
+  ...
+# Subtest: Missing or modified selected module fails closed, but disabled projects build without it
+ok 94 - Missing or modified selected module fails closed, but disabled projects build without it
+  ---
+  duration_ms: 48.245771
+  type: 'test'
+  ...
+# Subtest: Build resolution preserves legacy binding and validates renderer/module compatibility
+ok 95 - Build resolution preserves legacy binding and validates renderer/module compatibility
+  ---
+  duration_ms: 52.792977
+  type: 'test'
+  ...
+# Subtest: Actual project selection is saved and reopened with exact Smart Assistant v2.0.0 binding
+ok 96 - Actual project selection is saved and reopened with exact Smart Assistant v2.0.0 binding
+  ---
+  duration_ms: 418.975606
+  type: 'test'
+  ...
+# Subtest: Modul-ZIP importeres uavhengig av nettstedet; nyeste godkjente versjon velges
+ok 97 - Modul-ZIP importeres uavhengig av nettstedet; nyeste godkjente versjon velges # SKIP Historiske modul-ZIP mangler
+  ---
+  duration_ms: 0.763489
+  type: 'test'
+  ...
+# Subtest: Forhåndsvisning henter widget fra modulbiblioteket og aldri prosjektkopier
+ok 98 - Forhåndsvisning henter widget fra modulbiblioteket og aldri prosjektkopier # SKIP Modul-ZIP eller nettstedskilde mangler
+  ---
+  duration_ms: 0.110914
+  type: 'test'
+  ...
+# Subtest: Prosjekt-ZIP og mal-ZIP kan åpnes uten å ha Smart Assistant inne i nettstedet
+ok 99 - Prosjekt-ZIP og mal-ZIP kan åpnes uten å ha Smart Assistant inne i nettstedet # SKIP Nettstedskilde mangler
+  ---
+  duration_ms: 0.112847
+  type: 'test'
+  ...
+# Subtest: Godkjent separat module ZIP har forventet manifest og kildefiler
+ok 100 - Godkjent separat module ZIP har forventet manifest og kildefiler # SKIP Historisk modul-ZIP mangler
+  ---
+  duration_ms: 0.07443
+  type: 'test'
+  ...
+# Subtest: Empty library and project state are separate; known module adapter only
+ok 101 - Empty library and project state are separate; known module adapter only
+  ---
+  duration_ms: 8.322494
+  type: 'test'
+  ...
+# Subtest: One library card groups versions, metadata is declarative, discovery never attaches
+ok 102 - One library card groups versions, metadata is declarative, discovery never attaches
+  ---
+  duration_ms: 142.064525
+  type: 'test'
+  ...
+# Subtest: Assignment, enabled state and version changes isolated per project; remove preserves settings
+ok 103 - Assignment, enabled state and version changes isolated per project; remove preserves settings
+  ---
+  duration_ms: 96.888385
+  type: 'test'
+  ...
+# Subtest: Stale project identity, unknown types, bad references and incompatible engines are rejected
+ok 104 - Stale project identity, unknown types, bad references and incompatible engines are rejected
+  ---
+  duration_ms: 21.613302
+  type: 'test'
+  ...
+# Subtest: Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+ok 105 - Legacy reference preserved and missing/tampered version is visible, not shown as enabled
+  ---
+  duration_ms: 29.734373
+  type: 'test'
+  ...
+# Subtest: Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+ok 106 - Archiving blocks saved/active/legacy dependencies, retains bytes and supports restoration
+  ---
+  duration_ms: 66.167283
+  type: 'test'
+  ...
+# Subtest: Every expected static route is required; hidden or wrong-language routes fail
+ok 107 - Every expected static route is required; hidden or wrong-language routes fail
+  ---
+  duration_ms: 423.649511
+  type: 'test'
+  ...
+# Subtest: PHP property index replaces static HTML without breaking typography export
+ok 108 - PHP property index replaces static HTML without breaking typography export
+  ---
+  duration_ms: 316.672387
+  type: 'test'
+  ...
+# Subtest: Manifest hashes cover every public file and agree with the embedded manifest
+ok 109 - Manifest hashes cover every public file and agree with the embedded manifest
+  ---
+  duration_ms: 0.292883
+  type: 'test'
+  ...
+# Subtest: Private files, disabled property PHP routes and disabled assistant code cannot pass export validation
+ok 110 - Private files, disabled property PHP routes and disabled assistant code cannot pass export validation
+  ---
+  duration_ms: 8.339949
+  type: 'test'
+  ...
+# Subtest: Real source and second registered QA adapter: library, project, preview, switch, roundtrip and rollback
+ok 111 - Real source and second registered QA adapter: library, project, preview, switch, roundtrip and rollback
+  ---
+  duration_ms: 7261.966529
+  type: 'test'
+  ...
+# Subtest: Both branches coexist: profile and slideshow edits preserve other branch data
+ok 112 - Both branches coexist: profile and slideshow edits preserve other branch data
+  ---
+  duration_ms: 12.5139
+  type: 'test'
+  ...
+# Subtest: Nordic supports isolated universal test export, but still requires publication evidence
+ok 113 - Nordic supports isolated universal test export, but still requires publication evidence
+  ---
+  duration_ms: 4.544819
+  type: 'test'
+  ...
+# Subtest: Actual Nordic ZIP imports, renders, saves and reopens without losing assistant profile or slide settings
+ok 114 - Actual Nordic ZIP imports, renders, saves and reopens without losing assistant profile or slide settings
+  ---
+  duration_ms: 346.550947
+  type: 'test'
+  ...
+# Subtest: Nordic renderer adds hero controls without changing the legacy renderer
+ok 115 - Nordic renderer adds hero controls without changing the legacy renderer
+  ---
+  duration_ms: 25.287694
+  type: 'test'
+  ...
+# Subtest: Nordic settings are editable, validated and respected
+ok 116 - Nordic settings are editable, validated and respected
+  ---
+  duration_ms: 9.511822
+  type: 'test'
+  ...
+# Subtest: Installer streamed from disk; same-size tampering, wrong name and symlink rejected
+ok 117 - Installer streamed from disk; same-size tampering, wrong name and symlink rejected
+  ---
+  duration_ms: 28.761749
+  type: 'test'
+  ...
+# Subtest: Updater refuses release/manifest size mismatch before download
+ok 118 - Updater refuses release/manifest size mismatch before download
+  ---
+  duration_ms: 2.646283
+  type: 'test'
+  ...
+# Subtest: Updater checks real downloaded bytes and does not launch a tampered installer
+ok 119 - Updater checks real downloaded bytes and does not launch a tampered installer
+  ---
+  duration_ms: 4.655222
+  type: 'test'
+  ...
+# Subtest: Installer modified during install preparation is rejected
+ok 120 - Installer modified during install preparation is rejected
+  ---
+  duration_ms: 3.606451
+  type: 'test'
+  ...
+# Subtest: Release verifier rejects duplicate manifest scalars and linked blockmap
+ok 121 - Release verifier rejects duplicate manifest scalars and linked blockmap
+  ---
+  duration_ms: 14.455436
+  type: 'test'
+  ...
+# Subtest: Feed parsing cache keyed by fresh content and source, returns isolated results, evicts bounded entries
+ok 122 - Feed parsing cache keyed by fresh content and source, returns isolated results, evicts bounded entries
+  ---
+  duration_ms: 0.667697
+  type: 'test'
+  ...
+# Subtest: Actual template library coalesces concurrent lists, digest-bound thumbnail does not authorize changed archive
+ok 123 - Actual template library coalesces concurrent lists, digest-bound thumbnail does not authorize changed archive
+  ---
+  duration_ms: 259.403308
+  type: 'test'
+  ...
+# Subtest: Actual dynamic renderer alias uses local homepage API and map CSP
+ok 124 - Actual dynamic renderer alias uses local homepage API and map CSP
+  ---
+  duration_ms: 245.797394
+  type: 'test'
+  ...
+# Subtest: Streaming export digest equals actual content and rejects linked or oversized files
+ok 125 - Streaming export digest equals actual content and rejects linked or oversized files
+  ---
+  duration_ms: 20.616584
+  type: 'test'
+  ...
+# Subtest: Local catalogue and preview reread changed XML bytes, share no mutable cached records
+ok 126 - Local catalogue and preview reread changed XML bytes, share no mutable cached records
+  ---
+  duration_ms: 195.604451
+  type: 'test'
+  ...
+# Subtest: Media catalogue preserves conservative unknown references for large legacy galleries
+ok 127 - Media catalogue preserves conservative unknown references for large legacy galleries
+  ---
+  duration_ms: 33.647813
+  type: 'test'
+  ...
+# Subtest: MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+ok 128 - MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+  ---
+  duration_ms: 27.171739
+  type: 'test'
+  ...
+# Subtest: HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+ok 129 - HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+  ---
+  duration_ms: 0.688858
+  type: 'test'
+  ...
+# Subtest: Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+ok 130 - Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+  ---
+  duration_ms: 140.854592
+  type: 'test'
+  ...
+# Subtest: Shared media catalog: imported and template video, usage, hide and undo without deleting files
+ok 131 - Shared media catalog: imported and template video, usage, hide and undo without deleting files
+  ---
+  duration_ms: 319.121517
+  type: 'test'
+  ...
+# Subtest: Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+ok 132 - Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+  ---
+  duration_ms: 52.19317
+  type: 'test'
+  ...
+# Subtest: Native Sharp: real pixel crops remain different and undo-safe
+ok 133 - Native Sharp: real pixel crops remain different and undo-safe # SKIP Sharp is not installed in this test environment
+  ---
+  duration_ms: 1.964494
+  type: 'test'
+  ...
+# Subtest: Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+ok 134 - Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+  ---
+  duration_ms: 14.243607
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 135 - Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 381.784907
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 136 - Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 222.624993
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 137 - Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 275.151584
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 138 - Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 266.778176
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 139 - Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 265.403288
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 140 - Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 365.20462
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 141 - Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 362.349704
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 142 - Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 377.629172
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 143 - Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 347.683918
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 144 - Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 333.614693
+  type: 'test'
+  ...
+# Subtest: Actual Professional Services archive imports with covers, editable settings, localized CTAs and AI gate
+ok 145 - Actual Professional Services archive imports with covers, editable settings, localized CTAs and AI gate
+  ---
+  duration_ms: 664.551197
+  type: 'test'
+  ...
+# Subtest: Explicit empty directories, including tests and module parents, are ignored
+ok 146 - Explicit empty directories, including tests and module parents, are ignored
+  ---
+  duration_ms: 4.294118
+  type: 'test'
+  ...
+# Subtest: Disallowed and private directory names remain rejected
+ok 147 - Disallowed and private directory names remain rejected
+  ---
+  duration_ms: 1.94119
+  type: 'test'
+  ...
+# Subtest: Nonempty directory records and symlink directory records are rejected
+ok 148 - Nonempty directory records and symlink directory records are rejected
+  ---
+  duration_ms: 0.349787
+  type: 'test'
+  ...
+# Subtest: Explicit and implicit file/directory conflicts and case collisions fail
+ok 149 - Explicit and implicit file/directory conflicts and case collisions fail
+  ---
+  duration_ms: 0.695368
+  type: 'test'
+  ...
+# Subtest: Traversal directory and inconsistent local header are rejected
+ok 150 - Traversal directory and inconsistent local header are rejected
+  ---
+  duration_ms: 0.541801
+  type: 'test'
+  ...
+# Subtest: Actual supplied project ZIP imports and re-exports without losing files
+ok 151 - Actual supplied project ZIP imports and re-exports without losing files # SKIP
+  ---
+  duration_ms: 0.12153
+  type: 'test'
+  ...
+# Subtest: Creation requires explicit trust, exact digest, valid name and bounded metadata
+ok 152 - Creation requires explicit trust, exact digest, valid name and bounded metadata
+  ---
+  duration_ms: 0.959989
+  type: 'test'
+  ...
+# Subtest: Actual template: named independent project with private metadata, stale digest blocked, original unchanged
+ok 153 - Actual template: named independent project with private metadata, stale digest blocked, original unchanged
+  ---
+  duration_ms: 1302.237567
+  type: 'test'
+  ...
+# Subtest: Dashboard summarizes saved data and exposes no brand credentials or full site
+ok 154 - Dashboard summarizes saved data and exposes no brand credentials or full site
+  ---
+  duration_ms: 36.232955
+  type: 'test'
+  ...
+# Subtest: Local admin information persists and register rebuild does not modify website
+ok 155 - Local admin information persists and register rebuild does not modify website
+  ---
+  duration_ms: 52.689213
+  type: 'test'
+  ...
+# Subtest: Dashboard updates are validated, scoped to known ID, serialized
+ok 156 - Dashboard updates are validated, scoped to known ID, serialized
+  ---
+  duration_ms: 63.381375
+  type: 'test'
+  ...
+# Subtest: Covers use saved local raster only and reject traversal, links and non-images
+ok 157 - Covers use saved local raster only and reject traversal, links and non-images
+  ---
+  duration_ms: 30.890166
+  type: 'test'
+  ...
+# Subtest: Malformed site is flagged without failing entire dashboard
+ok 158 - Malformed site is flagged without failing entire dashboard
+  ---
+  duration_ms: 22.118734
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01 project cover and local metadata excluded from export
+ok 159 - Actual Mal 01 project cover and local metadata excluded from export
+  ---
+  duration_ms: 572.882826
+  type: 'test'
+  ...
+# Subtest: Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+ok 160 - Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+  ---
+  duration_ms: 95.712645
+  type: 'test'
+  ...
+# Subtest: Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+ok 161 - Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+  ---
+  duration_ms: 34.858273
+  type: 'test'
+  ...
+# Subtest: Failed or ineffective recycle operation never falls back to permanent removal
+ok 162 - Failed or ineffective recycle operation never falls back to permanent removal
+  ---
+  duration_ms: 21.963488
+  type: 'test'
+  ...
+# Subtest: Duplicate identity blocks deletion
+ok 163 - Duplicate identity blocks deletion
+  ---
+  duration_ms: 18.412037
+  type: 'test'
+  ...
+# Subtest: Reject project with linked project directory before trash
+ok 164 - Reject project with linked project directory before trash
+  ---
+  duration_ms: 10.831741
+  type: 'test'
+  ...
+# Subtest: Actual template project can be deleted and restored from simulated recycle bin without changing template
+ok 165 - Actual template project can be deleted and restored from simulated recycle bin without changing template
+  ---
+  duration_ms: 200.684208
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 166 - Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 1090.61901
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 167 - Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 641.060748
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 168 - Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 853.530457
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 169 - Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 690.445761
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 170 - Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 834.919641
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 171 - Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 799.584364
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 172 - Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 690.812739
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 173 - Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 856.340021
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 174 - Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 645.453776
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 175 - Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 672.659726
+  type: 'test'
+  ...
+# Subtest: content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+ok 176 - content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+  ---
+  duration_ms: 115.230995
+  type: 'test'
+  ...
+# Subtest: ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+ok 177 - ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+  ---
+  duration_ms: 4.00485
+  type: 'test'
+  ...
+# Subtest: backup checksum mismatch rejected even with freshly recalculated ZIP CRC
+ok 178 - backup checksum mismatch rejected even with freshly recalculated ZIP CRC
+  ---
+  duration_ms: 1239.558132
+  type: 'test'
+  ...
+# Subtest: cleanup preserves references, originals and old model history; quarantine recoverable
+ok 179 - cleanup preserves references, originals and old model history; quarantine recoverable
+  ---
+  duration_ms: 1703.1349
+  type: 'test'
+  ...
+# Subtest: interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+ok 180 - interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+  ---
+  duration_ms: 28.207798
+  type: 'test'
+  ...
+# Subtest: explicit crash recovery will not remove live process lock; recovers dead process lock
+ok 181 - explicit crash recovery will not remove live process lock; recovers dead process lock
+  ---
+  duration_ms: 66.90766
+  type: 'test'
+  ...
+# Subtest: Library preserves all projects, rejects invalid entries and deduplicates
+ok 182 - Library preserves all projects, rejects invalid entries and deduplicates
+  ---
+  duration_ms: 2.189677
+  type: 'test'
+  ...
+# Subtest: Library persists project selection and puts latest first
+ok 183 - Library persists project selection and puts latest first
+  ---
+  duration_ms: 31.364564
+  type: 'test'
+  ...
+# Subtest: Default progress, applicable checkpoints, approval and stale validation
+ok 184 - Default progress, applicable checkpoints, approval and stale validation
+  ---
+  duration_ms: 3.089297
+  type: 'test'
+  ...
+# Subtest: Invalid fields rejected; approval date changes only on approval transition
+ok 185 - Invalid fields rejected; approval date changes only on approval transition
+  ---
+  duration_ms: 0.667306
+  type: 'test'
+  ...
+# Subtest: Local project lifecycle survives registry rebuild; metadata updates do not erase history
+ok 186 - Local project lifecycle survives registry rebuild; metadata updates do not erase history
+  ---
+  duration_ms: 123.452872
+  type: 'test'
+  ...
+# Subtest: Export, property transfer and failed website transfer are not successful website publication
+ok 187 - Export, property transfer and failed website transfer are not successful website publication
+  ---
+  duration_ms: 28.167438
+  type: 'test'
+  ...
+# Subtest: Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+ok 188 - Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+  ---
+  duration_ms: 0.98099
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP
+ok 189 - Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP
+  ---
+  duration_ms: 637.853927
+  type: 'test'
+  ...
+# Subtest: P0: two competing saves allow exactly one commit and reject stale retry; backup is original bytes
+ok 190 - P0: two competing saves allow exactly one commit and reject stale retry; backup is original bytes
+  ---
+  duration_ms: 127.468859
+  type: 'test'
+  ...
+# Subtest: P0: captured site is immutable across async saves, snapshot represents committed bytes
+ok 191 - P0: captured site is immutable across async saves, snapshot represents committed bytes
+  ---
+  duration_ms: 160.707544
+  type: 'test'
+  ...
+# Subtest: P0: filesystem write lock rejects an independent process; stale locks are not silently removed
+ok 192 - P0: filesystem write lock rejects an independent process; stale locks are not silently removed
+  ---
+  duration_ms: 178.163548
+  type: 'test'
+  ...
+# Subtest: P0: external revision change during staging aborts commit and rolls back generated feed and images
+ok 193 - P0: external revision change during staging aborts commit and rolls back generated feed and images
+  ---
+  duration_ms: 61.728679
+  type: 'test'
+  ...
+# Subtest: Managed feed rollback restores previous XML and removes only images created by this transaction
+ok 194 - Managed feed rollback restores previous XML and removes only images created by this transaction
+  ---
+  duration_ms: 43.015237
+  type: 'test'
+  ...
+# Subtest: Copy rejects links, stages invisibly, preserves empty destination and source; good copy independent
+ok 195 - Copy rejects links, stages invisibly, preserves empty destination and source; good copy independent
+  ---
+  duration_ms: 133.793759
+  type: 'test'
+  ...
+# Subtest: Copy refuses destination junction and stale source revision
+ok 196 - Copy refuses destination junction and stale source revision
+  ---
+  duration_ms: 47.190278
+  type: 'test'
+  ...
+# Subtest: Preview refuses linked files, linked directories and runtime script aliases, keeps legitimate routes and CSP
+ok 197 - Preview refuses linked files, linked directories and runtime script aliases, keeps legitimate routes and CSP
+  ---
+  duration_ms: 110.74054
+  type: 'test'
+  ...
+# Subtest: Linked media directory cannot receive imported video or photo
+ok 198 - Linked media directory cannot receive imported video or photo
+  ---
+  duration_ms: 37.350427
+  type: 'test'
+  ...
+# Subtest: Operation gate blocks project transitions and conflicting writes while import/save is in progress and releases on errors
+ok 199 - Operation gate blocks project transitions and conflicting writes while import/save is in progress and releases on errors
+  ---
+  duration_ms: 0.762447
+  type: 'test'
+  ...
+# Subtest: Project session guard strips transport metadata and rejects an old session even after reopening the same project
+ok 200 - Project session guard strips transport metadata and rejects an old session even after reopening the same project
+  ---
+  duration_ms: 0.580528
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: save, stale revision protection and independent validated copy
+ok 201 - Actual TEMPLATE: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 451.245381
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: save, stale revision protection and independent validated copy
+ok 202 - Actual NORDIC: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 401.365497
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: save, stale revision protection and independent validated copy
+ok 203 - Actual EXCLUSIVE: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 359.077561
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: save, stale revision protection and independent validated copy
+ok 204 - Actual PROFESSIONAL: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 405.50069
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: save, stale revision protection and independent validated copy
+ok 205 - Actual COASTAL: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 415.146414
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: save, stale revision protection and independent validated copy
+ok 206 - Actual DYNAMIC: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 451.418027
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: save, stale revision protection and independent validated copy
+ok 207 - Actual EXPLORER: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 343.024641
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: save, stale revision protection and independent validated copy
+ok 208 - Actual CINEMATIC: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 438.569098
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: save, stale revision protection and independent validated copy
+ok 209 - Actual INTERACTIVE: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 389.885381
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: save, stale revision protection and independent validated copy
+ok 210 - Actual EDITORIAL: save, stale revision protection and independent validated copy
+  ---
+  duration_ms: 448.290344
+  type: 'test'
+  ...
+# Subtest: RC34 validates photo identities, ordering, roles and keeps legacy drafts compatible
+ok 211 - RC34 validates photo identities, ordering, roles and keeps legacy drafts compatible
+  ---
+  duration_ms: 3.178499
+  type: 'test'
+  ...
+# Subtest: RC34 draft photo route uses random capability, rejects unsafe paths and symlinks; map assets from editor only
+ok 212 - RC34 draft photo route uses random capability, rejects unsafe paths and symlinks; map assets from editor only
+  ---
+  duration_ms: 69.78948
+  type: 'test'
+  ...
+# Subtest: RC34 real image conversion, private storage and unchanged original
+ok 213 - RC34 real image conversion, private storage and unchanged original # SKIP
+  ---
+  duration_ms: 0.165885
+  type: 'test'
+  ...
+# Subtest: RC33 creates stable unique local draft IDs, edits and deletes without changing website content
+ok 214 - RC33 creates stable unique local draft IDs, edits and deletes without changing website content
+  ---
+  duration_ms: 18.545785
+  type: 'test'
+  ...
+# Subtest: RC33 accepts incomplete draft and rejects unsafe/invalid values, arbitrary publication fields and unrecognized IDs
+ok 215 - RC33 accepts incomplete draft and rejects unsafe/invalid values, arbitrary publication fields and unrecognized IDs
+  ---
+  duration_ms: 12.762496
+  type: 'test'
+  ...
+# Subtest: v1.0.21 distinguishes a valid empty snapshot from truncated XML and error responses
+ok 216 - v1.0.21 distinguishes a valid empty snapshot from truncated XML and error responses
+  ---
+  duration_ms: 3.227371
+  type: 'test'
+  ...
+# Subtest: v1.0.21 rejects duplicate and overlong IDs without truncating identity, decodes XML exactly once
+ok 217 - v1.0.21 rejects duplicate and overlong IDs without truncating identity, decodes XML exactly once
+  ---
+  duration_ms: 2.053796
+  type: 'test'
+  ...
+# Subtest: v1.0.21 moved and renamed source preserves identity, marks and existing category filename
+ok 218 - v1.0.21 moved and renamed source preserves identity, marks and existing category filename
+  ---
+  duration_ms: 97.543337
+  type: 'test'
+  ...
+# Subtest: v1.0.21 replacement removing IDs requires confirmation, backs up exact XML and stores audit record
+ok 219 - v1.0.21 replacement removing IDs requires confirmation, backs up exact XML and stores audit record
+  ---
+  duration_ms: 31.986344
+  type: 'test'
+  ...
+# Subtest: v1.0.21 confirmed empty source clears local preview but blocks unsupported server export
+ok 220 - v1.0.21 confirmed empty source clears local preview but blocks unsupported server export
+  ---
+  duration_ms: 75.075669
+  type: 'test'
+  ...
+# Subtest: v1.0.21 rejects new empty, malformed UTF-8, unknown types and duplicate copies without replacing original
+ok 221 - v1.0.21 rejects new empty, malformed UTF-8, unknown types and duplicate copies without replacing original
+  ---
+  duration_ms: 26.82937
+  type: 'test'
+  ...
+# Subtest: v1.0.21 legacy unknown and rental records never enter sale preview; unknown cannot be exported
+ok 222 - v1.0.21 legacy unknown and rental records never enter sale preview; unknown cannot be exported
+  ---
+  duration_ms: 17.749157
+  type: 'test'
+  ...
+# Subtest: v1.0.21 legacy incremental and remote endpoints reject unsupported empty/unknown uploads
+ok 223 - v1.0.21 legacy incremental and remote endpoints reject unsupported empty/unknown uploads
+  ---
+  duration_ms: 2.130991
+  type: 'test'
+  ...
+# Subtest: v1.0.21 source import rejects a symlinked XML directory
+ok 224 - v1.0.21 source import rejects a symlinked XML directory
+  ---
+  duration_ms: 3.952152
+  type: 'test'
+  ...
+# Subtest: v1.0.21 language contract accepts verified locales, rejects unsupported and duplicate locale pairs
+ok 225 - v1.0.21 language contract accepts verified locales, rejects unsupported and duplicate locale pairs
+  ---
+  duration_ms: 0.621639
+  type: 'test'
+  ...
+# Subtest: v1.0.21 translation chunks long fields while preserving whitespace, links and placeholders
+ok 226 - v1.0.21 translation chunks long fields while preserving whitespace, links and placeholders
+  ---
+  duration_ms: 0.647027
+  type: 'test'
+  ...
+# Subtest: v1.0.21 own listing must include its selected original and website default description
+ok 227 - v1.0.21 own listing must include its selected original and website default description
+  ---
+  duration_ms: 1.026878
+  type: 'test'
+  ...
+# Subtest: v1.0.21 possible duplicate vendor identities require explicit separate-source approval
+ok 228 - v1.0.21 possible duplicate vendor identities require explicit separate-source approval
+  ---
+  duration_ms: 32.771944
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 229 - Actual TEMPLATE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 205.69782
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 230 - Actual NORDIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 194.740531
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 231 - Actual EXCLUSIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 210.224702
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 232 - Actual PROFESSIONAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 157.654576
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 233 - Actual COASTAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 223.714247
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 234 - Actual DYNAMIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 199.255787
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 235 - Actual EXPLORER: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 176.221237
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 236 - Actual CINEMATIC: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 253.273468
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 237 - Actual INTERACTIVE: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 222.84355
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+ok 238 - Actual EDITORIAL: localized listing export, stable XML identity, hidden/empty preview and export safeguard
+  ---
+  duration_ms: 208.402828
+  type: 'test'
+  ...
+# Subtest: RC36 supplier status scoped by source and ID, rejects invalid values, exports only managed category
+ok 239 - RC36 supplier status scoped by source and ID, rejects invalid values, exports only managed category
+  ---
+  duration_ms: 2.282093
+  type: 'test'
+  ...
+# Subtest: RC36 same identity retained after supplier refresh; XML untouched; hidden filtered from preview and sidecar exported
+ok 240 - RC36 same identity retained after supplier refresh; XML untouched; hidden filtered from preview and sidecar exported
+  ---
+  duration_ms: 66.644106
+  type: 'test'
+  ...
+# Subtest: RC36 own listing markings are published only on prepare; register update also synchronizes draft and approved snapshot
+ok 241 - RC36 own listing markings are published only on prepare; register update also synchronizes draft and approved snapshot
+  ---
+  duration_ms: 3.278556
+  type: 'test'
+  ...
+# Subtest: RC36 explicit address search, no implicit first selection, valid coordinate results, cache and errors
+ok 242 - RC36 explicit address search, no implicit first selection, valid coordinate results, cache and errors
+  ---
+  duration_ms: 20.15943
+  type: 'test'
+  ...
+# Subtest: RC36 refuses incompatible PHP template rather than silently exporting unmarked runtime
+ok 243 - RC36 refuses incompatible PHP template rather than silently exporting unmarked runtime
+  ---
+  duration_ms: 0.358881
+  type: 'test'
+  ...
+# Subtest: RC35 approved snapshot, stable identity, escaped XML, multilingual data and draft exclusion
+ok 244 - RC35 approved snapshot, stable identity, escaped XML, multilingual data and draft exclusion
+  ---
+  duration_ms: 8.010591
+  type: 'test'
+  ...
+# Subtest: RC35 generated XML + private images, combined export, supplier unchanged and withdrawal manifest
+ok 245 - RC35 generated XML + private images, combined export, supplier unchanged and withdrawal manifest
+  ---
+  duration_ms: 124.416457
+  type: 'test'
+  ...
+# Subtest: legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+ok 246 - legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+  ---
+  duration_ms: 13.185061
+  type: 'test'
+  ...
+# Subtest: server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+ok 247 - server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+  ---
+  duration_ms: 10.364101
+  type: 'test'
+  ...
+# Subtest: export verifier rejects missing routes and legacy locked false flags
+ok 248 - export verifier rejects missing routes and legacy locked false flags
+  ---
+  duration_ms: 7.810285
+  type: 'test'
+  ...
+# Subtest: Website category settings use existing data model; navigation is independent and localized labels persist
+ok 249 - Website category settings use existing data model; navigation is independent and localized labels persist
+  ---
+  duration_ms: 11.275447
+  type: 'test'
+  ...
+# Subtest: Local XML import preserves category separation and explicit editorial choices; health opens website settings
+ok 250 - Local XML import preserves category separation and explicit editorial choices; health opens website settings
+  ---
+  duration_ms: 67.090169
+  type: 'test'
+  ...
+# Subtest: Property workspace counts categories globally and filters full XML catalogue before pagination
+ok 251 - Property workspace counts categories globally and filters full XML catalogue before pagination
+  ---
+  duration_ms: 112.162778
+  type: 'test'
+  ...
+# Subtest: Private local image preview serves the approved path and rejects paths outside the property image folder
+ok 252 - Private local image preview serves the approved path and rejects paths outside the property image folder
+  ---
+  duration_ms: 102.649777
+  type: 'test'
+  ...
+# Subtest: v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+ok 253 - v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+  ---
+  duration_ms: 28.916566
+  type: 'test'
+  ...
+# Subtest: v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+ok 254 - v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+  ---
+  duration_ms: 90.605055
+  type: 'test'
+  ...
+# Subtest: v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+ok 255 - v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+  ---
+  duration_ms: 25.024147
+  type: 'test'
+  ...
+# Subtest: v1.0.22 existing remote transaction lock blocks without changing any files
+ok 256 - v1.0.22 existing remote transaction lock blocks without changing any files
+  ---
+  duration_ms: 6.267746
+  type: 'test'
+  ...
+# Subtest: v1.0.22 cancellation during staging leaves old website intact and releases lock
+ok 257 - v1.0.22 cancellation during staging leaves old website intact and releases lock
+  ---
+  duration_ms: 18.682623
+  type: 'test'
+  ...
+# Subtest: v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+ok 258 - v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+  ---
+  duration_ms: 118.003492
+  type: 'test'
+  ...
+# Subtest: v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+ok 259 - v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+  ---
+  duration_ms: 51.602796
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rollback never removes a concurrent external change
+ok 260 - v1.0.22 rollback never removes a concurrent external change
+  ---
+  duration_ms: 53.893362
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+ok 261 - v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+  ---
+  duration_ms: 8.092272
+  type: 'test'
+  ...
+# Subtest: v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+ok 262 - v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+  ---
+  duration_ms: 29.584719
+  type: 'test'
+  ...
+# Subtest: v1.0.22 lockfile validation rejects external package artifacts
+ok 263 - v1.0.22 lockfile validation rejects external package artifacts
+  ---
+  duration_ms: 10.46532
+  type: 'test'
+  ...
+# Subtest: v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+ok 264 - v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+  ---
+  duration_ms: 10.832553
+  type: 'test'
+  ...
+# Subtest: v1.0.22 build artifact staging refuses symlinked output files
+ok 265 - v1.0.22 build artifact staging refuses symlinked output files
+  ---
+  duration_ms: 4.508634
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 266 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 1.399268
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 267 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 15.103477
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 268 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 42.922048
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 269 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 17.593757
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 270 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 255.312683
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 271 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 11.7682
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 272 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 1.61027
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 273 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.377659
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 274 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 171.239121
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 275 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 14.336938
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 276 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 82.269064
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 277 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 19.740812
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 278 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 84.744021
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 279 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 289.593723
+  type: 'test'
+  ...
+# Subtest: rc40 new company fields are optional and survive project JSON without touching other data
+ok 280 - rc40 new company fields are optional and survive project JSON without touching other data
+  ---
+  duration_ms: 28.368175
+  type: 'test'
+  ...
+# Subtest: rc40 existing branding, contact, privacy and assistant contracts preserved
+ok 281 - rc40 existing branding, contact, privacy and assistant contracts preserved
+  ---
+  duration_ms: 14.665434
+  type: 'test'
+  ...
+# Subtest: rc40 SEO uses existing language catalogue and guards manually edited target
+ok 282 - rc40 SEO uses existing language catalogue and guards manually edited target
+  ---
+  duration_ms: 127.018989
+  type: 'test'
+  ...
+# Subtest: WSET starter uten å åpne CBPM eller kreve en prosjektmappe
+ok 283 - WSET starter uten å åpne CBPM eller kreve en prosjektmappe
+  ---
+  duration_ms: 4.323312
+  type: 'test'
+  ...
+# Subtest: Tom forhåndsvisning er sikker og viser ikke et standardnettsted
+ok 284 - Tom forhåndsvisning er sikker og viser ikke et standardnettsted
+  ---
+  duration_ms: 26.901115
+  type: 'test'
+  ...
+# Subtest: Komplett prosjekt-ZIP kan eksporteres, importeres, redigeres, lagres og eksporteres igjen
+ok 285 - Komplett prosjekt-ZIP kan eksporteres, importeres, redigeres, lagres og eksporteres igjen # SKIP
+  ---
+  duration_ms: 0.13568
+  type: 'test'
+  ...
+# Subtest: Mal-ZIP utelater XML og lokale eiendomsbilder; prosjekt-ZIP beholder dem
+ok 286 - Mal-ZIP utelater XML og lokale eiendomsbilder; prosjekt-ZIP beholder dem # SKIP
+  ---
+  duration_ms: 0.067109
+  type: 'test'
+  ...
+# Subtest: Forhåndsvisning med importert prosjekt viser ansatte og bildefiler uten å kjøre Astro
+ok 287 - Forhåndsvisning med importert prosjekt viser ansatte og bildefiler uten å kjøre Astro # SKIP
+  ---
+  duration_ms: 0.067771
+  type: 'test'
+  ...
+# Subtest: Utrygg ZIP-sti blir avvist uten filutpakking
+ok 288 - Utrygg ZIP-sti blir avvist uten filutpakking # SKIP
+  ---
+  duration_ms: 0.072878
+  type: 'test'
+  ...
+# Subtest: Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+ok 289 - Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+  ---
+  duration_ms: 11.848064
+  type: 'test'
+  ...
+# Subtest: Fresh workspace contains no projects, templates or modules and does not require bundled website
+ok 290 - Fresh workspace contains no projects, templates or modules and does not require bundled website
+  ---
+  duration_ms: 10.835488
+  type: 'test'
+  ...
+# Subtest: No embedded listing fallback: property preview with no XML contains no sample cards
+ok 291 - No embedded listing fallback: property preview with no XML contains no sample cards
+  ---
+  duration_ms: 16.604906
+  type: 'test'
+  ...
+# Subtest: Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+ok 292 - Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+  ---
+  duration_ms: 110.724057
+  type: 'test'
+  ...
+# Subtest: Legacy shared selection survives new import unchanged, explicit reference can select old version
+ok 293 - Legacy shared selection survives new import unchanged, explicit reference can select old version
+  ---
+  duration_ms: 64.5808
+  type: 'test'
+  ...
+# Subtest: Actual template import and demo content are external; template export drops project module binding
+ok 294 - Actual template import and demo content are external; template export drops project module binding
+  ---
+  duration_ms: 691.829872
+  type: 'test'
+  ...
+# Subtest: ZIP discovery is read-only; import approval uses exact checksum
+ok 295 - ZIP discovery is read-only; import approval uses exact checksum
+  ---
+  duration_ms: 5.718473
+  type: 'test'
+  ...
+# Subtest: Locked dirty update waits for one exact confirmation, saves before downloading and silently restarts
+ok 296 - Locked dirty update waits for one exact confirmation, saves before downloading and silently restarts
+  ---
+  duration_ms: 10.403028
+  type: 'test'
+  ...
+# Subtest: Cancel or renderer loss unlocks without saving, downloading or installing
+ok 297 - Cancel or renderer loss unlocks without saving, downloading or installing
+  ---
+  duration_ms: 1.633525
+  type: 'test'
+  ...
+# Subtest: Discard is explicit and clean updates accept install only
+ok 298 - Discard is explicit and clean updates accept install only
+  ---
+  duration_ms: 1.798889
+  type: 'test'
+  ...
+# Subtest: Failed save, busy guard and timeout do not download; stale confirmation cannot approve retry
+ok 299 - Failed save, busy guard and timeout do not download; stale confirmation cannot approve retry
+  ---
+  duration_ms: 24.228886
+  type: 'test'
+  ...
+# Subtest: Failed delivery rejects and cleans pending challenge
+ok 300 - Failed delivery rejects and cleans pending challenge
+  ---
+  duration_ms: 0.69674
+  type: 'test'
+  ...
+# Subtest: Merged editor registers six renderers but retains exact AI version approval with universal test export
+ok 301 - Merged editor registers six renderers but retains exact AI version approval with universal test export
+  ---
+  duration_ms: 1.753613
+  type: 'test'
+  ...
+# Subtest: Six real template ZIPs coexist in one library; project rendering and AI settings remain isolated
+ok 302 - Six real template ZIPs coexist in one library; project rendering and AI settings remain isolated
+  ---
+  duration_ms: 4343.209577
+  type: 'test'
+  ...
+# Subtest: Maps actual project identities, hidden sections, and locales; preserves source and archive bytes
+ok 303 - Maps actual project identities, hidden sections, and locales; preserves source and archive bytes
+  ---
+  duration_ms: 1573.567242
+  type: 'test'
+  ...
+# Subtest: Unknown renderer and cross-category mapping are blocked, not silently assigned Mal 01
+ok 304 - Unknown renderer and cross-category mapping are blocked, not silently assigned Mal 01
+  ---
+  duration_ms: 1927.728148
+  type: 'test'
+  ...
+# Subtest: Alternative trusted renderer is tested with source data, missing section blocks even if hidden
+ok 305 - Alternative trusted renderer is tested with source data, missing section blocks even if hidden
+  ---
+  duration_ms: 1543.990356
+  type: 'test'
+  ...
+# Subtest: Saved text and style bindings are mapped exactly; unknown keys remain blocked
+ok 306 - Saved text and style bindings are mapped exactly; unknown keys remain blocked
+  ---
+  duration_ms: 1298.444095
+  type: 'test'
+  ...
+# Subtest: Asset conflicts are not overwritten; custom fields and user-only assets retained
+ok 307 - Asset conflicts are not overwritten; custom fields and user-only assets retained
+  ---
+  duration_ms: 1439.136132
+  type: 'test'
+  ...
+# Subtest: Selected ZIP digest is mandatory and stale choices are rejected
+ok 308 - Selected ZIP digest is mandatory and stale choices are rejected
+  ---
+  duration_ms: 901.655471
+  type: 'test'
+  ...
+# Subtest: Legacy identity is deterministic and distinct from engine
+ok 309 - Legacy identity is deterministic and distinct from engine
+  ---
+  duration_ms: 0.729858
+  type: 'test'
+  ...
+# Subtest: Versioned metadata rejects malformed descriptors
+ok 310 - Versioned metadata rejects malformed descriptors
+  ---
+  duration_ms: 0.546478
+  type: 'test'
+  ...
+# Subtest: New identities can be validated but are not falsely advertised as renderable
+ok 311 - New identities can be validated but are not falsely advertised as renderable
+  ---
+  duration_ms: 0.341485
+  type: 'test'
+  ...
+# Subtest: Conflicting manifest and sidecar rejected
+ok 312 - Conflicting manifest and sidecar rejected
+  ---
+  duration_ms: 0.743669
+  type: 'test'
+  ...
+# Subtest: Actual legacy project: import, reopen, save as and export preserve identity and data
+ok 313 - Actual legacy project: import, reopen, save as and export preserve identity and data # SKIP
+  ---
+  duration_ms: 0.229569
+  type: 'test'
+  ...
+# Subtest: Actual legacy template: import, reopen, save as and export preserve identity and data
+ok 314 - Actual legacy template: import, reopen, save as and export preserve identity and data
+  ---
+  duration_ms: 1517.695186
+  type: 'test'
+  ...
+# Subtest: All four optional raster preview slots are recognized
+ok 315 - All four optional raster preview slots are recognized
+  ---
+  duration_ms: 540.299171
+  type: 'test'
+  ...
+# Subtest: Preview staging is isolated, archive bytes unchanged, no project registered
+ok 316 - Preview staging is isolated, archive bytes unchanged, no project registered
+  ---
+  duration_ms: 640.59374
+  type: 'test'
+  ...
+# Subtest: Unsupported renderer can display images but cannot stage live preview
+ok 317 - Unsupported renderer can display images but cannot stage live preview
+  ---
+  duration_ms: 422.484083
+  type: 'test'
+  ...
+# Subtest: Session manager serializes switching, closes old server, disposes failure and close
+ok 318 - Session manager serializes switching, closes old server, disposes failure and close
+  ---
+  duration_ms: 994.478547
+  type: 'test'
+  ...
+# Subtest: Loopback preview serves real rendered pages and assets only, no editor bridge or mutations
+ok 319 - Loopback preview serves real rendered pages and assets only, no editor bridge or mutations
+  ---
+  duration_ms: 2021.822333
+  type: 'test'
+  ...
+# Subtest: Library persists versions, imports legacy descriptors, handles duplicate and conflicting content
+ok 320 - Library persists versions, imports legacy descriptors, handles duplicate and conflicting content
+  ---
+  duration_ms: 1151.577376
+  type: 'test'
+  ...
+# Subtest: New project is a separate copy; removing a version does not affect projects
+ok 321 - New project is a separate copy; removing a version does not affect projects
+  ---
+  duration_ms: 479.1918
+  type: 'test'
+  ...
+# Subtest: Future design and category can be catalogued without enabling unsupported runtime
+ok 322 - Future design and category can be catalogued without enabling unsupported runtime
+  ---
+  duration_ms: 258.627849
+  type: 'test'
+  ...
+# Subtest: Only valid template archives; failed imports leave no library entries
+ok 323 - Only valid template archives; failed imports leave no library entries
+  ---
+  duration_ms: 779.326145
+  type: 'test'
+  ...
+# Subtest: Static previews are optional and loaded only by valid library key
+ok 324 - Static previews are optional and loaded only by valid library key
+  ---
+  duration_ms: 298.447357
+  type: 'test'
+  ...
+# Subtest: Corrupted archived content is rejected at project creation
+ok 325 - Corrupted archived content is rejected at project creation
+  ---
+  duration_ms: 243.981552
+  type: 'test'
+  ...
+# Subtest: An explicit renderer profile reuses trusted Core rendering without registering a new ID
+ok 326 - An explicit renderer profile reuses trusted Core rendering without registering a new ID
+  ---
+  duration_ms: 21.269049
+  type: 'test'
+  ...
+# Subtest: Renderer profiles fail closed on malformed metadata, unknown profiles, cross-engine and identity remapping
+ok 327 - Renderer profiles fail closed on malformed metadata, unknown profiles, cross-engine and identity remapping
+  ---
+  duration_ms: 0.918981
+  type: 'test'
+  ...
+# Subtest: Project-specific industry survives separate profile changes and cannot authorize an invalid estate adapter
+ok 328 - Project-specific industry survives separate profile changes and cannot authorize an invalid estate adapter
+  ---
+  duration_ms: 1.517336
+  type: 'test'
+  ...
+# Subtest: Module capabilities are Core-owned and unknown concrete renderer IDs are incompatible
+ok 329 - Module capabilities are Core-owned and unknown concrete renderer IDs are incompatible
+  ---
+  duration_ms: 0.300755
+  type: 'test'
+  ...
+# Subtest: An actual Nordic archive can be imported with a new identity and explicit trusted profile; project roundtrip preserves it
+ok 330 - An actual Nordic archive can be imported with a new identity and explicit trusted profile; project roundtrip preserves it
+  ---
+  duration_ms: 897.215698
+  type: 'test'
+  ...
+# Subtest: Actual assistant import remains inactive; explicit activation is project-scoped; aliases cannot enable universal test mode
+ok 331 - Actual assistant import remains inactive; explicit activation is project-scoped; aliases cannot enable universal test mode
+  ---
+  duration_ms: 303.266971
+  type: 'test'
+  ...
+# Subtest: Renderer registration requires full contract and exact identity; no archive can opt into a test adapter
+ok 332 - Renderer registration requires full contract and exact identity; no archive can opt into a test adapter
+  ---
+  duration_ms: 9.504221
+  type: 'test'
+  ...
+# Subtest: Adapter selection is isolated across async operations and restored even after an error
+ok 333 - Adapter selection is isolated across async operations and restored even after an error
+  ---
+  duration_ms: 30.102498
+  type: 'test'
+  ...
+# Subtest: Alternate HTML uses the same inline target, design rules and public structural verification
+ok 334 - Alternate HTML uses the same inline target, design rules and public structural verification
+  ---
+  duration_ms: 149.940431
+  type: 'test'
+  ...
+# Subtest: Malformed renderer output and duplicate or foreign section identities fail without a legacy fallback
+ok 335 - Malformed renderer output and duplicate or foreign section identities fail without a legacy fallback
+  ---
+  duration_ms: 17.795286
+  type: 'test'
+  ...
+# Subtest: Image references follow the adapter image slots, not Mal 01 defaults
+ok 336 - Image references follow the adapter image slots, not Mal 01 defaults
+  ---
+  duration_ms: 2.787718
+  type: 'test'
+  ...
+# Subtest: Common property preview inherits the active template shell
+ok 337 - Common property preview inherits the active template shell
+  ---
+  duration_ms: 7.960355
+  type: 'test'
+  ...
+# Preview: Nettsidemalen støttes ikke av denne WSET-versjonen: property.unknown
+# Subtest: HTTP preview selects current adapter per request, handles draft pages and protects private files
+ok 338 - HTTP preview selects current adapter per request, handles draft pages and protects private files
+  ---
+  duration_ms: 168.681327
+  type: 'test'
+  ...
+# Subtest: Publication rejects changed or unsupported template identity before running build
+ok 339 - Publication rejects changed or unsupported template identity before running build
+  ---
+  duration_ms: 37.126688
+  type: 'test'
+  ...
+# Subtest: Prepare, build isolation, activation and rollback preserve source content and identity
+ok 340 - Prepare, build isolation, activation and rollback preserve source content and identity
+  ---
+  duration_ms: 1392.38461
+  type: 'test'
+  ...
+# Subtest: Failed build and cancellation leave original untouched
+ok 341 - Failed build and cancellation leave original untouched
+  ---
+  duration_ms: 935.222028
+  type: 'test'
+  ...
+# Subtest: Changes to unreferenced files invalidate a prepared switch
+ok 342 - Changes to unreferenced files invalidate a prepared switch
+  ---
+  duration_ms: 858.301983
+  type: 'test'
+  ...
+# Subtest: Unknown local symlinks block candidate creation
+ok 343 - Unknown local symlinks block candidate creation
+  ---
+  duration_ms: 323.933747
+  type: 'test'
+  ...
+# Subtest: Recovery restores original if interrupted between renames
+ok 344 - Recovery restores original if interrupted between renames
+  ---
+  duration_ms: 801.628168
+  type: 'test'
+  ...
+# Subtest: Version precedence: numeric rc, nested rc, release, major/minor, no lexical trap
+ok 345 - Version precedence: numeric rc, nested rc, release, major/minor, no lexical trap
+  ---
+  duration_ms: 1.543405
+  type: 'test'
+  ...
+# Subtest: Recommend newest supported same-ID version; name changes cannot affect order
+ok 346 - Recommend newest supported same-ID version; name changes cannot affect order
+  ---
+  duration_ms: 7.454907
+  type: 'test'
+  ...
+# Subtest: Missing current archive, project ahead, unsupported and incomplete catalogue are distinguished
+ok 347 - Missing current archive, project ahead, unsupported and incomplete catalogue are distinguished
+  ---
+  duration_ms: 0.442906
+  type: 'test'
+  ...
+# Subtest: Conflicting or equal-precedence alias versions are not suggested
+ok 348 - Conflicting or equal-precedence alias versions are not suggested
+  ---
+  duration_ms: 0.485579
+  type: 'test'
+  ...
+# Subtest: Update guard rejects same version, downgrade and different identity
+ok 349 - Update guard rejects same version, downgrade and different identity
+  ---
+  duration_ms: 0.436186
+  type: 'test'
+  ...
+# Subtest: Real folder sync: new archive, removal, version conflict, unchanged projects and original ZIP
+ok 350 - Real folder sync: new archive, removal, version conflict, unchanged projects and original ZIP
+  ---
+  duration_ms: 1326.208861
+  type: 'test'
+  ...
+# Subtest: Real template update uses existing staged transaction, records update, rollback restores version
+ok 351 - Real template update uses existing staged transaction, records update, rollback restores version
+  ---
+  duration_ms: 2946.957859
+  type: 'test'
+  ...
+# Subtest: RC37 documented TranslateGemma prompt for every CBPM language pair, with Bokmål mapped to nb
+ok 352 - RC37 documented TranslateGemma prompt for every CBPM language pair, with Bokmål mapped to nb
+  ---
+  duration_ms: 1.49244
+  type: 'test'
+  ...
+# Subtest: RC37 loopback only, install, model status, persistence and translation
+ok 353 - RC37 loopback only, install, model status, persistence and translation
+  ---
+  duration_ms: 52.330801
+  type: 'test'
+  ...
+# Subtest: RC37 refuses incomplete output and concurrent jobs, offline is explicit
+ok 354 - RC37 refuses incomplete output and concurrent jobs, offline is explicit
+  ---
+  duration_ms: 6.717795
+  type: 'test'
+  ...
+# Subtest: RC37 translated descriptions roundtrip into existing Kyero XML, engine and source metadata excluded
+ok 355 - RC37 translated descriptions roundtrip into existing Kyero XML, engine and source metadata excluded
+  ---
+  duration_ms: 32.080786
+  type: 'test'
+  ...
+# Subtest: download streams split UTF8/JSON records, tracks actual bytes, requires success
+ok 356 - download streams split UTF8/JSON records, tracks actual bytes, requires success
+  ---
+  duration_ms: 26.709485
+  type: 'test'
+  ...
+# Subtest: test translation displays real Ollama errors and empty output
+ok 357 - test translation displays real Ollama errors and empty output
+  ---
+  duration_ms: 1.551667
+  type: 'test'
+  ...
+# Subtest: content markup and placeholders preserved, existing language values guarded against stale edits
+ok 358 - content markup and placeholders preserved, existing language values guarded against stale edits
+  ---
+  duration_ms: 12.000247
+  type: 'test'
+  ...
+# Subtest: rc39 isolated Vulkan, CPU, CUDA environment; CUDA runner error classified
+ok 359 - rc39 isolated Vulkan, CPU, CUDA environment; CUDA runner error classified
+  ---
+  duration_ms: 1.538298
+  type: 'test'
+  ...
+# Subtest: rc39 managed runtime starts only its own process and stops on mode change
+ok 360 - rc39 managed runtime starts only its own process and stops on mode change
+  ---
+  duration_ms: 44.207246
+  type: 'test'
+  ...
+# Subtest: rc39 Ollama keep-alive, warm, ps and genuine duration metrics
+ok 361 - rc39 Ollama keep-alive, warm, ps and genuine duration metrics
+  ---
+  duration_ms: 1.741148
+  type: 'test'
+  ...
+# Subtest: rc39 CUDA failure retries Vulkan, persists settings, caches successful text only, test bypasses cache
+ok 362 - rc39 CUDA failure retries Vulkan, persists settings, caches successful text only, test bypasses cache
+  ---
+  duration_ms: 18.000481
+  type: 'test'
+  ...
+# Subtest: rc39 website translation status survives JSON save, source edit marks stale, manual edits classified, i18n file excludes metadata
+ok 363 - rc39 website translation status survives JSON save, source edit marks stale, manual edits classified, i18n file excludes metadata
+  ---
+  duration_ms: 168.969755
+  type: 'test'
+  ...
+# Subtest: rc39 property translation metadata validated and kept on draft
+ok 364 - rc39 property translation metadata validated and kept on draft
+  ---
+  duration_ms: 0.599508
+  type: 'test'
+  ...
+# Subtest: Legacy external projects, modules, archives, profiles and data are copied into one workspace
+ok 365 - Legacy external projects, modules, archives, profiles and data are copied into one workspace
+  ---
+  duration_ms: 184.310338
+  type: 'test'
+  ...
+# Subtest: Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+ok 366 - Workspace move copies verified data and preserves source, IDs, profiles and registry rebuild
+  ---
+  duration_ms: 170.548371
+  type: 'test'
+  ...
+# Subtest: Conflicting destinations, nested moves, and migration cancellation never switch the active workspace
+ok 367 - Conflicting destinations, nested moves, and migration cancellation never switch the active workspace
+  ---
+  duration_ms: 30.202385
+  type: 'test'
+  ...
+# Subtest: Physical archive and restore preserve project identity and private files
+ok 368 - Physical archive and restore preserve project identity and private files
+  ---
+  duration_ms: 43.842
+  type: 'test'
+  ...
+# Subtest: Migration blocks conflicting module files and preserves original files
+ok 369 - Migration blocks conflicting module files and preserves original files
+  ---
+  duration_ms: 16.327307
+  type: 'test'
+  ...
+# Subtest: Server profiles use stable project IDs across moves
+ok 370 - Server profiles use stable project IDs across moves
+  ---
+  duration_ms: 12.821772
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: save and switch backups in central workspace survive move and rollback
+ok 371 - Actual Mal 01: save and switch backups in central workspace survive move and rollback
+  ---
+  duration_ms: 4964.855278
+  type: 'test'
+  ...
+# Subtest: UI preferences and project tasks migrate from old absolute path and persist by project ID
+ok 372 - UI preferences and project tasks migrate from old absolute path and persist by project ID
+  ---
+  duration_ms: 9.821059
+  type: 'test'
+  ...
+# Subtest: Corrupt project index is recoverable from the workspace without changing identity
+ok 373 - Corrupt project index is recoverable from the workspace without changing identity
+  ---
+  duration_ms: 22.316109
+  type: 'test'
+  ...
+# Subtest: All ordinary and highlighted text in rental hero/overview/process/CTA has its own context editor
+ok 374 - All ordinary and highlighted text in rental hero/overview/process/CTA has its own context editor
+  ---
+  duration_ms: 243.799872
+  type: 'test'
+  ...
+# Subtest: Equal fixed template texts receive distinct structural identities and isolated overrides
+ok 375 - Equal fixed template texts receive distinct structural identities and isolated overrides
+  ---
+  duration_ms: 31.426912
+  type: 'test'
+  ...
+# Subtest: Equal service titles retain canonical record IDs, and a list item edits only its own model field
+ok 376 - Equal service titles retain canonical record IDs, and a list item edits only its own model field
+  ---
+  duration_ms: 55.095126
+  type: 'test'
+  ...
+# Subtest: Text-run styling and independent occurrence edits appear in the public ZIP, without editing attributes
+ok 377 - Text-run styling and independent occurrence edits appear in the public ZIP, without editing attributes
+  ---
+  duration_ms: 886.065879
+  type: 'test'
+  ...
+# Subtest: Actual uploaded website renderer matches trusted adapter for every active static page/language
+ok 378 - Actual uploaded website renderer matches trusted adapter for every active static page/language # SKIP
+  ---
+  duration_ms: 0.1894
+  type: 'test'
+  ...
+# Subtest: Library displays saved business name, and unavailable projects retain a fallback label
+ok 379 - Library displays saved business name, and unavailable projects retain a fallback label
+  ---
+  duration_ms: 23.009104
+  type: 'test'
+  ...
+# Subtest: Preview has local editing script and stable section IDs, public renderer does not
+ok 380 - Preview has local editing script and stable section IDs, public renderer does not
+  ---
+  duration_ms: 42.111623
+  type: 'test'
+  ...
+# Subtest: Preview bridge and selection CSS served by WSET, not imported website
+ok 381 - Preview bridge and selection CSS served by WSET, not imported website
+  ---
+  duration_ms: 43.342232
+  type: 'test'
+  ...
+# Subtest: No export history does not create a false changes-after-export issue
+ok 382 - No export history does not create a false changes-after-export issue
+  ---
+  duration_ms: 6.745551
+  type: 'test'
+  ...
+# Subtest: Workspace creates separate directories, persists selections and rejects overlap
+ok 383 - Workspace creates separate directories, persists selections and rejects overlap
+  ---
+  duration_ms: 28.718944
+  type: 'test'
+  ...
+# Subtest: Legacy archives copied once; original projects stay in place
+ok 384 - Legacy archives copied once; original projects stay in place
+  ---
+  duration_ms: 651.40359
+  type: 'test'
+  ...
+# Subtest: Recursive scan adds, renames, removes, validates ZIPs; metadata determines identity
+ok 385 - Recursive scan adds, renames, removes, validates ZIPs; metadata determines identity
+  ---
+  duration_ms: 613.098195
+  type: 'test'
+  ...
+# Subtest: Identical copies deduplicate, conflicts block activation, unknown renderer stays catalog-only
+ok 386 - Identical copies deduplicate, conflicts block activation, unknown renderer stays catalog-only
+  ---
+  duration_ms: 789.283169
+  type: 'test'
+  ...
+# Subtest: Import preserves original bytes, project identities survive removal and workspace change
+ok 387 - Import preserves original bytes, project identities survive removal and workspace change
+  ---
+  duration_ms: 820.77375
+  type: 'test'
+  ...
+# Subtest: Registry rebuilds from folders; incomplete and unrelated directories ignored
+ok 388 - Registry rebuilds from folders; incomplete and unrelated directories ignored
+  ---
+  duration_ms: 397.02484
+  type: 'test'
+  ...
+# Subtest: Symlinked ZIPs and directories ignored; project ZIP not accepted as a template
+ok 389 - Symlinked ZIPs and directories ignored; project ZIP not accepted as a template
+  ---
+  duration_ms: 223.603852
+  type: 'test'
+  ...
+1..389
+# tests 389
+# suites 0
+# pass 373
+# fail 0
+# cancelled 0
+# skipped 16
+# todo 0
+# duration_ms 38649.071535

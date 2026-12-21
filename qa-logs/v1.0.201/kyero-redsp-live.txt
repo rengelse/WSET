@@ -1,0 +1,1 @@
+RedSP live check failed. No data changed. getaddrinfo EAI_AGAIN www.redsp.net

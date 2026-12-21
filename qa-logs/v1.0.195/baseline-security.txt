@@ -1,0 +1,190 @@
+TAP version 13
+# Subtest: Signed module: install on empty webroot, repair, preserve website, restore absent original
+not ok 1 - Signed module: install on empty webroot, repair, preserve website, restore absent original
+  ---
+  duration_ms: 398.237149
+  type: 'test'
+  location: '/tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:35:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/w194/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/w194/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/w194/designer/core/server-manager.mjs:187:128
+    async lock (file:///tmp/w194/designer/core/server-manager.mjs:72:53)
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:35:150)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+not ok 2 - Existing rules survive repair; ordinary website publication retains policy and rollback restores exact original
+  ---
+  duration_ms: 254.058107
+  type: 'test'
+  location: '/tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:36:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/w194/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/w194/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/w194/designer/core/server-manager.mjs:187:128
+    async lock (file:///tmp/w194/designer/core/server-manager.mjs:72:53)
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:36:398)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Failed live verification rolls back all changes: fail500
+ok 3 - Failed live verification rolls back all changes: fail500
+  ---
+  duration_ms: 234.599564
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: wronghost
+ok 4 - Failed live verification rolls back all changes: wronghost
+  ---
+  duration_ms: 171.211687
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: unprotected
+ok 5 - Failed live verification rolls back all changes: unprotected
+  ---
+  duration_ms: 153.403578
+  type: 'test'
+  ...
+# Subtest: Failed live verification rolls back all changes: noheaders
+ok 6 - Failed live verification rolls back all changes: noheaders
+  ---
+  duration_ms: 112.061795
+  type: 'test'
+  ...
+# Subtest: Unknown directives, linked files and externally modified policy fail closed
+not ok 7 - Unknown directives, linked files and externally modified policy fail closed
+  ---
+  duration_ms: 115.247386
+  type: 'test'
+  location: '/tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:38:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /ukjente/. Input:
+    
+    'Error: Website Security: lokal policygodkjenning mangler.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  stack: |-
+    fail (file:///tmp/w194/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/w194/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/w194/designer/core/server-manager.mjs:187:128
+    async lock (file:///tmp/w194/designer/core/server-manager.mjs:72:53)
+    async waitForActual (node:assert:566:5)
+    async Function.rejects (node:assert:687:25)
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:38:183)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:38:183)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: First website publication after install preserves protection and rollback retains new website baseline
+not ok 8 - First website publication after install preserves protection and rollback retains new website baseline
+  ---
+  duration_ms: 118.487226
+  type: 'test'
+  location: '/tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:39:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/w194/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/w194/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/w194/designer/core/server-manager.mjs:187:128
+    async lock (file:///tmp/w194/designer/core/server-manager.mjs:72:53)
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:39:156)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Asset ownership: audit-only security keeps host-versioned assets byte-identical
+ok 9 - Asset ownership: audit-only security keeps host-versioned assets byte-identical
+  ---
+  duration_ms: 995.196371
+  type: 'test'
+  ...
+# Subtest: Actual exported website: core-versioned HTML/PHP resources and audit-only preservation
+ok 10 - Actual exported website: core-versioned HTML/PHP resources and audit-only preservation # SKIP
+  ---
+  duration_ms: 0.591052
+  type: 'test'
+  ...
+# Subtest: Actual local Apache/PHP with exported website: independent installation and exact rollback
+ok 11 - Actual local Apache/PHP with exported website: independent installation and exact rollback # SKIP
+  ---
+  duration_ms: 0.063894
+  type: 'test'
+  ...
+# Subtest: Empty webroot: expected disabling and restoring directory listing is permitted
+not ok 12 - Empty webroot: expected disabling and restoring directory listing is permitted
+  ---
+  duration_ms: 167.051693
+  type: 'test'
+  location: '/tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:52:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (file:///tmp/w194/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/w194/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/w194/designer/core/server-manager.mjs:187:128
+    async lock (file:///tmp/w194/designer/core/server-manager.mjs:72:53)
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:52:174)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: A real indexed website must not unexpectedly become forbidden
+not ok 13 - A real indexed website must not unexpectedly become forbidden
+  ---
+  duration_ms: 144.632966
+  type: 'test'
+  location: '/tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:53:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /HTTP-status/. Input:
+    
+    'Error: Website Security: lokal policygodkjenning mangler.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'Website Security: lokal policygodkjenning mangler.'
+  stack: |-
+    fail (file:///tmp/w194/designer/core/security-server-provision.mjs:40:28)
+    securityServerPlan (file:///tmp/w194/designer/core/security-server-provision.mjs:72:61)
+    async file:///tmp/w194/designer/core/server-manager.mjs:187:128
+    async lock (file:///tmp/w194/designer/core/server-manager.mjs:72:53)
+    async waitForActual (node:assert:566:5)
+    async Function.rejects (node:assert:687:25)
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:53:200)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (file:///tmp/w194/tests/security-independent-provision-v1.0.149.test.mjs:53:200)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 5
+# fail 6
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 3072.70872

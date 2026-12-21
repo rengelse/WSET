@@ -1,0 +1,272 @@
+TAP version 13
+# Subtest: Actual signed module imports and provisions through unchanged approved module contract
+ok 1 - Actual signed module imports and provisions through unchanged approved module contract
+  ---
+  duration_ms: 530.075979
+  type: 'test'
+  ...
+# Subtest: Keyword extension accepts safe text and consistent totals
+ok 2 - Keyword extension accepts safe text and consistent totals
+  ---
+  duration_ms: 6.210365
+  type: 'test'
+  ...
+# Subtest: Area map uses an explicit loopback route and restricted policy
+ok 3 - Area map uses an explicit loopback route and restricted policy
+  ---
+  duration_ms: 38.252807
+  type: 'test'
+  ...
+# Subtest: Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+ok 4 - Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+  ---
+  duration_ms: 91.311985
+  type: 'test'
+  ...
+# Subtest: Report history is included in project backup and restore, not template ZIP or website fingerprint
+ok 5 - Report history is included in project backup and restore, not template ZIP or website fingerprint
+  ---
+  duration_ms: 401.675698
+  type: 'test'
+  ...
+# Subtest: A symbolic report directory is rejected without writing outside the project
+ok 6 - A symbolic report directory is rejected without writing outside the project
+  ---
+  duration_ms: 16.606122
+  type: 'test'
+  ...
+# Subtest: v1.5.0 traffic: v2 CSV preserves rows, units, states and coverage
+ok 7 - v1.5.0 traffic: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 5.440166
+  type: 'test'
+  ...
+# Subtest: v1.5.0 real_estate: v2 CSV preserves rows, units, states and coverage
+ok 8 - v1.5.0 real_estate: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 3.577952
+  type: 'test'
+  ...
+# Subtest: v1.5.0 smart_assistant: v2 CSV preserves rows, units, states and coverage
+ok 9 - v1.5.0 smart_assistant: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.46636
+  type: 'test'
+  ...
+# Subtest: v1.5.0 conversion: v2 CSV preserves rows, units, states and coverage
+ok 10 - v1.5.0 conversion: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.418068
+  type: 'test'
+  ...
+# Subtest: v1.5.0 furniture: v2 CSV preserves rows, units, states and coverage
+ok 11 - v1.5.0 furniture: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.240095
+  type: 'test'
+  ...
+# Subtest: Measured zero is exported numerically; unavailable is blank, not zero
+ok 12 - Measured zero is exported numerically; unavailable is blank, not zero
+  ---
+  duration_ms: 0.336848
+  type: 'test'
+  ...
+# Subtest: v1 CSV keeps original column schema
+ok 13 - v1 CSV keeps original column schema
+  ---
+  duration_ms: 0.464407
+  type: 'test'
+  ...
+# Subtest: Previous UTC periods are adjacent, same length, non-overlapping, including leap day and year boundary
+ok 14 - Previous UTC periods are adjacent, same length, non-overlapping, including leap day and year boundary
+  ---
+  duration_ms: 0.624904
+  type: 'test'
+  ...
+# Subtest: Property metadata is restricted to unique local IDs, ambiguous and removed IDs remain visible
+ok 15 - Property metadata is restricted to unique local IDs, ambiguous and removed IDs remain visible
+  ---
+  duration_ms: 1.310638
+  type: 'test'
+  ...
+# Subtest: Rule-based actions reference measured results; current and prior must be adjacent and same site
+ok 16 - Rule-based actions reference measured results; current and prior must be adjacent and same site
+  ---
+  duration_ms: 35.601757
+  type: 'test'
+  ...
+# Subtest: Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+ok 17 - Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+  ---
+  duration_ms: 1.721957
+  type: 'test'
+  ...
+# Subtest: Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+ok 18 - Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+  ---
+  duration_ms: 0.719795
+  type: 'test'
+  ...
+# Subtest: All supported languages render conclusion and optional analysis toggle in PDF and Excel
+ok 19 - All supported languages render conclusion and optional analysis toggle in PDF and Excel
+  ---
+  duration_ms: 33.543582
+  type: 'test'
+  ...
+# Subtest: Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+ok 20 - Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+  ---
+  duration_ms: 56.82675
+  type: 'test'
+  ...
+# Subtest: Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+ok 21 - Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+  ---
+  duration_ms: 6.492092
+  type: 'test'
+  ...
+# Subtest: Header 3 succeeds and fallback only on a valid old projection without keyword series
+ok 22 - Header 3 succeeds and fallback only on a valid old projection without keyword series
+  ---
+  duration_ms: 26.479334
+  type: 'test'
+  ...
+# Subtest: Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+ok 23 - Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+  ---
+  duration_ms: 0.916976
+  type: 'test'
+  ...
+# Subtest: CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+ok 24 - CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+  ---
+  duration_ms: 988.398076
+  type: 'test'
+  ...
+# (node:2741) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+ok 25 - SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+  ---
+  duration_ms: 30.362177
+  type: 'test'
+  ...
+# (node:2753) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+ok 26 - Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+  ---
+  duration_ms: 1205.717432
+  type: 'test'
+  ...
+# Subtest: Legacy consent stays unchanged; cancellation performs no writes
+ok 27 - Legacy consent stays unchanged; cancellation performs no writes
+  ---
+  duration_ms: 809.751433
+  type: 'test'
+  ...
+# Subtest: Failed HTTPS verification rolls back exact runtime and manifest
+ok 28 - Failed HTTPS verification rolls back exact runtime and manifest
+  ---
+  duration_ms: 745.022677
+  type: 'test'
+  ...
+# Subtest: Failed staging and wrong server identity fail without data change
+ok 29 - Failed staging and wrong server identity fail without data change
+  ---
+  duration_ms: 759.283868
+  type: 'test'
+  ...
+# Subtest: Concurrent config change during staging prevents activation
+ok 30 - Concurrent config change during staging prevents activation
+  ---
+  duration_ms: 772.326169
+  type: 'test'
+  ...
+# Subtest: Unknown server runtime, missing identity and plaintext FTP blocked
+ok 31 - Unknown server runtime, missing identity and plaintext FTP blocked
+  ---
+  duration_ms: 1367.561377
+  type: 'test'
+  ...
+# Subtest: Existing runtime with no configured report identity is not treated as a new install
+ok 32 - Existing runtime with no configured report identity is not treated as a new install
+  ---
+  duration_ms: 711.140148
+  type: 'test'
+  ...
+# Subtest: Absent private storage with existing runtime cannot initialize a replacement
+ok 33 - Absent private storage with existing runtime cannot initialize a replacement
+  ---
+  duration_ms: 629.57209
+  type: 'test'
+  ...
+# Subtest: Wrong local report key is rejected before transfer
+ok 34 - Wrong local report key is rejected before transfer
+  ---
+  duration_ms: 604.615377
+  type: 'test'
+  ...
+# Subtest: Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+ok 35 - Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+  ---
+  duration_ms: 841.668327
+  type: 'test'
+  ...
+# Subtest: Diagnostics identify exact unknown runtime files without uploads
+ok 36 - Diagnostics identify exact unknown runtime files without uploads
+  ---
+  duration_ms: 613.200967
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 37 - Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 845.513679
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 38 - Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 901.32419
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 39 - Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 902.259129
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 40 - Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 898.807953
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 41 - Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 587.184887
+  type: 'test'
+  ...
+# Subtest: 1.5.5 verification failure rolls back exact runtime and manifest
+ok 42 - 1.5.5 verification failure rolls back exact runtime and manifest
+  ---
+  duration_ms: 710.545554
+  type: 'test'
+  ...
+# Subtest: Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+ok 43 - Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+  ---
+  duration_ms: 733.405114
+  type: 'test'
+  ...
+1..43
+# tests 43
+# suites 0
+# pass 43
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15430.411422

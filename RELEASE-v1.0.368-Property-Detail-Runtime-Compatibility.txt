@@ -1,0 +1,10 @@
+WSET v1.0.368 – Property Detail Runtime Compatibility
+Baseline: WSET v1.0.367. Eneste funksjonelle endring: godkjenn MAL-12
+v1.0.110 sin eksakte native runtime-profil med ny listing.php-kontrollsum,
+organisert eksport og 16 eksisterende, deterministiske host-varianter.
+Eldre godkjente profiler beholdes. Ingen utvidet generell tillatelse,
+ingen svekking av verifikasjon, ingen WSET UI, oversetter, meglerregister
+eller Property Service-endringer. Oppdater WSET før MAL.
+Test: eksisterende native runtime-profiltest med v1.0.110 og tidligere MAL
+aksepterer godkjente varianter og avviser manipulert/manglende runtime.
+Full Windows/Electron/NSIS og live publisering ikke kjørt.

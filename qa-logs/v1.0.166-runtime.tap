@@ -1,0 +1,78 @@
+TAP version 13
+# (node:34626) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+ok 1 - Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+  ---
+  duration_ms: 1283.923022
+  type: 'test'
+  ...
+# Subtest: Legacy consent stays unchanged; cancellation performs no writes
+ok 2 - Legacy consent stays unchanged; cancellation performs no writes
+  ---
+  duration_ms: 863.313216
+  type: 'test'
+  ...
+# Subtest: Failed HTTPS verification rolls back exact runtime and manifest
+ok 3 - Failed HTTPS verification rolls back exact runtime and manifest
+  ---
+  duration_ms: 806.59171
+  type: 'test'
+  ...
+# Subtest: Failed staging and wrong server identity fail without data change
+ok 4 - Failed staging and wrong server identity fail without data change
+  ---
+  duration_ms: 964.098607
+  type: 'test'
+  ...
+# Subtest: Concurrent config change during staging prevents activation
+ok 5 - Concurrent config change during staging prevents activation
+  ---
+  duration_ms: 616.861356
+  type: 'test'
+  ...
+# Subtest: Unknown server runtime, missing identity and plaintext FTP blocked
+ok 6 - Unknown server runtime, missing identity and plaintext FTP blocked
+  ---
+  duration_ms: 1352.492889
+  type: 'test'
+  ...
+# Subtest: Existing runtime with no configured report identity is not treated as a new install
+ok 7 - Existing runtime with no configured report identity is not treated as a new install
+  ---
+  duration_ms: 613.332546
+  type: 'test'
+  ...
+# Subtest: Absent private storage with existing runtime cannot initialize a replacement
+ok 8 - Absent private storage with existing runtime cannot initialize a replacement
+  ---
+  duration_ms: 664.844322
+  type: 'test'
+  ...
+# Subtest: Wrong local report key is rejected before transfer
+ok 9 - Wrong local report key is rejected before transfer
+  ---
+  duration_ms: 637.362212
+  type: 'test'
+  ...
+# Subtest: Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+ok 10 - Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+  ---
+  duration_ms: 739.770244
+  type: 'test'
+  ...
+# Subtest: Diagnostics identify exact unknown runtime files without uploads
+ok 11 - Diagnostics identify exact unknown runtime files without uploads
+  ---
+  duration_ms: 606.273979
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9308.497359

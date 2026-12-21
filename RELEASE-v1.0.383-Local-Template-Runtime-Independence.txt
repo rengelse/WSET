@@ -1,0 +1,30 @@
+WSET v1.0.383 – Local Template Runtime Independence
+18.12.2026
+
+Årsak
+v1.0.369 innførte kildebasert runtimevalidering for signerte malpakker, men
+lokale pakker uten lisensserverens signaturbevis falt tilbake til eldre,
+versjonsspesifikke kontrollsummer. Dette avviste gyldig MAL-12 1.0.116.
+
+Korreksjon
+Valider runtime direkte mot nøyaktig den valgte, lokalt godkjente malpakken,
+også når pakken er lagt direkte i den konfigurerte malmappen. Krever fortsatt
+tildelt mal-ID, entydig versjon, arkivvalidering, eksakt SHA-256, eksisterende
+kodegodkjenning og fullstendig native runtime. Godkjenn bare deterministiske
+WSET-transformasjoner. Ingen kontrollsummer fjernes fra integritetssjekken.
+Signerte leveranser verifiserer fortsatt signaturbevis. Lokale arkiver er
+ikke signert av lisensserveren og får separat tillitsmerking i backup og
+publiseringsreferanse. Et ugyldig signaturbevis kan ikke falle tilbake til
+lokal tillit; signerte backupreferanser kan ikke nedgraderes.
+
+Bruk
+1. Oppdater WSET én gang til 1.0.383.
+2. Behold MAL-12 1.0.116 i den eksisterende malmappen.
+3. Velg maloppdatering på vanlig måte, generer og distribuer nettstedet.
+4. Senere malversjoner med kompatibel mal-/runtimekontrakt legges direkte
+   i samme mappe. Ingen WSET-oppdatering, Property Service-oppdatering eller
+   lisensserversynkronisering bare for endrede malfiler/kontrollsummer.
+   Nye eller inkompatible grensesnitt kan fremdeles kreve WSET-støtte.
+
+Ingen endring av MAL, Property Service, lisensserver, cron, UI (unntatt
+versjonsnummer) eller eksisterende prosjektinnhold. Ingen databaseendringer.

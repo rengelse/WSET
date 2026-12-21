@@ -1,0 +1,5 @@
+{
+  "channel": "local",
+  "service": "http://127.0.0.1:8790",
+  "moduleTrust": {}
+}

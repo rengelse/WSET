@@ -1,0 +1,4 @@
+New failed test: Counter({'manual URL, manual file, automatic WSET and server all use server snapshot and same publish route': 1})
+Removed failed tests: Counter()
+Skip differences: Counter() / Counter()
+Historical test preserved; expected physical XML file import intentionally removed per F25.

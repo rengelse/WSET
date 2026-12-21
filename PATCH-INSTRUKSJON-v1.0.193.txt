@@ -1,0 +1,6 @@
+WSET v1.0.193 – Universal Server Target & Deployment Integrity
+Komplett kildekode. Bygg som vanlig med npm run dist.
+Ingen modulpakker eller nettsidemaler er endret.
+Kontroller kontomappe og offentlig webrot under Server / FTP > Tilkoblinger.
+Test Verifiser serverinstallasjon under Innstillinger > Smart Assistant før ny publisering.
+Se RELEASE-v1.0.193.md og qa-logs/v1.0.193 for dokumentasjon og testbegrensninger.

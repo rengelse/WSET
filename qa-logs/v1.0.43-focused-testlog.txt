@@ -1,0 +1,157 @@
+TAP version 13
+# Subtest: parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+ok 1 - parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+  ---
+  duration_ms: 322.382662
+  type: 'test'
+  ...
+# Subtest: server connection limit gracefully falls back; retry does not send completed files
+ok 2 - server connection limit gracefully falls back; retry does not send completed files
+  ---
+  duration_ms: 32.9874
+  type: 'test'
+  ...
+# Subtest: all forces transfer; missing preserves existing; unknown equal size is not skipped
+ok 3 - all forces transfer; missing preserves existing; unknown equal size is not skipped
+  ---
+  duration_ms: 27.343729
+  type: 'test'
+  ...
+# Subtest: Publish protects existing config and storage and excludes analytics data even in all mode
+ok 4 - Publish protects existing config and storage and excludes analytics data even in all mode
+  ---
+  duration_ms: 95.386908
+  type: 'test'
+  ...
+# Subtest: sync download uses local hash and preserves prior file on transfer failure
+ok 5 - sync download uses local hash and preserves prior file on transfer failure
+  ---
+  duration_ms: 31.907878
+  type: 'test'
+  ...
+# Subtest: cancel closes all transfer sessions and no new commits after cancellation
+ok 6 - cancel closes all transfer sessions and no new commits after cancellation
+  ---
+  duration_ms: 81.749572
+  type: 'test'
+  ...
+# Subtest: small-file latency benchmark: serial vs four workers vs unchanged sync
+ok 7 - small-file latency benchmark: serial vs four workers vs unchanged sync
+  ---
+  duration_ms: 3080.332805
+  type: 'test'
+  ...
+# {"files":48,"simulatedLatencyMs":8,"serialMs":2276,"parallelMs":687,"unchangedMs":62,"serialLists":97,"parallelLists":98,"unchangedLists":2,"unchangedUploads":0}
+# Subtest: a destination changed externally during upload is not replaced
+ok 8 - a destination changed externally during upload is not replaced
+  ---
+  duration_ms: 21.250441
+  type: 'test'
+  ...
+# Subtest: server without modification times does not skip based on equal size
+ok 9 - server without modification times does not skip based on equal size
+  ---
+  duration_ms: 25.472282
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 10 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 2.115445
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 11 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 30.816474
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 12 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 90.925033
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 13 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 20.536009
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 14 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 100.764843
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 15 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 8.825027
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 16 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 2.137455
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 17 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.430163
+  type: 'test'
+  ...
+# Subtest: operation lifecycle identifies, cancels only its own request, removes after actual completion and prevents new work during close
+ok 18 - operation lifecycle identifies, cancels only its own request, removes after actual completion and prevents new work during close
+  ---
+  duration_ms: 3.540771
+  type: 'test'
+  ...
+# Subtest: critical writes are not cancelled
+ok 19 - critical writes are not cancelled
+  ---
+  duration_ms: 1.370276
+  type: 'test'
+  ...
+# Subtest: network diagnostics distinguish DNS, TLS, timeouts, auth and cancellation
+ok 20 - network diagnostics distinguish DNS, TLS, timeouts, auth and cancellation
+  ---
+  duration_ms: 4.57855
+  type: 'test'
+  ...
+# (node:40668) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cancelled analytics fetch preserves last successful SQLite cache
+ok 21 - cancelled analytics fetch preserves last successful SQLite cache
+  ---
+  duration_ms: 84.903579
+  type: 'test'
+  ...
+# Subtest: missing password prompt credentials persist only after successful connection, transient secrets are not persisted
+ok 22 - missing password prompt credentials persist only after successful connection, transient secrets are not persisted
+  ---
+  duration_ms: 30.446827
+  type: 'test'
+  ...
+# Subtest: shutdown cancels supported work but waits for critical write and saves before closing
+ok 23 - shutdown cancels supported work but waits for critical write and saves before closing
+  ---
+  duration_ms: 7.317555
+  type: 'test'
+  ...
+# Subtest: waiting for a non-cancellable write can be abandoned without killing it
+ok 24 - waiting for a non-cancellable write can be abandoned without killing it
+  ---
+  duration_ms: 11.042404
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3815.484924

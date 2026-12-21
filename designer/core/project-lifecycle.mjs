@@ -14,7 +14,7 @@ export function normalizeLifecycleInput(input={}){
  if(!object(input))throw Error('Ugyldig prosjektoppfølging.');
  const notes=input.notes??'';if(typeof notes!=='string'||notes.length>8000||/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/.test(notes))throw Error('Ugyldige prosjektnotater (maks 8000 tegn).');
  const checklist=input.checklist??{};if(!object(checklist)||Object.keys(checklist).some(k=>!checklistIds.includes(k)))throw Error('Ugyldig sjekkliste.');
- return {status:choice(input.status??'not-started',lifecycleStatuses,'prosjektstatus'),dueDate:dateOnly(input.dueDate??''),notes:notes.trim(),approval:choice(input.approval??'not-requested',approvalStatuses,'kundegodkjenning'),checklist:Object.fromEntries(checklistIds.map(k=>[k,choice(checklist[k]??'pending',statuses,'kontrollpunkt')]))};
+ return {status:choice(input.status??'not-started',lifecycleStatuses,'prosjektstatus'),dueDate:dateOnly(input.dueDate??''),notes:notes.trim(),approval:choice(input.approval??'not-requested',approvalStatuses,'godkjenning'),checklist:Object.fromEntries(checklistIds.map(k=>[k,choice(checklist[k]??'pending',statuses,'kontrollpunkt')]))};
 }
 export function normalizeLifecycle(value={}){
  const settings=normalizeLifecycleInput(value);const validation=value.validation;
@@ -32,11 +32,11 @@ export function lifecycleProgress(lifecycle,digest){
  const done=values.filter(x=>x==='done').length+Number(validationCurrent&&v.validation.ok)+Number(v.approval==='approved');
  return {done,total,percent:Math.round(100*done/total),validationCurrent};
 }
-const kinds=['export','website','New','Existing'];const outcomes=['completed','failed','cancelled','partial'];
+const kinds=['export','website','New','Existing','Furniture','Rentals'];const outcomes=['completed','failed','cancelled','partial'];
 export function publicationEvent(input,at=new Date().toISOString()){
  if(!object(input))throw Error('Ugyldig publiseringshendelse.');
  const count=v=>{if(!Number.isSafeInteger(v)||v<0)throw Error('Ugyldig overføringstall.');return v;};
- return {id:randomUUID(),at,kind:choice(input.kind,kinds,'hendelsestype'),outcome:choice(input.outcome,outcomes,'hendelsesstatus'),digest:hashPattern.test(input.digest||'')?input.digest:null,counts:input.counts?Object.fromEntries(['done','skipped','failed','cancelled','other'].map(k=>[k,count(input.counts[k]??0)])):null};
+ return {id:randomUUID(),at,kind:choice(input.kind,kinds,'hendelsestype'),outcome:choice(input.outcome,outcomes,'hendelsesstatus'),digest:hashPattern.test(input.digest||'')?input.digest:null,...(hashPattern.test(input.inputDigest||'')?{inputDigest:input.inputDigest}:{}),counts:input.counts?Object.fromEntries(['done','skipped','failed','cancelled','other'].map(k=>[k,count(input.counts[k]??0)])):null};
 }
 export function publicationOutcome(rows,{cancelled=false,unexpectedFailure=false}={}){
  const counts={done:0,skipped:0,failed:0,cancelled:0,other:0};

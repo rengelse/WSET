@@ -1,0 +1,27 @@
+Approved: website-analytics 1.5.7
+Approved: website-security-production-protection 1.8.0
+Staged: stage-contact-backend
+Staged: stage-property-backend
+Staged: package-manual-site
+PASS assemble legacy-assistant
+PASS assemble legacy-analytics
+PASS assemble core-media
+PASS assemble universal-assemble
+PASS finalizePackage universal-finalize
+media Møbelvisning: 6 PHP-ruter installert, ingen møbelkatalog eller møbelbilder i nettsideeksporten.
+PASS finalizePackage core-furniture-website
+PASS finalizePackage host-consent-integration
+PASS finalizePackage universal-finalize-website
+PASS finalizePackage core-layout-integrity
+PASS finalizePackage core-asset-versions
+security Kontrollerer og beskytter produksjonspakken …
+PASS protect legacy-security
+PASS beforeValidate universal-validation
+PASS SMTP conversion and PHP syntax
+SEO records: [{"type":"message","message":"SEO: statiske sider og støttede møbelruter klargjort. Live indeksering er ikke verifisert."},{"type":"metric","key":"seo-static-pages","value":84},{"type":"metric","key":"seo-dynamic-routes-skipped","value":0},{"type":"metric","key":"seo-static-excluded","value":12},{"type":"metric","key":"seo-furniture-routes","value":3},{"type":"metric","key":"seo-furniture-sitemap-advertised","value":1},{"type":"metric","key":"seo-duplicate-descriptions","value":45},{"type":"metric","key":"seo-missing-descriptions","value":0},{"type":"metric","key":"seo-static-metadata","value":84},{"type":"message","message":"SEO: lokal kontroll av 84 statiske sider. 45 dupliserte og 0 manglende beskrivelser. Dynamiske HTTP-svar og faktisk indeksering er ikke kontrollert."},{"type":"message","message":"SEO: kontroller beskrivelse – no/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/area-altea/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/area-calpe/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/area-moraira/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/rental/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/utleieboliger/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/rental-owner/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/kjopsguide/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/services/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/reviews/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/about/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/contact/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/personvern/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/vilkar/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – no/informasjonskapsler/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/area-altea/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/area-calpe/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/area-moraira/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/rental/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/utleieboliger/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/rental-owner/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/kjopsguide/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/services/index.html"},{"type":"message","message":"SEO: kontroller beskrivelse – en/reviews/index.html"}]
+Verified asset references: 609
+PASS final SEO + Analytics + Security archive: 275 public entries; 61 private entries; raw input digest 836f2b2bfff48fd245b245e356b8e63f8d176f023396b8a4971d9eba3150ea45
+PASS static metadata and crawler choices
+PASS Publish/Backup/restore and server transfer plan: 334 rows
+PASS actual MAL-12 + SEO/Analytics/Security backup -> ownership recovered, SEO verified, only one manifest uploaded: 312 files
+Streaming hash capability exercised: 626 checks

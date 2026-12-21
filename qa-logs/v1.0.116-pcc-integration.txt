@@ -1,0 +1,304 @@
+TAP version 13
+# Subtest: Current snapshot detects known live DOM and observed requests, distinguishes managed blocked entries
+ok 1 - Current snapshot detects known live DOM and observed requests, distinguishes managed blocked entries
+  ---
+  duration_ms: 4.442018
+  type: 'test'
+  ...
+# Subtest: No cookie values, raw names, URL parameters or custom domain in report
+ok 2 - No cookie values, raw names, URL parameters or custom domain in report
+  ---
+  duration_ms: 1.138666
+  type: 'test'
+  ...
+# Subtest: Storage, cookie, timing or absent consent failure produces incomplete coverage not approval
+ok 3 - Storage, cookie, timing or absent consent failure produces incomplete coverage not approval
+  ---
+  duration_ms: 0.542846
+  type: 'test'
+  ...
+# Subtest: Allowed request is informational; current permission is not historical proof
+ok 4 - Allowed request is informational; current permission is not historical proof
+  ---
+  duration_ms: 0.892504
+  type: 'test'
+  ...
+# Subtest: Resource timing saturation flagged even when all entries are first party
+ok 5 - Resource timing saturation flagged even when all entries are first party
+  ---
+  duration_ms: 9.441767
+  type: 'test'
+  ...
+# Subtest: Inert registered resources do not assign src before affirmative category grant
+ok 6 - Inert registered resources do not assign src before affirmative category grant
+  ---
+  duration_ms: 8.941269
+  type: 'test'
+  ...
+# Subtest: Reject, unknown category, invalid URL, missing iframe title and legacy Analytics never start
+ok 7 - Reject, unknown category, invalid URL, missing iframe title and legacy Analytics never start
+  ---
+  duration_ms: 2.525679
+  type: 'test'
+  ...
+# Subtest: Preview never assigns fetch-capable attributes even after consent
+ok 8 - Preview never assigns fetch-capable attributes even after consent
+  ---
+  duration_ms: 1.795397
+  type: 'test'
+  ...
+# Subtest: Frames/images removed on revocation and re-created only on a new grant
+ok 9 - Frames/images removed on revocation and re-created only on a new grant
+  ---
+  duration_ms: 3.330863
+  type: 'test'
+  ...
+# Subtest: Revoking previously started scripts locks all future starts and requests a fresh document
+ok 10 - Revoking previously started scripts locks all future starts and requests a fresh document
+  ---
+  duration_ms: 3.343054
+  type: 'test'
+  ...
+# Subtest: Late inserted resources use the same deny-by-default gate; removal detaches the frame
+ok 11 - Late inserted resources use the same deny-by-default gate; removal detaches the frame
+  ---
+  duration_ms: 5.512755
+  type: 'test'
+  ...
+# Subtest: Changing an executed script descriptor locks the document rather than executing replacement
+ok 12 - Changing an executed script descriptor locks the document rather than executing replacement
+  ---
+  duration_ms: 2.549558
+  type: 'test'
+  ...
+# Subtest: Engine dispose removes resources and stops future starts
+ok 13 - Engine dispose removes resources and stops future starts
+  ---
+  duration_ms: 2.348387
+  type: 'test'
+  ...
+# Subtest: Removing and reinserting the same executed script marker does not run it again
+ok 14 - Removing and reinserting the same executed script marker does not run it again
+  ---
+  duration_ms: 2.946029
+  type: 'test'
+  ...
+# Subtest: Catalogue identifies 13 provider families; uses domain boundaries and not query contents
+ok 15 - Catalogue identifies 13 provider families; uses domain boundaries and not query contents
+  ---
+  duration_ms: 3.181816
+  type: 'test'
+  ...
+# Subtest: Known inert marker without category is automatically classified, never automatically granted
+ok 16 - Known inert marker without category is automatically classified, never automatically granted
+  ---
+  duration_ms: 2.157014
+  type: 'test'
+  ...
+# Subtest: Incorrect known category, unknown category-free marker, mixed-purpose tag and legacy service remain inert
+ok 17 - Incorrect known category, unknown category-free marker, mixed-purpose tag and legacy service remain inert
+  ---
+  duration_ms: 2.814027
+  type: 'test'
+  ...
+# Subtest: New known markers are classified when dynamically added, with no premature src
+ok 18 - New known markers are classified when dynamically added, with no premature src
+  ---
+  duration_ms: 2.027112
+  type: 'test'
+  ...
+# Subtest: Service API denies unknown, ambiguous and legacy services even with all category grants
+ok 19 - Service API denies unknown, ambiguous and legacy services even with all category grants
+  ---
+  duration_ms: 1.682431
+  type: 'test'
+  ...
+# Subtest: Inventory distinguishes inert, live unmanaged and unknown external references without leaking URLs
+ok 20 - Inventory distinguishes inert, live unmanaged and unknown external references without leaking URLs
+  ---
+  duration_ms: 2.91576
+  type: 'test'
+  ...
+# Subtest: Preview denies inferred services even with all grants
+ok 21 - Preview denies inferred services even with all grants
+  ---
+  duration_ms: 2.009584
+  type: 'test'
+  ...
+# Subtest: No decision, invalid policy and unknown category deny optional use
+ok 22 - No decision, invalid policy and unknown category deny optional use
+  ---
+  duration_ms: 4.173275
+  type: 'test'
+  ...
+# Subtest: Accept all only grants enabled categories
+ok 23 - Accept all only grants enabled categories
+  ---
+  duration_ms: 1.377337
+  type: 'test'
+  ...
+# Subtest: Reject all and withdrawal revoke all optional grants
+ok 24 - Reject all and withdrawal revoke all optional grants
+  ---
+  duration_ms: 1.029864
+  type: 'test'
+  ...
+# Subtest: Custom requires complete booleans and limits category selection
+ok 25 - Custom requires complete booleans and limits category selection
+  ---
+  duration_ms: 1.326289
+  type: 'test'
+  ...
+# Subtest: Invalid, future, expired, wrong site, version, lifetime and disabled-category records deny
+ok 26 - Invalid, future, expired, wrong site, version, lifetime and disabled-category records deny
+  ---
+  duration_ms: 1.52527
+  type: 'test'
+  ...
+# Subtest: No default categories allowed, malformed policy rejected
+ok 27 - No default categories allowed, malformed policy rejected
+  ---
+  duration_ms: 0.550655
+  type: 'test'
+  ...
+# Subtest: API creates no storage or network side effects and is immutable
+ok 28 - API creates no storage or network side effects and is immutable
+  ---
+  duration_ms: 1.208032
+  type: 'test'
+  ...
+# Subtest: Document models use selected language and configured content
+ok 29 - Document models use selected language and configured content
+  ---
+  duration_ms: 2.065863
+  type: 'test'
+  ...
+# Subtest: Unapproved or incomplete content suppressed outside preview
+ok 30 - Unapproved or incomplete content suppressed outside preview
+  ---
+  duration_ms: 1.658709
+  type: 'test'
+  ...
+# Subtest: Plain text model preserves literal characters and rejects unknown document types
+ok 31 - Plain text model preserves literal characters and rejects unknown document types
+  ---
+  duration_ms: 0.841905
+  type: 'test'
+  ...
+# Subtest: Initial state, custom selection and closing without consent
+ok 32 - Initial state, custom selection and closing without consent
+  ---
+  duration_ms: 20.183384
+  type: 'test'
+  ...
+# Subtest: Persistent decision across pages/languages; withdrawal records all false
+ok 33 - Persistent decision across pages/languages; withdrawal records all false
+  ---
+  duration_ms: 6.176151
+  type: 'test'
+  ...
+# Subtest: Policy revision, scope, lifetime and category changes invalidate decisions
+ok 34 - Policy revision, scope, lifetime and category changes invalidate decisions
+  ---
+  duration_ms: 16.538123
+  type: 'test'
+  ...
+# Subtest: Reject and storage failure are explicit and do not fabricate persisted records
+ok 35 - Reject and storage failure are explicit and do not fabricate persisted records
+  ---
+  duration_ms: 8.433734
+  type: 'test'
+  ...
+# Subtest: Loopback preview does not persist; fresh navigation starts undecided
+ok 36 - Loopback preview does not persist; fresh navigation starts undecided
+  ---
+  duration_ms: 5.772436
+  type: 'test'
+  ...
+# Subtest: No categories: no banner; missing config: no UI or grants
+ok 37 - No categories: no banner; missing config: no UI or grants
+  ---
+  duration_ms: 9.943395
+  type: 'test'
+  ...
+# Subtest: Storage event updates other tab and discards uncommitted choices
+ok 38 - Storage event updates other tab and discards uncommitted choices
+  ---
+  duration_ms: 7.760427
+  type: 'test'
+  ...
+# Subtest: Expired or damaged records never suppress first visit banner
+ok 39 - Expired or damaged records never suppress first visit banner
+  ---
+  duration_ms: 10.166737
+  type: 'test'
+  ...
+# Subtest: Read-only runtime API denies until a decision, ignores disabled categories and preview grants
+ok 40 - Read-only runtime API denies until a decision, ignores disabled categories and preview grants
+  ---
+  duration_ms: 8.203051
+  type: 'test'
+  ...
+# Subtest: Older banner-only policy envelope requires a fresh decision
+ok 41 - Older banner-only policy envelope requires a fresh decision
+  ---
+  duration_ms: 8.893721
+  type: 'test'
+  ...
+# Subtest: Banner starts managed script only on consent and revocation reloads with verified persistent denial
+ok 42 - Banner starts managed script only on consent and revocation reloads with verified persistent denial
+  ---
+  duration_ms: 14.49196
+  type: 'test'
+  ...
+# Subtest: Storage write failure on revocation prevents unsafe reload with stale consent
+ok 43 - Storage write failure on revocation prevents unsafe reload with stale consent
+  ---
+  duration_ms: 4.022205
+  type: 'test'
+  ...
+# Subtest: 0.3.0 grants do not authorize inferred providers; new decision required
+ok 44 - 0.3.0 grants do not authorize inferred providers; new decision required
+  ---
+  duration_ms: 6.260868
+  type: 'test'
+  ...
+# Subtest: Actual WSET signed manifest, exact inventory, defaults and declared layout
+ok 45 - Actual WSET signed manifest, exact inventory, defaults and declared layout
+  ---
+  duration_ms: 2.886267
+  type: 'test'
+  ...
+# Subtest: Tampered asset rejected by actual WSET verifier
+ok 46 - Tampered asset rejected by actual WSET verifier
+  ---
+  duration_ms: 9.935909
+  type: 'test'
+  ...
+# Subtest: Untrusted publisher blocked before import
+ok 47 - Untrusted publisher blocked before import
+  ---
+  duration_ms: 13.699365
+  type: 'test'
+  ...
+# Subtest: Real module import, catalogue, activation, per-site settings, preview and publication
+ok 48 - Real module import, catalogue, activation, per-site settings, preview and publication
+  ---
+  duration_ms: 258.77687
+  type: 'test'
+  ...
+# Subtest: Draft preview permitted; incomplete review, unsupported website language and stale approval block export atomically
+ok 49 - Draft preview permitted; incomplete review, unsupported website language and stale approval block export atomically
+  ---
+  duration_ms: 285.868266
+  type: 'test'
+  ...
+1..49
+# tests 49
+# suites 0
+# pass 49
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 999.068799

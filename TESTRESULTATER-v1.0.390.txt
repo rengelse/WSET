@@ -1,0 +1,142 @@
+WSET v1.0.390 – Production License Server Integration
+21.12.2026 • Node v24.24.0 / Linux
+Baseline: exact user-supplied v1.0.389 archive SHA-256:
+a585d269b8ec5798c33c90c2d0fbd59982745c8f45ad165fe78c444bb5be7bbf
+
+Production URL: https://cbpms.alwaysdata.net
+Public key fingerprint (SHA-256): 2da9d80ccd63a1eea78c3d4965b23a31e19c3291ebd85e7d166b58468205bc0f
+Matches user-provided migration receipt. No private key or server data added.
+Final focused regression: 31 passed, 0 failed, 0 skipped.
+Broader license suite before final build-profile refinements: 36 passed, 0 failed, 0 skipped.
+Suites overlap: do not sum test totals.
+Actual ULS v1.0.10, LPM v1.9.1 sources used; isolated TLS proxy, simulated Electron safeStorage.
+Existing local account and device key retained, new online enrollment for remote URL;
+old remembered session rejected, offline login and renewal, revoked device denied,
+signed module installation, shared project config and license/publication permissions tested.
+Staged ASAR profile comparison exercised with mock archive access.
+Source inventory: 345 Node test files recognized; complete suite not run.
+Language checks: two pass; native MAL fixture missing (one fail, one skip).
+Same failure and skip reproduced on byte-identical v1.0.389 source without fixture.
+These are not license failures; no claim of full language/native regression.
+All unrelated original files byte-identical; only 7 baseline files modified:
+package.json, designer/ui/index.html (version only),
+designer/core/release-license-config.json, scripts/build-production.cjs,
+scripts/verify-app-package.cjs, tests/active-test-suite.json,
+tests/unified-auth-v222.test.mjs. New test, docs and local development profile added.
+No Windows/Electron actual run, no signed Windows installer generated, no actual live authentication
+against customer's Alwaysdata database performed. Production build's pre-existing code signing
+requirement retained. Final acceptance requires PC password login, sync and offline verification.
+
+--- FINAL FOCUSED REGRESSION ---
+✔ Windows package identity, dedicated install policy, single latest channel (43.74365ms)
+✔ Reject Windows program paths, their parents and descendants, not siblings (7.525044ms)
+✔ Reject nonexistent children and aliases to program files (55.110632ms)
+✔ Preserve rc55 pointer byte-for-byte and never copy project content (81.582378ms)
+✔ Ambiguous legacy roots and malformed pointers fail closed (37.041627ms)
+✔ Reject forbidden workspace before any migration or pointer write (17.157584ms)
+✔ Release verifier checks version, hash, size and rejects separate RC manifests (68.571662ms)
+✔ Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets (134.523437ms)
+✔ Installer default agrees with package identity, old owned install can remain, both roots reserved (69.319154ms)
+✔ Windows: package verification extracts and validates the public key using the native ASAR path (16.236459ms)
+✔ Windows: missing archive entry or signing key still blocks the build (2.199775ms)
+✔ POSIX: package verification extracts and validates the public key using the native ASAR path (2.175506ms)
+✔ POSIX: missing archive entry or signing key still blocks the build (0.565404ms)
+✔ production profile pins exported public signing key, API /v1 and ignores old local settings and session (171.358778ms)
+✔ production builder preserves pinned profile and module trust, requires explicit key on URL switch, and verifies staged ASAR profile (34.104684ms)
+✔ ULS v1.0.10 TLS integration: switching origin requires enrollment but preserves installation, offline license and revocation (8285.412327ms)
+✔ content publication and managed connection do not require website editing or PIN (4.751399ms)
+✔ website actions and language mutations require both license and PIN (2.824686ms)
+✔ managed connection uses stored project-scoped profile and restricted publication pins destination to profile (12.307924ms)
+✔ all 16 combinations, with and without website.edit, enforce each IPC variant (37.115397ms)
+✔ missing, expired, wrong license and malformed type fail closed (1.210178ms)
+✔ no implicit grants, manifest and UI agree, final transfer revalidates (29.633995ms)
+✔ Universal License Server imports additions without overwriting existing matrix (1828.695833ms)
+✔ License & Product Manager imports additions without overwriting existing matrix (1695.164034ms)
+✔ fixed local and production releases use standard installer names and no end-user test server selector (101.986733ms)
+✔ local module choices persist but user sync never modifies project activation (27.208961ms)
+✔ existing and new accounts log in without project.admin, owner identity or customer metadata (32.975691ms)
+✔ legacy ownership files are ignored, never read, rewritten or deleted by login (63.872758ms)
+✔ password, PIN and enrollment use the same owner-free completion; attaching requires no owner marker (12.45538ms)
+✔ existing unsaved-project protection remains enforced (3.200397ms)
+✔ same distributed project opens for two assigned users; unrelated and revoked packages stay hidden even with website.edit; files stay unchanged (100.962474ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10428.536026
+
+--- BROADER LICENSE TESTS ---
+✔ identical PINs resolve only explicit account; remembered email migrates and follows successful login (6181.186848ms)
+✔ five incorrect PIN attempts persist across restart and affect only selected account (5061.805836ms)
+✔ ambiguous aliases fail closed instead of selecting a different account (6458.134862ms)
+✔ Windows package identity, dedicated install policy, single latest channel (37.322055ms)
+✔ Reject Windows program paths, their parents and descendants, not siblings (3.497439ms)
+✔ Reject nonexistent children and aliases to program files (62.516645ms)
+✔ Preserve rc55 pointer byte-for-byte and never copy project content (58.740433ms)
+✔ Ambiguous legacy roots and malformed pointers fail closed (45.69911ms)
+✔ Reject forbidden workspace before any migration or pointer write (30.9438ms)
+✔ Release verifier checks version, hash, size and rejects separate RC manifests (65.886511ms)
+✔ Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets (16.652879ms)
+✔ Installer default agrees with package identity, old owned install can remain, both roots reserved (25.522084ms)
+✔ Windows: package verification extracts and validates the public key using the native ASAR path (6.830631ms)
+✔ Windows: missing archive entry or signing key still blocks the build (1.718076ms)
+✔ POSIX: package verification extracts and validates the public key using the native ASAR path (0.313533ms)
+✔ POSIX: missing archive entry or signing key still blocks the build (1.239565ms)
+✔ Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke (18764.08694ms)
+✔ commercial website editing remains separate from explicit module and feed rights (32.475782ms)
+✔ user module package sync never mutates existing project configuration (8.440565ms)
+✔ build reads only public key from the configured local database, pins it, and refuses silent replacement (145.769366ms)
+✔ missing/malformed key, wrong server and unavailable key vault are rejected before first-password request (9.825304ms)
+✔ first password accepted on server but account response rejected is classified as changed (41.978175ms)
+✔ actual ULM 1.6.2: first-password change, local enrollment, restart without server contact (9515.596351ms)
+✔ main guards the actual first-password flow before consuming it and prompts server login on partial success (48.429822ms)
+✔ interrupted initial-password request is marked uncertain, not confirmed (5.574145ms)
+✔ production profile pins exported public signing key, API /v1 and ignores old local settings and session (109.831233ms)
+✔ ULS v1.0.10 TLS integration: switching origin requires enrollment but preserves installation, offline license and revocation (8284.63053ms)
+✔ only explicit shareable profile fields, no credentials, identity or local paths (7.805099ms)
+✔ validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields (4.060654ms)
+✔ scope isolates account, license, service and project (3.859868ms)
+✔ local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server (6.597941ms)
+✔ existing OS vault contract: encrypted file, roundtrip, fail closed without encryption (64.794709ms)
+✔ dedicated managed client sends signed metadata action only, no configuration or supplied customer (39.850311ms)
+✔ new IPC requires project admin and server management (4.143882ms)
+✔ fixed local and production releases use standard installer names and no end-user test server selector (70.865594ms)
+✔ local module choices persist but user sync never modifies project activation (18.629175ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 61518.352101
+
+--- BASELINE LANGUAGE FIXTURE LIMITATION ---
+✔ LANG-QA01 every system key exists in seven audited locales; manual text and explicit empty remain intact (151.857587ms)
+✔ LANG-QA03 original demo content receives missing translations, edited and real data are not replaced (139.441338ms)
+✖ LANG-QA03/05 native private fragments use localized labels and sample content, without changing original project (1.046049ms)
+﹣ LANG-QA05 actual MAL archive is recognized from the local template folder without license package synchronization (3.050449ms) # SKIP
+ℹ tests 4
+ℹ suites 0
+ℹ pass 2
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 1505.214295
+
+✖ failing tests:
+
+test at tests/workspace-language-qa-v389.test.mjs:29:1
+✖ LANG-QA03/05 native private fragments use localized labels and sample content, without changing original project (1.046049ms)
+  Error: Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.110 for aktiv verifisering).
+      at TestContext.<anonymous> (file:///workspace/scratch/b2704c4423d6/wp04-inputs/wset389/tests/helpers/native-test-renderer.mjs:10:23)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

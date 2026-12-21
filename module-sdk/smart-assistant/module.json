@@ -1,0 +1,26 @@
+{
+  "schema": "wset-website-module-v1",
+  "id": "smart-assistant",
+  "name": "Smart Assistant",
+  "version": "2.1.0",
+  "configKey": "smartAssistant",
+  "defaultEnabled": false,
+  "requiredProjectEngine": "cbpm-astro-v1",
+  "public": {
+    "js": [
+      "frontend/smart-assistant.js",
+      "frontend/smart-assistant-live.js"
+    ],
+    "css": [
+      "styles/smart-assistant.css"
+    ]
+  },
+  "backend": "backend/",
+  "integration": "integration/",
+  "deployment": "manual-two-zip",
+  "endpoints": [
+    "/api/assistant/api.php",
+    "/api/assistant/session.php"
+  ],
+  "releaseAbi": "assistant-v2"
+}

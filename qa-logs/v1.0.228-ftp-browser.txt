@@ -1,0 +1,1 @@
+PASS FTP independent of website editing and PIN, server workspace, revocation and lock, managed publication, no backup panel (mock IPC)

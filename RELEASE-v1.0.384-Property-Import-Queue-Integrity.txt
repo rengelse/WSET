@@ -1,0 +1,13 @@
+WSET v1.0.384 + Property Service v0.4.19 – Property Import Queue – Review & Deletion Integrity
+21.12.2026
+
+Direct upgrade from WSET 1.0.382 (includes already delivered 1.0.383 template runtime correction).
+Property Service 0.4.18 -> 0.4.19. No MAL or License Server change, no SQL schema migration.
+
+REVIEW_CONFLICT: server projects latest review IDs from actual review table in both list and global selection; command compares exact decimal strings, preserving stale review rejection. WSET retains exact IDs, invalidates changed selection and shows human-readable conflicts. Never ignore optimistic locking.
+
+Missing source: server uses a distinct absence basis tied to matching source scope and linked property; pins current validated snapshot, current review ID and property revision. Explicit single/mass dismissal retains published property; hide is separately confirmed, retains the register entry; permanent delete uses existing atomic deletion with both category revisions, absence pins, and explicit destructive confirmation. Dismissed absence stays in review history and does not return while continuously missing. Reappearance on a validated same-scope feed opens returned review. Permanently deleted properties can be imported as new if source later supplies them again. No automatic deletion or status change.
+
+An unavailable external XML feed or stopped cron does not require a new download for manual processing of the last validated same-source snapshot. Changing feed scope/config or intentionally disabling/archiving a supplier still preserves the existing safety gates.
+
+Verification: 50 Node test executions passed, 0 failed, 6 skipped (PHP unavailable). Includes 32 restricted and 18 missing rows, single/multiple handling, stale review, previous review IDs, permanent-deletion route and pins, feed stopped, packaging and prior feed automation. Tests of UI use mocked transport; not a live MariaDB or Windows Electron test. The SSH upgrade tests PHP syntax and verifies SQL, database schema and actual review pins read-only before swapping runtime. If preflight fails, old runtime remains; verify actual single and bulk operations on a staging account before production use. Exact cause of reported live REVIEW_CONFLICT was not independently observed with live server data; read/write reference mismatch is addressed without bypassing checks.

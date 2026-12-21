@@ -1,0 +1,5 @@
+PASS: actual PHP detail render signs stable property ID
+PASS: actual PHP result render signs executed search
+PASS: actual PHP zero-result search distinguished from catalogue error
+PASS: initial load, sorting, pagination, favourites, catalogue error and missing property excluded
+PASS: disabled server estate collection produces no signed context

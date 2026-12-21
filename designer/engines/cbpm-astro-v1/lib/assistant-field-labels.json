@@ -1,0 +1,112 @@
+{
+  "no": {
+    "price": "Pris",
+    "type": "Boligtype",
+    "city": "By / område",
+    "province": "Provins",
+    "bedrooms": "Soverom",
+    "bathrooms": "Bad",
+    "area-m2": "Bebygd areal",
+    "pool": "Basseng"
+  },
+  "en": {
+    "price": "Price",
+    "type": "Property type",
+    "city": "Town / area",
+    "province": "Province",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "area-m2": "Built area",
+    "pool": "Pool"
+  },
+  "es": {
+    "price": "Precio",
+    "type": "Tipo de vivienda",
+    "city": "Ciudad / zona",
+    "province": "Provincia",
+    "bedrooms": "Dormitorios",
+    "bathrooms": "Baños",
+    "area-m2": "Superficie construida",
+    "pool": "Piscina"
+  },
+  "de": {
+    "price": "Preis",
+    "type": "Immobilientyp",
+    "city": "Ort / Gegend",
+    "province": "Provinz",
+    "bedrooms": "Schlafzimmer",
+    "bathrooms": "Badezimmer",
+    "area-m2": "Wohnfläche",
+    "pool": "Pool"
+  },
+  "da": {
+    "price": "Pris",
+    "type": "Boligtype",
+    "city": "By / område",
+    "province": "Provins",
+    "bedrooms": "Soveværelser",
+    "bathrooms": "Badeværelser",
+    "area-m2": "Bebygget areal",
+    "pool": "Pool"
+  },
+  "fi": {
+    "price": "Hinta",
+    "type": "Asuntotyyppi",
+    "city": "Kaupunki / alue",
+    "province": "Maakunta",
+    "bedrooms": "Makuuhuoneet",
+    "bathrooms": "Kylpyhuoneet",
+    "area-m2": "Rakennettu pinta-ala",
+    "pool": "Uima-allas"
+  },
+  "fr": {
+    "price": "Prix",
+    "type": "Type de bien",
+    "city": "Ville / secteur",
+    "province": "Province",
+    "bedrooms": "Chambres",
+    "bathrooms": "Salles de bains",
+    "area-m2": "Surface construite",
+    "pool": "Piscine"
+  },
+  "nl": {
+    "price": "Prijs",
+    "type": "Woningtype",
+    "city": "Plaats / regio",
+    "province": "Provincie",
+    "bedrooms": "Slaapkamers",
+    "bathrooms": "Badkamers",
+    "area-m2": "Bebouwde oppervlakte",
+    "pool": "Zwembad"
+  },
+  "pl": {
+    "price": "Cena",
+    "type": "Typ nieruchomości",
+    "city": "Miasto / okolica",
+    "province": "Prowincja",
+    "bedrooms": "Sypialnie",
+    "bathrooms": "Łazienki",
+    "area-m2": "Powierzchnia zabudowy",
+    "pool": "Basen"
+  },
+  "sv": {
+    "price": "Pris",
+    "type": "Bostadstyp",
+    "city": "Ort / område",
+    "province": "Provins",
+    "bedrooms": "Sovrum",
+    "bathrooms": "Badrum",
+    "area-m2": "Byggnadsarea",
+    "pool": "Pool"
+  },
+  "ru": {
+    "price": "Цена",
+    "type": "Тип недвижимости",
+    "city": "Город / район",
+    "province": "Провинция",
+    "bedrooms": "Спальни",
+    "bathrooms": "Ванные комнаты",
+    "area-m2": "Площадь застройки",
+    "pool": "Бассейн"
+  }
+}

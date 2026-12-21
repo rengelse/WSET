@@ -1,0 +1,9 @@
+{
+  "schema": "wset-program-module-v1",
+  "id": "translation-engine",
+  "version": "1.1.0",
+  "contractVersion": 2,
+  "adapter": "ollama-translategemma-v1",
+  "scope": "application",
+  "deployment": "local-only"
+}

@@ -1,0 +1,1 @@
+PASS: compact account modal, three viewport sizes, single role/expiry, sync renewal, security dialogs, NO/EN/ES, all startup switches, tray update route; actual Chromium UI with simulated IPC.

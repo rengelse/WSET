@@ -19,8 +19,10 @@ test('WSET starter uten å åpne CBPM eller kreve en prosjektmappe',async()=>{
  assert.doesNotMatch(main,/loaded=await storage\.readDesignerProject\(projectRoot\)/);
  const ui=await readFile('designer/ui/index.html','utf8');
  assert.match(ui,/id="welcome-workspace"/);
- assert.match(ui,/id="import-project-btn"/);
- assert.match(ui,/id="save-template-btn"/);
+ const dashboard=await readFile('designer/ui/project-dashboard.js','utf8');
+ assert.match(dashboard,/el\('summary','Åpne nettsted'/);
+ assert.doesNotMatch(dashboard,/utility\('Importer ZIP','import'\)/);
+ assert.match(dashboard,/'Lagre som mal-ZIP',\(\)=>exportTemplate\(p\)/);
 });
 test('Tom forhåndsvisning er sikker og viser ikke et standardnettsted',async()=>{
  const s=await startDesignerPreview({getSite:()=>null,getRoot:()=>null});
@@ -34,7 +36,7 @@ test('Komplett prosjekt-ZIP kan eksporteres, importeres, redigeres, lagres og ek
   assert.ok(out.files>100);assert.equal(inspectEditableArchive(await readFile(zip)).kind,'project');
   const imported=await importEditableProject({archive:zip,projectsDir:join(temp,'projects')});
   const site=await readDesignerProject(imported.root);
-  assert.equal(site.site.languages.length,11);
+  const sourceSite=JSON.parse(await readFile(join(source,'project/website.json'),'utf8'));assert.deepEqual(site.site.languages,sourceSite.languages);assert.equal(site.site.defaultLanguage,sourceSite.defaultLanguage);
   assert.equal(site.site.team.length,4);
   assert.equal(hash(await readFile(join(source,'public/site.js'))),hash(await readFile(join(imported.root,'public/site.js'))));
   const revision=site.revision;

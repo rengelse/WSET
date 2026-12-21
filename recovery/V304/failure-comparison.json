@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "passed": 1447,
+    "skipped": 271,
+    "failed": 53
+  },
+  "current": {
+    "passed": 1476,
+    "skipped": 269,
+    "failed": 48
+  },
+  "new_failure_identities": [],
+  "recovered_startup_failures": [
+    [
+      "module-build-integration-v1.test.mjs",
+      "tests/module-build-integration-v1.test.mjs"
+    ],
+    [
+      "smart-assistant-global-v1.test.mjs",
+      "tests/smart-assistant-global-v1.test.mjs"
+    ],
+    [
+      "template-gallery-rc49.test.mjs",
+      "tests/template-gallery-rc49.test.mjs"
+    ],
+    [
+      "template-library-rc45.test.mjs",
+      "tests/template-library-rc45.test.mjs"
+    ],
+    [
+      "workspace-rc47.test.mjs",
+      "tests/workspace-rc47.test.mjs"
+    ]
+  ],
+  "formerly_skipped_now_passing": [
+    [
+      "project-transaction-v1.test.mjs",
+      "Actual TEMPLATE: save, stale revision protection and independent validated copy"
+    ],
+    [
+      "standalone-core-v1.test.mjs",
+      "Actual template import and demo content are external; template export drops project module binding"
+    ],
+    [
+      "template-contract-rc44.test.mjs",
+      "Actual native template: import, reopen, save as and export preserve identity and data"
+    ],
+    [
+      "template-versions-rc53.test.mjs",
+      "Real folder sync: new archive, removal, version conflict, unchanged projects and original ZIP"
+    ],
+    [
+      "unified-rendering-v1.0.138.test.mjs",
+      "Actual MAL-12 library archive and project sources have identical technical inventory"
+    ]
+  ],
+  "note": "Full manifest of 284 files run. Five startup failures are now 27 test cases, 24 passing, 3 skipped. MAL archive provided additionally, so not strictly identical fixture conditions. Failure identity comparison is not proof of equivalent behavior."
+}

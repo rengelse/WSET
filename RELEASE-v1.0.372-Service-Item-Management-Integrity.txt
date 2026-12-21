@@ -1,0 +1,14 @@
+WSET v1.0.372 – Service Item Management & Integrity
+Baseline: v1.0.371
+
+Rediger nettsted > Tjenester > Innhold:
+- Individuelle tjenestepunkter med tekstfelt for aktivt nettstedsspråk, legg til og slett.
+- Sletting av et punkt med innhold bekreftes og fjerner hele språkobjektet, også ikke-aktive språk. Tomme punkter kan slettes direkte.
+- Endring eller tømming av ett språk endrer ikke andre oversettelser. Eksisterende tekst på andre språk brukes ikke som redigerbar fallback.
+- Nytt punkt har tom tekst for hvert konfigurert språk; eksisterende grense 12 ved opprettelse opprettholdes.
+- Eksisterende samlingskommando/IPC og angre/gjør om brukes. Oppdateringer av tekst serialiseres før strukturkommando/språkbytte/lagring; forventet objekt valideres ved sletting.
+- Sletting flytter gjenværende posisjonsbaserte oversettelsesstatusoppføringer og individuelle designmål; øvrig prosjektinnhold beholdes.
+- Gamle multiline-kommandoer beholder oversettelser i øvrige språk og fjerner bare helt tomme etterfølgende oppføringer.
+- NO/EN/ES applikasjonstekster. Ingen endring i oversettelsesmotor, prosjektformat, eiendomsruntime eller moduler.
+
+Oppdater WSET som normalt og aktiv MAL-12 til v1.0.112 for at også eldre tomme rader skal utelates i forhåndsvisning og publisering. Regenerer og distribuer nettsiden. Ingen SSH-oppdatering.

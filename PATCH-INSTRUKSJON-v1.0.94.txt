@@ -1,0 +1,2 @@
+WSET v1.0.94 – Overview Dashboard Refinement
+Patch requires v1.0.93. Close WSET, extract the patch into the existing source root and overwrite matching files. No deletions required. Use FULL SOURCE for a clean source replacement. Build/run using the existing WSET workflow. No project data changes required.

@@ -1,0 +1,12 @@
+# WSET v1.0.337 – UI Improvement & Media Library Consolidation
+Baseline: v1.0.336. Client-only presentation update, limited to the Medier main workspace.
+
+- Shared WSET header, spacing, background, existing action-menu, view-switch and pagination classes. Separate rounded category, gallery and contextual detail panels; no KPI cards. Responsive widths and detail panel placement at narrow widths.
+- Importer groups the existing media, logo/SVG and video import commands. Handlinger groups Organiser mapper. All previous category CRUD commands, search, usage/sort filters, 24-item pagination, grid/list views, reference and file information, focus, replacement, download, assignment and removal controls remain. No new media actions or API calls. Busy import/organize prevents duplicate actions as before; menu closes on action or click in another part of the workspace.
+- Consistent 16:10 gallery thumbnails (logo/SVG retains contain); 18px category checkboxes, category icons, selected-state indicator, existing video duration and thumbnail support. Full-size inspector preview remains uncropped. Categories and references collapsed by default; existing expansion state persists during rerender of selected item. Media picker and editing dialogs are outside this phase.
+- Replaced old media header and view-button styles with common classes, consolidated duplicate video thumbnail declarations. style.css 175717 -> 176253 bytes (+536). Comprehensive global CSS cleanup remains open.
+- Existing mediaWorkspaceAction, replacement and removal handlers verified identical to v1.0.336. No backend, server, database, API or IPC changes. No files deleted.
+
+## Verification
+New media-ui-v337-browser.py passes in actual Chromium app shell: three import commands dispatch correct mock IPC, organize, category creation and assignment, search, usage filter, sorting, view switch, pagination, selected image details, required-reference removal protection, video details, navigation and widths 1600/1250/1040/850. Uses simulated IPC and repeated existing local sample photo; no actual video decoding/import or live filesystem writes through UI. Existing overview-ui-v334-browser.py passes including overview, mode access, rental/furniture KPI parity and register behavior.
+Targeted Node media tests: 19 passed, 11 skipped, 10 failed because native MAL-12 v1.0.96 fixture is absent. Same results and failures in unmodified v1.0.336. Test inventory and syntax checks pass. No full regression, Windows Electron execution or live server testing. No server deployment required.

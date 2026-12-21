@@ -1,0 +1,10 @@
+# WSET v1.0.247 – Supplier Activation & Import Queue Integrity
+
+- Explicitly activated URL suppliers only enter import queue, duplicate comparisons, counts and new queue events. Disabled sources preserve prior snapshots, reviews, published listings and history. File-based imports remain independent.
+- Reconnection/reactivation requires successful fresh validated retrieval before making rows available; a read-only connection test or failed fetch never clears this requirement. Manual/local modes use Hent feed; local scheduled mode can refresh on the existing schedule. For a reactivated server source, use Hent feed to perform an actual server fetch rather than pulling the old cached snapshot.
+- Backend queue mutations reject disabled or refresh-pending suppliers. Existing operation coordinator serializes configuration and property writes.
+- Removed legacy New XML panel and scan from ordinary import queue. Settings → XML & eiendomsfeeder → Lokale filer retains explicit verified migration and offers deletion of non-managed legacy New XML with backup and confirmation. No automatic deletion or server modification. Offline identity comparisons exclude legacy New files. Verified server remains authoritative.
+- MAL-12 v1.0.79 is required for matching PHP enforcement: repository guard, stop/snapshot action, cron eligibility. Publication engine and v1.0.78 document-root correction unchanged. No rental changes.
+
+## Verification
+153 passed, 0 failed, 1 skipped in 154 selected Node tests (Node 22.16.0). Four old assertions adjusted for intended fresh-fetch and verified-register behavior. Two targeted activation/legacy regression tests added to existing suite. 14 targeted PHP checks for rejection/guard paths passed; PHP syntax checked. Full PHP XML transaction not run (DOM/XMLReader unavailable). Actual v1.0.78 and v1.0.79 ZIPs passed folder library scanning. Source inventory and Electron Builder configuration passed. Windows build, actual webhotel PHP deployment and UI runtime not verified here. No changes to program manifest or license rights.

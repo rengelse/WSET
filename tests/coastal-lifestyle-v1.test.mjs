@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,mkdir,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {createFolderTemplateLibrary} from '../designer/core/folder-template-library.mjs';
+import {readDesignerProject,persistDesignerProject} from '../designer/core/project-storage.mjs';
+import {withTemplateRenderer,renderDynamicSite} from '../designer/core/renderer-runtime.mjs';
+import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
+import {assertUniversalRenderer} from '../designer/core/assistant-industry.mjs';
+const zip=process.env.WSET_TEST_COASTAL_ZIP;
+test('Actual Coastal Lifestyle imports with three covers, localized hero and editable search; AI publication gate unchanged',{skip:!zip},async t=>{
+ const root=await mkdtemp(join(tmpdir(),'coastal-'));t.after(()=>rm(root,{recursive:true,force:true}));await mkdir(join(root,'templates'));
+ const lib=createFolderTemplateLibrary({getRoot:()=>join(root,'templates'),scratchRoot:join(root,'scratch')});const {entry}=await lib.import(zip);
+ assert.equal(entry.template.id,'property.coastal-lifestyle');assert.equal(entry.supported,true);assert.deepEqual(entry.previews.sort(),['desktop','mobile','tablet']);
+ const p=await lib.create(entry.key,join(root,'projects'));let project=await readDesignerProject(p.root);const hero=project.site.sitePages.find(p=>p.id==='home').sections.find(s=>s.slot==='hero');
+ const render=(p,locale='no')=>withTemplateRenderer(p.template,()=>renderDynamicSite({site:p.site,locale,page:'home',annotate:true}).html);
+ assert.match(render(project),/data-coastal-hero="true"/);assert.match(render(project),/Et hjem ved havet/);assert.match(render(project,'es'),/Un hogar junto al mar/);assert.match(render(project),/class="nordic-search" action="\/no\/eiendommer\/"/);assert.match(render(project),/data-nordic-interval="8"/);
+ for(const [field,value] of [['nordicSearch','off'],['nordicHeroMode','static']])project.site=withTemplateRenderer(project.template,()=>applyEditorCommand(project.site,{action:'section:update',pageId:'home',id:hero.id,field,value}).site);
+ await persistDesignerProject(project);project=await readDesignerProject(project.root);assert.doesNotMatch(render(project),/class="nordic-search"/);assert.match(render(project),/data-nordic-mode="static"/);assert.doesNotThrow(()=>assertUniversalRenderer(project.template));
+ const other=await lib.create(entry.key,join(root,'projects'));const untouched=await readDesignerProject(other.root);assert.match(render(untouched),/class="nordic-search"/);assert.match(render(untouched),/data-nordic-mode="slideshow"/);
+});

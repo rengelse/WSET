@@ -1,0 +1,562 @@
+no	en	es
+Mapper kan åpnes med dobbeltklikk. Alle klargjorte filer overføres samlet når du starter, uavhengig av hvilken mappe du viser.	Double-click folders to open them. All prepared files are transferred together when you start, regardless of the folder you are viewing.	Haz doble clic en las carpetas para abrirlas. Todos los archivos preparados se transfieren juntos al iniciar, independientemente de la carpeta que estés viendo.
+Kontomappe på webhotellet	Hosting account directory	Carpeta de la cuenta de alojamiento
+Mål:	Destination:	Destino:
+Målprosjekt:	Target project:	Proyecto de destino:
+Fjern tidligere WSET-generert bolig-XML (krever bekreftelse)	Remove previously WSET-generated property XML (requires confirmation)	Eliminar XML de viviendas generado anteriormente por WSET (requiere confirmación)
+Ingen automatisk sletting. Tidligere WSET-generert XML beholdes med mindre du eksplisitt velger fjerning.	No automatic deletion. Previously WSET-generated XML is retained unless you explicitly choose to remove it.	No hay eliminación automática. El XML generado anteriormente por WSET se conserva salvo que elijas eliminarlo expresamente.
+Overføringsmodus	Transfer mode	Modo de transferencia
+Kun nye filer	New files only	Solo archivos nuevos
+Overfør alle	Transfer all	Transferir todos
+Samtidige overføringer	Concurrent transfers	Transferencias simultáneas
+Ingen automatisk sletting	No automatic deletion	Sin eliminación automática
+Velg lokal mappe	Select local folder	Seleccionar carpeta local
+Ny tilkobling	New connection	Nueva conexión
+Koble til en server for å vise filer.	Connect to a server to view files.	Conéctate a un servidor para ver los archivos.
+Gjenstår	Remaining	Pendientes
+Installasjon og vedlikehold	Installation and maintenance	Instalación y mantenimiento
+Vis eller skjul installasjonskjeden	Show or hide installation sequence	Mostrar u ocultar la secuencia de instalación
+Oppgaver opprettes deaktivert. Kontroller og aktiver i Planlagte oppgaver. Ingen automatisk bakgrunnskontroll eller sletting.	Tasks are created disabled. Review and enable them in Scheduled tasks. No automatic background checks or deletion.	Las tareas se crean desactivadas. Revísalas y actívalas en Tareas programadas. No hay comprobación en segundo plano ni eliminación automática.
+Databaser og servermoduler	Databases and server modules	Bases de datos y módulos del servidor
+Koble til en verifisert SFTP-profil for å administrere databaser og tjenester.	Connect to a verified SFTP profile to manage databases and services.	Conéctate a un perfil SFTP verificado para administrar bases de datos y servicios.
+Furniture Service v1.2.2 og Rental Service v1.2.2 kan installeres i CBPM-utviklingsmiljøet. Ingen automatisk import eller cron-jobber.	Furniture Service v1.2.2 and Rental Service v1.2.2 can be installed in the CBPM development environment. No automatic import or cron jobs.	Furniture Service v1.2.2 y Rental Service v1.2.2 se pueden instalar en el entorno de desarrollo CBPM. Sin importación automática ni tareas cron.
+Installasjon er uavhengig av nettsidepublisering. Eksisterende data beholdes.	Installation is independent of website publication. Existing data is retained.	La instalación es independiente de la publicación del sitio web. Se conservan los datos existentes.
+Kun CBPM-utviklingsmiljø. Ingen cron-jobber.	CBPM development environment only. No cron jobs.	Solo entorno de desarrollo CBPM. Sin tareas cron.
+Installasjon av v0.4.13 er begrenset til CBPM-utviklingsmiljøet.	Installation of v0.4.13 is restricted to the CBPM development environment.	La instalación de v0.4.13 está limitada al entorno de desarrollo CBPM.
+Ingen godkjent serverruntime tilknyttet denne profilen.	No approved server runtime is associated with this profile.	No hay un entorno de ejecución del servidor aprobado asociado a este perfil.
+Ingen API-tjeneste tilgjengelig.	No API service available.	No hay servicio API disponible.
+Delt prosjektkonfigurasjon	Shared project configuration	Configuración de proyecto compartida
+Kontroller prosjektets delte konfigurasjon og klargjør et lokalt migreringsforslag. Serveren støtter foreløpig kun status.	Check the shared project configuration and prepare a local migration proposal. The server currently supports status only.	Comprueba la configuración compartida del proyecto y prepara una propuesta de migración local. Por ahora el servidor solo admite la consulta del estado.
+Vis felt	Show fields	Mostrar campos
+Hent status	Get status	Obtener estado
+Passord, brukernavn, SSH-nøkler, lokal filsti, databaseopplysninger, API-tokens og feed-innstillinger deles ikke. Ingen automatisk synkronisering.	Passwords, usernames, SSH keys, local file paths, database details, API tokens and feed settings are not shared. No automatic synchronisation.	No se comparten contraseñas, usuarios, claves SSH, rutas locales, datos de bases de datos, tokens API ni ajustes de feeds. Sin sincronización automática.
+Lagre lokalt migreringsforslag	Save local migration proposal	Guardar propuesta de migración local
+Kontroller med online-innlogging	Verify with online sign-in	Verificar con inicio de sesión en línea
+Eksisterende delt konfigurasjon kan ikke sammenlignes eller erstattes i denne versjonen.	Existing shared configuration cannot be compared or replaced in this version.	La configuración compartida existente no se puede comparar ni sustituir en esta versión.
+Lokalt forslag: Ikke kontrollert eller ikke lagret.	Local proposal: not checked or not saved.	Propuesta local: sin comprobar o sin guardar.
+Felt	Fields	Campos
++ Ny tilkobling	+ New connection	+ Nueva conexión
+Startmappe	Start folder	Carpeta inicial
+Ingen serverprofiler. Opprett en tilkobling for å komme i gang.	No server profiles. Create a connection to get started.	No hay perfiles de servidor. Crea una conexión para comenzar.
+Jobb avsluttet	Job ended	Tarea finalizada
+Tilkoblingshistorikk	Connection history	Historial de conexiones
+Fullførte filer	Completed files	Archivos completados
+Startmappe:	Start folder:	Carpeta inicial:
+Ingen filer registrert i denne økten.	No files recorded in this session.	No hay archivos registrados en esta sesión.
+Ingen tilkoblingsøkter i dette utvalget.	No connection sessions in this selection.	No hay sesiones de conexión en esta selección.
+Tidligere overføringer	Previous transfers	Transferencias anteriores
+Ingen registrert tilkoblingsøkt	No recorded connection session	No hay sesiones de conexión registradas
+Felles mål for nettstedspublisering og alle servermoduler. Tom kontomappe eller / betyr innloggingens hjemmemappe på SFTP. Standardmappe gjelder kun filutforskeren.	Common destination for website publication and all server modules. An empty account folder or / means the SFTP login home directory. The default folder applies only to the file browser.	Destino común para la publicación web y todos los módulos del servidor. Una carpeta de cuenta vacía o / indica el directorio de inicio de SFTP. La carpeta predeterminada solo se aplica al explorador de archivos.
+Stiene er relative til kontomappen og må ligge privat under storage/imports/. Ved endring av en eksisterende målmappe må serverens data avklares.	Paths are relative to the account folder and must remain private under storage/imports/. Clarify the server data before changing an existing destination folder.	Las rutas son relativas a la carpeta de la cuenta y deben mantenerse privadas en storage/imports/. Comprueba los datos del servidor antes de cambiar una carpeta de destino existente.
+Overfør med erstatning …	Transfer with replacement …	Transferir sustituyendo …
+Overfører	Transferring	Transfiriendo
+Feil	Error	Error
+Overføring startet	Transfer started	Transferencia iniciada
+Start sikker overføring	Start secure transfer	Iniciar transferencia segura
+Ny mappe	New folder	Nueva carpeta
+Overordnet mappe	Parent folder	Carpeta superior
+Dobbeltklikk for å åpne mappen	Double-click to open the folder	Haz doble clic para abrir la carpeta
+Målmappen er tom eller opprettes ved publisering.	The destination folder is empty or will be created during publication.	La carpeta de destino está vacía o se creará al publicar.
+Koble til serveren for å se målmappen.	Connect to the server to view the destination folder.	Conéctate al servidor para ver la carpeta de destino.
+Ingen aktive overføringer	No active transfers	No hay transferencias activas
+Adapter ikke konfigurert / tilgjengelig	Adapter not configured / available	Adaptador sin configurar / no disponible
+Kontroller installasjonskjeden	Check installation sequence	Comprobar secuencia de instalación
+2. Database og API	2. Database and API	2. Base de datos y API
+Konfigurasjon mangler / feil mål	Configuration missing / incorrect destination	Falta configuración / destino incorrecto
+Ikke konfigurert	Not configured	Sin configurar
+Oppgrader til 0.4.13	Upgrade to 0.4.13	Actualizar a 0.4.13
+4. Planlagte oppgaver	4. Scheduled tasks	4. Tareas programadas
+Startfil funnet (ikke HTTP-verifisert)	Entry file found (not HTTP-verified)	Archivo de inicio encontrado (sin verificar por HTTP)
+Ingen startfil funnet	No entry file found	No se encontró archivo de inicio
+Åpne publisering	Open publication	Abrir publicación
+Property Service ikke verifisert	Property Service not verified	Property Service sin verificar
+Konflikt i planlagte oppgaver	Scheduled task conflict	Conflicto en tareas programadas
++ Legg til database	+ Add database	+ Añadir base de datos
+Kontroller alle	Check all	Comprobar todas
+Installert (skjema og filer)	Installed (schema and files)	Instalado (esquema y archivos)
+Oppgrader til 1.2.2	Upgrade to 1.2.2	Actualizar a 1.2.2
+Kontroller installasjon	Check installation	Comprobar instalación
+Lagre binding	Save binding	Guardar vínculo
+Ingen kjent revisjonskonflikt	No known revision conflict	No hay conflicto de revisión conocido
+Serverrevisjon ikke kontrollert	Server revision not checked	Revisión del servidor sin comprobar
+Sikker passordlagring	Secure password storage	Almacenamiento seguro de contraseñas
+Passord lagres ikke permanent	Password is not stored permanently	La contraseña no se guarda permanentemente
+Mappe	Folder	Carpeta
+Med feil	With errors	Con errores
+Ingen overføringsjobber	No transfer jobs	No hay tareas de transferencia
+Ingen registrerte feil	No recorded errors	No hay errores registrados
+Ingen overføringer	No transfers	No hay transferencias
+Publiseringsmål og webrot	Publication destination and web root	Destino de publicación y raíz web
+Målmapper for eiendommer og møbler	Destination folders for properties and furniture	Carpetas de destino para propiedades y muebles
+Koble til serveren først.	Connect to the server first.	Conéctate al servidor primero.
+Publiseringen er startet. Følg overføringskøen.	Publication has started. Follow the transfer queue.	La publicación ha comenzado. Sigue la cola de transferencias.
+Ingen overføring startet.	No transfer started.	No se inició ninguna transferencia.
+Lokalt migreringsforslag lagret. Ingen data sendt til server.	Local migration proposal saved. No data sent to the server.	Propuesta de migración local guardada. No se han enviado datos al servidor.
+Oppgavelisten er kontrollert. Nye oppgaver må aktiveres manuelt.	The task list has been checked. New tasks must be enabled manually.	Se ha comprobado la lista de tareas. Las nuevas tareas deben activarse manualmente.
+Databaseforbindelsen er lagret. Ingen serverdata er endret.	Database connection saved. No server data was changed.	Conexión a la base de datos guardada. No se han modificado datos del servidor.
+På delte webhotell er dette miljøets eller vertens målte verdier, ikke nødvendigvis kontokvoten. Disk viser filsystemet for SSH-hjemmemappen. CPU-belastning er ikke CPU-prosent.	On shared hosting, these are measured environment or host values, not necessarily the account quota. Disk refers to the filesystem of the SSH home directory. CPU load is not CPU percentage.	En alojamiento compartido, estos son valores medidos del entorno o del host, no necesariamente la cuota de la cuenta. El disco corresponde al sistema de archivos del directorio de inicio SSH. La carga de CPU no es un porcentaje de CPU.
+Prosessene er et øyeblikksbilde av SSH-brukerens synlige prosesser. Null betyr ingen observert worker akkurat da, ikke at cron er deaktivert.	This is a snapshot of processes visible to the SSH user. Zero means no worker was observed at that moment, not that cron is disabled.	Es una instantánea de los procesos visibles para el usuario SSH. Cero significa que no se observó ningún worker en ese momento, no que cron esté desactivado.
+Inntil 50 synlige prosesser for SSH-brukeren, sortert etter RSS	Up to 50 processes visible to the SSH user, sorted by RSS	Hasta 50 procesos visibles para el usuario SSH, ordenados por RSS
+Kjøretid	Runtime	Tiempo de ejecución
+Ingen tilgjengelige prosessdata.	No process data available.	No hay datos de procesos disponibles.
+Ingen tilgjengelige loggmapper eller loggfiler.	No log directories or log files available.	No hay carpetas ni archivos de registro disponibles.
+Listen er begrenset til 200 oppføringer.	The list is limited to 200 entries.	La lista está limitada a 200 entradas.
+Logger hentes bare når du ber om det.	Logs are retrieved only on request.	Los registros se obtienen solo cuando los solicitas.
+Logger kan inneholde fortrolig informasjon. Innholdet lagres ikke av WSET.	Logs may contain confidential information. WSET does not store their contents.	Los registros pueden contener información confidencial. WSET no almacena su contenido.
+Viser siste 32 KiB av filen.	Showing the last 32 KiB of the file.	Se muestran los últimos 32 KiB del archivo.
+Ukjent feil	Unknown error	Error desconocido
+Øyeblikksbilde · ingen kontinuerlig overvåking	Snapshot · no continuous monitoring	Instantánea · sin supervisión continua
+Gjennomsnitt 1 / 5 / 15 min · vert / miljø	Average 1 / 5 / 15 min · host / environment	Media 1 / 5 / 15 min · host / entorno
+Vertens minne er ikke eksponert	Host memory is not exposed	La memoria del host no está disponible
+Filsysteminformasjon ikke tilgjengelig	Filesystem information unavailable	Información del sistema de archivos no disponible
+Ikke funnet / tilgjengelig	Not found / available	No encontrado / disponible
+Vis logger	Show logs	Mostrar registros
+Opp ett nivå	Up one level	Subir un nivel
+Les på nytt	Read again	Volver a leer
+Koble til en verifisert SFTP-profil for å administrere planlagte oppgaver.	Connect to a verified SFTP profile to manage scheduled tasks.	Conéctate a un perfil SFTP verificado para gestionar tareas programadas.
+Ingen oppgaveadapter er konfigurert. Velg Alwaysdata og legg inn en API-nøkkel. Andre webhotell kan få egne adaptere.	No task adapter is configured. Select Alwaysdata and enter an API key. Other hosting providers can have their own adapters.	No hay adaptador de tareas configurado. Selecciona Alwaysdata e introduce una clave API. Otros proveedores de alojamiento pueden tener sus propios adaptadores.
+Ingen planlagte oppgaver på kontoen.	No scheduled tasks in the account.	No hay tareas programadas en la cuenta.
+API-nøkkel	API key	Clave API
+Opprett en nøkkel med nødvendige rettigheter til planlagte oppgaver og lesetilgang til SSH-brukere i Alwaysdata. Nøkkelen krypteres lokalt og eksporteres ikke. Bruk kontoen til den aktive serverprofilen.	Create a key with the required scheduled task permissions and read access to SSH users in Alwaysdata. The key is encrypted locally and is not exported. Use the active server profile's account.	Crea una clave con los permisos necesarios para tareas programadas y acceso de lectura a los usuarios SSH en Alwaysdata. La clave se cifra localmente y no se exporta. Utiliza la cuenta del perfil activo.
+SSH-bruker	SSH user	Usuario SSH
+Navn / merknad	Name / note	Nombre / nota
+Velg bruker	Select user	Seleccionar usuario
+Cron-uttrykk (fem felt)	Cron expression (five fields)	Expresión cron (cinco campos)
+Oppgavemal	Task template	Plantilla de tarea
+Property Service – nye boliger	Property Service – new properties	Property Service – obra nueva
+Property Service – brukte boliger	Property Service – resale properties	Property Service – propiedades de segunda mano
+måned	month	mes
+Behold lagret nøkkel	Keep saved key	Conservar clave guardada
+Ny planlagt oppgave	New scheduled task	Nueva tarea programada
+Andre eksisterende innstillinger (miljøvariabler, arbeidsmappe og e-post) beholdes.	Other existing settings (environment variables, working directory and email) are retained.	Se conservan los demás ajustes existentes (variables de entorno, directorio de trabajo y correo).
+Nye oppgaver er deaktivert som standard. Aktiver dem når du har kontrollert kommando og tidsplan.	New tasks are disabled by default. Enable them after checking the command and schedule.	Las nuevas tareas están desactivadas por defecto. Actívalas tras comprobar el comando y la programación.
+Oppgavene kjøres på serveren, også når WSET er lukket. Listen gjelder hele den valgte webhotellkontoen.	Tasks run on the server even when WSET is closed. The list covers the entire selected hosting account.	Las tareas se ejecutan en el servidor incluso cuando WSET está cerrado. La lista abarca toda la cuenta de alojamiento seleccionada.
+Ctrl+C: avbryt · Ctrl+Shift+C: kopier · Ctrl+V / Ctrl+Shift+V: lim inn · Tab: autofullføring	Ctrl+C: interrupt · Ctrl+Shift+C: copy · Ctrl+V / Ctrl+Shift+V: paste · Tab: autocomplete	Ctrl+C: interrumpir · Ctrl+Shift+C: copiar · Ctrl+V / Ctrl+Shift+V: pegar · Tab: autocompletar
+SSH-feil	SSH error	Error SSH
+For mye terminalinput. Lim inn mindre tekst om gangen.	Too much terminal input. Paste smaller amounts of text at a time.	Demasiada entrada en la terminal. Pega menos texto cada vez.
+Åpner SSH-terminal …	Opening SSH terminal …	Abriendo terminal SSH …
+Terminalbibliotek mangler. Kjør npm install i WSET-kildemappen.	Terminal library missing. Run npm install in the WSET source folder.	Falta la biblioteca de terminal. Ejecuta npm install en la carpeta de código fuente de WSET.
+Ikke tilkoblet verifisert SFTP.	Not connected to verified SFTP.	No conectado mediante SFTP verificado.
+Databaseforbindelse	Database connection	Conexión a la base de datos
+Laster sikker databasekonfigurasjon …	Loading secure database configuration …	Cargando configuración segura de base de datos …
+Vis eller skjul passord	Show or hide password	Mostrar u ocultar contraseña
+Passordet lagres kryptert lokalt, adskilt fra prosjekt og eksport.	The password is stored encrypted locally, separately from the project and exports.	La contraseña se guarda cifrada localmente, separada del proyecto y las exportaciones.
+Vis eller skjul token	Show or hide token	Mostrar u ocultar token
+For eksisterende register: la valget stå av. Eksisterende tabeller migreres eller slettes ikke. MariaDB DDL kan ikke rulles tilbake sammen med filene.	For an existing register, leave this unchecked. Existing tables are not migrated or deleted. MariaDB DDL cannot be rolled back together with files.	Para un registro existente, deja esta opción desmarcada. Las tablas existentes no se migran ni se eliminan. El DDL de MariaDB no se puede revertir junto con los archivos.
+Installer Property Service	Install Property Service	Instalar Property Service
+WSET bruker de lagrede opplysningene og kontrollerer databasen før installasjon.	WSET uses the saved details and checks the database before installation.	WSET utiliza los datos guardados y comprueba la base de datos antes de instalar.
+Lagre tilkoblingen for valgt prosjekt og server. Ingen serverfiler eller tabeller endres.	Save the connection for the selected project and server. No server files or tables are changed.	Guarda la conexión del proyecto y servidor seleccionados. No se modifican archivos ni tablas del servidor.
+Ny database	New database	Nueva base de datos
+La passord stå tomt ved uendret vert, port, database og bruker.	Leave the password blank if host, port, database and user are unchanged.	Deja la contraseña vacía si el host, puerto, base de datos y usuario no cambian.
+Passordet lagres kryptert lokalt, ikke i prosjektfiler eller eksport.	The password is stored encrypted locally, not in project files or exports.	La contraseña se guarda cifrada localmente, no en archivos del proyecto ni exportaciones.
+Behold token for uendret API-adresse. Nytt token må samsvare med serveren.	Keep the token for an unchanged API address. A new token must match the server.	Conserva el token si la dirección API no cambia. El nuevo token debe coincidir con el servidor.
+Oppgi eksisterende token, eller la feltet stå tomt ved nyinstallasjon.	Enter the existing token, or leave blank for a new installation.	Introduce el token existente o déjalo vacío para una instalación nueva.
+Kontroller og installer	Check and install	Comprobar e instalar
+Behold lagret passord	Keep saved password	Conservar contraseña guardada
+Behold lagret token	Keep saved token	Conservar token guardado
+Tomt felt genererer token	Blank field generates a token	El campo vacío genera un token
+Opprett tabeller dersom databasen er helt tom (kun nyinstallasjon)	Create tables if the database is completely empty (new installation only)	Crear tablas si la base de datos está completamente vacía (solo instalación nueva)
+API-adresse (HTTPS)	API address (HTTPS)	Dirección API (HTTPS)
+Databasetype	Database type	Tipo de base de datos
+Databasevert	Database host	Host de base de datos
+Databasenavn	Database name	Nombre de base de datos
+Databasebruker	Database user	Usuario de base de datos
+Databasepassord	Database password	Contraseña de base de datos
+Endres i nettstedets språkinnstillinger, ikke her.	Changed in the website language settings, not here.	Se cambia en los ajustes de idioma del sitio web, no aquí.
+Dokumentgrunnlag fra prosjektet	Document source from the project	Base documental del proyecto
+Virksomhetsopplysninger og eksisterende juridiske dokumenter gjenbrukes når feltene mangler eller inneholder uendrede standardutkast. Egendefinert innhold beholdes.	Business details and existing legal documents are reused when fields are missing or contain unchanged default drafts. Custom content is retained.	Los datos de la empresa y los documentos legales existentes se reutilizan cuando faltan campos o contienen borradores predeterminados sin cambios. Se conserva el contenido personalizado.
+Dette er prosjektinnstillinger, ikke en full skanning av nettstedet. Kontroller faktiske leverandører, lagring og behandling. Fyll inn de manglende fakta på originalspråket, og oversett deretter til de aktive språkene.	These are project settings, not a full website scan. Check actual providers, storage and processing. Complete the missing facts in the original language, then translate them into the active languages.	Estos son ajustes del proyecto, no un análisis completo del sitio. Comprueba los proveedores reales, el almacenamiento y el tratamiento. Completa los datos que faltan en el idioma original y después tradúcelos a los idiomas activos.
+Oppdater utdaterte	Update outdated	Actualizar desactualizados
+Oversett alle	Translate all	Traducir todo
+Oversettelseshandlingene gjelder alle aktive målspråk. «Oversett alle» erstatter også eksisterende oversettelser. Uferdig originaltekst oversettes ikke.	Translation actions apply to all active target languages. “Translate all” also replaces existing translations. Incomplete source text is not translated.	Las acciones de traducción se aplican a todos los idiomas de destino activos. «Traducir todo» también sustituye las traducciones existentes. No se traduce texto original incompleto.
+Oversett manglende og uferdige	Translate missing and incomplete	Traducir faltantes e incompletos
+Jeg har gjennomgått dokumentene og oversettelsene og godkjenner dem for publisering.	I have reviewed the documents and translations and approve them for publication.	He revisado los documentos y las traducciones y los apruebo para su publicación.
+Godkjenn og lagre	Approve and save	Aprobar y guardar
+Innstillingene publiseres offentlig. Ikke bruk hemmeligheter.	The settings are published publicly. Do not include secrets.	Los ajustes se publican de forma pública. No incluyas secretos.
+Bruk innstillinger	Apply settings	Aplicar ajustes
+Jeg har gjennomgått innstillingene og dokumentene slik de er nå, og godkjenner dem for publisering.	I have reviewed the current settings and documents and approve them for publication.	He revisado los ajustes y documentos actuales y los apruebo para su publicación.
+Legg til / endre tilkobling	Add / change connection	Añadir / cambiar conexión
+Kontrollpanel og rapporter	Dashboard and reports	Panel e informes
+Åpne for å hente rapporter.	Open to retrieve reports.	Abrir para obtener informes.
+Moduler tildeles og oppdateres automatisk gjennom lisensserveren.	Modules are assigned and updated automatically through the license server.	Los módulos se asignan y actualizan automáticamente a través del servidor de licencias.
+Ingen moduler tildelt dette prosjektet.	No modules assigned to this project.	No hay módulos asignados a este proyecto.
+Modulen er ikke tilgjengelig.	The module is not available.	El módulo no está disponible.
+Velg en godkjent versjon under Oversikt → Moduler.	Select an approved version under Overview → Modules.	Selecciona una versión aprobada en Resumen → Módulos.
+Konfigurasjon og serverinstallasjon under Nettsteder → Innstillinger.	Configuration and server installation under Websites → Settings.	Configuración e instalación en servidor en Sitios web → Ajustes.
+Valgt versjon mangler kompatibel eller godkjent runtime. Kontroller modulversjon og tillitsliste.	The selected version lacks a compatible or approved runtime. Check the module version and trust list.	La versión seleccionada carece de un entorno de ejecución compatible o aprobado. Comprueba la versión del módulo y la lista de confianza.
+Valgt modulversjon mangler eller er ikke godkjent. Deaktiver på nettstedet eller importer og velg en gyldig versjon.	The selected module version is missing or not approved. Disable it on the website or import and select a valid version.	Falta la versión seleccionada del módulo o no está aprobada. Desactívala en el sitio web o importa y selecciona una versión válida.
+Velg en godkjent modulversjon for aktivering under nettstedinnstillinger.	Select an approved module version for activation in website settings.	Selecciona una versión aprobada del módulo para activarla en los ajustes del sitio web.
+Henter aktiv serverprofil …	Retrieving active server profile …	Obteniendo perfil de servidor activo …
+Kun denne modulens kompatible serverfiler oppdateres. Krever SFTP. Manglende eierskapsmanifest kan gjenopprettes fra en verifisert lokal publiseringsbackup. Endret nettsideintegrasjon kan kreve ordinær publisering.	Only this module's compatible server files are updated. Requires SFTP. A missing ownership manifest can be restored from a verified local publication backup. Changed website integration may require a regular publication.	Solo se actualizan los archivos de servidor compatibles de este módulo. Requiere SFTP. Un manifiesto de propiedad ausente se puede recuperar de una copia local de publicación verificada. Los cambios en la integración web pueden requerir una publicación normal.
+Versjonen kan gjenopprettes senere. WSET kontrollerer at den ikke er i bruk. Filene beholdes for sikkerhetskopier.	The version can be restored later. WSET checks that it is not in use. Files are retained for backups.	La versión puede restaurarse más adelante. WSET comprueba que no esté en uso. Se conservan los archivos para copias de seguridad.
+Ikke aktiv	Inactive	Inactivo
+Status ukjent	Status unknown	Estado desconocido
+Dokumenter og innhold	Documents and content	Documentos y contenido
+Kontroll og godkjenning	Review and approval	Revisión y aprobación
+Ingen av de kontrollerte tjenestene er aktivert.	None of the checked services are enabled.	Ninguno de los servicios comprobados está activado.
+Lagret innhold er gjennomgått. Endringer krever ny godkjenning.	Saved content has been reviewed. Changes require new approval.	El contenido guardado se ha revisado. Los cambios requieren una nueva aprobación.
+Innholdet må gjennomgås før publisering.	Content must be reviewed before publication.	El contenido debe revisarse antes de publicar.
+Utfylt · må gjennomgås	Completed · review required	Completado · requiere revisión
+Ingen aktive språk	No active languages	No hay idiomas activos
+Nettstedet har ingen aktive språk.	The website has no active languages.	El sitio web no tiene idiomas activos.
+Nettstedet har en ugyldig aktiv språkkode.	The website has an invalid active language code.	El sitio web tiene un código de idioma activo no válido.
+Nettstedets standardspråk er ikke aktivt.	The website's default language is not active.	El idioma predeterminado del sitio web no está activo.
+Innholdet er utfylt. Du kan nå godkjenne og lagre i én operasjon.	The content is complete. You can now approve and save in one operation.	El contenido está completo. Ahora puedes aprobarlo y guardarlo en una sola operación.
+Oversettelsen passer ikke i feltet.	The translation does not fit in the field.	La traducción no cabe en el campo.
+Kjøres automatisk ved generering og publisering.	Runs automatically during generation and publication.	Se ejecuta automáticamente durante la generación y publicación.
+Kunne ikke hente modulrapport.	Could not retrieve module report.	No se pudo obtener el informe del módulo.
+Hent på nytt	Retrieve again	Volver a obtener
+Nøklene lagres kryptert på denne PC-en, separat fra prosjektet. Bruk eksisterende serverprofil med godkjent SFTP og PHP CLI.	Keys are stored encrypted on this PC, separately from the project. Use an existing server profile with approved SFTP and PHP CLI.	Las claves se guardan cifradas en este PC, separadas del proyecto. Utiliza un perfil de servidor existente con SFTP y PHP CLI aprobados.
+Hent serverprofil	Get server profile	Obtener perfil de servidor
+Koble til en SFTP-server under Server / Publisering i WSET først. Ingen ekstern terminal er nødvendig.	Connect to an SFTP server under Server / Publication in WSET first. No external terminal is required.	Conéctate primero a un servidor SFTP en Servidor / Publicación de WSET. No se necesita una terminal externa.
+Registrer nettstedets HTTPS-domene i prosjektinformasjonen først.	Register the website's HTTPS domain in the project information first.	Registra primero el dominio HTTPS del sitio en la información del proyecto.
+Offentlig mappe	Public folder	Carpeta pública
+Kontroller målet før lagring eller serverhandling.	Check the destination before saving or performing a server action.	Comprueba el destino antes de guardar o realizar una acción en el servidor.
+Lokal nøkkel lagret	Local key saved	Clave local guardada
+Ingen lokal nøkkel	No local key	No hay clave local
+Kontroller lokale nøkler	Check local keys	Comprobar claves locales
+Lokal nøkkelstatus – ikke en server- eller tilkoblingstest.	Local key status – not a server or connection test.	Estado de clave local; no es una prueba del servidor ni de la conexión.
+Oppgi en privat nøkkel.	Enter a private key.	Introduce una clave privada.
+Nøkkel lagret lokalt, ikke overført til serveren.	Key stored locally, not transferred to the server.	Clave guardada localmente, no transferida al servidor.
+Lokal nøkkel slettet. Eventuell serverkonfigurasjon er uendret.	Local key deleted. Any server configuration remains unchanged.	Clave local eliminada. La configuración del servidor permanece sin cambios.
+Lagre de offentlige modulinnstillingene, generer og publiser hele nettstedet før serverhandlinger. Test og aktivering kan bruke leverandørens kvote.	Save the public module settings, generate and publish the entire website before server actions. Testing and activation may consume the provider's quota.	Guarda los ajustes públicos del módulo, genera y publica todo el sitio antes de realizar acciones en el servidor. Las pruebas y la activación pueden consumir la cuota del proveedor.
+Utfører privat serverhandling …	Performing private server action …	Ejecutando acción privada en servidor …
+Ikke kontrollert for dette målet	Not checked for this destination	Sin comprobar para este destino
+Servermålet er endret. Kontroller lokale nøkler på nytt.	The server destination has changed. Check local keys again.	El destino del servidor ha cambiado. Vuelve a comprobar las claves locales.
+Velg kontomappe og webrot.	Select the account folder and web root.	Selecciona la carpeta de cuenta y la raíz web.
+Oppdater rapport	Refresh report	Actualizar informe
+Lokal API-nøkkel lagret	Local API key saved	Clave API local guardada
+Ingen lokal API-nøkkel	No local API key	No hay clave API local
+Nøkkelhandling mislyktes.	Key action failed.	Error en la acción sobre la clave.
+Lagre nøkkel	Save key	Guardar clave
+Slett nøkkel	Delete key	Eliminar clave
+Ingen rapport for valgt versjon og innstillinger.	No report for the selected version and settings.	No hay informe para la versión y ajustes seleccionados.
+Ingen meldinger.	No messages.	No hay mensajes.
+Ingen måledata.	No measurement data.	No hay datos de medición.
+Måling	Measurement	Medición
+Modulpakke mangler eller er ikke tilgjengelig	Module package missing or unavailable	Falta el paquete del módulo o no está disponible
+Velg en modulversjon.	Choose a module version.	Selecciona una versión del módulo.
+Modulversjonen er flyttet til papirkurven.	The module version was moved to the recycle bin.	La versión del módulo se ha movido a la papelera.
+For Smart Assistant 2.2 oppdateres også lagrede assistentinnstillinger via samme knapp.	For Smart Assistant 2.2, saved assistant settings are also updated using the same button.	En Smart Assistant 2.2, los ajustes guardados del asistente también se actualizan con el mismo botón.
+Ingen aktiv servertilkobling	No active server connection	No hay conexión activa con el servidor
+Koble til riktig nettsted under Server / FTP.	Connect to the correct website under Server / FTP.	Conéctate al sitio web correcto en Servidor / FTP.
+Serveroperasjon pågår. Prøv igjen når den er ferdig.	Server operation in progress. Try again when finished.	Operación del servidor en curso. Inténtalo cuando termine.
+Serverprofil klar. Nettstedets eierskap kontrolleres før overføring.	Server profile ready. Website ownership is checked before transfer.	Perfil de servidor listo. Se comprueba la propiedad del sitio antes de transferir.
+Kunne ikke hente serverprofil	Could not retrieve server profile	No se pudo obtener el perfil de servidor
+Serverinstallasjon er ikke inkludert i lisensen.	Server installation is not included in the license.	La instalación en servidor no está incluida en la licencia.
+Lagre modulinnstillingene før serverinstallasjon.	Save module settings before server installation.	Guarda los ajustes del módulo antes de instalarlo en el servidor.
+Serverprofilen er endret. Kontroller målet og trykk på nytt.	The server profile has changed. Check the destination and press again.	El perfil del servidor ha cambiado. Comprueba el destino y vuelve a pulsar.
+Avbrutt – ingen filer endret.	Cancelled – no files changed.	Cancelado; no se han modificado archivos.
+Ikke installert	Not installed	Sin instalar
+En jobb pågår.	A job is in progress.	Hay una tarea en curso.
+Ollama er ikke tilgjengelig. Installer og start Ollama.	Ollama is not available. Install and start Ollama.	Ollama no está disponible. Instala e inicia Ollama.
+Modell installert. Test oversettelse for å verifisere.	Model installed. Test translation to verify.	Modelo instalado. Prueba la traducción para verificarlo.
+Modell ikke innlastet eller status ukjent	Model not loaded or status unknown	Modelo sin cargar o estado desconocido
+Nedlasting avbrutt. Last ned igjen for å fortsette dersom Ollama har beholdt delene.	Download cancelled. Download again to resume if Ollama has retained the parts.	Descarga cancelada. Vuelve a descargar para continuar si Ollama ha conservado las partes.
+Ingen oversettelse returnert.	No translation returned.	No se recibió ninguna traducción.
+Gjenbrukt fra buffer.	Reused from cache.	Reutilizado de la caché.
+Handlingen kunne ikke fullføres.	The action could not be completed.	No se pudo completar la acción.
+En bekreftelse pågår allerede.	A confirmation is already in progress.	Ya hay una confirmación en curso.
+Du har en ulagret boligkladd	You have an unsaved property draft	Tienes un borrador de vivienda sin guardar
+Du har ulagrede endringer	You have unsaved changes	Tienes cambios sin guardar
+Installer ny versjon	Install new version	Instalar nueva versión
+Lagre boligkladden før WSET oppdateres?	Save the property draft before updating WSET?	¿Guardar el borrador de la vivienda antes de actualizar WSET?
+Lagre endringene i det aktive prosjektet før WSET oppdateres?	Save changes to the active project before updating WSET?	¿Guardar los cambios del proyecto activo antes de actualizar WSET?
+WSET lastes ned, verifiseres og startes på nytt etter installasjon.	WSET is downloaded, verified and restarted after installation.	WSET se descarga, se verifica y se reinicia tras la instalación.
+Lagre og fortsett	Save and continue	Guardar y continuar
+Lagre og oppdater	Save and update	Guardar y actualizar
+Bytt til PIN-kode	Switch to PIN code	Cambiar a código PIN
+Lås opp passordhvelvet	Unlock password vault	Desbloquear la bóveda de contraseñas
+Oppgi tidligere hovedkode og velg en ny 6-sifret PIN-kode. Lagrede passord beholdes.	Enter the previous master code and choose a new six-digit PIN. Saved passwords are retained.	Introduce el código maestro anterior y elige un nuevo PIN de seis dígitos. Se conservan las contraseñas guardadas.
+Opprett en 6-sifret PIN-kode for Password Vault.	Create a six-digit PIN for Password Vault.	Crea un PIN de seis dígitos para Password Vault.
+Bytt og lås opp	Switch and unlock	Cambiar y desbloquear
+Opprett og lås opp	Create and unlock	Crear y desbloquear
+Passord kopiert. Utklippstavlen tømmes etter 30 sekunder hvis uendret.	Password copied. The clipboard is cleared after 30 seconds if unchanged.	Contraseña copiada. El portapapeles se vacía tras 30 segundos si no ha cambiado.
+Ny oppføring	New entry	Nueva entrada
+Eksisterende WSET-oppføring. Endres i originalinnstillingene.	Existing WSET entry. Change it in its original settings.	Entrada existente de WSET. Modifícala en sus ajustes originales.
+Kryptert sikkerhetskopi lagret. Inneholder bare egne oppføringer.	Encrypted backup saved. Contains only your own entries.	Copia de seguridad cifrada guardada. Solo contiene entradas propias.
+Arkivert (status)	Archived (status)	Archivado (estado)
+Ikke relevant	Not applicable	No aplicable
+Prosjektoppfølging	Project follow-up	Seguimiento del proyecto
+Teknisk validering er ikke utført.	Technical validation has not been performed.	No se ha realizado la validación técnica.
+Validering bestått	Validation passed	Validación superada
+Validering ikke bestått	Validation failed	Validación no superada
+Kontroller lagret nettsted	Check saved website	Comprobar sitio guardado
+Kontrollerer lagret prosjekt, ikke serveren eller ulagrede endringer. Kjør på nytt etter bilde- eller filendringer.	Checks the saved project, not the server or unsaved changes. Run again after image or file changes.	Comprueba el proyecto guardado, no el servidor ni los cambios sin guardar. Vuelve a ejecutarlo después de cambiar imágenes o archivos.
+Fremdrift beregnes fra relevante sjekkpunkter, teknisk validering og godkjenning. Status er manuell. Arkivert flytter ingen filer.	Progress is calculated from relevant checkpoints, technical validation and approval. Status is manual. Archived does not move any files.	El progreso se calcula a partir de los puntos de control pertinentes, la validación técnica y la aprobación. El estado es manual. Archivar no mueve archivos.
+Ingen registrerte hendelser. Historikk registreres fra rc.50.	No recorded events. History is recorded from rc.50.	No hay eventos registrados. El historial se registra desde rc.50.
+Nettsideoverføring	Website transfer	Transferencia del sitio web
+Nybygg – overføring	New builds – transfer	Obra nueva – transferencia
+Bruktboliger – overføring	Resale properties – transfer	Propiedades de segunda mano – transferencia
+Delvis fullført	Partially completed	Completado parcialmente
+Vis flere	Show more	Mostrar más
+Prosjektmappen med nettsideinnhold og lokale prosjektdata flyttes til papirkurven og fjernes fra Mine prosjekter.	The project folder with website content and local project data is moved to the recycle bin and removed from My projects.	La carpeta del proyecto con el contenido web y los datos locales se mueve a la papelera y se elimina de Mis proyectos.
+Det aktive prosjektet lukkes. Ulagrede endringer må lagres før sletting.	The active project is closed. Unsaved changes must be saved before deletion.	El proyecto activo se cierra. Los cambios pendientes deben guardarse antes de eliminarlo.
+Sikkerhetskopier, maler, eksportfiler, serverprofiler og publiserte nettsteder beholdes. Hvis papirkurven ikke er tilgjengelig, avbrytes slettingen.	Backups, templates, exports, server profiles and published websites are retained. If the recycle bin is unavailable, deletion is cancelled.	Se conservan las copias de seguridad, plantillas, exportaciones, perfiles del servidor y sitios publicados. Si la papelera no está disponible, se cancela la eliminación.
+Prosjekt flyttet til papirkurven.	Project moved to the recycle bin.	Proyecto movido a la papelera.
+Malversjon ikke i biblioteket	Template version not in library	Versión de plantilla ausente de la biblioteca
+Nyere versjon krever støttet renderer	Newer version requires a supported renderer	La versión más reciente requiere un renderizador compatible
+Malmappen kunne ikke skannes fullstendig	The template folder could not be fully scanned	No se pudo analizar completamente la carpeta de plantillas
+Godkjenning registrert	Approval recorded	Aprobación registrada
+Lagret nettsted endret siden overføring	Saved website changed since transfer	El sitio guardado ha cambiado desde la transferencia
+Lagret prosjektinnhold uendret siden overføring	Saved project content unchanged since transfer	Contenido guardado del proyecto sin cambios desde la transferencia
+Ingen sikre kandidater funnet.	No safe candidates found.	No se encontraron candidatos seguros.
+Avbrutt prosjektlås er fjernet.	Interrupted project lock removed.	Se ha eliminado el bloqueo de proyecto interrumpido.
+Ingen uferdig lagringsjournal funnet.	No unfinished save journal found.	No se encontró un diario de guardado incompleto.
+Publisert (status)	Published (status)	Publicado (estado)
+Prosjektmappen er ikke tilgjengelig.	The project folder is not available.	La carpeta del proyecto no está disponible.
+Bruk bare maler fra kilder du stoler på	Only use templates from sources you trust	Utiliza solo plantillas de fuentes de confianza
+Det opprettes en selvstendig prosjektkopi. Originalmalen forblir uendret. Ved publisering kan prosjektets byggeskripter kjøres.	A standalone project copy is created. The original template remains unchanged. Project build scripts may run during publication.	Se crea una copia independiente del proyecto. La plantilla original permanece sin cambios. Al publicar pueden ejecutarse los scripts de compilación del proyecto.
+Kontroller teksten og stilen i forhåndsvisningen. Egne stiler beholdes; eventuelle justeringer kan gjøres i Rediger etter oppdateringen.	Check the text and style in the preview. Custom styles are retained; adjustments can be made in Edit after the update.	Comprueba el texto y el estilo en la vista previa. Se conservan los estilos personalizados; puedes ajustarlos en Editar después de actualizar.
+Kontroller at egen tekst vises riktig på berørt side og språk i forhåndsvisningen. Originalverdien beholdes.	Check that your text is displayed correctly on the affected page and language in the preview. The original value is retained.	Comprueba que tu texto se muestra correctamente en la página e idioma afectados. Se conserva el valor original.
+Kontroller bildet i forhåndsvisningen. Ved filkonflikt beholdes prosjektets bilde.	Check the image in the preview. In a file conflict, the project's image is retained.	Comprueba la imagen en la vista previa. Si hay conflicto de archivos, se conserva la imagen del proyecto.
+Kontroller modulvisningen. Test serverfunksjonen separat etter publisering; konfigurasjonen beholdes.	Check the module display. Test server functionality separately after publication; the configuration is retained.	Comprueba la visualización del módulo. Prueba la función del servidor por separado después de publicar; se conserva la configuración.
+Klargjør kandidaten og gjennomgå forhåndsvisningen. WSET utfører den tekniske byggkontrollen ved godkjenning.	Prepare the candidate and review the preview. WSET performs the technical build check upon approval.	Prepara el candidato y revisa la vista previa. WSET realiza la comprobación técnica de compilación al aprobar.
+Gjennomgå opplysningen og forhåndsvisningen. Prosjektverdien beholdes; hvis funksjonen ikke er riktig, avbryt og korriger prosjektet eller malen.	Review the information and preview. The project value is retained; if the function is incorrect, cancel and correct the project or template.	Revisa la información y la vista previa. Se conserva el valor del proyecto; si la función no es correcta, cancela y corrige el proyecto o la plantilla.
+Kontroller at den angitte bildefilen finnes i prosjektet eller målmalen. Kjør ny kontroll etter retting.	Check that the specified image file exists in the project or target template. Run the check again after correction.	Comprueba que el archivo de imagen indicado exista en el proyecto o la plantilla de destino. Repite la comprobación tras corregirlo.
+Kontroller den angitte tekst- eller stilbindingen i prosjektet og målmalen. Ikke fjern egne data bare for å omgå kontrollen.	Check the specified text or style binding in the project and target template. Do not remove your own data merely to bypass the check.	Comprueba el vínculo de texto o estilo indicado en el proyecto y la plantilla de destino. No elimines tus datos solo para eludir la comprobación.
+Rett det angitte avviket i prosjektet eller målmalen, lagre og kjør ny kompatibilitetskontroll.	Correct the indicated discrepancy in the project or target template, save and run a new compatibility check.	Corrige la discrepancia indicada en el proyecto o la plantilla de destino, guarda y vuelve a comprobar la compatibilidad.
+Oppdater nettsidemal	Update website template	Actualizar plantilla web
+Malbytte er blokkert av ett eller flere kontrollpunkter.	Template switching is blocked by one or more checkpoints.	El cambio de plantilla está bloqueado por uno o más puntos de control.
+Blokkeringer og avklaringer	Blockers and clarifications	Bloqueos y aclaraciones
+Denne malversjonen kan ikke aktiveres som oppdatering. Velg en nyere versjon.	This template version cannot be activated as an update. Choose a newer version.	Esta versión de plantilla no se puede activar como actualización. Elige una versión más reciente.
+Klargjør oppdatering	Prepare update	Preparar actualización
+Klargjør malbytte	Prepare template switch	Preparar cambio de plantilla
+Ugyldig forhåndsvisning.	Invalid preview.	Vista previa no válida.
+Forhåndsvisning av nytt design	Preview of new design	Vista previa del nuevo diseño
+Side og språk	Page and language	Página e idioma
+Legges til	To be added	Se añadirá
+Utgått renderer (original i sikkerhetskopi)	Retired renderer (original in backup)	Renderizador obsoleto (original en copia de seguridad)
+Gjennomgå avklaringer, filendringer og forhåndsvisning. Egne stiler og prosjektbilder beholdes. Byggkode godkjennes én gang før aktivering.	Review clarifications, file changes and preview. Custom styles and project images are retained. Build code is approved once before activation.	Revisa las aclaraciones, cambios de archivos y vista previa. Se conservan los estilos personalizados e imágenes del proyecto. El código de compilación se aprueba una vez antes de activar.
+Oppdater mal	Update template	Actualizar plantilla
+Lukk og kjør ny kontroll	Close and run another check	Cerrar y volver a comprobar
+Oppdateringer for aktivt prosjekt	Updates for active project	Actualizaciones del proyecto activo
+Gjeldende malversjon finnes ikke i biblioteket.	The current template version is not in the library.	La versión actual de la plantilla no está en la biblioteca.
+Nyere malversjon finnes, men rendereren støttes ikke.	A newer template version exists, but the renderer is not supported.	Hay una versión de plantilla más reciente, pero el renderizador no es compatible.
+Malmappen kunne ikke skannes fullstendig.	The template folder could not be fully scanned.	No se pudo analizar completamente la carpeta de plantillas.
+Versjonskonflikt i biblioteket. Konfliktversjoner kan ikke brukes.	Version conflict in the library. Conflicting versions cannot be used.	Conflicto de versiones en la biblioteca. Las versiones en conflicto no se pueden utilizar.
+Ingen forsideforhåndsvisning	No front page preview	Sin vista previa de portada
+Kun visuell forhåndsvisning – renderer støttes ikke.	Visual preview only – renderer not supported.	Solo vista previa visual; renderizador no compatible.
+Kontroller kompatibilitet	Check compatibility	Comprobar compatibilidad
+Kunne ikke lese forsidebildet	Could not read the cover image	No se pudo leer la imagen de portada
+Ingen maler funnet. Legg en mal-ZIP i malmappen eller importer en.	No templates found. Place a template ZIP in the template folder or import one.	No se encontraron plantillas. Coloca un ZIP de plantilla en la carpeta de plantillas o importa uno.
+Laster forhåndsvisning …	Loading preview …	Cargando vista previa …
+Interaktiv malforhåndsvisning	Interactive template preview	Vista previa interactiva de plantilla
+Ingen lagret forhåndsvisning for denne enheten.	No saved preview for this device.	No hay vista previa guardada para este dispositivo.
+Lagret skjermbilde · hele bildet kan scrolles.	Saved screenshot · scroll to view the full image.	Captura guardada · desplázate para ver la imagen completa.
+Laster interaktiv forhåndsvisning …	Loading interactive preview …	Cargando vista previa interactiva …
+Skrivebeskyttet lokal forhåndsvisning. Serverfunksjoner og eksterne ressurser er deaktivert.	Read-only local preview. Server functions and external resources are disabled.	Vista previa local de solo lectura. Las funciones del servidor y los recursos externos están desactivados.
+Interaktiv forhåndsvisning er ikke tilgjengelig.	Interactive preview is not available.	La vista previa interactiva no está disponible.
+Ugyldig forhåndsvisningsadresse.	Invalid preview address.	Dirección de vista previa no válida.
+Vis ZIP i Utforsker	Show ZIP in File Explorer	Mostrar ZIP en el Explorador de archivos
+WSET starter på nytt.	WSET is restarting.	WSET se está reiniciando.
+Ingen registrerte strukturfeil.	No recorded structural errors.	No hay errores estructurales registrados.
+Kan avbrytes	Can be cancelled	Se puede cancelar
+fil- og mappeendringer behandlet	file and folder changes processed	cambios de archivos y carpetas procesados
+filer kontrollert og kopiert	files checked and copied	archivos comprobados y copiados
+Ny markør	New marker	Nuevo marcador
+Ingen statistikk tilgjengelig	No statistics available	No hay estadísticas disponibles
+Aktiver modulen, generer nettstedet, installer privat serverkonfigurasjon og publiser. Data vises etter en vellykket HTTPS-synkronisering.	Enable the module, generate the website, install the private server configuration and publish. Data appears after a successful HTTPS synchronisation.	Activa el módulo, genera el sitio web, instala la configuración privada del servidor y publica. Los datos aparecen tras una sincronización HTTPS correcta.
+Hendelser og kampanjer	Events and campaigns	Eventos y campañas
+Tallene omfatter registrerte besøk etter samtykke. Besøk er estimater, ikke unike personer. Sammenligninger gjelder registrerte målinger; inneværende dag kan være ufullstendig.	Figures include visits recorded after consent. Visits are estimates, not unique people. Comparisons use recorded measurements; the current day may be incomplete.	Las cifras incluyen visitas registradas tras el consentimiento. Las visitas son estimaciones, no personas únicas. Las comparaciones se basan en mediciones registradas; el día actual puede estar incompleto.
+Besøksmønster	Visit patterns	Patrones de visitas
+Besøk per time (UTC)	Visits per hour (UTC)	Visitas por hora (UTC)
+Besøk per time · UTC	Visits per hour · UTC	Visitas por hora · UTC
+Timeserie tilgjengelig ved valg av siste 24 timer.	Hourly series available when selecting the last 24 hours.	Serie horaria disponible al seleccionar las últimas 24 horas.
+Ingen tidsserie tilgjengelig for valgt periode.	No time series available for the selected period.	No hay serie temporal disponible para el período seleccionado.
+Slett markør	Delete marker	Eliminar marcador
+Startdato (UTC)	Start date (UTC)	Fecha de inicio (UTC)
+Måleperiode	Measurement period	Período de medición
+Lagre markør	Save marker	Guardar marcador
+Kun samtykkebaserte registreringer. Fordelingene er uavhengige, ikke kombinasjoner av søkefiltre. Lokale annonsetitler er veiledende; ukjente ID-er beholdes.	Consent-based records only. Distributions are independent, not combinations of search filters. Local listing titles are indicative; unknown IDs are retained.	Solo registros basados en consentimiento. Las distribuciones son independientes, no combinaciones de filtros. Los títulos locales de anuncios son orientativos; se conservan los ID desconocidos.
+Områdeinteresse	Area interest	Interés por zonas
+Utvikling gjelder områdesidevisninger. Separate målinger, ikke summert. Kun entydige geografiske koblinger samles. — betyr utilgjengelig måling.	Trends refer to area page views. Separate measurements, not summed. Only unambiguous geographic links are aggregated. — indicates unavailable measurement.	La evolución se refiere a las vistas de páginas de zonas. Mediciones independientes, sin sumar. Solo se agrupan enlaces geográficos inequívocos. — indica medición no disponible.
+Ingen registrerte områder i perioden.	No areas recorded in the period.	No hay zonas registradas en el período.
+Områdevisninger på kart	Area views on map	Visualizaciones de zonas en el mapa
+Interaktivt områdekart	Interactive area map	Mapa interactivo de zonas
+Detaljert tidsserie er ikke tilgjengelig for denne perioden.	Detailed time series is not available for this period.	La serie temporal detallada no está disponible para este período.
+Etterspurte områder	Searched areas	Zonas solicitadas
+Ingen registrerte områdesøk.	No area searches recorded.	No hay búsquedas de zonas registradas.
+Uten treff	No results	Sin resultados
+Mest brukte søkeord	Most used search terms	Términos de búsqueda más usados
+Ingen tilgjengelig søkeordstatistikk for perioden. Krever Analytics v1.5.3 eller nyere og nye registreringer.	No search-term statistics available for the period. Requires Analytics v1.5.3 or later and new records.	No hay estadísticas de términos de búsqueda disponibles para el período. Requiere Analytics v1.5.3 o posterior y nuevos registros.
+Søkeord	Search terms	Términos de búsqueda
+Søk ↓	Searches ↓	Búsquedas ↓
+Slett søkefrase fra alle perioder	Delete search phrase from all periods	Eliminar frase de búsqueda de todos los períodos
+Slett søkefrase	Delete search phrase	Eliminar frase de búsqueda
+Basert på registrerte søk, ikke en prognose.	Based on recorded searches, not a forecast.	Basado en búsquedas registradas, no en una previsión.
+Søkestatistikk	Search statistics	Estadísticas de búsqueda
+Søkekategori	Search category	Categoría de búsqueda
+Kriterier kan forekomme i samme søk. Andel beregnes mot tilgjengelig målegrunnlag. — betyr ikke målt eller ikke relevant.	Criteria can occur in the same search. Share is calculated against the available measurement base. — means not measured or not applicable.	Los criterios pueden aparecer en la misma búsqueda. La proporción se calcula sobre la base de medición disponible. — significa no medido o no aplicable.
+Ingen registrert søkestatistikk.	No search statistics recorded.	No hay estadísticas de búsqueda registradas.
+Boligpreferanser	Property preferences	Preferencias de vivienda
+Ingen registrerte målinger i valgt kategori.	No measurements recorded in the selected category.	No hay mediciones registradas en la categoría seleccionada.
+Fordeling ikke tilgjengelig: målegrunnlaget stemmer ikke med totaltallet.	Distribution unavailable: the measurement base does not match the total.	Distribución no disponible: la base de medición no coincide con el total.
+Andel av registrerte hendelser i valgt måling. Kataloginformasjon viser dagens opplysninger, ikke historiske priser. Ukjente ID-er beholdes.	Share of recorded events in the selected metric. Catalogue information shows current details, not historic prices. Unknown IDs are retained.	Proporción de eventos registrados en la métrica seleccionada. La información del catálogo muestra datos actuales, no precios históricos. Se conservan los ID desconocidos.
+Ingen registrerte eiendomshendelser i perioden.	No property events recorded in the period.	No hay eventos inmobiliarios registrados en el período.
+Målingen er ikke tilgjengelig for perioden. Krever aktivt analyseområde og gyldig rapport.	The measurement is unavailable for the period. Requires an active analysis area and valid report.	La medición no está disponible para el período. Requiere un área de análisis activa y un informe válido.
+Ingen registrerte hendelser i perioden.	No events recorded in the period.	No hay eventos registrados en el período.
+Basert på registrert AI-bruk, ikke en prognose.	Based on recorded AI use, not a forecast.	Basado en el uso de IA registrado, no en una previsión.
+API-bruk (kun målte verdier)	API usage (measured values only)	Uso de API (solo valores medidos)
+Møbelpakkeaktivitet	Furniture package activity	Actividad de paquetes de muebles
+Møbelpakkeaktivitet – statistikk	Furniture package activity – statistics	Actividad de paquetes de muebles – estadísticas
+Andel av valgt måling. Ukjente pakke-ID-er beholdes.	Share of selected metric. Unknown package IDs are retained.	Proporción de la métrica seleccionada. Se conservan los ID de paquetes desconocidos.
+Basert på registrerte hendelser, ikke en prognose.	Based on recorded events, not a forecast.	Basado en eventos registrados, no en una previsión.
+Vis alle	Show all	Mostrar todos
+Bekreftede boligforespørsler	Confirmed property enquiries	Solicitudes de vivienda confirmadas
+Antall ↓	Count ↓	Cantidad ↓
+Ingen registrerte boligforespørsler.	No property enquiries recorded.	No hay solicitudes de vivienda registradas.
+Ingen tilgjengelig verifisert måling. Tidligere rapporterte innsendinger per eiendom vises i Kontaktaktivitet.	No verified measurement available. Previously reported submissions per property appear in Contact activity.	No hay mediciones verificadas disponibles. Los envíos anteriores por propiedad aparecen en Actividad de contacto.
+Rapportspråk	Report language	Idioma del informe
+Sammenlign med forrige periode	Compare with previous period	Comparar con el período anterior
+Inkluder hendelsesmarkører	Include event markers	Incluir marcadores de eventos
+Automatisk analyse og konklusjon	Automatic analysis and conclusion	Análisis y conclusión automáticos
+Kommentarer til rapporten	Report comments	Comentarios del informe
+CSV er rådata for valgt kategori, ikke en PDF-rapport.	CSV is raw data for the selected category, not a PDF report.	CSV contiene datos sin procesar de la categoría seleccionada, no un informe PDF.
+Forhåndsvis rapport	Preview report	Vista previa del informe
+Manglende statistikk vises som «–». Kampanjemåling inkluderes når en hendelse er målt i denne økten.	Missing statistics appear as «–». Campaign measurement is included when an event is measured in this session.	Las estadísticas ausentes se muestran como «–». La medición de campañas se incluye cuando se mide un evento en esta sesión.
+Rapporthistorikk ikke tilgjengelig.	Report history unavailable.	Historial de informes no disponible.
+Rapportaktivitet ikke tilgjengelig.	Report activity unavailable.	Actividad de informes no disponible.
+Lokal rapporthistorikk (UTC). Åpninger og kopier registreres fra v1.0.167; tidligere handlinger er ikke kjent. CSV-rådata og utkast inngår ikke.	Local report history (UTC). Opens and copies are recorded from v1.0.167; earlier actions are unknown. Raw CSV data and drafts are excluded.	Historial local de informes (UTC). Las aperturas y copias se registran desde v1.0.167; se desconocen acciones anteriores. Se excluyen datos CSV sin procesar y borradores.
+Lagre rapportkopi	Save report copy	Guardar copia del informe
+Åpne rapport	Open report	Abrir informe
+Ingen rapporter lagret ennå.	No reports saved yet.	Aún no hay informes guardados.
+Kataloginformasjon viser dagens opplysninger, ikke historiske priser. Ukjente ID-er beholdes.	Catalogue information shows current details, not historic prices. Unknown IDs are retained.	La información del catálogo muestra datos actuales, no precios históricos. Se conservan los ID desconocidos.
+Topp 30 av	Top 30 of	30 primeros de
+Inneværende dag kan være ufullstendig. Endring vises bare for gyldige, tilstøtende perioder med registrert historikk. Manglende historikk er ikke null. Målemetode kan ha endret seg ved moduloppgradering.	The current day may be incomplete. Change is shown only for valid adjacent periods with recorded history. Missing history is not zero. Measurement methods may have changed during module upgrades.	El día actual puede estar incompleto. Los cambios solo se muestran para períodos adyacentes válidos con historial registrado. La falta de historial no equivale a cero. El método de medición puede haber cambiado al actualizar el módulo.
+Ingen registrerte hendelser. Bruk Ny markør i diagrammet.	No events recorded. Use New marker in the chart.	No hay eventos registrados. Utiliza Nuevo marcador en el gráfico.
+Henter måling …	Retrieving measurement …	Obteniendo medición …
+Oppdater måling	Update measurement	Actualizar medición
+Mål utvikling	Measure change	Medir evolución
+Fra 0 i forrige periode	From 0 in previous period	Desde 0 en el período anterior
+Ingen sammenligningsdata	No comparison data	No hay datos de comparación
+Nettsidespråk	Website language	Idioma del sitio web
+Sider per besøk	Pages per visit	Páginas por visita
+Ingen målinger	No measurements	No hay mediciones
+Vis færre	Show fewer	Mostrar menos
+Oppgi navn og dato.	Enter a name and date.	Introduce un nombre y una fecha.
+Visninger per område	Views per area	Visualizaciones por zona
+Søk uten treff per område	Searches without results per area	Búsquedas sin resultados por zona
+Prisklasse for viste boliger	Price range of viewed properties	Rango de precios de viviendas vistas
+Ønsket minimumspris	Desired minimum price	Precio mínimo deseado
+Ønsket maksimumspris	Desired maximum price	Precio máximo deseado
+Nybygg / bruktbolig – søk	New build / resale – searches	Obra nueva / segunda mano – búsquedas
+Ønskede fasiliteter	Desired amenities	Servicios deseados
+Søk uten treff	Searches without results	Búsquedas sin resultados
+Ingen registrerte hendelser – bekreft at innsamlingen er aktiv.	No recorded events – confirm that collection is active.	No hay eventos registrados; confirma que la recopilación está activa.
+Områdesidevisninger	Area page views	Vistas de páginas de zonas
+Boligvisninger per område	Property views per area	Visualizaciones de viviendas por zona
+Områdesøk	Area searches	Búsquedas de zonas
+Karttjenesten er ikke tilgjengelig.	Map service is not available.	El servicio de mapas no está disponible.
+Ingen registrerte områder med kjent kartposisjon.	No recorded areas with a known map position.	No hay zonas registradas con ubicación conocida.
+Områdevisninger	Area views	Visualizaciones de zonas
+Boligvisninger i områder	Property views in areas	Visualizaciones de viviendas en zonas
+Unike områder	Unique areas	Zonas únicas
+På tvers av målinger	Across measurements	Entre mediciones
+Områdesidevisninger · topp 5	Area page views · top 5	Vistas de páginas de zonas · 5 primeras
+Søkeresultater	Search results	Resultados de búsqueda
+Ingen registrerte søk i perioden.	No searches recorded in the period.	No hay búsquedas registradas en el período.
+Totale søk	Total searches	Búsquedas totales
+Søk med treff	Searches with results	Búsquedas con resultados
+Ingen søk	No searches	No hay búsquedas
+Søkeutvikling	Search trends	Evolución de búsquedas
+Søk per boligtype	Searches by property type	Búsquedas por tipo de vivienda
+Søkefrase slettet. Oppdaterer statistikk …	Search phrase deleted. Updating statistics …	Frase de búsqueda eliminada. Actualizando estadísticas …
+Registrert	Recorded	Registrado
+Ingen registrerte hendelser	No events recorded	No hay eventos registrados
+Ikke funnet i tilgjengelig katalog	Not found in available catalogue	No se encuentra en el catálogo disponible
+Mest lagt til i favoritter	Most added to favourites	Más añadidos a favoritos
+Lagt til	Added	Añadido
+Mest fjernet fra favoritter	Most removed from favourites	Más eliminados de favoritos
+Favoritter lagt til	Favourites added	Favoritos añadidos
+Rådgivning	Advisory	Asesoramiento
+Ønsket	Desired	Deseado
+Ingen registrerte AI-hendelser i perioden.	No AI events recorded in the period.	No hay eventos de IA registrados en el período.
+Ingen meldinger	No messages	No hay mensajes
+Spørsmålstemaer og kunnskapshull	Question topics and knowledge gaps	Temas de preguntas y lagunas de conocimiento
+Temaer telles per melding. Kunnskapshull er registrerte signaler, ikke en uavhengig kvalitetsvurdering.	Topics are counted per message. Knowledge gaps are recorded signals, not an independent quality assessment.	Los temas se cuentan por mensaje. Las lagunas de conocimiento son señales registradas, no una evaluación independiente de calidad.
+Spørsmålstemaer	Question topics	Temas de preguntas
+Boligpreferanser fra AI	Property preferences from AI	Preferencias de vivienda de IA
+Andel innenfor hver kategori. Uavhengige preferanser, ikke komplette søkeprofiler.	Share within each category. Independent preferences, not complete search profiles.	Proporción dentro de cada categoría. Preferencias independientes, no perfiles completos de búsqueda.
+Åpnede møbelpakker	Opened furniture packages	Paquetes de muebles abiertos
+Klikk fra karusellen	Clicks from carousel	Clics desde el carrusel
+Klikk på «Be om tilbud»	Clicks on “Request a quote”	Clics en «Solicitar presupuesto»
+Mest åpnede møbelpakker	Most opened furniture packages	Paquetes de muebles más abiertos
+Åpninger	Opens	Aperturas
+Mest klikket fra karusellen	Most clicked from carousel	Más clics desde el carrusel
+Mest klikket på tilbud	Most quote clicks	Más clics de presupuesto
+Utvikling for møbelpakker	Furniture package trends	Evolución de paquetes de muebles
+Ingen tilgjengelig bekreftet måling.	No confirmed measurement available.	No hay medición confirmada disponible.
+Andel innenfor den aktuelle målingen. Første skjemainteraksjon er ikke en bekreftet innsending.	Share within the relevant metric. First form interaction is not a confirmed submission.	Proporción dentro de la métrica correspondiente. La primera interacción con el formulario no es un envío confirmado.
+Ingen fullstendig, sammenlignbar øktmåling.	No complete, comparable session measurement.	No hay medición de sesión completa y comparable.
+Beregnet fra målte kvalifiserte økter.	Calculated from measured qualified sessions.	Calculado a partir de sesiones cualificadas medidas.
+Kampanje- og hendelsesrapport	Campaign and event report	Informe de campañas y eventos
+Alle analyseområder	All analysis areas	Todas las áreas de análisis
+Sentrale nøkkeltall og utvikling	Key figures and trends	Indicadores clave y evolución
+Før- og ettermåling av tiltak	Before-and-after measurement of actions	Medición antes y después de las acciones
+Velg analyseområder selv	Choose analysis areas	Seleccionar áreas de análisis
+Lagrede PDF- og Excel-rapporter	Saved PDF and Excel reports	Informes PDF y Excel guardados
+Registrerte lagrede kopier fra v1.0.167	Saved copies recorded from v1.0.167	Copias guardadas registradas desde v1.0.167
+Registrerte åpninger fra v1.0.167	Opens recorded from v1.0.167	Aperturas registradas desde v1.0.167
+Ingen i valgt periode	None in selected period	Ninguno en el período seleccionado
+Rapportinnstillinger kunne ikke leses.	Report settings could not be read.	No se pudieron leer los ajustes del informe.
+Velg minst ett analyseområde.	Select at least one analysis area.	Selecciona al menos un área de análisis.
+Rapport åpnet.	Report opened.	Informe abierto.
+Møbelvisninger	Furniture views	Visualizaciones de muebles
+Ingen målinger i nevneren	No measurements in the denominator	No hay mediciones en el denominador
+Ikke målt	Not measured	No medido
+Eldre rapport – utvidede målinger ikke tilgjengelige	Older report – extended measurements unavailable	Informe anterior; mediciones ampliadas no disponibles
+Eiendommer og søk	Properties and searches	Propiedades y búsquedas
+Ingen lokal statistikk	No local statistics	No hay estadísticas locales
+Alle aktive analyseområder oppdatert	All active analysis areas updated	Todas las áreas de análisis activas actualizadas
+Ingen statistikk	No statistics	No hay estadísticas
+Statistikktilkobling ikke klar. Lokal historikk beholdes. Se Innstillinger → Website Analytics.	Analytics connection not ready. Local history is retained. See Settings → Website Analytics.	La conexión de estadísticas no está lista. Se conserva el historial local. Consulta Ajustes → Website Analytics.
+Eksporter kryptert Password Vault	Export encrypted Password Vault	Exportar Password Vault cifrado
+Kryptert passordhvelv	Encrypted password vault	Bóveda de contraseñas cifrada
+Importer kryptert Password Vault	Import encrypted Password Vault	Importar Password Vault cifrado
+Velg privat SSH-nøkkel	Select private SSH key	Seleccionar clave SSH privada
+WSET modul ZIP	WSET module ZIP	ZIP de módulo WSET
+Velg mappe for sikkerhetskopi	Select backup folder	Seleccionar carpeta de copia de seguridad
+WSET-sikkerhetskopi	WSET backup	Copia de seguridad WSET
+Koble til eksisterende WSET-arbeidsområde	Connect to existing WSET workspace	Conectar con espacio de trabajo WSET existente
+Velg tom mappe for arbeidsområdet	Select empty workspace folder	Seleccionar carpeta vacía para el espacio de trabajo
+Importer mal til biblioteket	Import template into library	Importar plantilla a la biblioteca
+WSET mal-ZIP	WSET template ZIP	ZIP de plantilla WSET
+Importer redigerbart WSET-prosjekt eller mal	Import editable WSET project or template	Importar proyecto o plantilla WSET editable
+WSET prosjekt / mal ZIP	WSET project / template ZIP	ZIP de proyecto / plantilla WSET
+Lagre redigerbar mal som ZIP	Save editable template as ZIP	Guardar plantilla editable como ZIP
+Lagre komplett redigerbart prosjekt som ZIP	Save complete editable project as ZIP	Guardar proyecto editable completo como ZIP
+WSET redigerbart prosjekt	WSET editable project	Proyecto WSET editable
+Lagre original prosjekt-ZIP fra lisensserver	Save original project ZIP from license server	Guardar ZIP original del proyecto del servidor de licencias
+WSET prosjekt	WSET project	Proyecto WSET
+Lagre ZIP	Save ZIP	Guardar ZIP
+ZIP	ZIP	ZIP
+Importer prosjektbilder	Import project images	Importar imágenes del proyecto
+Importer boligbilder	Import property images	Importar imágenes de viviendas
+Velg målprosjekt for møbelpublisering (nettsidens prosjektmappe)	Select target project for furniture publication (website project folder)	Seleccionar proyecto de destino para publicar muebles (carpeta del sitio web)
+Eksporter møbelpakker til privat Furniture-mappe	Export furniture packages to private Furniture folder	Exportar paquetes de muebles a la carpeta privada Furniture
+Møbeloverføring ZIP	Furniture transfer ZIP	ZIP de transferencia de muebles
+Importer CBPM-språkfil (JSON)	Import CBPM language file (JSON)	Importar archivo de idioma CBPM (JSON)
+CBPM JSON-språkfil	CBPM JSON language file	Archivo de idioma CBPM JSON
+Eksporter språkfil	Export language file	Exportar archivo de idioma
+JSON-språkfil	JSON language file	Archivo de idioma JSON
+Importer bakgrunnsvideo	Import background video	Importar vídeo de fondo
+Video (MP4, WebM, MOV, M4V, AVI, MKV)	Video (MP4, WebM, MOV, M4V, AVI, MKV)	Vídeo (MP4, WebM, MOV, M4V, AVI, MKV)
+Importer utleiekatalog med bilder (ZIP)	Import rental catalogue with images (ZIP)	Importar catálogo de alquiler con imágenes (ZIP)
+WSET Rental Archive	WSET Rental Archive	Archivo de alquiler WSET
+Importer møbelpakker med bilder (ZIP)	Import furniture packages with images (ZIP)	Importar paquetes de muebles con imágenes (ZIP)
+WSET Furniture Archive	WSET Furniture Archive	Archivo de muebles WSET
+Importer foto til CBPM	Import photo into CBPM	Importar foto a CBPM
+Bilder (JPG, PNG, WebP, AVIF, TIFF)	Images (JPG, PNG, WebP, AVIF, TIFF)	Imágenes (JPG, PNG, WebP, AVIF, TIFF)
+Importer medier	Import media	Importar archivos multimedia
+Bytt bilde	Replace image	Sustituir imagen
+Importer logo uten beskjæring	Import logo without cropping	Importar logotipo sin recortar
+Logo (SVG, PNG, JPG, WebP, AVIF)	Logo (SVG, PNG, JPG, WebP, AVIF)	Logotipo (SVG, PNG, JPG, WebP, AVIF)
+Åpne WSET-prosjektmappe	Open WSET project folder	Abrir carpeta de proyecto WSET
+Velg tom mappe for en prosjektkopi	Select empty folder for project copy	Seleccionar carpeta vacía para la copia del proyecto
+Lagre privat Analytics-konfigurasjon separat	Save private Analytics configuration separately	Guardar configuración privada de Analytics por separado
+PHP	PHP	PHP
+Lagre statistikkrapport (CSV)	Save statistics report (CSV)	Guardar informe estadístico (CSV)
+CSV	CSV	CSV
+Velg tidligere publiseringsbackup	Select previous publication backup	Seleccionar copia de seguridad de publicación anterior
+WSET publiseringsbackup	WSET publication backup	Copia de seguridad de publicación WSET

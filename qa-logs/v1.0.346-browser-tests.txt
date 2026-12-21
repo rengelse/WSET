@@ -1,0 +1,5 @@
+PASS furniture WYSIWYG, rooms/products, images, modal cancel, translation, all tabs, draft save, publish, discard and revision conflict.
+PASS rental WYSIWYG, flags, all six tabs, modal apply/cancel/Escape, manual translations, incomplete draft, image ordering, publish, published discard, draft deletion cancellation/conflict/success (simulated IPC).
+PASS furniture : completely empty save, publication guard, register reopen, partial save; simulated IPC.
+PASS rentals : completely empty save, publication guard, register reopen, partial save; simulated IPC.
+content-recovery-v326 and unified-editor-v327: adapted selectors; not completed within test execution window; not counted as passed.

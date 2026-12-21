@@ -1,0 +1,208 @@
+TAP version 13
+# Subtest: Optional declarative layout is validated without changing values or requiring permissions
+ok 1 - Optional declarative layout is validated without changing values or requiring permissions
+  ---
+  duration_ms: 2.665777
+  type: 'test'
+  ...
+# Subtest: Layout rejects omitted, unknown, duplicate fields, invalid columns, executable or unexpected metadata
+ok 2 - Layout rejects omitted, unknown, duplicate fields, invalid columns, executable or unexpected metadata
+  ---
+  duration_ms: 1.161608
+  type: 'test'
+  ...
+# Subtest: Signed unknown module layout flows through import, selected version, catalogue and configuration; older version has fallback
+ok 3 - Signed unknown module layout flows through import, selected version, catalogue and configuration; older version has fallback
+  ---
+  duration_ms: 320.626005
+  type: 'test'
+  ...
+# Subtest: New module ID, trusted signature, dynamic catalogue/settings, update and rollback without host changes
+ok 4 - New module ID, trusted signature, dynamic catalogue/settings, update and rollback without host changes
+  ---
+  duration_ms: 530.873492
+  type: 'test'
+  ...
+# Subtest: Tampering, untrusted publisher, bad settings and missing payload rejected
+ok 5 - Tampering, untrusted publisher, bad settings and missing payload rejected
+  ---
+  duration_ms: 68.511216
+  type: 'test'
+  ...
+# Subtest: New signed security version uses same host runtime contract without pin update
+ok 6 - New signed security version uses same host runtime contract without pin update # SKIP
+  ---
+  duration_ms: 0.127422
+  type: 'test'
+  ...
+# Subtest: Actual CBPM deployment pair: generic signed extension, manifest and package verification
+ok 7 - Actual CBPM deployment pair: generic signed extension, manifest and package verification # SKIP
+  ---
+  duration_ms: 0.117199
+  type: 'test'
+  ...
+# Subtest: legacy migration preserves exactly the configured website languages and default, regardless of migration markers
+ok 8 - legacy migration preserves exactly the configured website languages and default, regardless of migration markers
+  ---
+  duration_ms: 85.431086
+  type: 'test'
+  ...
+# Subtest: editor UI locale switches between its three supported languages without changing the website roster
+ok 9 - editor UI locale switches between its three supported languages without changing the website roster
+  ---
+  duration_ms: 29.110303
+  type: 'test'
+  ...
+# Subtest: both previews serve native catalogue assets or trusted legacy fallbacks; gallery CSP remains sandboxed
+ok 10 - both previews serve native catalogue assets or trusted legacy fallbacks; gallery CSP remains sandboxed
+  ---
+  duration_ms: 133.971501
+  type: 'test'
+  ...
+# Subtest: both previews refuse disabled catalogue assets, unsafe sources and private routes
+ok 11 - both previews refuse disabled catalogue assets, unsafe sources and private routes
+  ---
+  duration_ms: 63.194765
+  type: 'test'
+  ...
+# Subtest: actual MAL-12 import without historical roster marker, persisted multilingual choices and gallery assets
+ok 12 - actual MAL-12 import without historical roster marker, persisted multilingual choices and gallery assets # SKIP
+  ---
+  duration_ms: 0.320494
+  type: 'test'
+  ...
+# Subtest: actual MAL-12 v1.0.40 to v1.0.41 update staging preserves saved multilingual roster and exact project bytes
+ok 13 - actual MAL-12 v1.0.40 to v1.0.41 update staging preserves saved multilingual roster and exact project bytes # SKIP
+  ---
+  duration_ms: 0.996564
+  type: 'test'
+  ...
+# Subtest: Contract v2: independently signed program + private data, five real lifecycle handlers
+ok 14 - Contract v2: independently signed program + private data, five real lifecycle handlers
+  ---
+  duration_ms: 393.375908
+  type: 'test'
+  ...
+# Subtest: Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+ok 15 - Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+  ---
+  duration_ms: 9.027496
+  type: 'test'
+  ...
+# Subtest: Undeclared executable outputs rejected and package mutations rolled back
+ok 16 - Undeclared executable outputs rejected and package mutations rolled back
+  ---
+  duration_ms: 195.59471
+  type: 'test'
+  ...
+# Subtest: Configuration gate, missing files, revoked trust, collision and disabled module
+ok 17 - Configuration gate, missing files, revoked trust, collision and disabled module
+  ---
+  duration_ms: 145.101511
+  type: 'test'
+  ...
+# Subtest: WebAssembly runtime denies foreign imports, bounded time and internal memory
+ok 18 - WebAssembly runtime denies foreign imports, bounded time and internal memory
+  ---
+  duration_ms: 199.504836
+  type: 'test'
+  ...
+# Subtest: Actual CBPM package: runtime private/public data, manifest, and direct publication plan
+ok 19 - Actual CBPM package: runtime private/public data, manifest, and direct publication plan # SKIP
+  ---
+  duration_ms: 0.509465
+  type: 'test'
+  ...
+# Subtest: Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+ok 20 - Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+  ---
+  duration_ms: 327.311701
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure
+ok 21 - Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure # SKIP
+  ---
+  duration_ms: 0.243393
+  type: 'test'
+  ...
+# Subtest: Actual CBPM + approved v2 PHP module + existing Website Security: final private and public integrity
+ok 22 - Actual CBPM + approved v2 PHP module + existing Website Security: final private and public integrity # SKIP
+  ---
+  duration_ms: 0.172587
+  type: 'test'
+  ...
+# Subtest: Unknown signed module declares panels, generation metrics and manual WASM report
+ok 23 - Unknown signed module declares panels, generation metrics and manual WASM report
+  ---
+  duration_ms: 411.983377
+  type: 'test'
+  ...
+# Subtest: Project, active version, settings and action boundaries
+ok 24 - Project, active version, settings and action boundaries
+  ---
+  duration_ms: 337.078505
+  type: 'test'
+  ...
+# Subtest: Manifest rejects arbitrary HTML, commands, URLs, unauthorized output and unknown report source
+ok 25 - Manifest rejects arbitrary HTML, commands, URLs, unauthorized output and unknown report source
+  ---
+  duration_ms: 6.861816
+  type: 'test'
+  ...
+# Subtest: Invalid or foreign report entries filtered; changed settings invalidate generation reports
+ok 26 - Invalid or foreign report entries filtered; changed settings invalidate generation reports
+  ---
+  duration_ms: 190.908491
+  type: 'test'
+  ...
+# Subtest: Manifest opt-ins and enum/multi-select are validated, defaults are typed
+ok 27 - Manifest opt-ins and enum/multi-select are validated, defaults are typed
+  ---
+  duration_ms: 4.74154
+  type: 'test'
+  ...
+# Subtest: Independent signed module: dynamic catalogue, public settings, version-bound preview grant, revocation
+ok 28 - Independent signed module: dynamic catalogue, public settings, version-bound preview grant, revocation
+  ---
+  duration_ms: 385.12061
+  type: 'test'
+  ...
+# Subtest: Publication: same signed browser assets in HTML and literal PHP head, no mutation of API or private data
+ok 29 - Publication: same signed browser assets in HTML and literal PHP head, no mutation of API or private data
+  ---
+  duration_ms: 239.670979
+  type: 'test'
+  ...
+# Subtest: Head insertion is idempotent and does not touch PHP strings, comments or heredocs
+ok 30 - Head insertion is idempotent and does not touch PHP strings, comments or heredocs
+  ---
+  duration_ms: 0.499602
+  type: 'test'
+  ...
+# Subtest: Neutral markup carries exact amount, currency and kind, not guessed or request-only prices
+ok 31 - Neutral markup carries exact amount, currency and kind, not guessed or request-only prices
+  ---
+  duration_ms: 0.429084
+  type: 'test'
+  ...
+# Subtest: Live HTTP preview: installed assets, settings, disabled and unapproved modules, no PHP or private file access
+ok 32 - Live HTTP preview: installed assets, settings, disabled and unapproved modules, no PHP or private file access
+  ---
+  duration_ms: 562.876569
+  type: 'test'
+  ...
+# Subtest: Private furniture fragments retain neutral price markup and PHP shells inherit module assets
+ok 33 - Private furniture fragments retain neutral price markup and PHP shells inherit module assets
+  ---
+  duration_ms: 80.486866
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 7
+# todo 0
+# duration_ms 2259.749917

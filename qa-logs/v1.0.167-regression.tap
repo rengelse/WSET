@@ -1,0 +1,198 @@
+TAP version 13
+# Subtest: Actual signed module imports and provisions through unchanged approved module contract
+ok 1 - Actual signed module imports and provisions through unchanged approved module contract
+  ---
+  duration_ms: 512.124835
+  type: 'test'
+  ...
+# Subtest: Keyword extension accepts safe text and consistent totals
+ok 2 - Keyword extension accepts safe text and consistent totals
+  ---
+  duration_ms: 5.200942
+  type: 'test'
+  ...
+# Subtest: Area map uses an explicit loopback route and restricted policy
+ok 3 - Area map uses an explicit loopback route and restricted policy
+  ---
+  duration_ms: 38.962867
+  type: 'test'
+  ...
+# Subtest: Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+ok 4 - Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+  ---
+  duration_ms: 93.38332
+  type: 'test'
+  ...
+# Subtest: Report history is included in project backup and restore, not template ZIP or website fingerprint
+ok 5 - Report history is included in project backup and restore, not template ZIP or website fingerprint
+  ---
+  duration_ms: 301.84161
+  type: 'test'
+  ...
+# Subtest: A symbolic report directory is rejected without writing outside the project
+ok 6 - A symbolic report directory is rejected without writing outside the project
+  ---
+  duration_ms: 15.758838
+  type: 'test'
+  ...
+# Subtest: v1.5.0 traffic: v2 CSV preserves rows, units, states and coverage
+ok 7 - v1.5.0 traffic: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 4.132062
+  type: 'test'
+  ...
+# Subtest: v1.5.0 real_estate: v2 CSV preserves rows, units, states and coverage
+ok 8 - v1.5.0 real_estate: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 2.165482
+  type: 'test'
+  ...
+# Subtest: v1.5.0 smart_assistant: v2 CSV preserves rows, units, states and coverage
+ok 9 - v1.5.0 smart_assistant: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.373693
+  type: 'test'
+  ...
+# Subtest: v1.5.0 conversion: v2 CSV preserves rows, units, states and coverage
+ok 10 - v1.5.0 conversion: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.335857
+  type: 'test'
+  ...
+# Subtest: v1.5.0 furniture: v2 CSV preserves rows, units, states and coverage
+ok 11 - v1.5.0 furniture: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.203341
+  type: 'test'
+  ...
+# Subtest: Measured zero is exported numerically; unavailable is blank, not zero
+ok 12 - Measured zero is exported numerically; unavailable is blank, not zero
+  ---
+  duration_ms: 0.321465
+  type: 'test'
+  ...
+# Subtest: v1 CSV keeps original column schema
+ok 13 - v1 CSV keeps original column schema
+  ---
+  duration_ms: 0.31091
+  type: 'test'
+  ...
+# Subtest: Previous UTC periods are adjacent, same length, non-overlapping, including leap day and year boundary
+ok 14 - Previous UTC periods are adjacent, same length, non-overlapping, including leap day and year boundary
+  ---
+  duration_ms: 0.468062
+  type: 'test'
+  ...
+# Subtest: Property metadata is restricted to unique local IDs, ambiguous and removed IDs remain visible
+ok 15 - Property metadata is restricted to unique local IDs, ambiguous and removed IDs remain visible
+  ---
+  duration_ms: 1.235577
+  type: 'test'
+  ...
+# Subtest: Rule-based actions reference measured results; current and prior must be adjacent and same site
+ok 16 - Rule-based actions reference measured results; current and prior must be adjacent and same site
+  ---
+  duration_ms: 22.960109
+  type: 'test'
+  ...
+# Subtest: Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+ok 17 - Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+  ---
+  duration_ms: 1.733634
+  type: 'test'
+  ...
+# Subtest: Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+ok 18 - Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+  ---
+  duration_ms: 1.069151
+  type: 'test'
+  ...
+# Subtest: All supported languages render conclusion and optional analysis toggle in PDF and Excel
+ok 19 - All supported languages render conclusion and optional analysis toggle in PDF and Excel
+  ---
+  duration_ms: 27.925673
+  type: 'test'
+  ...
+# Subtest: Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+ok 20 - Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+  ---
+  duration_ms: 68.072155
+  type: 'test'
+  ...
+# (node:1951) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+ok 21 - Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+  ---
+  duration_ms: 1120.992282
+  type: 'test'
+  ...
+# Subtest: Legacy consent stays unchanged; cancellation performs no writes
+ok 22 - Legacy consent stays unchanged; cancellation performs no writes
+  ---
+  duration_ms: 713.224114
+  type: 'test'
+  ...
+# Subtest: Failed HTTPS verification rolls back exact runtime and manifest
+ok 23 - Failed HTTPS verification rolls back exact runtime and manifest
+  ---
+  duration_ms: 699.750612
+  type: 'test'
+  ...
+# Subtest: Failed staging and wrong server identity fail without data change
+ok 24 - Failed staging and wrong server identity fail without data change
+  ---
+  duration_ms: 778.911116
+  type: 'test'
+  ...
+# Subtest: Concurrent config change during staging prevents activation
+ok 25 - Concurrent config change during staging prevents activation
+  ---
+  duration_ms: 698.558283
+  type: 'test'
+  ...
+# Subtest: Unknown server runtime, missing identity and plaintext FTP blocked
+ok 26 - Unknown server runtime, missing identity and plaintext FTP blocked
+  ---
+  duration_ms: 1307.285124
+  type: 'test'
+  ...
+# Subtest: Existing runtime with no configured report identity is not treated as a new install
+ok 27 - Existing runtime with no configured report identity is not treated as a new install
+  ---
+  duration_ms: 714.492368
+  type: 'test'
+  ...
+# Subtest: Absent private storage with existing runtime cannot initialize a replacement
+ok 28 - Absent private storage with existing runtime cannot initialize a replacement
+  ---
+  duration_ms: 642.481013
+  type: 'test'
+  ...
+# Subtest: Wrong local report key is rejected before transfer
+ok 29 - Wrong local report key is rejected before transfer
+  ---
+  duration_ms: 688.161131
+  type: 'test'
+  ...
+# Subtest: Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+ok 30 - Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+  ---
+  duration_ms: 790.302952
+  type: 'test'
+  ...
+# Subtest: Diagnostics identify exact unknown runtime files without uploads
+ok 31 - Diagnostics identify exact unknown runtime files without uploads
+  ---
+  duration_ms: 560.525012
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9225.660859

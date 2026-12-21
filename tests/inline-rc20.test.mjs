@@ -1,12 +1,14 @@
-import test from 'node:test';
+import nodeTest from 'node:test';
+import {nativeTest} from './helpers/native-test-renderer.mjs';
+const test=(name,fn)=>nodeTest(name,nativeTest(fn));
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {migrateProjectForDesigner} from '../designer/core/project-migrations.mjs';
 import {inlineTargets,templateFields} from '../designer/core/inline-editing.mjs';
 import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
 import {previewDocument} from '../designer/core/preview-server.mjs';
-import {renderDynamicSite} from '../designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs';
-const site=migrateProjectForDesigner(JSON.parse(await readFile(new URL('../designer/compat/website-seed.json',import.meta.url),'utf8')));
+import {renderDynamicSite} from '../designer/core/renderer-runtime.mjs';
+const site=migrateProjectForDesigner(JSON.parse(await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8')));
 const edit=(s,pageId,sectionId,locale,target,value)=>applyEditorCommand(s,{action:'inline:text',pageId,sectionId,locale,targetId:target.id,expected:target.value,value}).site;
 const pick=(s,p,l,section,fn)=>inlineTargets(s,p,l)[section].find(fn);
 test('Edit highlighted hero text without losing markup or other languages; safe literal input',()=>{

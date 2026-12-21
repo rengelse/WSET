@@ -1,0 +1,2 @@
+WSET v1.0.303 – UPDATE
+Kun over v1.0.302. Stopp WSET. Ta backup av programmappe og kundeprosjekter. Pakk ut UPDATE over programkatalogen, ikke prosjektmappen. Slett kun de tre programfilene oppført i DELETE-MANIFEST-v1.0.303.txt fra programkatalogen. Ikke slett historiske kundedata. Verifiser SHA-256-manifestet. FULL i ny programmappe anbefales. Ingen MAL-12, database- eller serverendring. Testkandidat, ikke produksjonsgodkjent. Se recovery/V303/acceptance-matrix.md.

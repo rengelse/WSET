@@ -1,0 +1,9 @@
+{"template":"property.mediterranean-premium","enabled":true,"module":"2.0.0","publicFiles":201,"privateFiles":99,"exportMatches":true,"publicationPlan":true}
+{"template":"property.mediterranean-premium","enabled":false,"module":null,"publicFiles":196,"privateFiles":19,"exportMatches":true,"publicationPlan":true}
+PASS: project settings → module resolution → actual offline two-ZIP generation → publication readiness, enabled and disabled, with stale export rejected.
+{"template":"property.nordic-modern","enabled":true,"module":"2.0.0","publicFiles":402,"privateFiles":99,"exportMatches":true,"publicationPlan":true}
+{"template":"property.nordic-modern","enabled":false,"module":null,"publicFiles":397,"privateFiles":19,"exportMatches":true,"publicationPlan":true}
+PASS: project settings → module resolution → actual offline two-ZIP generation → publication readiness, enabled and disabled, with stale export rejected.
+{"template":"property.interactive-property","enabled":true,"module":"2.0.0","publicFiles":406,"privateFiles":99,"exportMatches":true,"publicationPlan":true}
+{"template":"property.interactive-property","enabled":false,"module":null,"publicFiles":401,"privateFiles":19,"exportMatches":true,"publicationPlan":true}
+PASS: project settings → module resolution → actual offline two-ZIP generation → publication readiness, enabled and disabled, with stale export rejected.

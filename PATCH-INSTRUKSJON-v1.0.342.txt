@@ -1,0 +1,3 @@
+WSET v1.0.342 – Unified Property Editor & Resizable Detail Panel
+UPDATE requires v1.0.341. Close WSET, back up the source and project, extract with overwrite. No files removed.
+Run npm run dist for installer. No server upgrade or database migration required for this release. Existing own agent assignment requires Property Service v0.4.12; public MAL adaptation is still outstanding. See RELEASE-v1.0.342.md.

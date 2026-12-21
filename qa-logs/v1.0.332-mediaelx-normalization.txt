@@ -1,0 +1,23 @@
+PASS: two properties
+PASS: source identity and price 996629
+PASS: normalized type and source town 996629
+PASS: ordered image references 996629
+PASS: language preservation 996629
+PASS: private raw fields retained 996629
+PASS: existing public catalogue contract 996629
+PASS: public area and pool 996629
+PASS: no supplier URL or private fields 996629
+PASS: source identity and price 996630
+PASS: normalized type and source town 996630
+PASS: ordered image references 996630
+PASS: language preservation 996630
+PASS: private raw fields retained 996630
+PASS: existing public catalogue contract 996630
+PASS: public area and pool 996630
+PASS: no supplier URL or private fields 996630
+PASS: XML_CATEGORY
+PASS: XML_CATEGORY
+PASS: existing Kyero normalization
+PASS: provider isolation
+PASS: bounded retry classification / network protection
+PASS: interrupted fetch recovery boundaries

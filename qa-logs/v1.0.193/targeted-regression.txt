@@ -1,0 +1,497 @@
+TAP version 13
+# Subtest: Contact-only preflight: demo unchanged, missing PHPMailer blocked, bundled dependency accepted
+ok 1 - Contact-only preflight: demo unchanged, missing PHPMailer blocked, bundled dependency accepted
+  ---
+  duration_ms: 56.493206
+  type: 'test'
+  ...
+# Subtest: Contact archives: active dependencies present, no secret file in either ZIP; demo unchanged
+ok 2 - Contact archives: active dependencies present, no secret file in either ZIP; demo unchanged
+  ---
+  duration_ms: 0.866748
+  type: 'test'
+  ...
+# Subtest: Published endpoint GET is not SMTP verification; POST is actual one-shot test and returns reference
+ok 3 - Published endpoint GET is not SMTP verification; POST is actual one-shot test and returns reference
+  ---
+  duration_ms: 35.903702
+  type: 'test'
+  ...
+# Subtest: Live failures are never reported as sent; response bounds, redirect/network errors and invalid origin
+ok 4 - Live failures are never reported as sent; response bounds, redirect/network errors and invalid origin
+  ---
+  duration_ms: 4.128321
+  type: 'test'
+  ...
+# Subtest: Verification persistence is project/origin/settings scoped and cleared after credential changes
+ok 5 - Verification persistence is project/origin/settings scoped and cleared after credential changes
+  ---
+  duration_ms: 47.825722
+  type: 'test'
+  ...
+# Subtest: FTPS contact upload requests private permissions, ordinary upload unchanged; reject plain FTP
+ok 6 - FTPS contact upload requests private permissions, ordinary upload unchanged; reject plain FTP
+  ---
+  duration_ms: 0.978503
+  type: 'test'
+  ...
+# Subtest: compatible signed backend changes only
+ok 7 - compatible signed backend changes only
+  ---
+  duration_ms: 12.888325
+  type: 'test'
+  ...
+# Subtest: verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+ok 8 - verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+  ---
+  duration_ms: 550.64609
+  type: 'test'
+  ...
+# Subtest: missing approved runtime file repaired; modified file never overwritten
+ok 9 - missing approved runtime file repaired; modified file never overwritten
+  ---
+  duration_ms: 144.098824
+  type: 'test'
+  ...
+# Subtest: cancel before upload
+ok 10 - cancel before upload
+  ---
+  duration_ms: 35.977031
+  type: 'test'
+  ...
+# Subtest: wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+ok 11 - wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+  ---
+  duration_ms: 27.007426
+  type: 'test'
+  ...
+# Subtest: activation failure rolls back prior files and manifest
+ok 12 - activation failure rolls back prior files and manifest
+  ---
+  duration_ms: 108.832085
+  type: 'test'
+  ...
+# Subtest: corrupt upload rejected before activation
+ok 13 - corrupt upload rejected before activation
+  ---
+  duration_ms: 31.079544
+  type: 'test'
+  ...
+# Subtest: symlink rejected
+ok 14 - symlink rejected
+  ---
+  duration_ms: 30.790267
+  type: 'test'
+  ...
+# Subtest: server changed during confirmation rejected before activation
+ok 15 - server changed during confirmation rejected before activation
+  ---
+  duration_ms: 50.027018
+  type: 'test'
+  ...
+# Subtest: real signed library resolution, approval, project binding and catalogue flag
+ok 16 - real signed library resolution, approval, project binding and catalogue flag
+  ---
+  duration_ms: 242.969879
+  type: 'test'
+  ...
+# Subtest: Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+ok 17 - Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+  ---
+  duration_ms: 1674.266402
+  type: 'test'
+  ...
+# Subtest: Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+ok 18 - Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair # SKIP
+  ---
+  duration_ms: 0.109491
+  type: 'test'
+  ...
+# Subtest: server manager uses verified active SFTP profile, configured account/webroot and shared lock
+ok 19 - server manager uses verified active SFTP profile, configured account/webroot and shared lock
+  ---
+  duration_ms: 85.083198
+  type: 'test'
+  ...
+# Subtest: v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+ok 20 - v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+  ---
+  duration_ms: 338.960822
+  type: 'test'
+  ...
+# Subtest: v191: public resource collision and tampered security manifest block update
+ok 21 - v191: public resource collision and tampered security manifest block update
+  ---
+  duration_ms: 94.12281
+  type: 'test'
+  ...
+# Subtest: v191: fresh self-contained server module installation, including new directories, without HTML changes
+ok 22 - v191: fresh self-contained server module installation, including new directories, without HTML changes
+  ---
+  duration_ms: 99.045137
+  type: 'test'
+  ...
+# Subtest: v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+ok 23 - v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+  ---
+  duration_ms: 76.223237
+  type: 'test'
+  ...
+# Subtest: v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+ok 24 - v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+  ---
+  duration_ms: 645.619956
+  type: 'test'
+  ...
+# Subtest: v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+ok 25 - v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+  ---
+  duration_ms: 283.517072
+  type: 'test'
+  ...
+# Subtest: v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+ok 26 - v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+  ---
+  duration_ms: 12.358963
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+ok 27 - v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+  ---
+  duration_ms: 822.381135
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account ""
+ok 28 - v193: ordinary publication -> AI verify and repair, login home with profile account ""
+  ---
+  duration_ms: 754.525241
+  type: 'test'
+  ...
+# Subtest: v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+ok 29 - v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+  ---
+  duration_ms: 5.672459
+  type: 'test'
+  ...
+# Subtest: v193: missing ownership names exact canonical account and refuses any transfer
+ok 30 - v193: missing ownership names exact canonical account and refuses any transfer
+  ---
+  duration_ms: 5.846345
+  type: 'test'
+  ...
+# Subtest: signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+ok 31 - signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+  ---
+  duration_ms: 16.923218
+  type: 'test'
+  ...
+# Subtest: encrypted key never enters generated files, project, response or result; signed deployment executes once
+ok 32 - encrypted key never enters generated files, project, response or result; signed deployment executes once
+  ---
+  duration_ms: 495.750608
+  type: 'test'
+  ...
+# Subtest: target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+ok 33 - target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+  ---
+  duration_ms: 193.669019
+  type: 'test'
+  ...
+# Subtest: wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+ok 34 - wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+  ---
+  duration_ms: 117.648398
+  type: 'test'
+  ...
+# Subtest: transport failure is sanitized and never retried
+ok 35 - transport failure is sanitized and never retried
+  ---
+  duration_ms: 105.413524
+  type: 'test'
+  ...
+# Subtest: real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+ok 36 - real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+  ---
+  duration_ms: 194.027743
+  type: 'test'
+  ...
+# Subtest: unsupported profile, unsafe account path and invalid HTTPS origin rejected
+ok 37 - unsupported profile, unsafe account path and invalid HTTPS origin rejected
+  ---
+  duration_ms: 0.997021
+  type: 'test'
+  ...
+# Subtest: post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+ok 38 - post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+  ---
+  duration_ms: 4.564033
+  type: 'test'
+  ...
+# Subtest: committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+ok 39 - committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+  ---
+  duration_ms: 137.977303
+  type: 'test'
+  ...
+# Subtest: automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+ok 40 - automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+  ---
+  duration_ms: 212.374786
+  type: 'test'
+  ...
+# Subtest: Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+ok 41 - Descriptor validation: canonical only, no arbitrary commands or unapproved headers
+  ---
+  duration_ms: 21.413845
+  type: 'test'
+  ...
+# Subtest: Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade
+ok 42 - Signed future policy: install, verify, preserve exact bytes, rollback and reject downgrade
+  ---
+  duration_ms: 1024.769349
+  type: 'test'
+  ...
+# Subtest: Missing declared header rolls back policy installation and leaves existing website intact
+ok 43 - Missing declared header rolls back policy installation and leaves existing website intact
+  ---
+  duration_ms: 362.32301
+  type: 'test'
+  ...
+# Subtest: Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original
+not ok 44 - Legacy v1 policy remains installed until explicit approved upgrade; rollback restores original
+  ---
+  duration_ms: 319.245048
+  type: 'test'
+  location: '/tmp/w193/tests/security-policy-publication-v1.0.175.test.mjs:48:1'
+  failureType: 'testCodeFailure'
+  error: 'Website Security: lokal godkjenning av installert policy mangler. Installer godkjent signert policy på nytt eller gjenopprett lokalt modulbibliotek.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    assertApprovedSecurityPolicy (file:///tmp/w193/designer/core/security-publication.mjs:92:261)
+    async securityServerPlan (file:///tmp/w193/designer/core/security-server-provision.mjs:72:102)
+    async file:///tmp/w193/designer/core/server-manager.mjs:187:128
+    async lock (file:///tmp/w193/designer/core/server-manager.mjs:72:53)
+    async TestContext.<anonymous> (file:///tmp/w193/tests/security-policy-publication-v1.0.175.test.mjs:49:58)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Signed descriptor bytes cannot be edited without invalidating signature
+ok 45 - Signed descriptor bytes cannot be edited without invalidating signature
+  ---
+  duration_ms: 175.666457
+  type: 'test'
+  ...
+# Subtest: Missing local approval prevents preserving untrusted remote extended policy
+ok 46 - Missing local approval prevents preserving untrusted remote extended policy
+  ---
+  duration_ms: 244.530172
+  type: 'test'
+  ...
+# Subtest: Post-publication missing headers are reported separately; committed content is not rolled back
+ok 47 - Post-publication missing headers are reported separately; committed content is not rolled back
+  ---
+  duration_ms: 364.965583
+  type: 'test'
+  ...
+# Subtest: Real local Apache: extended policy headers and rollback preserve static website
+ok 48 - Real local Apache: extended policy headers and rollback preserve static website # SKIP
+  ---
+  duration_ms: 0.185724
+  type: 'test'
+  ...
+# Subtest: Project binding overrides outdated or missing domain and never retains a stale domain
+ok 49 - Project binding overrides outdated or missing domain and never retains a stale domain
+  ---
+  duration_ms: 3.457782
+  type: 'test'
+  ...
+# Subtest: Contract rejects unsupported binding, invalid switch, crawler agent injection, duplicate crawler groups, unsupported metadata
+ok 50 - Contract rejects unsupported binding, invalid switch, crawler agent injection, duplicate crawler groups, unsupported metadata
+  ---
+  duration_ms: 1.177127
+  type: 'test'
+  ...
+# Subtest: Static metadata is escaped, body unchanged, canonical absolute, OG image local, duplicate description per locale and exclusion handled
+ok 51 - Static metadata is escaped, body unchanged, canonical absolute, OG image local, duplicate description per locale and exclusion handled
+  ---
+  duration_ms: 7.263497
+  type: 'test'
+  ...
+# Subtest: Existing explicit crawler blocks preserved; deny selected groups, no wildcard blocking; preserve does nothing
+ok 52 - Existing explicit crawler blocks preserved; deny selected groups, no wildcard blocking; preserve does nothing
+  ---
+  duration_ms: 3.949187
+  type: 'test'
+  ...
+# Subtest: Existing explicit OG and JSON-LD are preserved, not duplicated
+ok 53 - Existing explicit OG and JSON-LD are preserved, not duplicated
+  ---
+  duration_ms: 1.280779
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 54 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 1.84367
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 55 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 18.10459
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 56 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 68.660995
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 57 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 31.114485
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 58 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 117.406177
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 59 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 11.69294
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 60 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 1.751634
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 61 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.464195
+  type: 'test'
+  ...
+# Subtest: v49 SFTP native lstat distinguishes missing paths from denied permissions; never lists parent
+ok 62 - v49 SFTP native lstat distinguishes missing paths from denied permissions; never lists parent
+  ---
+  duration_ms: 0.897855
+  type: 'test'
+  ...
+# Subtest: v1.0.107 session history: actual user sessions, multiple jobs, zero transfers and scope isolation
+ok 63 - v1.0.107 session history: actual user sessions, multiple jobs, zero transfers and scope isolation
+  ---
+  duration_ms: 31.673355
+  type: 'test'
+  ...
+# Subtest: v1.0.107 unclean termination is unknown, old transfers are not assigned fabricated session IDs
+ok 64 - v1.0.107 unclean termination is unknown, old transfers are not assigned fabricated session IDs
+  ---
+  duration_ms: 6.144065
+  type: 'test'
+  ...
+# Subtest: v1.0.107 cancellation retains session association after disconnect
+ok 65 - v1.0.107 cancellation retains session association after disconnect
+  ---
+  duration_ms: 6.815835
+  type: 'test'
+  ...
+# Subtest: v1.0.182 default directory and independent SMTP target persist per profile; old profiles and secrets preserved
+ok 66 - v1.0.182 default directory and independent SMTP target persist per profile; old profiles and secrets preserved
+  ---
+  duration_ms: 12.720127
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 67 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 407.931138
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 68 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 43.50811
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 69 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 134.662025
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 70 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 33.600354
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 71 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 108.827149
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 72 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 391.606183
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 73 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 470.371956
+  type: 'test'
+  ...
+# Subtest: v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+ok 74 - v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+  ---
+  duration_ms: 284.518215
+  type: 'test'
+  ...
+# Subtest: v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+ok 75 - v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+  ---
+  duration_ms: 235.103634
+  type: 'test'
+  ...
+# Subtest: v1.0.107 managed publication files retain the actual connection session ID
+ok 76 - v1.0.107 managed publication files retain the actual connection session ID
+  ---
+  duration_ms: 154.402326
+  type: 'test'
+  ...
+# Subtest: v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+ok 77 - v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+  ---
+  duration_ms: 221.730042
+  type: 'test'
+  ...
+# Subtest: v1.0.178 managed SMTP never replaces existing unowned configuration
+ok 78 - v1.0.178 managed SMTP never replaces existing unowned configuration
+  ---
+  duration_ms: 9.931873
+  type: 'test'
+  ...
+# WSET: automatisk modulhandling ikke fullført; kontroller modulstatus.
+# Subtest: v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+ok 79 - v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+  ---
+  duration_ms: 212.271559
+  type: 'test'
+  ...
+1..79
+# tests 79
+# suites 0
+# pass 76
+# fail 1
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 6636.99092

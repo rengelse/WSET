@@ -1,0 +1,209 @@
+TAP version 13
+# Subtest: F01/F02: semantic attributes, genuine whitespace, navigation and duplicate assets
+ok 1 - F01/F02: semantic attributes, genuine whitespace, navigation and duplicate assets
+  ---
+  duration_ms: 10.787083
+  type: 'test'
+  ...
+# Subtest: F16/F17/F18: active assets not comments, deduplicated reordered attributes, PHP heredoc
+ok 2 - F16/F17/F18: active assets not comments, deduplicated reordered attributes, PHP heredoc
+  ---
+  duration_ms: 1.074083
+  type: 'test'
+  ...
+# Subtest: F03: property-search, analytics and module assets are versioned without altering bytes
+ok 3 - F03: property-search, analytics and module assets are versioned without altering bytes
+  ---
+  duration_ms: 1.939627
+  type: 'test'
+  ...
+# Subtest: F11: protected asset mapping permits renamed assets, rejects omission and missing bytes
+ok 4 - F11: protected asset mapping permits renamed assets, rejects omission and missing bytes
+  ---
+  duration_ms: 0.750957
+  type: 'test'
+  ...
+# Subtest: F04/F10: flags and inconsistent version metadata rejected
+ok 5 - F04/F10: flags and inconsistent version metadata rejected
+  ---
+  duration_ms: 0.884971
+  type: 'test'
+  ...
+# Subtest: F09/F13: furniture publication history and portable backup names
+ok 6 - F09/F13: furniture publication history and portable backup names
+  ---
+  duration_ms: 3.09206
+  type: 'test'
+  ...
+# Subtest: F14/F15: stale register and oversized save rejected without replacing current file
+ok 7 - F14/F15: stale register and oversized save rejected without replacing current file
+  ---
+  duration_ms: 232.501539
+  type: 'test'
+  ...
+# Subtest: F19: report store rejects symlink before write
+ok 8 - F19: report store rejects symlink before write
+  ---
+  duration_ms: 11.714393
+  type: 'test'
+  ...
+# Subtest: R02: newer failed security verification cannot be overwritten by older success
+ok 9 - R02: newer failed security verification cannot be overwritten by older success
+  ---
+  duration_ms: 22.621701
+  type: 'test'
+  ...
+# Preview: Malen mangler eksplisitt WSET-malkontrakt. Ingen eldre standardmal benyttes.
+# Subtest: F08: static image does not require a renderer; pages still fail closed
+ok 10 - F08: static image does not require a renderer; pages still fail closed
+  ---
+  duration_ms: 38.897002
+  type: 'test'
+  ...
+# Subtest: Actual audited MAL-12 protected package passes without allowing missing references
+ok 11 - Actual audited MAL-12 protected package passes without allowing missing references
+  ---
+  duration_ms: 464.267301
+  type: 'test'
+  ...
+# Subtest: F07: rental planner maps six validated demo listings to private paths, manifest last
+ok 12 - F07: rental planner maps six validated demo listings to private paths, manifest last
+  ---
+  duration_ms: 87.275446
+  type: 'test'
+  ...
+# Subtest: P0: two competing saves allow exactly one commit and reject stale retry; backup is original bytes
+ok 13 - P0: two competing saves allow exactly one commit and reject stale retry; backup is original bytes
+  ---
+  duration_ms: 1019.836686
+  type: 'test'
+  ...
+# Subtest: P0: captured site is immutable across async saves, snapshot represents committed bytes
+ok 14 - P0: captured site is immutable across async saves, snapshot represents committed bytes
+  ---
+  duration_ms: 461.628362
+  type: 'test'
+  ...
+# Subtest: P0: filesystem write lock rejects an independent process; stale locks are not silently removed
+ok 15 - P0: filesystem write lock rejects an independent process; stale locks are not silently removed
+  ---
+  duration_ms: 645.845183
+  type: 'test'
+  ...
+# Subtest: P0: external revision change during staging aborts commit and rolls back generated feed and images
+ok 16 - P0: external revision change during staging aborts commit and rolls back generated feed and images
+  ---
+  duration_ms: 368.34201
+  type: 'test'
+  ...
+# Subtest: Managed feed rollback restores previous XML and removes only images created by this transaction
+ok 17 - Managed feed rollback restores previous XML and removes only images created by this transaction
+  ---
+  duration_ms: 307.981402
+  type: 'test'
+  ...
+# Subtest: Copy rejects links, stages invisibly, preserves empty destination and source; good copy independent
+ok 18 - Copy rejects links, stages invisibly, preserves empty destination and source; good copy independent
+  ---
+  duration_ms: 964.612183
+  type: 'test'
+  ...
+# Subtest: Copy refuses destination junction and stale source revision
+ok 19 - Copy refuses destination junction and stale source revision
+  ---
+  duration_ms: 466.647272
+  type: 'test'
+  ...
+# Subtest: Preview refuses linked files, linked directories and runtime script aliases, keeps legitimate routes and CSP
+ok 20 - Preview refuses linked files, linked directories and runtime script aliases, keeps legitimate routes and CSP
+  ---
+  duration_ms: 399.994561
+  type: 'test'
+  ...
+# Subtest: Linked media directory cannot receive imported video or photo
+ok 21 - Linked media directory cannot receive imported video or photo
+  ---
+  duration_ms: 374.2463
+  type: 'test'
+  ...
+# Subtest: Operation gate blocks project transitions and conflicting writes while import/save is in progress and releases on errors
+ok 22 - Operation gate blocks project transitions and conflicting writes while import/save is in progress and releases on errors
+  ---
+  duration_ms: 0.882503
+  type: 'test'
+  ...
+# Subtest: Project session guard strips transport metadata and rejects an old session even after reopening the same project
+ok 23 - Project session guard strips transport metadata and rejects an old session even after reopening the same project
+  ---
+  duration_ms: 0.496273
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: save, stale revision protection and independent validated copy
+ok 24 - Actual TEMPLATE: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.052078
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: save, stale revision protection and independent validated copy
+ok 25 - Actual NORDIC: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.029488
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: save, stale revision protection and independent validated copy
+ok 26 - Actual EXCLUSIVE: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.020905
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: save, stale revision protection and independent validated copy
+ok 27 - Actual PROFESSIONAL: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.018832
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: save, stale revision protection and independent validated copy
+ok 28 - Actual COASTAL: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.019362
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: save, stale revision protection and independent validated copy
+ok 29 - Actual DYNAMIC: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.020079
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: save, stale revision protection and independent validated copy
+ok 30 - Actual EXPLORER: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.017962
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: save, stale revision protection and independent validated copy
+ok 31 - Actual CINEMATIC: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.018261
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: save, stale revision protection and independent validated copy
+ok 32 - Actual INTERACTIVE: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.019518
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: save, stale revision protection and independent validated copy
+ok 33 - Actual EDITORIAL: save, stale revision protection and independent validated copy # SKIP
+  ---
+  duration_ms: 0.017923
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 10
+# todo 0
+# duration_ms 5230.988428

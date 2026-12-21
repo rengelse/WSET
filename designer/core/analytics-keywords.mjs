@@ -1,0 +1,6 @@
+/** Keyword text is untrusted data, not executable instructions. Preserve original spelling. */
+export const keywordSeriesIds=Object.freeze(['search_keyword','search_keyword_empty','search_keyword_results']);
+export function validKeyword(value){return typeof value==='string'&&Buffer.byteLength(value)<=100&&value.length>0&&!/[\p{C}\p{Zl}\p{Zp}<>]/u.test(value)&&value.replace(/^\p{Zs}+|\p{Zs}+$/gu,'')===value;}
+// Previously stored personal data must remain deletable; do not apply the ingestion privacy filter here.
+export function assertKeyword(value){if(!validKeyword(value))throw Error('Ugyldig søkefrase.');return value;}
+export function removeKeyword(report,value){let changed=false;for(const id of keywordSeriesIds){const entry=report?.series?.[id];if(!entry||!Array.isArray(entry.rows))continue;const rows=entry.rows.filter(r=>r.value!==value);if(rows.length===entry.rows.length)continue;entry.rows=rows;entry.samples=rows.reduce((n,r)=>n+r.count,0);changed=true;}if(changed){const k=report.series.search_keyword;const state=k.samples>0?'partial':'unavailable';for(const id of keywordSeriesIds){const e=report.series[id];e.state=state;if(state==='unavailable'){e.rows=[];e.samples=null;}}}return changed;}

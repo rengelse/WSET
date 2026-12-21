@@ -1,0 +1,2 @@
+WSET v1.0.323 – Unified Content Management
+UPDATE krever v1.0.322. Lukk WSET; sikkerhetskopier prosjekt, kildekode og server. Pakk ut med overskriving i eksisterende kildekodemappe. Ingen filer skal slettes. Kildekode, ikke Windows-installasjonsprogram. Kontroller/oppgrader Furniture og Rental Service til 1.2.0 i Server Manager. Se RELEASE-v1.0.323.md. Ingen serverendring ved utpakking.

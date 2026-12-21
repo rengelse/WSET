@@ -1,0 +1,3 @@
+WSET v1.0.336 – UI Improvement & Rental/Furniture Register Consolidation
+UPDATE requires WSET v1.0.335. Close WSET, take backup, extract with overwrite. No files removed.
+Client UI only. No server or database changes. See RELEASE-v1.0.336.md.

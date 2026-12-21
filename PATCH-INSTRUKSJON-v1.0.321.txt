@@ -1,0 +1,2 @@
+WSET v1.0.321 – Furniture Database Integration
+UPDATE krever v1.0.320. Lukk WSET og sikkerhetskopier kildekode, prosjekt og server før installasjon. Pakk ut med overskriving i eksisterende kildekodemappe. Ingen filer skal slettes. Kildekode, ikke Windows-installasjonsprogram. Se RELEASE-v1.0.321.md for installasjon/oppgradering av Furniture Service 1.1.0 og verifisering. Ingen serverendring ved utpakking.

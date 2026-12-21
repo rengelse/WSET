@@ -1,0 +1,2 @@
+/* Domain-specific indicators; shared register design in style.css. */
+.cr-error{color:#b42318}.cr-status{display:inline-block;background:#eef1f6;border-radius:5px;padding:3px 6px;white-space:nowrap}.cr-status.cr-published{background:#e4f4e8;color:#225f35}.cr-status.cr-pending{background:#fff1d9;color:#a9630c}

@@ -1,0 +1,10 @@
+WSET v1.0.175 – Universal Security Policy & Publication Verification
+
+1. Lukk WSET. Behold v1.0.174 som tilbakeføringsgrunnlag.
+2. Pakk ut FULL-SOURCE til en separat kildekodemappe og bygg/installer på samme måte som v1.0.174.
+3. Behold eksisterende Projects, Templates, Modules, Backups, Settings, workspace og serverfiler. Ingen migrering eller ny aktivering av mal/moduler er nødvendig.
+4. Behold eksisterende Website Security v1.7.0 og serverbeskyttelse. Ikke installer/reparer policy bare fordi WSET er oppdatert.
+5. Kontroller samme prosjekt, preview og generer/publiser ved ordinær bruk. Under Website Security vises lokal kontroll, serverstatus og modulens live-kontroll separat.
+6. Nye headere er ikke installert i denne versjonen. De kommer fra en senere, eksplisitt godkjent og signert sikkerhetsmodul med server-policy.json. Test først i et testmiljø. Behold Modules/.security-policy-approvals/ ved backup dersom en ny policy er installert.
+
+Kildekodeleveranse, ikke ferdig EXE. Les RELEASE-v1.0.175.md og QA-loggene før bruk.

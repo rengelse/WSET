@@ -1,0 +1,445 @@
+TAP version 13
+# Subtest: MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+ok 1 - MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+  ---
+  duration_ms: 40.186125
+  type: 'test'
+  ...
+# Subtest: HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+ok 2 - HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+  ---
+  duration_ms: 0.775286
+  type: 'test'
+  ...
+# Subtest: Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+ok 3 - Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+  ---
+  duration_ms: 90.607484
+  type: 'test'
+  ...
+# Subtest: Shared media catalog: imported and template video, usage, hide and undo without deleting files
+ok 4 - Shared media catalog: imported and template video, usage, hide and undo without deleting files
+  ---
+  duration_ms: 86.659528
+  type: 'test'
+  ...
+# Subtest: Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+ok 5 - Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+  ---
+  duration_ms: 39.735178
+  type: 'test'
+  ...
+# Subtest: Native Sharp: real pixel crops remain different and undo-safe
+ok 6 - Native Sharp: real pixel crops remain different and undo-safe # SKIP Sharp is not installed in this test environment
+  ---
+  duration_ms: 1.219343
+  type: 'test'
+  ...
+# Subtest: Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+ok 7 - Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+  ---
+  duration_ms: 11.088531
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 8 - Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.081681
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 9 - Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.138264
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 10 - Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.145385
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 11 - Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.041111
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 12 - Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.028412
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 13 - Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.063884
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 14 - Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.028382
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 15 - Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.058706
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 16 - Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.025658
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 17 - Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported # SKIP
+  ---
+  duration_ms: 0.020451
+  type: 'test'
+  ...
+# Subtest: Default progress, applicable checkpoints, approval and stale validation
+ok 18 - Default progress, applicable checkpoints, approval and stale validation
+  ---
+  duration_ms: 2.883354
+  type: 'test'
+  ...
+# Subtest: Invalid fields rejected; approval date changes only on approval transition
+ok 19 - Invalid fields rejected; approval date changes only on approval transition
+  ---
+  duration_ms: 0.64236
+  type: 'test'
+  ...
+# Subtest: Local project lifecycle survives registry rebuild; metadata updates do not erase history
+ok 20 - Local project lifecycle survives registry rebuild; metadata updates do not erase history
+  ---
+  duration_ms: 107.884
+  type: 'test'
+  ...
+# Subtest: Export, property transfer and failed website transfer are not successful website publication
+ok 21 - Export, property transfer and failed website transfer are not successful website publication
+  ---
+  duration_ms: 44.070588
+  type: 'test'
+  ...
+# Subtest: Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+ok 22 - Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+  ---
+  duration_ms: 0.589351
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP
+ok 23 - Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP # SKIP
+  ---
+  duration_ms: 0.098916
+  type: 'test'
+  ...
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+ok 24 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 189.171159
+  type: 'test'
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+ok 25 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 220.259386
+  type: 'test'
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+ok 26 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 304.954364
+  type: 'test'
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+ok 27 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 11.768902
+  type: 'test'
+  ...
+# Subtest: Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+ok 28 - Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+  ---
+  duration_ms: 49.298494
+  type: 'test'
+  ...
+# Subtest: Duplicate native ID is not auto-reassigned; missing registered website file is reported
+ok 29 - Duplicate native ID is not auto-reassigned; missing registered website file is reported
+  ---
+  duration_ms: 74.235507
+  type: 'test'
+  ...
+# Subtest: Registered original opens even with alphabetically earlier manual copy; copy and deletion remain blocked
+ok 30 - Registered original opens even with alphabetically earlier manual copy; copy and deletion remain blocked
+  ---
+  duration_ms: 164.805671
+  type: 'test'
+  ...
+# Subtest: No registry plus conflicting identity does not silently select an arbitrary project; moving copy resolves it
+ok 31 - No registry plus conflicting identity does not silently select an arbitrary project; moving copy resolves it
+  ---
+  duration_ms: 79.326906
+  type: 'test'
+  ...
+# Subtest: Signed audit-only runtime relocates only known metadata, preserves exact bytes, excludes both private metadata files from transfer
+ok 32 - Signed audit-only runtime relocates only known metadata, preserves exact bytes, excludes both private metadata files from transfer
+  ---
+  duration_ms: 1632.028899
+  type: 'test'
+  ...
+# Subtest: Referenced or unknown structure metadata is not silently removed {"referenced":true}
+ok 33 - Referenced or unknown structure metadata is not silently removed {"referenced":true}
+  ---
+  duration_ms: 1553.523605
+  type: 'test'
+  ...
+# Subtest: Referenced or unknown structure metadata is not silently removed {"invalid":true}
+ok 34 - Referenced or unknown structure metadata is not silently removed {"invalid":true}
+  ---
+  duration_ms: 1278.011328
+  type: 'test'
+  ...
+# Subtest: Conflicting private metadata fails closed
+ok 35 - Conflicting private metadata fails closed
+  ---
+  duration_ms: 1141.71476
+  type: 'test'
+  ...
+# Subtest: Transient EPERM/EBUSY on the exact project rename retries after preview drain; actual directories move and history survives
+ok 36 - Transient EPERM/EBUSY on the exact project rename retries after preview drain; actual directories move and history survives
+  ---
+  duration_ms: 114.83298
+  type: 'test'
+  ...
+# Subtest: Persistent EPERM on first move leaves source intact and removes only inactive stage
+ok 37 - Persistent EPERM on first move leaves source intact and removes only inactive stage
+  ---
+  duration_ms: 48.43684
+  type: 'test'
+  ...
+# Subtest: Candidate rename failure rolls back the complete original, including existing Publish
+ok 38 - Candidate rename failure rolls back the complete original, including existing Publish
+  ---
+  duration_ms: 39.291748
+  type: 'test'
+  ...
+# Subtest: Failed rollback retains journal and both trees; restart restores original with retry
+ok 39 - Failed rollback retains journal and both trees; restart restores original with retry
+  ---
+  duration_ms: 63.0008
+  type: 'test'
+  ...
+# Subtest: Crash after candidate rename: committed tree is recognized, original retained
+ok 40 - Crash after candidate rename: committed tree is recognized, original retained
+  ---
+  duration_ms: 54.331991
+  type: 'test'
+  ...
+# Subtest: Ambiguous new root during rollback never overwritten; journal and original remain
+ok 41 - Ambiguous new root during rollback never overwritten; journal and original remain
+  ---
+  duration_ms: 50.540567
+  type: 'test'
+  ...
+# Subtest: Drain failure and changed source after pause do not reach any rename
+ok 42 - Drain failure and changed source after pause do not reach any rename
+  ---
+  duration_ms: 37.299112
+  type: 'test'
+  ...
+# Subtest: Changed source during preview suspension invalidates the candidate before journal or rename
+ok 43 - Changed source during preview suspension invalidates the candidate before journal or rename
+  ---
+  duration_ms: 22.809071
+  type: 'test'
+  ...
+# Subtest: EXDEV is not retried or silently replaced by copy/delete
+ok 44 - EXDEV is not retried or silently replaced by copy/delete
+  ---
+  duration_ms: 38.311403
+  type: 'test'
+  ...
+# Subtest: Rename never replaces an existing directory
+ok 45 - Rename never replaces an existing directory
+  ---
+  duration_ms: 15.592956
+  type: 'test'
+  ...
+# Subtest: Recovery refuses changed original without deleting journal
+ok 46 - Recovery refuses changed original without deleting journal
+  ---
+  duration_ms: 42.066446
+  type: 'test'
+  ...
+# Subtest: Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+ok 47 - Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+  ---
+  duration_ms: 48.827648
+  type: 'test'
+  ...
+# Subtest: Preview drain timeout fails closed, and can be resumed/retried
+ok 48 - Preview drain timeout fails closed, and can be resumed/retried
+  ---
+  duration_ms: 64.236793
+  type: 'test'
+  ...
+# Subtest: Actual preview with active video stream is suspended, then serves old origin again
+ok 49 - Actual preview with active video stream is suspended, then serves old origin again
+  ---
+  duration_ms: 199.470894
+  type: 'test'
+  ...
+# Subtest: Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+ok 50 - Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+  ---
+  duration_ms: 4.221651
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+ok 51 - Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+  ---
+  duration_ms: 4894.450941
+  type: 'test'
+  ...
+# Subtest: Candidate edited during preview drain is rejected, not treated as validated
+ok 52 - Candidate edited during preview drain is rejected, not treated as validated
+  ---
+  duration_ms: 23.955696
+  type: 'test'
+  ...
+# Subtest: History changed during first rename is preserved by rollback instead of activating stale candidate
+ok 53 - History changed during first rename is preserved by rollback instead of activating stale candidate
+  ---
+  duration_ms: 45.354441
+  type: 'test'
+  ...
+# Subtest: Native Windows: child process holds project working directory; retry after process releases it
+ok 54 - Native Windows: child process holds project working directory; retry after process releases it # SKIP
+  ---
+  duration_ms: 0.430837
+  type: 'test'
+  ...
+# file:///tmp/w171/tests/template-gallery-rc49.test.mjs:9
+# import {legacyTemplateDescriptor} from '../designer/core/template-contract.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/template-contract.mjs' does not provide an export named 'legacyTemplateDescriptor'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/template-gallery-rc49.test.mjs
+not ok 6 - tests/template-gallery-rc49.test.mjs
+  ---
+  duration_ms: 282.696653
+  type: 'test'
+  location: '/tmp/w171/tests/template-gallery-rc49.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Actual isolated file copy counts and stages; original and history preserved
+ok 56 - Actual isolated file copy counts and stages; original and history preserved
+  ---
+  duration_ms: 132.152695
+  type: 'test'
+  ...
+# Subtest: Build failure never emits activation or changes active project
+ok 57 - Build failure never emits activation or changes active project
+  ---
+  duration_ms: 33.028957
+  type: 'test'
+  ...
+# Subtest: Stale candidate does not advance past inspection
+ok 58 - Stale candidate does not advance past inspection
+  ---
+  duration_ms: 27.138492
+  type: 'test'
+  ...
+# Subtest: No approval no mutation or progress
+ok 59 - No approval no mutation or progress
+  ---
+  duration_ms: 20.178537
+  type: 'test'
+  ...
+# Subtest: Actual signed Analytics 1.5.5 stays trusted throughout both template IPC operations and dry publication with MAL-12 .61 adapters
+ok 60 - Actual signed Analytics 1.5.5 stays trusted throughout both template IPC operations and dry publication with MAL-12 .61 adapters
+  ---
+  duration_ms: 1215.949353
+  type: 'test'
+  ...
+# Subtest: Revoked module approval fails at inspection before copying, npm/build or activation; original unchanged
+ok 61 - Revoked module approval fails at inspection before copying, npm/build or activation; original unchanged
+  ---
+  duration_ms: 476.080792
+  type: 'test'
+  ...
+# Subtest: Main verifies modules during prepare and re-resolves before dependency install; trust is not bypassed
+ok 62 - Main verifies modules during prepare and re-resolves before dependency install; trust is not bypassed
+  ---
+  duration_ms: 0.360953
+  type: 'test'
+  ...
+# Subtest: Known core project fields are preserved; unknown fields still require review
+ok 63 - Known core project fields are preserved; unknown fields still require review
+  ---
+  duration_ms: 0.491967
+  type: 'test'
+  ...
+# file:///tmp/w171/tests/template-runtime-v1.0.137.test.mjs:8
+# import {prepareTemplateSwitch,commitTemplateSwitch,restoreMissingTemplateRuntime,isTemplateApiRuntime,inventory} from '../designer/core/template-switching.mjs';
+#                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/template-switching.mjs' does not provide an export named 'restoreMissingTemplateRuntime'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/template-runtime-v1.0.137.test.mjs
+not ok 9 - tests/template-runtime-v1.0.137.test.mjs
+  ---
+  duration_ms: 161.355911
+  type: 'test'
+  location: '/tmp/w171/tests/template-runtime-v1.0.137.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# file:///tmp/w171/tests/template-switching-rc52.test.mjs:12
+# import {legacyRenderer} from '../designer/core/renderer-runtime.mjs';
+#         ^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/renderer-runtime.mjs' does not provide an export named 'legacyRenderer'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/template-switching-rc52.test.mjs
+not ok 10 - tests/template-switching-rc52.test.mjs
+  ---
+  duration_ms: 105.402652
+  type: 'test'
+  location: '/tmp/w171/tests/template-switching-rc52.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..65
+# tests 65
+# suites 0
+# pass 49
+# fail 3
+# cancelled 0
+# skipped 13
+# todo 0
+# duration_ms 6564.568977

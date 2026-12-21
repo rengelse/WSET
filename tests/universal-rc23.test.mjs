@@ -15,7 +15,7 @@ import {writeZip} from '../designer/core/project-archive.mjs';
 import {applyPublicationDesign,zipFiles} from '../designer/core/website-generator.mjs';
 import {staticRoutes} from '../designer/engines/cbpm-astro-v1/lib/site-project.mjs';
 const sourceRoot=process.env.WSET_TEST_SITE_ROOT;
-const site=migrateProjectForDesigner(JSON.parse(readFileSync(sourceRoot?resolve(sourceRoot,'project/website.json'):new URL('../designer/compat/website-seed.json',import.meta.url),'utf8')));
+const site=migrateProjectForDesigner(JSON.parse(readFileSync(sourceRoot?resolve(sourceRoot,'project/website.json'):new URL('./fixtures/website-seed.json',import.meta.url),'utf8')));
 const render=(s,page,locale='no',annotate=true)=>renderDynamicSite({site:s,page,locale,annotate}).html;
 const prepared=(s,page,locale='no')=>prepareTextPage(s,page,locale,render(s,page,locale));
 const find=(s,page,section,value,locale='no')=>[...prepared(s,page,locale).map].find(([k,b])=>k.startsWith(section+'\0')&&b.target.value===value)?.[1];

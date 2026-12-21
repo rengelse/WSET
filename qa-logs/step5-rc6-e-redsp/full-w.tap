@@ -1,0 +1,3435 @@
+TAP version 13
+# Subtest: Account dialog contains only three approved sections; no technical account fields, no duplicate role
+ok 1 - Account dialog contains only three approved sections; no technical account fields, no duplicate role
+  ---
+  duration_ms: 6.559622
+  type: 'test'
+  ...
+# Subtest: License sync and security actions retain existing authenticated API routes
+ok 2 - License sync and security actions retain existing authenticated API routes
+  ---
+  duration_ms: 1.770539
+  type: 'test'
+  ...
+# Subtest: Three startup options are local settings, independent of project permission
+ok 3 - Three startup options are local settings, independent of project permission
+  ---
+  duration_ms: 5.275249
+  type: 'test'
+  ...
+# Subtest: 1.2.0 actual module and trusted patch; no AI scope or hook when off; unapproved bytes rejected
+ok 4 - 1.2.0 actual module and trusted patch; no AI scope or hook when off; unapproved bytes rejected # SKIP
+  ---
+  duration_ms: 1.557555
+  type: 'test'
+  ...
+# Subtest: Server consent guard, normalized event, scope and no duplicate carried preferences
+ok 5 - Server consent guard, normalized event, scope and no duplicate carried preferences # SKIP
+  ---
+  duration_ms: 0.181808
+  type: 'test'
+  ...
+# (node:30636) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Independent AI report cache; missing usage is null, invalid response preserves previous data
+ok 6 - Independent AI report cache; missing usage is null, invalid response preserves previous data
+  ---
+  duration_ms: 189.628958
+  type: 'test'
+  ...
+# Subtest: Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.2.0; ON/OFF and restore
+ok 7 - Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.2.0; ON/OFF and restore # SKIP
+  ---
+  duration_ms: 0.425131
+  type: 'test'
+  ...
+# (node:30644) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 8 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 821.397578
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 9 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 379.144284
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 10 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 230.77788
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 11 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 207.965697
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 12 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 125.00922
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 13 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 325.793814
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 14 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 426.203063
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 15 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 587.45278
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 16 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 482.278891
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 17 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 541.131724
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 18 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 322.143557
+  type: 'test'
+  ...
+# Subtest: Actual signed module imports and provisions through unchanged approved module contract
+ok 19 - Actual signed module imports and provisions through unchanged approved module contract # SKIP
+  ---
+  duration_ms: 6.239957
+  type: 'test'
+  ...
+# Subtest: Keyword extension accepts safe text and consistent totals
+ok 20 - Keyword extension accepts safe text and consistent totals
+  ---
+  duration_ms: 19.140673
+  type: 'test'
+  ...
+# Subtest: Area map uses an explicit loopback route and restricted policy
+ok 21 - Area map uses an explicit loopback route and restricted policy
+  ---
+  duration_ms: 58.386526
+  type: 'test'
+  ...
+# Subtest: Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+ok 22 - Real workbook archive is immutable, contains validated numeric totals, can reopen after new session
+  ---
+  duration_ms: 159.630813
+  type: 'test'
+  ...
+# Subtest: Report history is included in project backup and restore, not template ZIP or website fingerprint
+ok 23 - Report history is included in project backup and restore, not template ZIP or website fingerprint
+  ---
+  duration_ms: 1065.819334
+  type: 'test'
+  ...
+# Subtest: A symbolic report directory is rejected without writing outside the project
+ok 24 - A symbolic report directory is rejected without writing outside the project
+  ---
+  duration_ms: 47.227875
+  type: 'test'
+  ...
+# Subtest: v1.5.0 traffic: v2 CSV preserves rows, units, states and coverage
+ok 25 - v1.5.0 traffic: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 22.1033
+  type: 'test'
+  ...
+# Subtest: v1.5.0 real_estate: v2 CSV preserves rows, units, states and coverage
+ok 26 - v1.5.0 real_estate: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 6.834713
+  type: 'test'
+  ...
+# Subtest: v1.5.0 smart_assistant: v2 CSV preserves rows, units, states and coverage
+ok 27 - v1.5.0 smart_assistant: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.599131
+  type: 'test'
+  ...
+# Subtest: v1.5.0 conversion: v2 CSV preserves rows, units, states and coverage
+ok 28 - v1.5.0 conversion: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.631212
+  type: 'test'
+  ...
+# Subtest: v1.5.0 furniture: v2 CSV preserves rows, units, states and coverage
+ok 29 - v1.5.0 furniture: v2 CSV preserves rows, units, states and coverage
+  ---
+  duration_ms: 0.220636
+  type: 'test'
+  ...
+# Subtest: Measured zero is exported numerically; unavailable is blank, not zero
+ok 30 - Measured zero is exported numerically; unavailable is blank, not zero
+  ---
+  duration_ms: 5.737242
+  type: 'test'
+  ...
+# Subtest: v1 CSV keeps original column schema
+ok 31 - v1 CSV keeps original column schema
+  ---
+  duration_ms: 1.239118
+  type: 'test'
+  ...
+# Subtest: Previous UTC periods are adjacent, same length, non-overlapping, including leap day and year boundary
+ok 32 - Previous UTC periods are adjacent, same length, non-overlapping, including leap day and year boundary
+  ---
+  duration_ms: 10.298449
+  type: 'test'
+  ...
+# Subtest: Property metadata is restricted to unique local IDs, ambiguous and removed IDs remain visible
+ok 33 - Property metadata is restricted to unique local IDs, ambiguous and removed IDs remain visible
+  ---
+  duration_ms: 2.869538
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/analytics-decoupling-v1.0.123.test.mjs:16
+# import {ensureFurnitureBuildShell,installFurniturePublicRuntime} from '../designer/core/furniture-private-publication.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/furniture-private-publication.mjs' does not provide an export named 'ensureFurnitureBuildShell'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/analytics-decoupling-v1.0.123.test.mjs
+not ok 7 - tests/analytics-decoupling-v1.0.123.test.mjs
+  ---
+  duration_ms: 262.303852
+  type: 'test'
+  location: '/tmp/redfix/w/tests/analytics-decoupling-v1.0.123.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database
+ok 35 - Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database # SKIP
+  ---
+  duration_ms: 1.131416
+  type: 'test'
+  ...
+# Subtest: Central installation failure rolls back and leaves private config absent
+ok 36 - Central installation failure rolls back and leaves private config absent # SKIP
+  ---
+  duration_ms: 0.226209
+  type: 'test'
+  ...
+# Subtest: Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent
+ok 37 - Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent # SKIP
+  ---
+  duration_ms: 0.086004
+  type: 'test'
+  ...
+# Subtest: Rule-based actions reference measured results; current and prior must be adjacent and same site
+ok 38 - Rule-based actions reference measured results; current and prior must be adjacent and same site
+  ---
+  duration_ms: 28.002419
+  type: 'test'
+  ...
+# Subtest: Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+ok 39 - Custom reports exclude unselected scopes; stale and disabled data are not converted to zeros
+  ---
+  duration_ms: 2.002995
+  type: 'test'
+  ...
+# Subtest: Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+ok 40 - Small denominators do not generate inflated percentage trends and conclusions do not assert causality
+  ---
+  duration_ms: 0.807324
+  type: 'test'
+  ...
+# Subtest: All supported languages render conclusion and optional analysis toggle in PDF and Excel
+ok 41 - All supported languages render conclusion and optional analysis toggle in PDF and Excel
+  ---
+  duration_ms: 28.92536
+  type: 'test'
+  ...
+# Subtest: Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+ok 42 - Successful archive open and copy record local activity; existing PDF/XLSX bytes remain immutable
+  ---
+  duration_ms: 110.961885
+  type: 'test'
+  ...
+# Subtest: Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+ok 43 - Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+  ---
+  duration_ms: 10.232904
+  type: 'test'
+  ...
+# Subtest: Header 3 succeeds and fallback only on a valid old projection without keyword series
+ok 44 - Header 3 succeeds and fallback only on a valid old projection without keyword series
+  ---
+  duration_ms: 74.158138
+  type: 'test'
+  ...
+# Subtest: Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+ok 45 - Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+  ---
+  duration_ms: 2.346826
+  type: 'test'
+  ...
+# Subtest: CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+ok 46 - CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+  ---
+  duration_ms: 2124.52315
+  type: 'test'
+  ...
+# (node:30909) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+ok 47 - SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+  ---
+  duration_ms: 155.965214
+  type: 'test'
+  ...
+# Subtest: 24 hour range ends at latest complete UTC minute, prior interval adjacent
+ok 48 - 24 hour range ends at latest complete UTC minute, prior interval adjacent
+  ---
+  duration_ms: 8.908072
+  type: 'test'
+  ...
+# Subtest: Window requires exact range and hourly totals; old reports and corrupted sums rejected
+ok 49 - Window requires exact range and hourly totals; old reports and corrupted sums rejected
+  ---
+  duration_ms: 69.694413
+  type: 'test'
+  ...
+# Subtest: Campaign ranges equal, complete and non-overlapping; zero baseline and unavailable distinct
+ok 50 - Campaign ranges equal, complete and non-overlapping; zero baseline and unavailable distinct
+  ---
+  duration_ms: 2.909795
+  type: 'test'
+  ...
+# Subtest: Notes persist, invalid and symlink files not overwritten
+ok 51 - Notes persist, invalid and symlink files not overwritten
+  ---
+  duration_ms: 60.560042
+  type: 'test'
+  ...
+# Subtest: Report contains real validated fixture data, escaped comments, and localizable heading
+ok 52 - Report contains real validated fixture data, escaped comments, and localizable heading
+  ---
+  duration_ms: 98.105235
+  type: 'test'
+  ...
+# Subtest: Feed ID normalization follows PHP filename contract
+ok 53 - Feed ID normalization follows PHP filename contract
+  ---
+  duration_ms: 0.702467
+  type: 'test'
+  ...
+# Subtest: Actual signed module imports and provisions through unchanged approved module contract
+ok 54 - Actual signed module imports and provisions through unchanged approved module contract # SKIP
+  ---
+  duration_ms: 0.249218
+  type: 'test'
+  ...
+# Subtest: Project backup restores private annotations; template archive excludes annotations; website fingerprint unchanged
+ok 55 - Project backup restores private annotations; template archive excludes annotations; website fingerprint unchanged
+  ---
+  duration_ms: 1637.706937
+  type: 'test'
+  ...
+# Subtest: Exact published identity resolves reference, price, city, type and approved rendered image
+ok 56 - Exact published identity resolves reference, price, city, type and approved rendered image
+  ---
+  duration_ms: 6.277543
+  type: 'test'
+  ...
+# Subtest: Reject wrong ID, missing facts, duplicate summaries and inconsistent references
+ok 57 - Reject wrong ID, missing facts, duplicate summaries and inconsistent references
+  ---
+  duration_ms: 1.295856
+  type: 'test'
+  ...
+# Subtest: Rendered own-property image resolves to same origin; unsafe images ignored
+ok 58 - Rendered own-property image resolves to same origin; unsafe images ignored
+  ---
+  duration_ms: 3.215088
+  type: 'test'
+  ...
+# Subtest: Public resolver works without admin or local XML, keeps historical IDs/counts and refuses redirects or credentials
+ok 59 - Public resolver works without admin or local XML, keeps historical IDs/counts and refuses redirects or credentials
+  ---
+  duration_ms: 93.644476
+  type: 'test'
+  ...
+# Subtest: Public metadata wins over duplicate/stale local rows; unique local fallback remains labeled local
+ok 60 - Public metadata wins over duplicate/stale local rows; unique local fallback remains labeled local
+  ---
+  duration_ms: 2.590065
+  type: 'test'
+  ...
+# Subtest: Network error or invalid HTML cannot destroy statistics, subsequent refresh can resolve
+ok 61 - Network error or invalid HTML cannot destroy statistics, subsequent refresh can resolve
+  ---
+  duration_ms: 30.881931
+  type: 'test'
+  ...
+# Subtest: Malformed IDs are not looked up, origin/session isolated, refresh cache expires
+ok 62 - Malformed IDs are not looked up, origin/session isolated, refresh cache expires
+  ---
+  duration_ms: 16.381212
+  type: 'test'
+  ...
+# Subtest: Optional already-connected admin fallback accepts only exact published sale record
+ok 63 - Optional already-connected admin fallback accepts only exact published sale record
+  ---
+  duration_ms: 3.165142
+  type: 'test'
+  ...
+# Subtest: Cancellation rejects rather than committing partial report
+ok 64 - Cancellation rejects rather than committing partial report
+  ---
+  duration_ms: 6.586676
+  type: 'test'
+  ...
+# Subtest: standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database
+ok 65 - standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database # SKIP
+  ---
+  duration_ms: 1.583852
+  type: 'test'
+  ...
+# Subtest: standalone rejects foreign manifest, and rolls back failed initial transfer
+ok 66 - standalone rejects foreign manifest, and rolls back failed initial transfer # SKIP
+  ---
+  duration_ms: 0.181386
+  type: 'test'
+  ...
+# Subtest: diagnostics return only known server code and do not expose arbitrary error text
+ok 67 - diagnostics return only known server code and do not expose arbitrary error text
+  ---
+  duration_ms: 137.627122
+  type: 'test'
+  ...
+# Subtest: v49 SFTP home discovery and provisioning do not list / or parent directories
+ok 68 - v49 SFTP home discovery and provisioning do not list / or parent directories # SKIP
+  ---
+  duration_ms: 0.42847
+  type: 'test'
+  ...
+# Subtest: v49 reports the exact failed write path; leaves existing website untouched
+ok 69 - v49 reports the exact failed write path; leaves existing website untouched # SKIP
+  ---
+  duration_ms: 0.38751
+  type: 'test'
+  ...
+# Subtest: v49 refuses symlinked private storage before transferring
+ok 70 - v49 refuses symlinked private storage before transferring # SKIP
+  ---
+  duration_ms: 0.161737
+  type: 'test'
+  ...
+# Subtest: Analytics property renderer accepts WSET-stamped sources without trusting arbitrary injection
+ok 71 - Analytics property renderer accepts WSET-stamped sources without trusting arbitrary injection
+  ---
+  duration_ms: 2.005473
+  type: 'test'
+  ...
+# Subtest: Analytics search adapter accepts WSET-stamped source but rejects missing anchors
+ok 72 - Analytics search adapter accepts WSET-stamped source but rejects missing anchors
+  ---
+  duration_ms: 0.435381
+  type: 'test'
+  ...
+# Subtest: Current published MAL-01 runtime can be instrumented when template archive is available
+ok 73 - Current published MAL-01 runtime can be instrumented when template archive is available # SKIP
+  ---
+  duration_ms: 1.42582
+  type: 'test'
+  ...
+# Subtest: Active scopes depend on project and Smart Assistant; disabled is not zero
+ok 74 - Active scopes depend on project and Smart Assistant; disabled is not zero
+  ---
+  duration_ms: 7.487152
+  type: 'test'
+  ...
+# Subtest: Batch updates all active scopes once with the same UTC range
+ok 75 - Batch updates all active scopes once with the same UTC range
+  ---
+  duration_ms: 1.003204
+  type: 'test'
+  ...
+# Subtest: Partial outage retains last valid snapshot, empty successful report is real zero, missing and disabled are separate
+ok 76 - Partial outage retains last valid snapshot, empty successful report is real zero, missing and disabled are separate
+  ---
+  duration_ms: 0.664828
+  type: 'test'
+  ...
+# Subtest: Cache age and mismatched period are stale even when cached successfully
+ok 77 - Cache age and mismatched period are stale even when cached successfully
+  ---
+  duration_ms: 4.454508
+  type: 'test'
+  ...
+# Subtest: Unsupported scopes are not fetched; others still synchronize
+ok 78 - Unsupported scopes are not fetched; others still synchronize
+  ---
+  duration_ms: 0.569194
+  type: 'test'
+  ...
+# Subtest: Access verification failure blocks subsequent scope network reads; cancellation propagates
+ok 79 - Access verification failure blocks subsequent scope network reads; cancellation propagates
+  ---
+  duration_ms: 1.02619
+  type: 'test'
+  ...
+# Subtest: V2 period metric values keep measured zero separate from missing data; V1 unchanged
+ok 80 - V2 period metric values keep measured zero separate from missing data; V1 unchanged
+  ---
+  duration_ms: 1.587176
+  type: 'test'
+  ...
+# Subtest: V2 rejects incomplete snapshots, unknown metrics, wrong units, invalid coverage, private labels and negative counts
+ok 81 - V2 rejects incomplete snapshots, unknown metrics, wrong units, invalid coverage, private labels and negative counts
+  ---
+  duration_ms: 21.548457
+  type: 'test'
+  ...
+# Subtest: V2 base aggregate semantics and identity validation remain intact
+ok 82 - V2 base aggregate semantics and identity validation remain intact
+  ---
+  duration_ms: 1.710819
+  type: 'test'
+  ...
+# (node:31085) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Actual local SQLite transactions: scope isolation, shared range, v2 persistence, invalid/incomplete and older response retention, security caching
+ok 83 - Actual local SQLite transactions: scope isolation, shared range, v2 persistence, invalid/incomplete and older response retention, security caching
+  ---
+  duration_ms: 720.483896
+  type: 'test'
+  ...
+# Subtest: V2 optional breakdowns validate privacy-safe categories, distinguish zero/missing and reject inconsistent coverage
+ok 84 - V2 optional breakdowns validate privacy-safe categories, distinguish zero/missing and reject inconsistent coverage
+  ---
+  duration_ms: 1.259058
+  type: 'test'
+  ...
+# (node:31118) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+ok 85 - Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes # SKIP
+  ---
+  duration_ms: 1.99743
+  type: 'test'
+  ...
+# Subtest: Legacy consent stays unchanged; cancellation performs no writes
+ok 86 - Legacy consent stays unchanged; cancellation performs no writes # SKIP
+  ---
+  duration_ms: 0.142752
+  type: 'test'
+  ...
+# Subtest: Failed HTTPS verification rolls back exact runtime and manifest
+ok 87 - Failed HTTPS verification rolls back exact runtime and manifest # SKIP
+  ---
+  duration_ms: 0.082085
+  type: 'test'
+  ...
+# Subtest: Failed staging and wrong server identity fail without data change
+ok 88 - Failed staging and wrong server identity fail without data change # SKIP
+  ---
+  duration_ms: 0.072683
+  type: 'test'
+  ...
+# Subtest: Concurrent config change during staging prevents activation
+ok 89 - Concurrent config change during staging prevents activation # SKIP
+  ---
+  duration_ms: 0.084108
+  type: 'test'
+  ...
+# Subtest: Unknown server runtime, missing identity and plaintext FTP blocked
+ok 90 - Unknown server runtime, missing identity and plaintext FTP blocked # SKIP
+  ---
+  duration_ms: 0.072287
+  type: 'test'
+  ...
+# Subtest: Existing runtime with no configured report identity is not treated as a new install
+ok 91 - Existing runtime with no configured report identity is not treated as a new install # SKIP
+  ---
+  duration_ms: 0.062102
+  type: 'test'
+  ...
+# Subtest: Absent private storage with existing runtime cannot initialize a replacement
+ok 92 - Absent private storage with existing runtime cannot initialize a replacement # SKIP
+  ---
+  duration_ms: 0.105385
+  type: 'test'
+  ...
+# Subtest: Wrong local report key is rejected before transfer
+ok 93 - Wrong local report key is rejected before transfer # SKIP
+  ---
+  duration_ms: 0.235977
+  type: 'test'
+  ...
+# Subtest: Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+ok 94 - Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database # SKIP
+  ---
+  duration_ms: 0.292301
+  type: 'test'
+  ...
+# Subtest: Diagnostics identify exact unknown runtime files without uploads
+ok 95 - Diagnostics identify exact unknown runtime files without uploads # SKIP
+  ---
+  duration_ms: 0.233216
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 96 - Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.075811
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 97 - Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.048176
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 98 - Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.037978
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 99 - Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.03754
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 100 - Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently # SKIP
+  ---
+  duration_ms: 0.035451
+  type: 'test'
+  ...
+# Subtest: 1.5.5 verification failure rolls back exact runtime and manifest
+ok 101 - 1.5.5 verification failure rolls back exact runtime and manifest # SKIP
+  ---
+  duration_ms: 0.035326
+  type: 'test'
+  ...
+# Subtest: Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+ok 102 - Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only # SKIP
+  ---
+  duration_ms: 0.036425
+  type: 'test'
+  ...
+# (node:31132) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes
+ok 103 - Real 1.5.5 -> 1.5.6 (standalone): only collector and inventory, SQLite preserved, repeat no writes # SKIP
+  ---
+  duration_ms: 1.47178
+  type: 'test'
+  ...
+# Subtest: Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes
+ok 104 - Real 1.5.5 -> 1.5.6 (central): only collector and inventory, SQLite preserved, repeat no writes # SKIP
+  ---
+  duration_ms: 0.239334
+  type: 'test'
+  ...
+# Subtest: Cancellation, wrong identity, tampered runtime: never write
+ok 105 - Cancellation, wrong identity, tampered runtime: never write # SKIP
+  ---
+  duration_ms: 0.140207
+  type: 'test'
+  ...
+# Subtest: Central receipt tampering blocks update
+ok 106 - Central receipt tampering blocks update # SKIP
+  ---
+  duration_ms: 0.115086
+  type: 'test'
+  ...
+# Subtest: HTTPS failure restores collector and ownership; database untouched
+ok 107 - HTTPS failure restores collector and ownership; database untouched # SKIP
+  ---
+  duration_ms: 0.114446
+  type: 'test'
+  ...
+# Subtest: Upload failure and concurrent config change prevent activation
+ok 108 - Upload failure and concurrent config change prevent activation # SKIP
+  ---
+  duration_ms: 16.860598
+  type: 'test'
+  ...
+# Subtest: FTPS updates, plaintext FTP fails closed
+ok 109 - FTPS updates, plaintext FTP fails closed # SKIP
+  ---
+  duration_ms: 0.19018
+  type: 'test'
+  ...
+# Subtest: Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked
+ok 110 - Keyword deletion after 1.5.6: compatible runtime, explicit approval, exact stdin; tampering blocked # SKIP
+  ---
+  duration_ms: 0.193144
+  type: 'test'
+  ...
+# Subtest: Unpinned future signed 1.5.10 accepted; numeric downgrade blocked
+ok 111 - Unpinned future signed 1.5.10 accepted; numeric downgrade blocked # SKIP
+  ---
+  duration_ms: 0.490953
+  type: 'test'
+  ...
+# Subtest: Signed no-migration contract permits exact source and approved PHP changes
+ok 112 - Signed no-migration contract permits exact source and approved PHP changes # SKIP
+  ---
+  duration_ms: 0.525475
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: no declaration
+ok 113 - Future signed release blocked: no declaration # SKIP
+  ---
+  duration_ms: 0.184572
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: wrong source
+ok 114 - Future signed release blocked: wrong source # SKIP
+  ---
+  duration_ms: 0.083767
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: schema change
+ok 115 - Future signed release blocked: schema change # SKIP
+  ---
+  duration_ms: 0.066068
+  type: 'test'
+  ...
+# Subtest: Future signed release blocked: broken consent contract
+ok 116 - Future signed release blocked: broken consent contract # SKIP
+  ---
+  duration_ms: 0.059559
+  type: 'test'
+  ...
+# Subtest: Future signed backend can declare keyword deletion protocol without a host version pin
+ok 117 - Future signed backend can declare keyword deletion protocol without a host version pin # SKIP
+  ---
+  duration_ms: 0.057534
+  type: 'test'
+  ...
+# Subtest: Historical source can be verified with only new release remaining in module library
+ok 118 - Historical source can be verified with only new release remaining in module library # SKIP
+  ---
+  duration_ms: 0.099726
+  type: 'test'
+  ...
+# Subtest: report probes reject missing/wrong credentials and never use the real secret
+ok 119 - report probes reject missing/wrong credentials and never use the real secret
+  ---
+  duration_ms: 99.375876
+  type: 'test'
+  ...
+# (node:31146) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unsafe API cannot populate local reports, secure API verifies and syncs
+ok 120 - unsafe API cannot populate local reports, secure API verifies and syncs
+  ---
+  duration_ms: 123.342384
+  type: 'test'
+  ...
+# Subtest: actual Analytics v1.3.0 PHP rejects missing and wrong keys before database access
+ok 121 - actual Analytics v1.3.0 PHP rejects missing and wrong keys before database access # SKIP
+  ---
+  duration_ms: 0.339972
+  type: 'test'
+  ...
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 122 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 13.091648
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 123 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 1.342817
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 124 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 29.871983
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 125 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 95.935523
+  type: 'test'
+  ...
+# Subtest: Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+ok 126 - Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+  ---
+  duration_ms: 5172.097092
+  type: 'test'
+  ...
+# Subtest: Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+ok 127 - Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+  ---
+  duration_ms: 2053.149073
+  type: 'test'
+  ...
+# Subtest: Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore
+ok 128 - Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore # SKIP
+  ---
+  duration_ms: 0.241443
+  type: 'test'
+  ...
+# Subtest: Signed Analytics and Website Security coexist on actual CBPM export
+ok 129 - Signed Analytics and Website Security coexist on actual CBPM export # SKIP
+  ---
+  duration_ms: 0.078161
+  type: 'test'
+  ...
+# Subtest: Accepts distinct period counts, including overlapping new and returning visitors
+ok 130 - Accepts distinct period counts, including overlapping new and returning visitors
+  ---
+  duration_ms: 14.112344
+  type: 'test'
+  ...
+# Subtest: Accepts partial and unavailable coverage, preserving historical totals
+ok 131 - Accepts partial and unavailable coverage, preserving historical totals
+  ---
+  duration_ms: 5.194564
+  type: 'test'
+  ...
+# Subtest: Accepts earlier reports with unique visitors only, and v1 reports
+ok 132 - Accepts earlier reports with unique visitors only, and v1 reports
+  ---
+  duration_ms: 0.720074
+  type: 'test'
+  ...
+# Subtest: Rejects incomplete group, inconsistent state, totals, population, and private fields
+ok 133 - Rejects incomplete group, inconsistent state, totals, population, and private fields
+  ---
+  duration_ms: 6.527795
+  type: 'test'
+  ...
+# Subtest: Negotiates visitor extension on authenticated traffic requests, accepts old server response
+ok 134 - Negotiates visitor extension on authenticated traffic requests, accepts old server response
+  ---
+  duration_ms: 101.911106
+  type: 'test'
+  ...
+# Subtest: Negotiates the same extension for rolling 24h with checked hourly totals
+ok 135 - Negotiates the same extension for rolling 24h with checked hourly totals
+  ---
+  duration_ms: 1.472008
+  type: 'test'
+  ...
+# (node:31250) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# node:path:1404
+#     validateString(path, 'path');
+#     ^
+# TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string. Received undefined
+#     at Object.basename (node:path:1404:5)
+#     at file:///tmp/redfix/w/tests/analytics-visitor-transition-v1.5.7.test.mjs:25:147 {
+#   code: 'ERR_INVALID_ARG_TYPE'
+# }
+# Node.js v22.16.0
+# Subtest: tests/analytics-visitor-transition-v1.5.7.test.mjs
+not ok 22 - tests/analytics-visitor-transition-v1.5.7.test.mjs
+  ---
+  duration_ms: 367.274533
+  type: 'test'
+  location: '/tmp/redfix/w/tests/analytics-visitor-transition-v1.5.7.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 137 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 2.534219
+  type: 'test'
+  ...
+# (node:31271) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 138 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 146.792034
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 139 - Actual approved module, tamper rejection, no desktop/runtime files in deployment # SKIP
+  ---
+  duration_ms: 0.230477
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 140 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.565602
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 141 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.233617
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 142 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 14.596488
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 143 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.841237
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 144 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 30.095506
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 145 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 21.286904
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 146 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 12.501977
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 147 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 3.45681
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 148 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 30.294115
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 149 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 5.235916
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 150 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 8.414456
+  type: 'test'
+  ...
+# Subtest: RC numeric ordering and stable versions; reject unknown or malformed tags
+ok 151 - RC numeric ordering and stable versions; reject unknown or malformed tags
+  ---
+  duration_ms: 2.930255
+  type: 'test'
+  ...
+# Subtest: manifest must match exact release and single expected installer/hash/size
+ok 152 - manifest must match exact release and single expected installer/hash/size
+  ---
+  duration_ms: 0.875814
+  type: 'test'
+  ...
+# Subtest: check is read-only; approved download, progress, preparation and silent restart
+ok 153 - check is read-only; approved download, progress, preparation and silent restart
+  ---
+  duration_ms: 5.62446
+  type: 'test'
+  ...
+# Subtest: cancel, busy and failed save block download, release lock
+ok 154 - cancel, busy and failed save block download, release lock
+  ---
+  duration_ms: 1.39822
+  type: 'test'
+  ...
+# Subtest: download errors and failed preparation never install; retry requires new check
+ok 155 - download errors and failed preparation never install; retry requires new check
+  ---
+  duration_ms: 1.703367
+  type: 'test'
+  ...
+# Subtest: missing release, network errors and development mode do not download
+ok 156 - missing release, network errors and development mode do not download
+  ---
+  duration_ms: 1.842757
+  type: 'test'
+  ...
+# Subtest: check and install cannot overlap; installer error unlocks
+ok 157 - check and install cannot overlap; installer error unlocks
+  ---
+  duration_ms: 11.48685
+  type: 'test'
+  ...
+# Subtest: resume marker lives only in runtime; exact version, workspace and project identity required
+ok 158 - resume marker lives only in runtime; exact version, workspace and project identity required
+  ---
+  duration_ms: 49.725106
+  type: 'test'
+  ...
+# Subtest: All 15 actual area pages render their own active sections in NO/EN/ES, without overview card IDs
+ok 159 - All 15 actual area pages render their own active sections in NO/EN/ES, without overview card IDs # SKIP
+  ---
+  duration_ms: 1.191739
+  type: 'test'
+  ...
+# Subtest: Detail edit commands change rendered title, text and gallery captions without changing overview or sibling
+ok 160 - Detail edit commands change rendered title, text and gallery captions without changing overview or sibling # SKIP
+  ---
+  duration_ms: 0.233784
+  type: 'test'
+  ...
+# Subtest: Page SEO and overview card remain independent of child title and sections
+ok 161 - Page SEO and overview card remain independent of child title and sections # SKIP
+  ---
+  duration_ms: 0.138186
+  type: 'test'
+  ...
+# Subtest: Windows: package verification extracts and validates the public key using the native ASAR path
+ok 162 - Windows: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 27.66815
+  type: 'test'
+  ...
+# Subtest: Windows: missing archive entry or signing key still blocks the build
+ok 163 - Windows: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 2.392929
+  type: 'test'
+  ...
+# Subtest: POSIX: package verification extracts and validates the public key using the native ASAR path
+ok 164 - POSIX: package verification extracts and validates the public key using the native ASAR path
+  ---
+  duration_ms: 7.608491
+  type: 'test'
+  ...
+# Subtest: POSIX: missing archive entry or signing key still blocks the build
+ok 165 - POSIX: missing archive entry or signing key still blocks the build
+  ---
+  duration_ms: 0.854449
+  type: 'test'
+  ...
+# Subtest: F03: relative entrypoints and explicit query/fragment preserve semantics while checking actual bytes
+ok 166 - F03: relative entrypoints and explicit query/fragment preserve semantics while checking actual bytes
+  ---
+  duration_ms: 15.138119
+  type: 'test'
+  ...
+# Subtest: F03: absent relative resources fail and remote references stay unchanged
+ok 167 - F03: absent relative resources fail and remote references stay unchanged
+  ---
+  duration_ms: 2.071928
+  type: 'test'
+  ...
+# Subtest: F03: reserved versions are replaced exactly once; application query order and escaped values stay intact
+ok 168 - F03: reserved versions are replaced exactly once; application query order and escaped values stay intact
+  ---
+  duration_ms: 0.448599
+  type: 'test'
+  ...
+# Subtest: F03: a missing asset leaves the entire publication and manifest unchanged
+ok 169 - F03: a missing asset leaves the entire publication and manifest unchanged
+  ---
+  duration_ms: 1.439359
+  type: 'test'
+  ...
+# Subtest: F03: numeric ampersands are not fragments; escaped fragment text remains byte-identical
+ok 170 - F03: numeric ampersands are not fragments; escaped fragment text remains byte-identical
+  ---
+  duration_ms: 0.594515
+  type: 'test'
+  ...
+# Subtest: all assigned projects appear before sync, but local and revoked projects do not
+ok 171 - all assigned projects appear before sync, but local and revoked projects do not
+  ---
+  duration_ms: 2.184257
+  type: 'test'
+  ...
+# Subtest: new version, failed sync and missing package retain local version without implying removal
+ok 172 - new version, failed sync and missing package retain local version without implying removal
+  ---
+  duration_ms: 0.426672
+  type: 'test'
+  ...
+# Subtest: stale installed status without a visible local copy is pending
+ok 173 - stale installed status without a visible local copy is pending
+  ---
+  duration_ms: 0.252415
+  type: 'test'
+  ...
+# Subtest: version validation matches server contract
+ok 174 - version validation matches server contract
+  ---
+  duration_ms: 2.902492
+  type: 'test'
+  ...
+# Subtest: signed project chunks stream to disk, verify SHA-256, and remove incomplete files
+ok 175 - signed project chunks stream to disk, verify SHA-256, and remove incomplete files
+  ---
+  duration_ms: 102.383998
+  type: 'test'
+  ...
+# Subtest: Identity opt-in, five presets, legacy fallback and original deployment contract
+ok 176 - Identity opt-in, five presets, legacy fallback and original deployment contract
+  ---
+  duration_ms: 26.142648
+  type: 'test'
+  ...
+# Subtest: Localized texts, shortcut explicit empty/default, timing and save/reload
+ok 177 - Localized texts, shortcut explicit empty/default, timing and save/reload
+  ---
+  duration_ms: 18.463141
+  type: 'test'
+  ...
+# Subtest: Validation rejects unsafe or unsupported identity settings
+ok 178 - Validation rejects unsafe or unsupported identity settings
+  ---
+  duration_ms: 22.31267
+  type: 'test'
+  ...
+# Subtest: Avatar assignment, references, detach and public field allowlist
+ok 179 - Avatar assignment, references, detach and public field allowlist
+  ---
+  duration_ms: 30.366504
+  type: 'test'
+  ...
+# Subtest: Assistant copy participates in existing translation catalogue
+ok 180 - Assistant copy participates in existing translation catalogue
+  ---
+  duration_ms: 9.89617
+  type: 'test'
+  ...
+# Subtest: Public archive patch preserves routes and original API; rewrites avatar and hashes; no effect if disabled
+ok 181 - Public archive patch preserves routes and original API; rewrites avatar and hashes; no effect if disabled
+  ---
+  duration_ms: 23.095111
+  type: 'test'
+  ...
+# Subtest: Original published archive: update all existing public configurations and verify hashes
+ok 182 - Original published archive: update all existing public configurations and verify hashes # SKIP
+  ---
+  duration_ms: 0.192096
+  type: 'test'
+  ...
+# Subtest: Original module import and actual offline HTTP preview
+ok 183 - Original module import and actual offline HTTP preview # SKIP
+  ---
+  duration_ms: 0.300774
+  type: 'test'
+  ...
+# Subtest: Missing-only translation supports shortcut labels/messages and rejects stale or existing targets
+ok 184 - Missing-only translation supports shortcut labels/messages and rejects stale or existing targets
+  ---
+  duration_ms: 16.42071
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/assistant-industry-v1.test.mjs:3
+# import {resolveIndustry,supportsUniversal,requestedCapabilities,ALL_CAPS} from '../designer/core/assistant-industry.mjs';import {buildUniversalPublication,RUNTIME_PATH,STATUS_PATH} from '../designer/core/assistant-universal-publication.mjs';import {applyAssistantPublication} from '../designer/core/assistant-publication.mjs';import {applyEditorCommand} from '../designer/core/editor-operations.mjs';import {legacyTemplateDescriptor} from '../designer/core/template-contract.mjs';import {importModule,changeProjectModule} from '../designer/core/module-management.mjs';import {assistantReference} from '../designer/core/module-library.mjs';import {migrateProjectForDesigner} from '../designer/core/project-migrations.mjs';import {renderDynamicSite} from '../designer/core/renderer-runtime.mjs';import {staticRoutes} from '../designer/engines/cbpm-astro-v1/lib/site-project.mjs';import {assistantMarkup} from '../designer/engines/cbpm-astro-v1/lib/smart-assistant.mjs';import {generateWebsite,verifyPublicationManifest,verifyManualZips,zipFiles} from '../designer/core/website-generator.mjs';import {writeZip,readSafeProjectZipEntries} from '../designer/core/project-archive.mjs';import {websitePlan,archiveDigests} from '../designer/core/server-publication.mjs';
+#                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/template-contract.mjs' does not provide an export named 'legacyTemplateDescriptor'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/assistant-industry-v1.test.mjs
+not ok 31 - tests/assistant-industry-v1.test.mjs
+  ---
+  duration_ms: 418.669788
+  type: 'test'
+  location: '/tmp/redfix/w/tests/assistant-industry-v1.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Actual Smart Assistant source: signed updates, compatibility, approval, rollback and unchanged project
+ok 186 - Actual Smart Assistant source: signed updates, compatibility, approval, rollback and unchanged project
+  ---
+  duration_ms: 3060.306359
+  type: 'test'
+  ...
+# Subtest: Reject modified signatures, missing signatures, legacy replacement and revoked approvals
+ok 187 - Reject modified signatures, missing signatures, legacy replacement and revoked approvals
+  ---
+  duration_ms: 1758.2711
+  type: 'test'
+  ...
+# Subtest: Signed assistant source changes preserve Analytics patch ABI without relaxing legacy hash or anchor checks
+ok 188 - Signed assistant source changes preserve Analytics patch ABI without relaxing legacy hash or anchor checks
+  ---
+  duration_ms: 207.3985
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security false, estate false
+ok 189 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security false, estate false # SKIP
+  ---
+  duration_ms: 0.487291
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate false
+ok 190 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate false # SKIP
+  ---
+  duration_ms: 0.109976
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate true
+ok 191 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate true # SKIP
+  ---
+  duration_ms: 0.696323
+  type: 'test'
+  ...
+# Subtest: F01/F02: semantic attributes, genuine whitespace, navigation and duplicate assets
+ok 192 - F01/F02: semantic attributes, genuine whitespace, navigation and duplicate assets
+  ---
+  duration_ms: 35.703342
+  type: 'test'
+  ...
+# Subtest: F16/F17/F18: active assets not comments, deduplicated reordered attributes, PHP heredoc
+ok 193 - F16/F17/F18: active assets not comments, deduplicated reordered attributes, PHP heredoc
+  ---
+  duration_ms: 2.723166
+  type: 'test'
+  ...
+# Subtest: F03: property-search, analytics and module assets are versioned without altering bytes
+ok 194 - F03: property-search, analytics and module assets are versioned without altering bytes
+  ---
+  duration_ms: 4.192206
+  type: 'test'
+  ...
+# Subtest: F11: protected asset mapping permits renamed assets, rejects omission and missing bytes
+ok 195 - F11: protected asset mapping permits renamed assets, rejects omission and missing bytes
+  ---
+  duration_ms: 1.527563
+  type: 'test'
+  ...
+# Subtest: F04/F10: flags and inconsistent version metadata rejected
+ok 196 - F04/F10: flags and inconsistent version metadata rejected
+  ---
+  duration_ms: 1.269364
+  type: 'test'
+  ...
+# Subtest: F09/F13: furniture publication history and portable backup names
+ok 197 - F09/F13: furniture publication history and portable backup names
+  ---
+  duration_ms: 13.456384
+  type: 'test'
+  ...
+# Subtest: F14/F15: stale register and oversized save rejected without replacing current file
+ok 198 - F14/F15: stale register and oversized save rejected without replacing current file
+  ---
+  duration_ms: 506.37778
+  type: 'test'
+  ...
+# Subtest: F19: report store rejects symlink before write
+ok 199 - F19: report store rejects symlink before write
+  ---
+  duration_ms: 13.929533
+  type: 'test'
+  ...
+# Subtest: R02: newer failed security verification cannot be overwritten by older success
+ok 200 - R02: newer failed security verification cannot be overwritten by older success
+  ---
+  duration_ms: 26.826158
+  type: 'test'
+  ...
+# Preview: Malen mangler eksplisitt WSET-malkontrakt. Ingen eldre standardmal benyttes.
+# Subtest: F08: static image does not require a renderer; pages still fail closed
+ok 201 - F08: static image does not require a renderer; pages still fail closed
+  ---
+  duration_ms: 87.812948
+  type: 'test'
+  ...
+# Subtest: Actual audited MAL-12 protected package passes without allowing missing references
+ok 202 - Actual audited MAL-12 protected package passes without allowing missing references # SKIP
+  ---
+  duration_ms: 0.845944
+  type: 'test'
+  ...
+# Subtest: F07: rental planner maps six validated demo listings to private paths, manifest last
+ok 203 - F07: rental planner maps six validated demo listings to private paths, manifest last # SKIP
+  ---
+  duration_ms: 0.105257
+  type: 'test'
+  ...
+# Subtest: RC4 explicit property jobs wait in FIFO, independent local work and reads remain available
+ok 204 - RC4 explicit property jobs wait in FIFO, independent local work and reads remain available
+  ---
+  duration_ms: 4.223135
+  type: 'test'
+  ...
+# Subtest: RC4 worker matches direct parse/validation, rejects malformed XML and recovers
+ok 205 - RC4 worker matches direct parse/validation, rejects malformed XML and recovers
+  ---
+  duration_ms: 166.753605
+  type: 'test'
+  ...
+# Subtest: RC4 UI uses full editor, common save, separate check column and global tray
+ok 206 - RC4 UI uses full editor, common save, separate check column and global tray
+  ---
+  duration_ms: 4.146005
+  type: 'test'
+  ...
+# Subtest: all three placements independent, whole header is a single explicit global operation
+not ok 207 - all three placements independent, whole header is a single explicit global operation
+  ---
+  duration_ms: 1.499448
+  type: 'test'
+  location: '/tmp/redfix/w/tests/brand-placement-v1.0.132.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: quick logo catalog does not confuse placement or omit footer references
+not ok 208 - quick logo catalog does not confuse placement or omit footer references
+  ---
+  duration_ms: 0.550964
+  type: 'test'
+  location: '/tmp/redfix/w/tests/brand-placement-v1.0.132.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: built-in renderer selects light/dark and footer independently on all visible pages and active languages
+not ok 209 - built-in renderer selects light/dark and footer independently on all visible pages and active languages
+  ---
+  duration_ms: 0.328519
+  type: 'test'
+  location: '/tmp/redfix/w/tests/brand-placement-v1.0.132.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: kildekodegodkjenning gjelder uendret kode, mens nettsideinnhold kan redigeres
+ok 210 - kildekodegodkjenning gjelder uendret kode, mens nettsideinnhold kan redigeres
+  ---
+  duration_ms: 188.672875
+  type: 'test'
+  ...
+# Subtest: eksport-UI har kort resultatsammendrag og sammenleggbare advarsler
+ok 211 - eksport-UI har kort resultatsammendrag og sammenleggbare advarsler
+  ---
+  duration_ms: 3.615263
+  type: 'test'
+  ...
+# Subtest: signed Currency module: no persistence without consent, optional persistence and revocation, conversion independent
+ok 212 - signed Currency module: no persistence without consent, optional persistence and revocation, conversion independent # SKIP
+  ---
+  duration_ms: 1.176857
+  type: 'test'
+  ...
+# Subtest: signed Assistant module: extracted actual history functions require functional consent; map category denies absent provider
+ok 213 - signed Assistant module: extracted actual history functions require functional consent; map category denies absent provider # SKIP
+  ---
+  duration_ms: 0.621157
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/central-consent-v2.test.mjs:8
+# import {ensureFurnitureBuildShell,installFurniturePublicRuntime} from '../designer/core/furniture-private-publication.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/furniture-private-publication.mjs' does not provide an export named 'ensureFurnitureBuildShell'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/central-consent-v2.test.mjs
+not ok 38 - tests/central-consent-v2.test.mjs
+  ---
+  duration_ms: 326.013618
+  type: 'test'
+  location: '/tmp/redfix/w/tests/central-consent-v2.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Only the three approved Chromium UI locales are configured
+ok 215 - Only the three approved Chromium UI locales are configured
+  ---
+  duration_ms: 9.165477
+  type: 'test'
+  ...
+# Subtest: Norwegian and Spanish variants resolve to installed packs; others fall back to English
+ok 216 - Norwegian and Spanish variants resolve to installed packs; others fall back to English
+  ---
+  duration_ms: 0.369204
+  type: 'test'
+  ...
+# Subtest: Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+ok 217 - Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+  ---
+  duration_ms: 33.15475
+  type: 'test'
+  ...
+# Subtest: Staged package validation requires exactly three nonempty real locale packs
+ok 218 - Staged package validation requires exactly three nonempty real locale packs
+  ---
+  duration_ms: 52.414326
+  type: 'test'
+  ...
+# Subtest: Regional extras are removed only from the staged Chromium locales directory
+ok 219 - Regional extras are removed only from the staged Chromium locales directory
+  ---
+  duration_ms: 18.41337
+  type: 'test'
+  ...
+# Subtest: Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke
+ok 220 - Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke # SKIP
+  ---
+  duration_ms: 1.107385
+  type: 'test'
+  ...
+# Subtest: commercial website editing remains separate from explicit module and feed rights
+ok 221 - commercial website editing remains separate from explicit module and feed rights
+  ---
+  duration_ms: 5.468256
+  type: 'test'
+  ...
+# Subtest: user module package sync never mutates existing project configuration
+ok 222 - user module package sync never mutates existing project configuration
+  ---
+  duration_ms: 1.547859
+  type: 'test'
+  ...
+# Subtest: Actual Coastal Lifestyle imports with three covers, localized hero and editable search; AI publication gate unchanged
+ok 223 - Actual Coastal Lifestyle imports with three covers, localized hero and editable search; AI publication gate unchanged # SKIP
+  ---
+  duration_ms: 1.278805
+  type: 'test'
+  ...
+# Subtest: Preview module insertion is confined to the real head; strict publication still rejects malformed body markup
+ok 224 - Preview module insertion is confined to the real head; strict publication still rejects malformed body markup
+  ---
+  duration_ms: 6.339968
+  type: 'test'
+  ...
+# Subtest: Preview keeps strict resource checks within head and never silently accepts an invalid head
+ok 225 - Preview keeps strict resource checks within head and never silently accepts an invalid head
+  ---
+  duration_ms: 1.258214
+  type: 'test'
+  ...
+# Subtest: Actual signed consent v1.3.2 and MAL-12 v1.0.58: valid project edit, active and inactive Preview and exact signed assets
+ok 226 - Actual signed consent v1.3.2 and MAL-12 v1.0.58: valid project edit, active and inactive Preview and exact signed assets # SKIP
+  ---
+  duration_ms: 0.147153
+  type: 'test'
+  ...
+# Subtest: Current exact SMTP endpoint retains failure handling and logs only after send success
+ok 227 - Current exact SMTP endpoint retains failure handling and logs only after send success # SKIP
+  ---
+  duration_ms: 0.981471
+  type: 'test'
+  ...
+# Subtest: Legacy patch retains original success-only hook and exact anchor check
+ok 228 - Legacy patch retains original success-only hook and exact anchor check
+  ---
+  duration_ms: 1.858794
+  type: 'test'
+  ...
+# Subtest: Publication adapter explicitly permits only the reviewed old and new contact hashes
+ok 229 - Publication adapter explicitly permits only the reviewed old and new contact hashes
+  ---
+  duration_ms: 0.716258
+  type: 'test'
+  ...
+# Subtest: Contact-only preflight: demo unchanged, missing PHPMailer blocked, bundled dependency accepted
+ok 230 - Contact-only preflight: demo unchanged, missing PHPMailer blocked, bundled dependency accepted
+  ---
+  duration_ms: 34.035015
+  type: 'test'
+  ...
+# Subtest: Contact archives: active dependencies present, no secret file in either ZIP; demo unchanged
+ok 231 - Contact archives: active dependencies present, no secret file in either ZIP; demo unchanged
+  ---
+  duration_ms: 0.872502
+  type: 'test'
+  ...
+# Subtest: Published endpoint GET is not SMTP verification; POST is actual one-shot test and returns reference
+ok 232 - Published endpoint GET is not SMTP verification; POST is actual one-shot test and returns reference
+  ---
+  duration_ms: 31.9703
+  type: 'test'
+  ...
+# Subtest: Live failures are never reported as sent; response bounds, redirect/network errors and invalid origin
+ok 233 - Live failures are never reported as sent; response bounds, redirect/network errors and invalid origin
+  ---
+  duration_ms: 4.144569
+  type: 'test'
+  ...
+# Subtest: Verification persistence is project/origin/settings scoped and cleared after credential changes
+ok 234 - Verification persistence is project/origin/settings scoped and cleared after credential changes
+  ---
+  duration_ms: 22.750914
+  type: 'test'
+  ...
+# Subtest: FTPS contact upload requests private permissions, ordinary upload unchanged; reject plain FTP
+ok 235 - FTPS contact upload requests private permissions, ordinary upload unchanged; reject plain FTP
+  ---
+  duration_ms: 1.621058
+  type: 'test'
+  ...
+# Subtest: SMTPS: PLAIN succeeds, exact UTF-8 password incl. spaces, sends test only once
+ok 236 - SMTPS: PLAIN succeeds, exact UTF-8 password incl. spaces, sends test only once
+  ---
+  duration_ms: 582.21348
+  type: 'test'
+  ...
+# Subtest: STARTTLS: 535 PLAIN -> LOGIN success, no cleartext credentials
+ok 237 - STARTTLS: 535 PLAIN -> LOGIN success, no cleartext credentials
+  ---
+  duration_ms: 540.982145
+  type: 'test'
+  ...
+# Subtest: AUTH=LOGIN and split capability lines recognized
+ok 238 - AUTH=LOGIN and split capability lines recognized
+  ---
+  duration_ms: 524.134582
+  type: 'test'
+  ...
+# Subtest: PLAIN continuation challenge supported
+ok 239 - PLAIN continuation challenge supported
+  ---
+  duration_ms: 649.720702
+  type: 'test'
+  ...
+# Subtest: Both 535 failures show method/code, not raw response or credentials
+ok 240 - Both 535 failures show method/code, not raw response or credentials
+  ---
+  duration_ms: 487.626886
+  type: 'test'
+  ...
+# Subtest: Temporary 454 rejection does not retry
+ok 241 - Temporary 454 rejection does not retry
+  ---
+  duration_ms: 359.447809
+  type: 'test'
+  ...
+# Subtest: Only exact post-TLS capabilities used; OAuth only does not send credentials
+ok 242 - Only exact post-TLS capabilities used; OAuth only does not send credentials
+  ---
+  duration_ms: 469.822864
+  type: 'test'
+  ...
+# Subtest: Untrusted certificate rejected before authentication
+ok 243 - Untrusted certificate rejected before authentication
+  ---
+  duration_ms: 296.927179
+  type: 'test'
+  ...
+# Subtest: Missing STARTTLS fails closed
+ok 244 - Missing STARTTLS fails closed
+  ---
+  duration_ms: 151.337203
+  type: 'test'
+  ...
+# Subtest: MAIL FROM rejection distinguished from login
+ok 245 - MAIL FROM rejection distinguished from login
+  ---
+  duration_ms: 233.08392
+  type: 'test'
+  ...
+# Subtest: Greeting timeout reports stage and does not hang
+ok 246 - Greeting timeout reports stage and does not hang
+  ---
+  duration_ms: 1555.573122
+  type: 'test'
+  ...
+# Subtest: Password store preserves UTF-8/spacing and remains project isolated
+ok 247 - Password store preserves UTF-8/spacing and remains project isolated
+  ---
+  duration_ms: 9.519511
+  type: 'test'
+  ...
+# Subtest: Local test allowed in demo and uses in-memory settings; live test retains mode gate
+ok 248 - Local test allowed in demo and uses in-memory settings; live test retains mode gate
+  ---
+  duration_ms: 3.345531
+  type: 'test'
+  ...
+# Subtest: SMTP: validates multiple hosts without provider hardcoding
+ok 249 - SMTP: validates multiple hosts without provider hardcoding
+  ---
+  duration_ms: 5.246066
+  type: 'test'
+  ...
+# Subtest: SMTP: private config is a PHP array outside public project, with complete fields
+ok 250 - SMTP: private config is a PHP array outside public project, with complete fields
+  ---
+  duration_ms: 22.084089
+  type: 'test'
+  ...
+# Subtest: SMTP: per-project secrets stay encrypted, isolated and deletable
+ok 251 - SMTP: per-project secrets stay encrypted, isolated and deletable
+  ---
+  duration_ms: 54.482597
+  type: 'test'
+  ...
+# Subtest: SMTP: editor and UI settings do not include password in project JSON
+ok 252 - SMTP: editor and UI settings do not include password in project JSON
+  ---
+  duration_ms: 19.097298
+  type: 'test'
+  ...
+# Subtest: The local property and furniture workspaces share one persistent store without requiring a website
+ok 253 - The local property and furniture workspaces share one persistent store without requiring a website
+  ---
+  duration_ms: 136.498116
+  type: 'test'
+  ...
+# Subtest: Invalid existing local storage is never silently reset
+ok 254 - Invalid existing local storage is never silently reset
+  ---
+  duration_ms: 43.594749
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs' imported from /tmp/redfix/w/tests/contextual-rc22.test.mjs
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs'
+# }
+# Node.js v22.16.0
+# Subtest: tests/contextual-rc22.test.mjs
+not ok 48 - tests/contextual-rc22.test.mjs
+  ---
+  duration_ms: 122.627269
+  type: 'test'
+  location: '/tmp/redfix/w/tests/contextual-rc22.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Actual 1.3.0 import, approved payload, contact/favourite patches and OFF
+ok 256 - Actual 1.3.0 import, approved payload, contact/favourite patches and OFF # SKIP
+  ---
+  duration_ms: 1.351118
+  type: 'test'
+  ...
+# Subtest: Actual PHP consent proof, site binding, withdrawal and favourite token validation
+ok 257 - Actual PHP consent proof, site binding, withdrawal and favourite token validation # SKIP
+  ---
+  duration_ms: 0.380732
+  type: 'test'
+  ...
+# (node:31746) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Conversion cache, independent traffic, CSV and invalid report retention
+ok 258 - Conversion cache, independent traffic, CSV and invalid report retention
+  ---
+  duration_ms: 196.385389
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary
+ok 259 - Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.63179
+  type: 'test'
+  ...
+# Subtest: Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore
+ok 260 - Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore # SKIP
+  ---
+  duration_ms: 0.143078
+  type: 'test'
+  ...
+# Subtest: Cookie settings script retains four independent scope keys, translations and approval gates
+ok 261 - Cookie settings script retains four independent scope keys, translations and approval gates
+  ---
+  duration_ms: 6.466789
+  type: 'test'
+  ...
+# Subtest: Approved 1.1.0 module: static page and dynamic shell settings, without expanding collection scope
+ok 262 - Approved 1.1.0 module: static page and dynamic shell settings, without expanding collection scope # SKIP
+  ---
+  duration_ms: 0.395994
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/currency-core-decoupling-v1.0.111.test.mjs:17
+# import {legacyTemplateDescriptor} from '../designer/core/template-contract.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/template-contract.mjs' does not provide an export named 'legacyTemplateDescriptor'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/currency-core-decoupling-v1.0.111.test.mjs
+not ok 51 - tests/currency-core-decoupling-v1.0.111.test.mjs
+  ---
+  duration_ms: 414.638301
+  type: 'test'
+  location: '/tmp/redfix/w/tests/currency-core-decoupling-v1.0.111.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Nested Astro sharp and platform-specific optional packages pass strict verification
+ok 264 - Nested Astro sharp and platform-specific optional packages pass strict verification
+  ---
+  duration_ms: 228.530442
+  type: 'test'
+  ...
+# Subtest: No lock: resolve in a clean directory, then npm ci; stale node_modules cannot influence lock
+ok 265 - No lock: resolve in a clean directory, then npm ci; stale node_modules cannot influence lock
+  ---
+  duration_ms: 146.924528
+  type: 'test'
+  ...
+# Subtest: Existing incomplete local lock: strict approval blocked, approved repair resolves cleanly
+ok 266 - Existing incomplete local lock: strict approval blocked, approved repair resolves cleanly
+  ---
+  duration_ms: 117.339855
+  type: 'test'
+  ...
+# Subtest: Bad source, invalid integrity, links, traversal and nonregistry artifacts are never eligible for repair
+ok 267 - Bad source, invalid integrity, links, traversal and nonregistry artifacts are never eligible for repair
+  ---
+  duration_ms: 102.681061
+  type: 'test'
+  ...
+# Subtest: Network or invalid fresh lock failure preserves original lock and does not touch old dependencies
+ok 268 - Network or invalid fresh lock failure preserves original lock and does not touch old dependencies
+  ---
+  duration_ms: 81.336707
+  type: 'test'
+  ...
+# Subtest: Concurrent lock edit blocks replacement and CI
+ok 269 - Concurrent lock edit blocks replacement and CI
+  ---
+  duration_ms: 79.273327
+  type: 'test'
+  ...
+# Subtest: Template source ownership is obtained from exact library, not from local lock status
+ok 270 - Template source ownership is obtained from exact library, not from local lock status
+  ---
+  duration_ms: 26.814606
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs' imported from /tmp/redfix/w/tests/design-rc21.test.mjs
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs'
+# }
+# Node.js v22.16.0
+# Subtest: tests/design-rc21.test.mjs
+not ok 53 - tests/design-rc21.test.mjs
+  ---
+  duration_ms: 85.500376
+  type: 'test'
+  location: '/tmp/redfix/w/tests/design-rc21.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Default first installed Windows start registers exact executable with hidden-start marker; persist and honor external startup disable
+ok 272 - Default first installed Windows start registers exact executable with hidden-start marker; persist and honor external startup disable
+  ---
+  duration_ms: 8.139948
+  type: 'test'
+  ...
+# Subtest: Windows setting changes and language persist across launch; OS denial is not reported as success
+ok 273 - Windows setting changes and language persist across launch; OS denial is not reported as success
+  ---
+  duration_ms: 3.794261
+  type: 'test'
+  ...
+# Subtest: Unsupported platform/development cannot register login item: {"platform":"linux"}
+ok 274 - Unsupported platform/development cannot register login item: {"platform":"linux"}
+  ---
+  duration_ms: 3.039157
+  type: 'test'
+  ...
+# Subtest: Unsupported platform/development cannot register login item: {"packaged":false}
+ok 275 - Unsupported platform/development cannot register login item: {"packaged":false}
+  ---
+  duration_ms: 0.852117
+  type: 'test'
+  ...
+# Subtest: X hides with tray; single/double/second instance restore and focus without a new window
+ok 276 - X hides with tray; single/double/second instance restore and focus without a new window
+  ---
+  duration_ms: 1.255976
+  type: 'test'
+  ...
+# Subtest: Automatic startup is hidden only with an available tray and configured preference
+ok 277 - Automatic startup is hidden only with an available tray and configured preference
+  ---
+  duration_ms: 0.630599
+  type: 'test'
+  ...
+# Subtest: No tray, disabled background, and active shutdown route through guarded quit; approved quit and updater bypass hide
+ok 278 - No tray, disabled background, and active shutdown route through guarded quit; approved quit and updater bypass hide
+  ---
+  duration_ms: 0.730314
+  type: 'test'
+  ...
+# Subtest: Explicit quit shows the window and invokes original shutdown coordinator; cancel keeps program active
+ok 279 - Explicit quit shows the window and invokes original shutdown coordinator; cancel keeps program active
+  ---
+  duration_ms: 1.093423
+  type: 'test'
+  ...
+# Subtest: Main process registers second instance, uses trusted sender, packages real icon and keeps updater bypass
+ok 280 - Main process registers second instance, uses trusted sender, packages real icon and keeps updater bypass
+  ---
+  duration_ms: 4.392258
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/dynamic-catalog-preview-v1.test.mjs:10
+# import {catalogueDetailRoute,catalogueProjection,injectCataloguePreview} from '../designer/core/dynamic-catalog-preview.mjs';
+#                              ^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/dynamic-catalog-preview.mjs' does not provide an export named 'catalogueProjection'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/dynamic-catalog-preview-v1.test.mjs
+not ok 55 - tests/dynamic-catalog-preview-v1.test.mjs
+  ---
+  duration_ms: 266.091118
+  type: 'test'
+  location: '/tmp/redfix/w/tests/dynamic-catalog-preview-v1.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Video import accepts bounded local format, rejects unsafe paths and mismatched signatures
+ok 282 - Video import accepts bounded local format, rejects unsafe paths and mismatched signatures
+  ---
+  duration_ms: 52.534701
+  type: 'test'
+  ...
+# Subtest: Mal 06 ZIP: three covers, video, same stable sections, editable catalogue and safety gate
+ok 283 - Mal 06 ZIP: three covers, video, same stable sections, editable catalogue and safety gate # SKIP
+  ---
+  duration_ms: 0.48374
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/dynamic-template-collection-v1.test.mjs:11
+# import {legacyTemplateDescriptor} from '../designer/core/template-contract.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/template-contract.mjs' does not provide an export named 'legacyTemplateDescriptor'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/dynamic-template-collection-v1.test.mjs
+not ok 57 - tests/dynamic-template-collection-v1.test.mjs
+  ---
+  duration_ms: 456.359699
+  type: 'test'
+  location: '/tmp/redfix/w/tests/dynamic-template-collection-v1.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: v1.0.73 only owned manual properties/furniture get directories; source XML stays untouched
+ok 285 - v1.0.73 only owned manual properties/furniture get directories; source XML stays untouched
+  ---
+  duration_ms: 290.839415
+  type: 'test'
+  ...
+# Subtest: v1.0.73 publication relocates exclusively owned furniture files and rewrites all references
+ok 286 - v1.0.73 publication relocates exclusively owned furniture files and rewrites all references
+  ---
+  duration_ms: 4.296103
+  type: 'test'
+  ...
+# Subtest: v1.0.73 shared assets retain compatibility aliases; drafts excluded from publication
+ok 287 - v1.0.73 shared assets retain compatibility aliases; drafts excluded from publication
+  ---
+  duration_ms: 1.671204
+  type: 'test'
+  ...
+# Subtest: v1.0.73 photo role change remains readable and copies into new floorplan folder
+ok 288 - v1.0.73 photo role change remains readable and copies into new floorplan folder
+  ---
+  duration_ms: 38.135618
+  type: 'test'
+  ...
+# Subtest: v1.0.73 preserves old image URL when a furniture image also appears on the home page
+ok 289 - v1.0.73 preserves old image URL when a furniture image also appears on the home page
+  ---
+  duration_ms: 0.870763
+  type: 'test'
+  ...
+# Subtest: v1.0.73 exports reused cover/product image into both entity subfolders
+ok 290 - v1.0.73 exports reused cover/product image into both entity subfolders
+  ---
+  duration_ms: 2.278946
+  type: 'test'
+  ...
+# Subtest: v1.0.73 does not publish assets of a disabled furniture catalogue page
+ok 291 - v1.0.73 does not publish assets of a disabled furniture catalogue page
+  ---
+  duration_ms: 0.247962
+  type: 'test'
+  ...
+# Subtest: Actual Exclusive template: registered, covers, independent project, editable hero, existing AI gate
+ok 292 - Actual Exclusive template: registered, covers, independent project, editable hero, existing AI gate # SKIP
+  ---
+  duration_ms: 1.52247
+  type: 'test'
+  ...
+# Subtest: Actual Nordic preview release has three valid preview images and retains the Nordic identity
+ok 293 - Actual Nordic preview release has three valid preview images and retains the Nordic identity # SKIP
+  ---
+  duration_ms: 0.364392
+  type: 'test'
+  ...
+# Subtest: Windows-invalid names are rejected by the ZIP reader and writer on every platform
+ok 294 - Windows-invalid names are rejected by the ZIP reader and writer on every platform
+  ---
+  duration_ms: 32.725769
+  type: 'test'
+  ...
+# Subtest: Local project path resolver enforces Windows-portable names, even on Linux
+ok 295 - Local project path resolver enforces Windows-portable names, even on Linux
+  ---
+  duration_ms: 33.831631
+  type: 'test'
+  ...
+# Subtest: Project duplication excludes case variants of private files and history without altering original
+ok 296 - Project duplication excludes case variants of private files and history without altering original # SKIP
+  ---
+  duration_ms: 0.408154
+  type: 'test'
+  ...
+# Subtest: FTP and website rights are independent over all 64 combinations, including no PIN
+ok 297 - FTP and website rights are independent over all 64 combinations, including no PIN
+  ---
+  duration_ms: 68.920749
+  type: 'test'
+  ...
+# Subtest: invalid, expired, missing project rights or missing project context cannot manage FTP
+ok 298 - invalid, expired, missing project rights or missing project context cannot manage FTP
+  ---
+  duration_ms: 1.317785
+  type: 'test'
+  ...
+# Subtest: manifest no implicit grant, UI routes and removed panel, backend recovery retained
+ok 299 - manifest no implicit grant, UI routes and removed panel, backend recovery retained
+  ---
+  duration_ms: 7.791808
+  type: 'test'
+  ...
+# Subtest: Universal License Server preserves account types and supports independent FTP grant
+ok 300 - Universal License Server preserves account types and supports independent FTP grant # SKIP
+  ---
+  duration_ms: 0.631798
+  type: 'test'
+  ...
+# Subtest: License & Product Manager preserves account types and supports independent FTP grant
+ok 301 - License & Product Manager preserves account types and supports independent FTP grant # SKIP
+  ---
+  duration_ms: 0.239174
+  type: 'test'
+  ...
+# Subtest: parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+ok 302 - parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+  ---
+  duration_ms: 670.51376
+  type: 'test'
+  ...
+# Subtest: server connection limit gracefully falls back; retry does not send completed files
+ok 303 - server connection limit gracefully falls back; retry does not send completed files
+  ---
+  duration_ms: 186.901226
+  type: 'test'
+  ...
+# Subtest: all forces transfer; missing preserves existing; unknown equal size is not skipped
+ok 304 - all forces transfer; missing preserves existing; unknown equal size is not skipped
+  ---
+  duration_ms: 127.415731
+  type: 'test'
+  ...
+# Subtest: Publish protects existing config and storage and excludes analytics data even in all mode
+ok 305 - Publish protects existing config and storage and excludes analytics data even in all mode
+  ---
+  duration_ms: 123.701942
+  type: 'test'
+  ...
+# Subtest: sync download uses local hash and preserves prior file on transfer failure
+ok 306 - sync download uses local hash and preserves prior file on transfer failure
+  ---
+  duration_ms: 51.064962
+  type: 'test'
+  ...
+# Subtest: cancel closes all transfer sessions and no new commits after cancellation
+ok 307 - cancel closes all transfer sessions and no new commits after cancellation
+  ---
+  duration_ms: 107.995557
+  type: 'test'
+  ...
+# Subtest: small-file latency benchmark: serial vs four workers vs unchanged sync
+ok 308 - small-file latency benchmark: serial vs four workers vs unchanged sync
+  ---
+  duration_ms: 3454.157194
+  type: 'test'
+  ...
+# {"files":48,"simulatedLatencyMs":8,"serialMs":2527,"parallelMs":728,"unchangedMs":99,"serialLists":97,"parallelLists":98,"unchangedLists":2,"unchangedUploads":0}
+# Subtest: a destination changed externally during upload is not replaced
+ok 309 - a destination changed externally during upload is not replaced
+  ---
+  duration_ms: 27.051083
+  type: 'test'
+  ...
+# Subtest: server without modification times does not skip based on equal size
+ok 310 - server without modification times does not skip based on equal size
+  ---
+  duration_ms: 50.001933
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/furniture-analytics-v1.4.test.mjs:6
+# import {installFurniturePublicRuntime,ensureFurnitureBuildShell} from '../designer/core/furniture-private-publication.mjs';
+#                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/furniture-private-publication.mjs' does not provide an export named 'ensureFurnitureBuildShell'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/furniture-analytics-v1.4.test.mjs
+not ok 63 - tests/furniture-analytics-v1.4.test.mjs
+  ---
+  duration_ms: 225.57254
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-analytics-v1.4.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: archive manifest includes an image and can be read without extraction
+ok 312 - archive manifest includes an image and can be read without extraction
+  ---
+  duration_ms: 4.145173
+  type: 'test'
+  ...
+# Subtest: archive rejects undeclared images and unexpected files
+ok 313 - archive rejects undeclared images and unexpected files
+  ---
+  duration_ms: 4.068245
+  type: 'test'
+  ...
+# Subtest: archive rejects invalid source ID and unsafe paths
+ok 314 - archive rejects invalid source ID and unsafe paths
+  ---
+  duration_ms: 0.714407
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/furniture-carousel-v1.0.88.test.mjs:8
+# import {buildFurniturePrivateFiles,ensureFurnitureBuildShell,installFurniturePublicRuntime} from '../designer/core/furniture-private-publication.mjs';
+#                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/furniture-private-publication.mjs' does not provide an export named 'ensureFurnitureBuildShell'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/furniture-carousel-v1.0.88.test.mjs
+not ok 65 - tests/furniture-carousel-v1.0.88.test.mjs
+  ---
+  duration_ms: 106.254384
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-carousel-v1.0.88.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: v1.0.67: empty catalog is optional for all pre-existing WSET projects
+ok 316 - v1.0.67: empty catalog is optional for all pre-existing WSET projects
+  ---
+  duration_ms: 2.039453
+  type: 'test'
+  ...
+# Subtest: v1.0.67: supplier and complete multi-language package use WSET editor command pipeline
+ok 317 - v1.0.67: supplier and complete multi-language package use WSET editor command pipeline
+  ---
+  duration_ms: 6.61942
+  type: 'test'
+  ...
+# Subtest: v1.0.67: explicit publication, private supplier contact not included in public projection
+ok 318 - v1.0.67: explicit publication, private supplier contact not included in public projection
+  ---
+  duration_ms: 7.328909
+  type: 'test'
+  ...
+# Subtest: v1.0.67: publishing requires cover image; suppliers cannot be removed when referenced
+ok 319 - v1.0.67: publishing requires cover image; suppliers cannot be removed when referenced
+  ---
+  duration_ms: 3.11658
+  type: 'test'
+  ...
+# Subtest: v1.0.67: no external media URL, unsafe slug, invalid prices, duplicate names or duplicate slugs
+ok 320 - v1.0.67: no external media URL, unsafe slug, invalid prices, duplicate names or duplicate slugs
+  ---
+  duration_ms: 3.489508
+  type: 'test'
+  ...
+# Subtest: v1.0.67: duplicate is an unpublished, separately addressable package and can be deleted
+ok 321 - v1.0.67: duplicate is an unpublished, separately addressable package and can be deleted
+  ---
+  duration_ms: 4.306015
+  type: 'test'
+  ...
+# Subtest: v1.0.67: supplier-neutral import adds drafts and does not overwrite existing packages
+ok 322 - v1.0.67: supplier-neutral import adds drafts and does not overwrite existing packages
+  ---
+  duration_ms: 1.5892
+  type: 'test'
+  ...
+# Subtest: v1.0.67: existing site validator accepts furniture data; malformed catalog cannot save
+ok 323 - v1.0.67: existing site validator accepts furniture data; malformed catalog cannot save
+  ---
+  duration_ms: 7.465666
+  type: 'test'
+  ...
+# Subtest: v1.0.67: UI and packaged assets include furniture workspace while frontend is explicitly pending
+ok 324 - v1.0.67: UI and packaged assets include furniture workspace while frontend is explicitly pending
+  ---
+  duration_ms: 40.788444
+  type: 'test'
+  ...
+# Subtest: v1.0.67: malformed supplier, package, price or gallery are rejected without throwing
+ok 325 - v1.0.67: malformed supplier, package, price or gallery are rejected without throwing
+  ---
+  duration_ms: 2.159464
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/furniture-demo-v1.test.mjs:4
+# import {renderFurnitureMain} from '../designer/engines/cbpm-astro-v1/lib/furniture-preview.mjs';
+#         ^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/engines/cbpm-astro-v1/lib/furniture-preview.mjs' does not provide an export named 'renderFurnitureMain'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/furniture-demo-v1.test.mjs
+not ok 67 - tests/furniture-demo-v1.test.mjs
+  ---
+  duration_ms: 135.732742
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-demo-v1.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: v1.0.71 product table stores optional images/descriptions/prices without disturbing legacy package format
+ok 327 - v1.0.71 product table stores optional images/descriptions/prices without disturbing legacy package format
+  ---
+  duration_ms: 7.654553
+  type: 'test'
+  ...
+# Subtest: v1.0.71 import with omitted item IDs preserves old room and product identity
+ok 328 - v1.0.71 import with omitted item IDs preserves old room and product identity
+  ---
+  duration_ms: 0.809766
+  type: 'test'
+  ...
+# Subtest: v1.0.71 invalid product photo and unit price rejected
+ok 329 - v1.0.71 invalid product photo and unit price rejected
+  ---
+  duration_ms: 4.81213
+  type: 'test'
+  ...
+# Subtest: v1.0.71 furniture editor renders room navigation and editable table, retaining data after switching rooms
+ok 330 - v1.0.71 furniture editor renders room navigation and editable table, retaining data after switching rooms
+  ---
+  duration_ms: 47.496784
+  type: 'test'
+  ...
+# Subtest: v1.0.70 stable external IDs, no duplicate import and unchanged stays unchanged
+ok 331 - v1.0.70 stable external IDs, no duplicate import and unchanged stays unchanged
+  ---
+  duration_ms: 7.041404
+  type: 'test'
+  ...
+# Subtest: v1.0.70 update preserves local publication and identity, and does not delete absent entries
+ok 332 - v1.0.70 update preserves local publication and identity, and does not delete absent entries
+  ---
+  duration_ms: 0.974797
+  type: 'test'
+  ...
+# Subtest: v1.0.70 rejects local edit conflict without changing source
+ok 333 - v1.0.70 rejects local edit conflict without changing source
+  ---
+  duration_ms: 5.798664
+  type: 'test'
+  ...
+# Subtest: v1.0.70 invalid input and colliding slugs fail atomically
+ok 334 - v1.0.70 invalid input and colliding slugs fail atomically
+  ---
+  duration_ms: 1.440408
+  type: 'test'
+  ...
+# Subtest: v1.0.70 numeric supplier IDs and independently changed publication status survive refresh
+ok 335 - v1.0.70 numeric supplier IDs and independently changed publication status survive refresh
+  ---
+  duration_ms: 0.620914
+  type: 'test'
+  ...
+# Subtest: v1.0.77 website shell is published before any furniture packages exist
+not ok 336 - v1.0.77 website shell is published before any furniture packages exist
+  ---
+  duration_ms: 1.101691
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-independent-export-v1.0.77.test.mjs:19:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: v1.0.77 original template-generated package pages are accepted only temporarily, then completely stripped
+not ok 337 - v1.0.77 original template-generated package pages are accepted only temporarily, then completely stripped
+  ---
+  duration_ms: 0.161927
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-independent-export-v1.0.77.test.mjs:35:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: v1.0.77 independent site validation does not depend on furniture-only image files
+ok 338 - v1.0.77 independent site validation does not depend on furniture-only image files
+  ---
+  duration_ms: 13.936104
+  type: 'test'
+  ...
+# Subtest: v1.0.77 website publish plan rejects any Furniture catalogue payload; dedicated transfer still owns those files
+ok 339 - v1.0.77 website publish plan rejects any Furniture catalogue payload; dedicated transfer still owns those files
+  ---
+  duration_ms: 13.636274
+  type: 'test'
+  ...
+# Subtest: v1.0.77 freshly deployed empty shell serves 200-compatible HTML, then picks up the separately published catalogue
+not ok 340 - v1.0.77 freshly deployed empty shell serves 200-compatible HTML, then picks up the separately published catalogue
+  ---
+  duration_ms: 0.191309
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-independent-export-v1.0.77.test.mjs:79:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: furniture language UI metadata persists under narrowly scoped preference keys
+ok 341 - furniture language UI metadata persists under narrowly scoped preference keys
+  ---
+  duration_ms: 4.488152
+  type: 'test'
+  ...
+# Subtest: v1.0.72 furniture register matches property workspace anatomy, with tabbed detail and no metric wall
+ok 342 - v1.0.72 furniture register matches property workspace anatomy, with tabbed detail and no metric wall
+  ---
+  duration_ms: 15.628959
+  type: 'test'
+  ...
+# Subtest: v1.0.72 option and FAQ editors use structured rows and retain imported record identity
+ok 343 - v1.0.72 option and FAQ editors use structured rows and retain imported record identity
+  ---
+  duration_ms: 25.220948
+  type: 'test'
+  ...
+# Subtest: v1.0.72 CSS changes are scoped and align with property register
+ok 344 - v1.0.72 CSS changes are scoped and align with property register
+  ---
+  duration_ms: 3.991645
+  type: 'test'
+  ...
+# Subtest: Furniture full-export private catalog and distinct image per package use the same paths
+not ok 345 - Furniture full-export private catalog and distinct image per package use the same paths
+  ---
+  duration_ms: 2.435898
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-private-publication-v1.0.76.test.mjs:18:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Full website exports public PHP routes but never duplicate assets/furniture
+not ok 346 - Full website exports public PHP routes but never duplicate assets/furniture
+  ---
+  duration_ms: 0.207714
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-private-publication-v1.0.76.test.mjs:39:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Independent Furniture transfer reproduces exactly the full-export private files
+not ok 347 - Independent Furniture transfer reproduces exactly the full-export private files
+  ---
+  duration_ms: 0.136843
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-private-publication-v1.0.76.test.mjs:55:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Furniture-only publisher rejects files outside its private namespace
+ok 348 - Furniture-only publisher rejects files outside its private namespace
+  ---
+  duration_ms: 1.055883
+  type: 'test'
+  ...
+# Subtest: Unpublishing all packages produces empty catalog for independent transfer
+ok 349 - Unpublishing all packages produces empty catalog for independent transfer
+  ---
+  duration_ms: 1.394616
+  type: 'test'
+  ...
+# Subtest: Generated PHP scripts pass PHP syntax checks
+not ok 350 - Generated PHP scripts pass PHP syntax checks
+  ---
+  duration_ms: 0.195143
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-private-publication-v1.0.76.test.mjs:85:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: PHP actually reads private image and HTML fragments without public images
+not ok 351 - PHP actually reads private image and HTML fragments without public images
+  ---
+  duration_ms: 0.228285
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-private-publication-v1.0.76.test.mjs:96:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: STEP4: published furniture image and detail use configured private target
+ok 352 - STEP4: published furniture image and detail use configured private target # SKIP
+  ---
+  duration_ms: 0.16757
+  type: 'test'
+  ...
+# Subtest: v1.0.70 remote import blocks non-HTTPS and embedded credentials
+ok 353 - v1.0.70 remote import blocks non-HTTPS and embedded credentials
+  ---
+  duration_ms: 2.839258
+  type: 'test'
+  ...
+# Subtest: v1.0.70 remote import rejects DNS records pointing to loopback/private networks before connecting
+ok 354 - v1.0.70 remote import rejects DNS records pointing to loopback/private networks before connecting
+  ---
+  duration_ms: 9.685281
+  type: 'test'
+  ...
+# Subtest: signed manifest accepts only a boolean opt-in for host furniture sitemap
+ok 355 - signed manifest accepts only a boolean opt-in for host furniture sitemap
+  ---
+  duration_ms: 3.356503
+  type: 'test'
+  ...
+# Subtest: host furniture adapter is opt-in; old module index unchanged, new signed option adds furniture sitemap
+not ok 356 - host furniture adapter is opt-in; old module index unchanged, new signed option adds furniture sitemap
+  ---
+  duration_ms: 0.34924
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-search-publication-v1.0.188.test.mjs:32:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: actual local PHP with independently published packages, dynamic metadata, catalogue changes and failure states
+not ok 357 - actual local PHP with independently published packages, dynamic metadata, catalogue changes and failure states
+  ---
+  duration_ms: 0.203004
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-search-publication-v1.0.188.test.mjs:39:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Furniture selection produces only selected independent package directory and image set
+not ok 358 - Furniture selection produces only selected independent package directory and image set
+  ---
+  duration_ms: 1.587506
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-selective-v1.0.81.test.mjs:17:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Merging selective upload retains unselected server packages and prevents slug conflict
+not ok 359 - Merging selective upload retains unselected server packages and prevents slug conflict
+  ---
+  duration_ms: 0.277408
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-selective-v1.0.81.test.mjs:25:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: First-time Furniture transfer is prepared when target folder does not yet exist
+not ok 360 - First-time Furniture transfer is prepared when target folder does not yet exist
+  ---
+  duration_ms: 0.415825
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-selective-v1.0.81.test.mjs:39:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: v1.0.84 new Interior namespace does not import obsolete Furniture catalogues
+not ok 361 - v1.0.84 new Interior namespace does not import obsolete Furniture catalogues
+  ---
+  duration_ms: 0.468409
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-selective-v1.0.81.test.mjs:46:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# file:///tmp/redfix/w/tests/furniture-single-index-v1.0.86.test.mjs:8
+# import {ensureFurnitureBuildShell,installFurniturePublicRuntime} from '../designer/core/furniture-private-publication.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/furniture-private-publication.mjs' does not provide an export named 'ensureFurnitureBuildShell'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/furniture-single-index-v1.0.86.test.mjs
+not ok 77 - tests/furniture-single-index-v1.0.86.test.mjs
+  ---
+  duration_ms: 236.0011
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-single-index-v1.0.86.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# file:///tmp/redfix/w/tests/furniture-template-parity-v1.0.74.test.mjs:4
+# import {renderFurnitureMain} from '../designer/engines/cbpm-astro-v1/lib/furniture-preview.mjs';
+#         ^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/engines/cbpm-astro-v1/lib/furniture-preview.mjs' does not provide an export named 'renderFurnitureMain'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/furniture-template-parity-v1.0.74.test.mjs
+not ok 78 - tests/furniture-template-parity-v1.0.74.test.mjs
+  ---
+  duration_ms: 65.459881
+  type: 'test'
+  location: '/tmp/redfix/w/tests/furniture-template-parity-v1.0.74.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Møbelpakker uses the same Overfør til server action style as Eiendommer
+ok 364 - Møbelpakker uses the same Overfør til server action style as Eiendommer
+  ---
+  duration_ms: 3.331093
+  type: 'test'
+  ...
+# Subtest: Existing furniture transfer action opens shared publication workflow, without a new FTP component
+ok 365 - Existing furniture transfer action opens shared publication workflow, without a new FTP component
+  ---
+  duration_ms: 5.016826
+  type: 'test'
+  ...
+# Subtest: Furniture transfer targets private folder only (website export stays separate)
+ok 366 - Furniture transfer targets private folder only (website export stays separate)
+  ---
+  duration_ms: 1.873408
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs' imported from /tmp/redfix/w/tests/global-content-rc43.test.mjs
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs'
+# }
+# Node.js v22.16.0
+# Subtest: tests/global-content-rc43.test.mjs
+not ok 80 - tests/global-content-rc43.test.mjs
+  ---
+  duration_ms: 69.626995
+  type: 'test'
+  location: '/tmp/redfix/w/tests/global-content-rc43.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: employee content permission matrix and backend route separation
+ok 368 - employee content permission matrix and backend route separation
+  ---
+  duration_ms: 9.339687
+  type: 'test'
+  ...
+# Subtest: module permission matrix: assigned, configure, manage, analytics read independent
+ok 369 - module permission matrix: assigned, configure, manage, analytics read independent
+  ---
+  duration_ms: 8.185163
+  type: 'test'
+  ...
+# Subtest: project module configuration survives user changes and licence sync, including missing packages
+ok 370 - project module configuration survives user changes and licence sync, including missing packages
+  ---
+  duration_ms: 1.899321
+  type: 'test'
+  ...
+# Subtest: new manifest rights are opt-in and all old IDs preserved
+ok 371 - new manifest rights are opt-in and all old IDs preserved
+  ---
+  duration_ms: 0.22134
+  type: 'test'
+  ...
+# Subtest: ULS import preserves old rights and supports staff/admin differentiation
+ok 372 - ULS import preserves old rights and supports staff/admin differentiation # SKIP
+  ---
+  duration_ms: 0.162135
+  type: 'test'
+  ...
+# Subtest: Manager import preserves old rights and supports staff/admin differentiation
+ok 373 - Manager import preserves old rights and supports staff/admin differentiation # SKIP
+  ---
+  duration_ms: 0.103959
+  type: 'test'
+  ...
+# Subtest: Markup: autoplay, muted, inline and loop, no controls, safe source only
+ok 374 - Markup: autoplay, muted, inline and loop, no controls, safe source only
+  ---
+  duration_ms: 2.783632
+  type: 'test'
+  ...
+# Subtest: Published autoplay, tab resume, no footer control and reduced motion; duplicate script inert
+ok 375 - Published autoplay, tab resume, no footer control and reduced motion; duplicate script inert
+  ---
+  duration_ms: 14.319407
+  type: 'test'
+  ...
+# Subtest: Editor never loads before preview; direct mode switch and fast transition; gallery starts
+ok 376 - Editor never loads before preview; direct mode switch and fast transition; gallery starts
+  ---
+  duration_ms: 7.448964
+  type: 'test'
+  ...
+# Subtest: Policy gates and denied playback retain fallback
+ok 377 - Policy gates and denied playback retain fallback
+  ---
+  duration_ms: 5.129015
+  type: 'test'
+  ...
+# Subtest: Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+ok 378 - Hybrid package is a strict registered contract, SQL does not relax editable-project parser
+  ---
+  duration_ms: 70.466664
+  type: 'test'
+  ...
+# Subtest: Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+ok 379 - Discovery and import never execute runtime; no implicit selection, exact global ref, payload separated
+  ---
+  duration_ms: 734.454795
+  type: 'test'
+  ...
+# Subtest: Archive, restore and recycle are independent; selected hybrid cannot be archived
+ok 380 - Archive, restore and recycle are independent; selected hybrid cannot be archived
+  ---
+  duration_ms: 299.847462
+  type: 'test'
+  ...
+# Subtest: Corruption and unexpected files invalidate selection and payload access
+ok 381 - Corruption and unexpected files invalidate selection and payload access
+  ---
+  duration_ms: 154.012495
+  type: 'test'
+  ...
+# Subtest: Hybrid library rejects symlink homes, project activation and generation are fail-closed
+ok 382 - Hybrid library rejects symlink homes, project activation and generation are fail-closed
+  ---
+  duration_ms: 8.306495
+  type: 'test'
+  ...
+# Subtest: Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+ok 383 - Generated ZIP and direct deployment reject all reserved runtime paths and unapproved hybrid payloads
+  ---
+  duration_ms: 38.250403
+  type: 'test'
+  ...
+# Subtest: Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+ok 384 - Publish backup restore rejects reserved runtime payload even with correct hash; existing Publish preserved
+  ---
+  duration_ms: 48.088346
+  type: 'test'
+  ...
+# Subtest: Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine
+ok 385 - Actual Analytics 1.0.1 alongside actual Smart Assistant and Translation Engine # SKIP
+  ---
+  duration_ms: 0.144738
+  type: 'test'
+  ...
+# Subtest: v1.0.83 private ZIP maps New/Existing under Property and Furniture under Interior, preserving bytes
+ok 386 - v1.0.83 private ZIP maps New/Existing under Property and Furniture under Interior, preserving bytes
+  ---
+  duration_ms: 2.995286
+  type: 'test'
+  ...
+# Subtest: v1.0.83 property and furniture transfer plans select only their corresponding private namespace
+ok 387 - v1.0.83 property and furniture transfer plans select only their corresponding private namespace
+  ---
+  duration_ms: 1.875702
+  type: 'test'
+  ...
+# Subtest: v1.0.83 split website ZIP keeps new empty private directories and excludes furniture package data
+ok 388 - v1.0.83 split website ZIP keeps new empty private directories and excludes furniture package data
+  ---
+  duration_ms: 38.290293
+  type: 'test'
+  ...
+# Subtest: v1.0.84 property PHP reads only canonical Property XML folders, never obsolete import paths
+ok 389 - v1.0.84 property PHP reads only canonical Property XML folders, never obsolete import paths
+  ---
+  duration_ms: 50.676307
+  type: 'test'
+  ...
+# Subtest: v1.0.84 clean website export includes EMPTY Interior/Furniture root without catalogues or package media
+ok 390 - v1.0.84 clean website export includes EMPTY Interior/Furniture root without catalogues or package media
+  ---
+  duration_ms: 3.739346
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs' imported from /tmp/redfix/w/tests/inline-rc20.test.mjs
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///tmp/redfix/w/designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inline-rc20.test.mjs
+not ok 85 - tests/inline-rc20.test.mjs
+  ---
+  duration_ms: 55.800713
+  type: 'test'
+  location: '/tmp/redfix/w/tests/inline-rc20.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: schema adapter sends exact XML and schema, accepts only positive validator result
+ok 392 - schema adapter sends exact XML and schema, accepts only positive validator result
+  ---
+  duration_ms: 1.228506
+  type: 'test'
+  ...
+# Subtest: invalid result sanitized, DTD rejected before schema retrieval
+ok 393 - invalid result sanitized, DTD rejected before schema retrieval
+  ---
+  duration_ms: 0.912003
+  type: 'test'
+  ...
+# Subtest: partner feed only available prepared own listings, stable date, absolute image URL, supported languages
+ok 394 - partner feed only available prepared own listings, stable date, absolute image URL, supported languages
+  ---
+  duration_ms: 16.333657
+  type: 'test'
+  ...
+# Subtest: partner export fails closed for schema errors, unsafe slug, and no available listings
+ok 395 - partner export fails closed for schema errors, unsafe slug, and no available listings
+  ---
+  duration_ms: 4.274405
+  type: 'test'
+  ...
+# Subtest: Language reorder and settings preserve source, active status, messages and undo
+ok 396 - Language reorder and settings preserve source, active status, messages and undo
+  ---
+  duration_ms: 13.782992
+  type: 'test'
+  ...
+# Subtest: Existing language catalog and JSON format round-trip; status is filled, not quality; update reaches renderer
+not ok 397 - Existing language catalog and JSON format round-trip; status is filled, not quality; update reaches renderer
+  ---
+  duration_ms: 0.256406
+  type: 'test'
+  location: '/tmp/redfix/w/tests/language-workspace-rc32.test.mjs:20:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Preview: Malen mangler eksplisitt WSET-malkontrakt. Ingen eldre standardmal benyttes.
+# Subtest: Preview serves recognized language flags and refuses unknown/private and symlink paths
+ok 398 - Preview serves recognized language flags and refuses unknown/private and symlink paths
+  ---
+  duration_ms: 84.387667
+  type: 'test'
+  ...
+# Subtest: Workspace assigns rendered template texts to real pages without changing the JSON pack
+not ok 399 - Workspace assigns rendered template texts to real pages without changing the JSON pack
+  ---
+  duration_ms: 0.330344
+  type: 'test'
+  location: '/tmp/redfix/w/tests/language-workspace-rc32.test.mjs:31:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Signed translation update and rollback, content-bound approval and unchanged settings location
+ok 400 - Signed translation update and rollback, content-bound approval and unchanged settings location
+  ---
+  duration_ms: 491.012797
+  type: 'test'
+  ...
+# Subtest: Signed runtime rejects file tampering, wrong version and replacement of pinned version
+ok 401 - Signed runtime rejects file tampering, wrong version and replacement of pinned version
+  ---
+  duration_ms: 52.299144
+  type: 'test'
+  ...
+# Subtest: Publisher revocation and grant removal fail closed; same version with new signed contents needs new grant
+ok 402 - Publisher revocation and grant removal fail closed; same version with new signed contents needs new grant
+  ---
+  duration_ms: 99.455534
+  type: 'test'
+  ...
+# Subtest: Legacy declarative v1 module remains selectable without publisher, grant or settings migration
+ok 403 - Legacy declarative v1 module remains selectable without publisher, grant or settings migration
+  ---
+  duration_ms: 97.93127
+  type: 'test'
+  ...
+# Subtest: Actual extracted Translation Engine runtime preserves settings and translates through mocked local Ollama
+ok 404 - Actual extracted Translation Engine runtime preserves settings and translates through mocked local Ollama
+  ---
+  duration_ms: 364.680912
+  type: 'test'
+  ...
+# (node:32359) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: build reads only public key from the configured local database, pins it, and refuses silent replacement
+ok 405 - build reads only public key from the configured local database, pins it, and refuses silent replacement
+  ---
+  duration_ms: 51.798967
+  type: 'test'
+  ...
+# Subtest: missing/malformed key, wrong server and unavailable key vault are rejected before first-password request
+ok 406 - missing/malformed key, wrong server and unavailable key vault are rejected before first-password request
+  ---
+  duration_ms: 2.456596
+  type: 'test'
+  ...
+# Subtest: first password accepted on server but account response rejected is classified as changed
+ok 407 - first password accepted on server but account response rejected is classified as changed
+  ---
+  duration_ms: 37.767635
+  type: 'test'
+  ...
+# Subtest: actual ULM 1.6.2: first-password change, local enrollment, restart without server contact
+ok 408 - actual ULM 1.6.2: first-password change, local enrollment, restart without server contact # SKIP
+  ---
+  duration_ms: 0.245542
+  type: 'test'
+  ...
+# Subtest: main guards the actual first-password flow before consuming it and prompts server login on partial success
+ok 409 - main guards the actual first-password flow before consuming it and prompts server login on partial success
+  ---
+  duration_ms: 10.232039
+  type: 'test'
+  ...
+# Subtest: interrupted initial-password request is marked uncertain, not confirmed
+ok 410 - interrupted initial-password request is marked uncertain, not confirmed
+  ---
+  duration_ms: 1.951002
+  type: 'test'
+  ...
+# Subtest: Link identity, not localized title or slug, pairs a card with an explicit direct child
+ok 411 - Link identity, not localized title or slug, pairs a card with an explicit direct child
+  ---
+  duration_ms: 0.942821
+  type: 'test'
+  ...
+# Subtest: Duplicate target, unrelated page, and missing target remain unpaired and retain their original nodes
+ok 412 - Duplicate target, unrelated page, and missing target remain unpaired and retain their original nodes
+  ---
+  duration_ms: 1.978839
+  type: 'test'
+  ...
+# Subtest: Nested pairs preserve direct relationships without reparenting
+ok 413 - Nested pairs preserve direct relationships without reparenting
+  ---
+  duration_ms: 1.042281
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 links pair all 15 area cards with unique direct children
+ok 414 - Actual MAL-12 links pair all 15 area cards with unique direct children # SKIP
+  ---
+  duration_ms: 0.193737
+  type: 'test'
+  ...
+# Subtest: Detach shared portrait only from selected employee, preserve source, undo/redo
+not ok 415 - Detach shared portrait only from selected employee, preserve source, undo/redo
+  ---
+  duration_ms: 0.972492
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-lifecycle-rc31.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Required hero cannot be detached; optional before image and explicit gallery can
+not ok 416 - Required hero cannot be detached; optional before image and explicit gallery can
+  ---
+  duration_ms: 0.231823
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-lifecycle-rc31.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Unused legacy image hidden from catalog, file remains, undo restores, source guard protects hard-coded assets
+not ok 417 - Unused legacy image hidden from catalog, file remains, undo restores, source guard protects hard-coded assets
+  ---
+  duration_ms: 0.155444
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-lifecycle-rc31.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Single replacement of shared implicit template image only changes the selected section
+not ok 418 - Single replacement of shared implicit template image only changes the selected section
+  ---
+  duration_ms: 1.445468
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Shared employee photo: specific person, all placements, and existing library image
+not ok 419 - Shared employee photo: specific person, all placements, and existing library image
+  ---
+  duration_ms: 0.285182
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Multiple placements choose correct variants, preserve gallery captions, metadata and originals; one undo/redo
+not ok 420 - Multiple placements choose correct variants, preserve gallery captions, metadata and originals; one undo/redo
+  ---
+  duration_ms: 0.257799
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: All supported source images in actual seed are replaced in rendered static pages and project detail pages
+not ok 421 - All supported source images in actual seed are replaced in rendered static pages and project detail pages
+  ---
+  duration_ms: 0.177694
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Rejected stale reference, unsafe URL, unrelated image and incorrect logo/photo type
+not ok 422 - Rejected stale reference, unsafe URL, unrelated image and incorrect logo/photo type
+  ---
+  duration_ms: 0.159367
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Logo variants and non-WebP service images work without touching property data
+not ok 423 - Logo variants and non-WebP service images work without touching property data
+  ---
+  duration_ms: 0.198598
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Sharp creates variants and preserves original, old files and project property images (optional dependency)
+not ok 424 - Sharp creates variants and preserves original, old files and project property images (optional dependency)
+  ---
+  duration_ms: 0.172455
+  type: 'test'
+  location: '/tmp/redfix/w/tests/media-replacement-rc30.test.mjs:3:23'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket, original MAL-12 v1.0.56.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/redfix/w/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Dynamic catalog detects actual files, excludes derivative duplicates, assigns categories from references
+ok 425 - Dynamic catalog detects actual files, excludes derivative duplicates, assigns categories from references
+  ---
+  duration_ms: 24.045716
+  type: 'test'
+  ...
+# Subtest: Custom categories persist, support many-to-many and can be renamed or removed without changing images
+ok 426 - Custom categories persist, support many-to-many and can be renamed or removed without changing images
+  ---
+  duration_ms: 29.684414
+  type: 'test'
+  ...
+# Subtest: Only unused registered entries can be removed, without touching other content
+ok 427 - Only unused registered entries can be removed, without touching other content
+  ---
+  duration_ms: 28.405532
+  type: 'test'
+  ...
+# Subtest: Catalog scans only flat website assets; private XML files, property images and nested media are excluded
+ok 428 - Catalog scans only flat website assets; private XML files, property images and nested media are excluded
+  ---
+  duration_ms: 46.674385
+  type: 'test'
+  ...
+# Subtest: Replacement preserves ID and manual categories, rebinds variants without mutating original state
+ok 429 - Replacement preserves ID and manual categories, rebinds variants without mutating original state
+  ---
+  duration_ms: 4.821844
+  type: 'test'
+  ...
+# Subtest: Host phase order, validation, failure leaves original input intact
+ok 430 - Host phase order, validation, failure leaves original input intact
+  ---
+  duration_ms: 4.244793
+  type: 'test'
+  ...
+# Subtest: Signed unknown modules finalize after all assets; hash and panel evidence verified
+ok 431 - Signed unknown modules finalize after all assets; hash and panel evidence verified
+  ---
+  duration_ms: 384.836757
+  type: 'test'
+  ...
+# Subtest: Late failure and collisions do not commit any new files, hashes or reports
+ok 432 - Late failure and collisions do not commit any new files, hashes or reports
+  ---
+  duration_ms: 253.324938
+  type: 'test'
+  ...
+# Subtest: Finalization cannot execute OS commands, write across namespaces, or bypass permission checks
+ok 433 - Finalization cannot execute OS commands, write across namespaces, or bypass permission checks
+  ---
+  duration_ms: 5.691852
+  type: 'test'
+  ...
+# Subtest: Actual CBPM package through common pipeline: all modules finalize before Website Security
+ok 434 - Actual CBPM package through common pipeline: all modules finalize before Website Security # SKIP
+  ---
+  duration_ms: 0.349077
+  type: 'test'
+  ...
+# Subtest: Archive deletion recycles only selected smart-assistant version and preserves original ZIP
+ok 435 - Archive deletion recycles only selected smart-assistant version and preserves original ZIP
+  ---
+  duration_ms: 460.105981
+  type: 'test'
+  ...
+# Subtest: Archive deletion recycles only selected translation-engine version and preserves original ZIP
+ok 436 - Archive deletion recycles only selected translation-engine version and preserves original ZIP
+  ---
+  duration_ms: 151.673254
+  type: 'test'
+  ...
+# Subtest: Website deletion refuses references in disabled, legacy or historical project data and incomplete inventory
+ok 437 - Website deletion refuses references in disabled, legacy or historical project data and incomplete inventory
+  ---
+  duration_ms: 165.468418
+  type: 'test'
+  ...
+# Subtest: Program deletion rejects a selected archived version even with a stale selection record
+ok 438 - Program deletion rejects a selected archived version even with a stale selection record
+  ---
+  duration_ms: 131.286994
+  type: 'test'
+  ...
+# Subtest: Failed recycle does not remove registry or data; malformed references never reach trash
+ok 439 - Failed recycle does not remove registry or data; malformed references never reach trash
+  ---
+  duration_ms: 152.258779
+  type: 'test'
+  ...
+# Subtest: FTP default follows active project, not stale profile, and falls back to Projects
+ok 440 - FTP default follows active project, not stale profile, and falls back to Projects
+  ---
+  duration_ms: 14.475745
+  type: 'test'
+  ...
+# file:///tmp/redfix/w/tests/module-build-integration-v1.test.mjs:10
+# import {legacyTemplateDescriptor} from '../designer/core/template-contract.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/template-contract.mjs' does not provide an export named 'legacyTemplateDescriptor'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/module-build-integration-v1.test.mjs
+not ok 96 - tests/module-build-integration-v1.test.mjs
+  ---
+  duration_ms: 161.245055
+  type: 'test'
+  location: '/tmp/redfix/w/tests/module-build-integration-v1.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: compatible signed backend changes only
+ok 442 - compatible signed backend changes only
+  ---
+  duration_ms: 6.349667
+  type: 'test'
+  ...
+# Subtest: verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+ok 443 - verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+  ---
+  duration_ms: 294.031257
+  type: 'test'
+  ...
+# Subtest: missing approved runtime file repaired; modified file never overwritten
+ok 444 - missing approved runtime file repaired; modified file never overwritten
+  ---
+  duration_ms: 75.621261
+  type: 'test'
+  ...
+# Subtest: cancel before upload
+ok 445 - cancel before upload
+  ---
+  duration_ms: 16.640732
+  type: 'test'
+  ...
+# Subtest: wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+ok 446 - wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+  ---
+  duration_ms: 26.031207
+  type: 'test'
+  ...
+# Subtest: activation failure rolls back prior files and manifest
+ok 447 - activation failure rolls back prior files and manifest
+  ---
+  duration_ms: 85.083427
+  type: 'test'
+  ...
+# Subtest: corrupt upload rejected before activation
+ok 448 - corrupt upload rejected before activation
+  ---
+  duration_ms: 35.500735
+  type: 'test'
+  ...
+# Subtest: symlink rejected
+ok 449 - symlink rejected
+  ---
+  duration_ms: 14.383196
+  type: 'test'
+  ...
+# Subtest: server changed during confirmation rejected before activation
+ok 450 - server changed during confirmation rejected before activation
+  ---
+  duration_ms: 48.555723
+  type: 'test'
+  ...
+# Subtest: real signed library resolution, approval, project binding and catalogue flag
+ok 451 - real signed library resolution, approval, project binding and catalogue flag
+  ---
+  duration_ms: 209.75958
+  type: 'test'
+  ...
+# Subtest: Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+ok 452 - Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+  ---
+  duration_ms: 1795.460662
+  type: 'test'
+  ...
+# Subtest: Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+ok 453 - Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair # SKIP
+  ---
+  duration_ms: 0.269154
+  type: 'test'
+  ...
+# Subtest: server manager uses verified active SFTP profile, configured account/webroot and shared lock
+ok 454 - server manager uses verified active SFTP profile, configured account/webroot and shared lock
+  ---
+  duration_ms: 144.110233
+  type: 'test'
+  ...
+# Subtest: v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+ok 455 - v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+  ---
+  duration_ms: 714.301962
+  type: 'test'
+  ...
+# Subtest: v191: public resource collision and tampered security manifest block update
+ok 456 - v191: public resource collision and tampered security manifest block update
+  ---
+  duration_ms: 144.458608
+  type: 'test'
+  ...
+# Subtest: v191: fresh self-contained server module installation, including new directories, without HTML changes
+ok 457 - v191: fresh self-contained server module installation, including new directories, without HTML changes
+  ---
+  duration_ms: 253.622377
+  type: 'test'
+  ...
+# Subtest: v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+ok 458 - v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+  ---
+  duration_ms: 229.222637
+  type: 'test'
+  ...
+# Subtest: v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+ok 459 - v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+  ---
+  duration_ms: 957.127478
+  type: 'test'
+  ...
+# Subtest: v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+ok 460 - v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+  ---
+  duration_ms: 626.730629
+  type: 'test'
+  ...
+# Subtest: v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+ok 461 - v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+  ---
+  duration_ms: 16.920408
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+ok 462 - v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+  ---
+  duration_ms: 2370.230367
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account ""
+ok 463 - v193: ordinary publication -> AI verify and repair, login home with profile account ""
+  ---
+  duration_ms: 2229.815655
+  type: 'test'
+  ...
+# Subtest: v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+ok 464 - v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+  ---
+  duration_ms: 16.30034
+  type: 'test'
+  ...
+# Subtest: v193: missing ownership names exact canonical account and refuses any transfer
+ok 465 - v193: missing ownership names exact canonical account and refuses any transfer
+  ---
+  duration_ms: 23.357407
+  type: 'test'
+  ...

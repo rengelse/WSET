@@ -1,0 +1,3 @@
+PASS: both module types on one existing grid, one import, version selection and clearing, no website assignment controls, four viewport widths, mock IPC.
+PASS: shared navigation, all three existing pages, empty library, remembered tab, active navigation state.
+PASS: global cards at four widths, no project UI, project independence, details, import without attachment, archive protection, cancellation and restoration (mock IPC).

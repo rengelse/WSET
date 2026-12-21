@@ -1,0 +1,35 @@
+WP04 – Rental Translation Integration
+WSET v1.0.351 og MAL-12 v1.0.100
+Grunnlag for sammenligning er komplette WP03-arkiver, WSET v1.0.350 og MAL-12 v1.0.99.
+Testmiljøet brukte Node v24.24.0 på Linux.
+
+Målrettede kjøringer, unike tester                 Totalt  Bestått  Feil  Hoppet over
+MAL-12, nye WP04-tester                               8        8     0       0
+WSET, nye WP04-tester                                 4        4     0       0
+MAL-12, eksisterende regresjonstester                 67       60     3       4
+WSET, eksisterende regresjonstester                   72       65     4       3
+Sum                                                  151      137     7       7
+
+Alle 139 eksisterende tester ble også kjørt på WP03. Ingen endret utfall.
+Nye tester inkluderer statisk kontroll av 122 felt mot 112 eksisterende nøkler, ny språkoppføring, status for manuell oversettelse, avvisning av gammel oversettelsesjobb, migrering, språkbytte uten lagring, native forhåndsvisning, eksport, demomerker, vanlige boliger, tom/feilet katalog, datoer, pris, galleri, kalender, 16 fasiliteter, HTML-tegn og inaktive bestillingskontroller.
+Polske testverdier gikk gjennom eksisterende arbeidsflyt. Ingen eksterne oversettelseskall.
+
+Andre kontroller
+- Prosjektvalidering godkjente 34 sider, 99 statiske ruter og 3 standardspråk. Varsler om Property Service og PDO MySQL ved hosting.
+- Lokal generering lagde 108 sider inkludert eiendomsvisninger. Kontroll av HTML, lokale ressurser og lenker bestod på 99 statiske ruter.
+- Samme rutedefinisjoner som WP03. Identisk resultat fra renderDynamicSite på 84 ruter utenfor de 15 berørte kombinasjonene av side og språk. Felles klientskript ble testet separat.
+- Malbibliotek, import og arbeidsområde ble testet med komplett MAL-arkiv.
+- 310 Node-testfiler står i aktivt testinventar i WSET. Bare de angitte utvalgene ble kjørt.
+
+De 7 feilene ble også observert på WP03
+- 4 WSET-tester i content-register-v323 bruker PHP for publiseringsvalg og lesing av lagret offentlig versjon for utleie og møbler. PHP CLI manglet.
+- 2 MAL-tester krever PHP CLI for eiendomskatalog og lesing av språkeksport i PHP.
+- 1 MAL-test i essence-contract forventer fortsatt cbpmPropertyTypeLabel($v,$locale). Den eldre testen samsvarer ikke med den endrede signaturen i WP02. Ingen endring i eiendomskoden eller testen i WP04.
+
+De 7 utelatte testene gjelder PHP-kjøring, separat utleiedemopakke og produksjonsversjonen av QuickJS. Native testmal kjøres med WSETs testverktøy. Nettleserkoden er kjørt med simulert DOM og katalogrespons i Node. Reell nettleser, Windows/Electron, full Astro-bygging, live oversettelse, PHP, database og Alwaysdata er ikke verifisert. Ingen produksjonsdata ble endret.
+
+Kjør nye tester med Node i hver pakkerot
+MAL    node --test scripts/rental-translation-wp04.test.mjs
+WSET   Sett WSET_TEST_NATIVE_TEMPLATE_ROOT til den absolutte stien til utpakket MAL-12 v1.0.100.
+       node --test tests/rental-translation-wp04.test.mjs
+Rålogger og utvalg av regresjonstester ligger i WSET under qa-logs/wp04.

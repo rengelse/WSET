@@ -1,0 +1,232 @@
+TAP version 13
+# Subtest: Signed audit-only runtime relocates only known metadata, preserves exact bytes, excludes both private metadata files from transfer
+ok 1 - Signed audit-only runtime relocates only known metadata, preserves exact bytes, excludes both private metadata files from transfer
+  ---
+  duration_ms: 1441.412583
+  type: 'test'
+  ...
+# Subtest: Referenced or unknown structure metadata is not silently removed {"referenced":true}
+ok 2 - Referenced or unknown structure metadata is not silently removed {"referenced":true}
+  ---
+  duration_ms: 960.381838
+  type: 'test'
+  ...
+# Subtest: Referenced or unknown structure metadata is not silently removed {"invalid":true}
+ok 3 - Referenced or unknown structure metadata is not silently removed {"invalid":true}
+  ---
+  duration_ms: 1166.728902
+  type: 'test'
+  ...
+# Subtest: Conflicting private metadata fails closed
+ok 4 - Conflicting private metadata fails closed
+  ---
+  duration_ms: 1014.043999
+  type: 'test'
+  ...
+# Subtest: Legacy schema 1 recovery after first directory rename remains supported
+ok 5 - Legacy schema 1 recovery after first directory rename remains supported
+  ---
+  duration_ms: 34.783965
+  type: 'test'
+  ...
+# Subtest: Legacy directory rename never replaces an existing destination
+ok 6 - Legacy directory rename never replaces an existing destination
+  ---
+  duration_ms: 10.897568
+  type: 'test'
+  ...
+# Subtest: Drain failure and changed source after pause do not reach any file change
+ok 7 - Drain failure and changed source after pause do not reach any file change
+  ---
+  duration_ms: 74.301794
+  type: 'test'
+  ...
+# Subtest: Changed source during preview suspension invalidates candidate before journal
+ok 8 - Changed source during preview suspension invalidates candidate before journal
+  ---
+  duration_ms: 59.271651
+  type: 'test'
+  ...
+# Subtest: Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+ok 9 - Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+  ---
+  duration_ms: 59.141918
+  type: 'test'
+  ...
+# Subtest: Preview drain timeout fails closed, and can be resumed/retried
+ok 10 - Preview drain timeout fails closed, and can be resumed/retried
+  ---
+  duration_ms: 50.081063
+  type: 'test'
+  ...
+# Subtest: Actual preview with active video stream is suspended, then serves old origin again
+ok 11 - Actual preview with active video stream is suspended, then serves old origin again
+  ---
+  duration_ms: 177.357604
+  type: 'test'
+  ...
+# Subtest: Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+ok 12 - Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+  ---
+  duration_ms: 3.947158
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+ok 13 - Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+  ---
+  duration_ms: 6016.494389
+  type: 'test'
+  ...
+# Subtest: Candidate edited during preview drain is rejected, not treated as validated
+ok 14 - Candidate edited during preview drain is rejected, not treated as validated
+  ---
+  duration_ms: 21.61651
+  type: 'test'
+  ...
+# Subtest: Native Windows: child holds project working directory throughout successful in-place activation
+ok 15 - Native Windows: child holds project working directory throughout successful in-place activation # SKIP
+  ---
+  duration_ms: 0.232935
+  type: 'test'
+  ...
+# Subtest: In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+ok 16 - In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+  ---
+  duration_ms: 367.273163
+  type: 'test'
+  ...
+# Subtest: Transient single-file EPERM and EBUSY retry without renaming project root
+ok 17 - Transient single-file EPERM and EBUSY retry without renaming project root
+  ---
+  duration_ms: 248.320711
+  type: 'test'
+  ...
+# Subtest: Persistent EPERM on second file rolls back already changed first file and created/deleted files
+ok 18 - Persistent EPERM on second file rolls back already changed first file and created/deleted files
+  ---
+  duration_ms: 153.106765
+  type: 'test'
+  ...
+# Subtest: Locked obsolete file during removal restores any earlier changes
+ok 19 - Locked obsolete file during removal restores any earlier changes
+  ---
+  duration_ms: 165.633625
+  type: 'test'
+  ...
+# Subtest: Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+ok 20 - Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+  ---
+  duration_ms: 185.244995
+  type: 'test'
+  ...
+# Subtest: Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+ok 21 - Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+  ---
+  duration_ms: 302.021217
+  type: 'test'
+  ...
+# Subtest: Recovery refuses tampered original and retains journal
+ok 22 - Recovery refuses tampered original and retains journal
+  ---
+  duration_ms: 276.669789
+  type: 'test'
+  ...
+# Subtest: Recovery refuses unrecognized external edit rather than overwriting it
+ok 23 - Recovery refuses unrecognized external edit rather than overwriting it
+  ---
+  duration_ms: 166.257568
+  type: 'test'
+  ...
+# Subtest: Recovery refuses an injected symlink rather than following it
+ok 24 - Recovery refuses an injected symlink rather than following it
+  ---
+  duration_ms: 188.787319
+  type: 'test'
+  ...
+# Subtest: Prepared candidate changed during preview drain never alters the root
+ok 25 - Prepared candidate changed during preview drain never alters the root
+  ---
+  duration_ms: 61.687734
+  type: 'test'
+  ...
+# Subtest: Project identity cannot change; existing project and history untouched
+ok 26 - Project identity cannot change; existing project and history untouched
+  ---
+  duration_ms: 165.061354
+  type: 'test'
+  ...
+# Subtest: Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+ok 27 - Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+  ---
+  duration_ms: 194.450168
+  type: 'test'
+  ...
+# Subtest: Successful commit marker with uncleared journal is recognized after restart without rolling back
+ok 28 - Successful commit marker with uncleared journal is recognized after restart without rolling back
+  ---
+  duration_ms: 129.478179
+  type: 'test'
+  ...
+# Subtest: An externally changed backup or Publish tree is not silently overwritten during activation recovery
+ok 29 - An externally changed backup or Publish tree is not silently overwritten during activation recovery
+  ---
+  duration_ms: 138.267437
+  type: 'test'
+  ...
+# Subtest: Actual isolated file copy counts and stages; original and history preserved
+ok 30 - Actual isolated file copy counts and stages; original and history preserved
+  ---
+  duration_ms: 254.146363
+  type: 'test'
+  ...
+# Subtest: Build failure never emits activation or changes active project
+ok 31 - Build failure never emits activation or changes active project
+  ---
+  duration_ms: 33.132082
+  type: 'test'
+  ...
+# Subtest: Stale candidate does not advance past inspection
+ok 32 - Stale candidate does not advance past inspection
+  ---
+  duration_ms: 28.563305
+  type: 'test'
+  ...
+# Subtest: No approval no mutation or progress
+ok 33 - No approval no mutation or progress
+  ---
+  duration_ms: 20.315687
+  type: 'test'
+  ...
+# Subtest: Actual signed Analytics 1.5.5 stays trusted throughout both template IPC operations and dry publication with MAL-12 .61 adapters
+ok 34 - Actual signed Analytics 1.5.5 stays trusted throughout both template IPC operations and dry publication with MAL-12 .61 adapters
+  ---
+  duration_ms: 773.392029
+  type: 'test'
+  ...
+# Subtest: Revoked module approval fails at inspection before copying, npm/build or activation; original unchanged
+ok 35 - Revoked module approval fails at inspection before copying, npm/build or activation; original unchanged
+  ---
+  duration_ms: 303.812158
+  type: 'test'
+  ...
+# Subtest: Main verifies modules during prepare and re-resolves before dependency install; trust is not bypassed
+ok 36 - Main verifies modules during prepare and re-resolves before dependency install; trust is not bypassed
+  ---
+  duration_ms: 0.33174
+  type: 'test'
+  ...
+# Subtest: Known core project fields are preserved; unknown fields still require review
+ok 37 - Known core project fields are preserved; unknown fields still require review
+  ---
+  duration_ms: 0.340293
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 6716.976755

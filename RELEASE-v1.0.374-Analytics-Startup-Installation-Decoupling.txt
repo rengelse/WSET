@@ -1,0 +1,41 @@
+WSET v1.0.374 – Analytics Startup & Installation Decoupling
+17.12.2026 | Baseline: WSET v1.0.373
+
+Problem:
+The previous startup integration called analyticsProvision for a configured
+installation on each project open. This also invoked the runtime maintenance
+path, including SFTP/FTPS and a misleading installation operation label.
+
+Correction:
+- The existing startup integration now reads local connection status and,
+  for a configured enabled project, calls the existing HTTPS verification
+  route once per open project/session. A new selected Analytics version, no
+  selected archive or a busy SFTP/FTPS server does not trigger maintenance.
+- First activation checks connection status; missing connection, credentials,
+  unreachable server or failed verification never triggers provisioning,
+  recovery or key rotation. Existing diagnostic feedback is retained.
+- Backend provisioning rejects automatic requests; explicit manual installation,
+  update, repair and recovery use the original secured routes and approvals.
+- Settings button text distinguishes installation/repair, check/repair and
+  a selected runtime version differing from the last recorded version.
+  Existing layout and controls retained; messages localized NO/EN/ES.
+- The normal startup check writes only local verification metadata, using the
+  existing HTTPS authentication, scope and anonymous/wrong-key access probes.
+  Existing connection file, site identity, runtime version, private server
+  configuration, database and cached report history are not replaced.
+- Explicit website publication retains its existing behavior.
+
+Install:
+Replace/update WSET as usual; npm run dist for the Windows installer.
+Existing MAL-12 v1.0.114, Property Service and Website Analytics remain unchanged.
+If Analytics is already working, do not reinstall or redistribute the website.
+Open the project and confirm the status under Website Analytics.
+Use the existing maintenance/connection controls only when needed.
+If old server storage has genuinely been deleted, the explicit new-installation
+workflow from v1.0.370 remains available with existing approval and safety checks.
+
+Verification:
+npm run test:analytics-startup
+npm run test:analytics-reinstallation
+npm run test:analytics-recovery
+See delivery test report. Windows NSIS and live hosting not executed here.

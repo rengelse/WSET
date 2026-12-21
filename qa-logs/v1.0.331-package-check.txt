@@ -1,0 +1,41 @@
+api.php: OK
+core.php: OK
+desktop.php: OK
+feed-deletion.php: OK
+feedctl.php: OK
+feeds.php: OK
+original-workspace.php: OK
+public-catalogue.php: OK
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/api.php
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/core.php
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/desktop.php
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/feed-deletion.php
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/feedctl.php
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/feeds.php
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/original-workspace.php
+No syntax errors detected in /tmp/check331server/Property-Service-v0.4.10-UPDATE/runtime/public-catalogue.php
+PASS source inventory
+No syntax errors detected in designer/runtime/property-service/api.php
+No syntax errors detected in designer/runtime/property-service/bulk-deletion.php
+No syntax errors detected in designer/runtime/property-service/comparectl.php
+No syntax errors detected in designer/runtime/property-service/comparison-maintenance.php
+No syntax errors detected in designer/runtime/property-service/config.php
+No syntax errors detected in designer/runtime/property-service/core.php
+No syntax errors detected in designer/runtime/property-service/desktop.php
+No syntax errors detected in designer/runtime/property-service/feed-deletion.php
+No syntax errors detected in designer/runtime/property-service/feed-network.php
+No syntax errors detected in designer/runtime/property-service/feed-parser.php
+No syntax errors detected in designer/runtime/property-service/feedctl.php
+No syntax errors detected in designer/runtime/property-service/feeds.php
+No syntax errors detected in designer/runtime/property-service/original-workspace.php
+No syntax errors detected in designer/runtime/property-service/parity-schema.php
+No syntax errors detected in designer/runtime/property-service/parity.php
+No syntax errors detected in designer/runtime/property-service/performance-schema.php
+No syntax errors detected in designer/runtime/property-service/price-policy.php
+No syntax errors detected in designer/runtime/property-service/propertyctl.php
+No syntax errors detected in designer/runtime/property-service/public-catalogue.php
+No syntax errors detected in designer/runtime/property-service/publication.php
+No syntax errors detected in designer/runtime/property-service/worker-lib.php
+No syntax errors detected in designer/runtime/property-service/worker.php
+No syntax errors detected in designer/runtime/property-service/wset-install-probe.php
+No syntax errors detected in designer/runtime/property-service/wset-recovery-probe.php

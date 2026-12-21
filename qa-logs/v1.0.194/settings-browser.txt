@@ -1,0 +1,1 @@
+PASS: actual WSET Settings navigation, Smart Assistant and independent universal module use same project-bound deployment section.

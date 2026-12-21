@@ -1,0 +1,2 @@
+PASS furniture : completely empty save, publication guard, register reopen, partial save; simulated IPC.
+PASS rentals : completely empty save, publication guard, register reopen, partial save; simulated IPC.

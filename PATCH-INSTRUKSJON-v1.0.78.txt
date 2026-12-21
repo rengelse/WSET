@@ -1,0 +1,7 @@
+WSET v1.0.78 – SOURCE PATCH
+Kilde: WSET v1.0.77 FULL SOURCE.
+
+Legg patchfilene over eksisterende WSET-kildekode, behold mappestrukturen, og installer/bygg som normalt.
+For komplett kildekode, bruk FULL SOURCE ZIP.
+
+Denne versjonen gjenbruker eksisterende FTP/SFTP-overføring; ingen nye publiseringsprofiler eller FTP-dialoger.

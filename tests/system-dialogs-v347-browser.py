@@ -1,0 +1,19 @@
+"""Actual WSET shared dialog in Chromium, with simulated main-process IPC."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import os
+ui=Path(__file__).resolve().parents[1]/'designer/ui'
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.environ.get('WSET_TEST_CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox']);pg=b.new_page(viewport={'width':1100,'height':700});errors=[];pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('dialog',lambda d: (_ for _ in ()).throw(AssertionError('Native dialog')))
+ pg.set_content('<button id="trigger">Publiser</button><dialog id="existing"><button id="inside">Rediger</button></dialog>');pg.add_style_tag(content=(ui/'style.css').read_text());pg.evaluate('''()=>{window.replies=[];window.cbpm={onConfirmation:f=>window.ipc=f,confirmationReply:async v=>replies.push(v)};}''');pg.evaluate((ui/'confirmation-dialog.js').read_text())
+ pg.evaluate('''()=>{window.result='pending';document.querySelector('#trigger').onclick=async()=>{result=await wsetConfirm.confirm('Publisere endringene på denne boligen? Gjeldende serverregister oppdateres.',{title:'Publiser bolig',label:'Publiser',icon:'publish'});};}''')
+ modal=pg.locator('.wset-system-modal[open]');pg.locator('#trigger').click();modal.wait_for();assert modal.get_by_role('heading',name='Publiser bolig').is_visible();assert modal.locator('.wset-confirm-icon.publish svg').count()==1;assert modal.get_by_role('button',name='Avbryt').evaluate('e=>e===document.activeElement');assert pg.evaluate('result')=='pending';assert modal.get_by_role('button',name='Publiser',exact=True).evaluate("e=>getComputedStyle(e).backgroundColor==='rgb(23, 105, 210)'")
+ pg.keyboard.press('Escape');pg.wait_for_function('result===false');assert pg.locator('#trigger').evaluate('e=>e===document.activeElement')
+ pg.locator('#trigger').click();modal.get_by_role('button',name='Lukk').click();pg.wait_for_function('result===false');modal.wait_for(state='detached')
+ pg.locator('#trigger').click();modal.get_by_role('button',name='Publiser',exact=True).click();pg.wait_for_function('result===true')
+ pg.evaluate("()=>{document.querySelector('#existing').showModal();document.querySelector('#inside').focus();window.result='pending';wsetConfirm.prompt('Kilde-ID','standard',{title:'Importer',label:'Fortsett'}).then(v=>result=v);}");modal.wait_for();assert pg.locator('dialog[open]').count()==2;assert modal.locator('input').input_value()=='standard';modal.locator('input').fill('ny kilde');pg.keyboard.press('Enter');pg.wait_for_function("result==='ny kilde'");assert pg.locator('#inside').evaluate('e=>e===document.activeElement');pg.evaluate("document.querySelector('#existing').close()")
+ pg.evaluate("()=>{result='pending';wsetConfirm.prompt('Adresse','https://').then(v=>result=v);}");modal.wait_for();pg.keyboard.press('Escape');pg.wait_for_function('result===null')
+ pg.evaluate("()=>{ipc({id:'ipc1',title:'Slett',message:'Slett utkast?',buttons:['Avbryt','Slett'],cancelId:0,destructive:true,type:'warning'});}");modal.wait_for();assert modal.locator('.wset-confirm-danger').count()==1;assert pg.evaluate("wsetConfirm.confirm('Annen handling')")==False;modal.get_by_role('button',name='Avbryt').click();pg.wait_for_function("replies.length===1 && replies[0].id==='ipc1' && replies[0].response===0")
+ pg.evaluate("()=>{ipc({id:'ipc2',title:'Ulagrede endringer',message:'Lagre?',buttons:['Avbryt','Lagre','Forkast'],cancelId:0,destructive:true});}");modal.get_by_role('button',name='Lagre',exact=True).click();pg.wait_for_function('replies.length===2 && replies[1].response===1')
+ pg.locator('#trigger').click();pg.set_viewport_size({'width':340,'height':480});assert modal.evaluate('e=>e.scrollWidth<=e.clientWidth+1');pg.keyboard.press('Escape');assert not errors,errors
+ print('PASS publish, cancel, Escape, close, focus, theme, text input, nested modal, concurrent request, IPC button indices, narrow viewport.');b.close()

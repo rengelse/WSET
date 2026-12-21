@@ -1,0 +1,520 @@
+TAP version 13
+# (node:19867) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 1 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 254.351716
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 2 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 118.768802
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 3 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 91.842815
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 4 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 29.432007
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 5 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 42.827965
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 6 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 64.338359
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 7 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 122.611261
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 8 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 50.658236
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 9 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 105.349594
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 10 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 122.811923
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 11 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 110.140525
+  type: 'test'
+  ...
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 12 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 1.549624
+  type: 'test'
+  ...
+# (node:19868) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 13 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 55.514373
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 14 - Actual approved module, tamper rejection, no desktop/runtime files in deployment # SKIP
+  ---
+  duration_ms: 0.150847
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 15 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.148523
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 16 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.110837
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 17 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 9.251557
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 18 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.661032
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 19 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 13.209793
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 20 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 7.551087
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 21 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 4.121152
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 22 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 3.353019
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 23 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 15.219333
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 24 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.621101
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 25 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 8.532479
+  type: 'test'
+  ...
+# Subtest: all assigned projects appear before sync, but local and revoked projects do not
+ok 26 - all assigned projects appear before sync, but local and revoked projects do not
+  ---
+  duration_ms: 3.680526
+  type: 'test'
+  ...
+# Subtest: new version, failed sync and missing package retain local version without implying removal
+ok 27 - new version, failed sync and missing package retain local version without implying removal
+  ---
+  duration_ms: 0.630586
+  type: 'test'
+  ...
+# Subtest: stale installed status without a visible local copy is pending
+ok 28 - stale installed status without a visible local copy is pending
+  ---
+  duration_ms: 0.281362
+  type: 'test'
+  ...
+# Subtest: version validation matches server contract
+ok 29 - version validation matches server contract
+  ---
+  duration_ms: 0.970566
+  type: 'test'
+  ...
+# Subtest: signed project chunks stream to disk, verify SHA-256, and remove incomplete files
+ok 30 - signed project chunks stream to disk, verify SHA-256, and remove incomplete files
+  ---
+  duration_ms: 64.673221
+  type: 'test'
+  ...
+# Subtest: portable export is compatible with existing ZIP format, filters, import and original content
+ok 31 - portable export is compatible with existing ZIP format, filters, import and original content
+  ---
+  duration_ms: 299.425244
+  type: 'test'
+  ...
+# Subtest: disk streaming handles a binary file exceeding legacy 65 MiB limit
+ok 32 - disk streaming handles a binary file exceeding legacy 65 MiB limit
+  ---
+  duration_ms: 2017.533212
+  type: 'test'
+  ...
+# Subtest: cancelled export keeps old output and removes partial file; cancelled import leaves no project
+ok 33 - cancelled export keeps old output and removes partial file; cancelled import leaves no project
+  ---
+  duration_ms: 84.649551
+  type: 'test'
+  ...
+# Subtest: unsafe paths, CRC corruption, size lies and excessive archive size fail before publishing
+ok 34 - unsafe paths, CRC corruption, size lies and excessive archive size fail before publishing
+  ---
+  duration_ms: 85.215845
+  type: 'test'
+  ...
+# Subtest: project changed during export or permission removed before commit retains prior archive
+ok 35 - project changed during export or permission removed before commit retains prior archive
+  ---
+  duration_ms: 96.51288
+  type: 'test'
+  ...
+# Subtest: large ZIP exceeds old 512 MiB archive limit and round-trips with bounded memory
+ok 36 - large ZIP exceeds old 512 MiB archive limit and round-trips with bounded memory # SKIP
+  ---
+  duration_ms: 0.099149
+  type: 'test'
+  ...
+# Subtest: original backup ZIP remains compatible; hash mismatch rejected before final rename
+ok 37 - original backup ZIP remains compatible; hash mismatch rejected before final rename
+  ---
+  duration_ms: 94.565559
+  type: 'test'
+  ...
+# Subtest: portable project ZIP accepted by unchanged Universal License Server ZIP validator
+ok 38 - portable project ZIP accepted by unchanged Universal License Server ZIP validator
+  ---
+  duration_ms: 57.293788
+  type: 'test'
+  ...
+# (node:19911) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: WSET project version is authoritative on Universal License Server v1.0.1
+ok 39 - WSET project version is authoritative on Universal License Server v1.0.1
+  ---
+  duration_ms: 291.252721
+  type: 'test'
+  ...
+# Subtest: v238 project settings, logo, queue and profile portability without machine credentials
+ok 40 - v238 project settings, logo, queue and profile portability without machine credentials
+  ---
+  duration_ms: 425.777851
+  type: 'test'
+  ...
+# Subtest: Explicit empty directories, including tests and module parents, are ignored
+ok 41 - Explicit empty directories, including tests and module parents, are ignored
+  ---
+  duration_ms: 7.679609
+  type: 'test'
+  ...
+# Subtest: Disallowed and private directory names remain rejected
+ok 42 - Disallowed and private directory names remain rejected
+  ---
+  duration_ms: 0.956735
+  type: 'test'
+  ...
+# Subtest: Nonempty directory records and symlink directory records are rejected
+ok 43 - Nonempty directory records and symlink directory records are rejected
+  ---
+  duration_ms: 0.321242
+  type: 'test'
+  ...
+# Subtest: Explicit and implicit file/directory conflicts and case collisions fail
+ok 44 - Explicit and implicit file/directory conflicts and case collisions fail
+  ---
+  duration_ms: 0.402975
+  type: 'test'
+  ...
+# Subtest: Traversal directory and inconsistent local header are rejected
+ok 45 - Traversal directory and inconsistent local header are rejected
+  ---
+  duration_ms: 0.495773
+  type: 'test'
+  ...
+# Subtest: Actual supplied project ZIP imports and re-exports without losing files
+ok 46 - Actual supplied project ZIP imports and re-exports without losing files # SKIP
+  ---
+  duration_ms: 0.069394
+  type: 'test'
+  ...
+# Subtest: source config scoped to project; rejects duplicate and validates endpoint replacement
+ok 47 - source config scoped to project; rejects duplicate and validates endpoint replacement
+  ---
+  duration_ms: 28.891566
+  type: 'test'
+  ...
+# Subtest: test only is read-only; staged mixed feed does not create public files
+ok 48 - test only is read-only; staged mixed feed does not create public files
+  ---
+  duration_ms: 103.689103
+  type: 'test'
+  ...
+# Subtest: per-property approval, category splitting, private data excluded and stable ID
+ok 49 - per-property approval, category splitting, private data excluded and stable ID
+  ---
+  duration_ms: 100.581118
+  type: 'test'
+  ...
+# Subtest: price update retains editorial text, does not publish new IDs or remove missing
+ok 50 - price update retains editorial text, does not publish new IDs or remove missing
+  ---
+  duration_ms: 85.117162
+  type: 'test'
+  ...
+# Subtest: invalid, empty and stale snapshot cannot replace approved catalogue
+ok 51 - invalid, empty and stale snapshot cannot replace approved catalogue
+  ---
+  duration_ms: 55.059896
+  type: 'test'
+  ...
+# Subtest: multi-source identity, filter and monthly rental exclusion
+ok 52 - multi-source identity, filter and monthly rental exclusion
+  ---
+  duration_ms: 41.07493
+  type: 'test'
+  ...
+# Subtest: strict v3 business rules, public IPv4 restrictions
+ok 53 - strict v3 business rules, public IPv4 restrictions
+  ---
+  duration_ms: 1.207962
+  type: 'test'
+  ...
+# Subtest: encrypted URL and Basic credentials, masked IPC view and request headers
+ok 54 - encrypted URL and Basic credentials, masked IPC view and request headers
+  ---
+  duration_ms: 34.886488
+  type: 'test'
+  ...
+# Subtest: Bearer and API-key credential replacement and removal
+ok 55 - Bearer and API-key credential replacement and removal
+  ---
+  duration_ms: 38.752116
+  type: 'test'
+  ...
+# Subtest: legacy direct URL migrates without changing source identity
+ok 56 - legacy direct URL migrates without changing source identity
+  ---
+  duration_ms: 33.719328
+  type: 'test'
+  ...
+# Subtest: credentials fail closed without secure storage, invalid headers or invalid Basic username
+ok 57 - credentials fail closed without secure storage, invalid headers or invalid Basic username
+  ---
+  duration_ms: 6.576535
+  type: 'test'
+  ...
+# Subtest: network failure messages cannot leak raw URL or authentication
+ok 58 - network failure messages cannot leak raw URL or authentication
+  ---
+  duration_ms: 8.572058
+  type: 'test'
+  ...
+# Subtest: XSD rejection blocks staging and price updates; success records schema checksum
+ok 59 - XSD rejection blocks staging and price updates; success records schema checksum
+  ---
+  duration_ms: 74.548699
+  type: 'test'
+  ...
+# Subtest: server provisioning restricts credentials to exact project HTTPS endpoint
+ok 60 - server provisioning restricts credentials to exact project HTTPS endpoint
+  ---
+  duration_ms: 19.530064
+  type: 'test'
+  ...
+# Subtest: server provisioning fails closed if runtime prerequisites missing
+ok 61 - server provisioning fails closed if runtime prerequisites missing
+  ---
+  duration_ms: 14.899149
+  type: 'test'
+  ...
+# Subtest: server snapshot pagination checks integrity and size
+ok 62 - server snapshot pagination checks integrity and size
+  ---
+  duration_ms: 9.488532
+  type: 'test'
+  ...
+# Subtest: scheduled local mode only, interval and failures preserve snapshot
+ok 63 - scheduled local mode only, interval and failures preserve snapshot
+  ---
+  duration_ms: 33.072217
+  type: 'test'
+  ...
+# Subtest: stage-only pull never rewrites server-mirrored approved price
+ok 64 - stage-only pull never rewrites server-mirrored approved price
+  ---
+  duration_ms: 36.51472
+  type: 'test'
+  ...
+# Subtest: server mirror fails closed if local approved ID is missing on server
+ok 65 - server mirror fails closed if local approved ID is missing on server
+  ---
+  duration_ms: 24.181351
+  type: 'test'
+  ...
+# Subtest: possible cross-provider duplicates marked for review, never silently merged
+ok 66 - possible cross-provider duplicates marked for review, never silently merged
+  ---
+  duration_ms: 29.259749
+  type: 'test'
+  ...
+# Subtest: saved review draft survives refresh and approval retains draft text
+ok 67 - saved review draft survives refresh and approval retains draft text
+  ---
+  duration_ms: 62.085205
+  type: 'test'
+  ...
+# Subtest: rejection persists across snapshots and does not affect same ID from another source
+ok 68 - rejection persists across snapshots and does not affect same ID from another source
+  ---
+  duration_ms: 54.786507
+  type: 'test'
+  ...
+# Subtest: stale review cannot save or reject a changed snapshot
+ok 69 - stale review cannot save or reject a changed snapshot
+  ---
+  duration_ms: 29.631235
+  type: 'test'
+  ...
+# Subtest: queue filters across all pages, counts are global and rejected view is read-only in core
+ok 70 - queue filters across all pages, counts are global and rejected view is read-only in core
+  ---
+  duration_ms: 224.894937
+  type: 'test'
+  ...
+# Subtest: disabled feed retains prior approved XML and is excluded from automatic and manual ingestion; read-only validation allowed
+ok 71 - disabled feed retains prior approved XML and is excluded from automatic and manual ingestion; read-only validation allowed
+  ---
+  duration_ms: 90.370882
+  type: 'test'
+  ...
+# Subtest: delete custom connection removes active credentials but preserves approved XML, snapshot and source identity
+ok 72 - delete custom connection removes active credentials but preserves approved XML, snapshot and source identity
+  ---
+  duration_ms: 61.347638
+  type: 'test'
+  ...
+# Subtest: explicit preset connection can be deleted; custom name is not a template; server deletion still requires verified stop
+ok 73 - explicit preset connection can be deleted; custom name is not a template; server deletion still requires verified stop
+  ---
+  duration_ms: 38.566248
+  type: 'test'
+  ...
+# Subtest: deletion removes the encrypted local connection record without needing to decrypt it
+ok 74 - deletion removes the encrypted local connection record without needing to decrypt it
+  ---
+  duration_ms: 10.477155
+  type: 'test'
+  ...
+# Subtest: v233 legacy RedSP classification is corrected without touching source identity; default preset remains available
+ok 75 - v233 legacy RedSP classification is corrected without touching source identity; default preset remains available
+  ---
+  duration_ms: 18.095868
+  type: 'test'
+  ...
+# Subtest: v233 URL rotation preserves XML, review decisions and history; invalid or unrelated feed leaves configuration untouched
+ok 76 - v233 URL rotation preserves XML, review decisions and history; invalid or unrelated feed leaves configuration untouched
+  ---
+  duration_ms: 102.105394
+  type: 'test'
+  ...
+# Subtest: v233 active server URL replacement validates before transfer and keeps old local config on failure
+ok 77 - v233 active server URL replacement validates before transfer and keeps old local config on failure
+  ---
+  duration_ms: 18.010494
+  type: 'test'
+  ...
+# Subtest: v233 delete server source requires confirmed stop; failed stop preserves connection and history; successful stop archives no credentials
+ok 78 - v233 delete server source requires confirmed stop; failed stop preserves connection and history; successful stop archives no credentials
+  ---
+  duration_ms: 15.637997
+  type: 'test'
+  ...
+# Subtest: v238 bulk across pages validates once, writes one category file, keeps approved IDs
+ok 79 - v238 bulk across pages validates once, writes one category file, keeps approved IDs
+  ---
+  duration_ms: 134.586673
+  type: 'test'
+  ...
+# Subtest: v238 bulk excludes duplicates and stale items, reports errors without losing valid approvals
+ok 80 - v238 bulk excludes duplicates and stale items, reports errors without losing valid approvals
+  ---
+  duration_ms: 42.752687
+  type: 'test'
+  ...
+# Subtest: v238 source can be reconnected with original ID after portable configuration restore
+ok 81 - v238 source can be reconnected with original ID after portable configuration restore
+  ---
+  duration_ms: 19.650295
+  type: 'test'
+  ...
+# Subtest: project opening checks register and maintains verified analytics once
+ok 82 - project opening checks register and maintains verified analytics once
+  ---
+  duration_ms: 3.463615
+  type: 'test'
+  ...
+# Subtest: unconfigured analytics is not installed silently; explicit activation can start installation
+ok 83 - unconfigured analytics is not installed silently; explicit activation can start installation
+  ---
+  duration_ms: 1.472228
+  type: 'test'
+  ...
+# Subtest: missing local report key does not trigger recovery or key rotation
+ok 84 - missing local report key does not trigger recovery or key rotation
+  ---
+  duration_ms: 0.646089
+  type: 'test'
+  ...
+1..84
+# tests 84
+# suites 0
+# pass 79
+# fail 0
+# cancelled 0
+# skipped 5
+# todo 0
+# duration_ms 3847.184765

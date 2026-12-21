@@ -13,7 +13,7 @@ import {inlineTargets,templateFields} from '../designer/core/inline-editing.mjs'
 const base=legacyTemplateDescriptor('1.4.4-rc.28.1');
 const technical={...base,id:'property.technical-fixture',name:'Technical fixture'};
 const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+lmP8AAAAASUVORK5CYII=','base64');
-const seed=JSON.parse(await readFile(new URL('../designer/compat/website-seed.json',import.meta.url),'utf8'));
+const seed=JSON.parse(await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8'));
 const json=(name,v)=>({name,bytes:Buffer.from(JSON.stringify(v))});
 async function fixture(root,template=base){
  let files;if(process.env.WSET_TEST_TEMPLATE_ZIP){files=readSafeProjectZipEntries(await readFile(process.env.WSET_TEST_TEMPLATE_ZIP)).filter(f=>!['wset-project.json','project/template.json'].includes(f.name));}

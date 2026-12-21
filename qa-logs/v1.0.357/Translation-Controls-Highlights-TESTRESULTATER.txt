@@ -1,0 +1,42 @@
+TRANSLATION CONTROLS REFINEMENT & COMPLETE PROPERTY HIGHLIGHTS
+WSET v1.0.357 / MAL-12 v1.0.105
+Test results 2026-12-17
+
+BASELINE: verified all source bytes of both preceding full ZIP archives against unpacked sources.
+WSET v1.0.356 SHA-256 50f0f185a2eee38c4eb8ff9fe8cf3d43ecd9011972a9f06f503463ef588645be
+MAL-12 v1.0.104 SHA-256 7c04d4619ea956143ca05c6acd9662abe5308c71c26c73eef5e3b66b3c211477
+
+Targeted integration/regression test groups:
+                                BASELINE             UPDATE
+WSET integrated tests           69: 57 pass, 6 fail, 6 skip     71: 59 pass, 6 fail, 6 skip
+MAL integrated tests            104: 94 pass, 10 fail, 0 skip  108: 97 pass, 10 fail, 1 skip
+Template/archive acceptance     18: 17 pass, 0 fail, 1 skip     18: 17 pass, 0 fail, 1 skip
+TOTAL UPDATE: 197 tests, 173 pass, 16 fail, 8 skip.
+New failures relative to baseline: ZERO (failure names compared).
+New automated tests: 5 pass, 1 skip (actual PHP process not available).
+All 16 WP07A + v357 focused tests passed including actual bundled Translation Engine with simulated provider and native MAL-12 preview.
+
+New checks:
+- UI disclosure state, no dirty/data changes, language switching/reset, warnings and field progress.
+- Native WSET editor, translated 16-point list, native service save body and real isolated MAL detail preview.
+- Actual MAL local/server/cache preview: 1, 6, 16, 120 ordered unique points × no/en/es × 3 source modes × all/new/resale.
+- Zero highlight fallback, blank lines, HTML escaping, explicitly localized values preserved.
+- Real generated PHP staging and final export source checked for no truncation or changes to escaping/localization/fallback. This is not execution of PHP.
+- MAL contract preflight: PASS.
+- WSET test inventory: PASS (315 Node test files, 200 separate browser scripts, 44 other scripts).
+- Modified JS/MJS and added Python browser test syntax: PASS.
+- Existing translation engine and Property Service, data, existing CSS outside property translation controls byte-unchanged.
+- All previous archive entries retained; archive CRC, exact file bytes and SHA256 checked.
+
+Known failures identical to baseline:
+14 PHP-dependent tests fail because PHP executable is unavailable (same earlier failures);
+1 MAL pre-existing outdated source pattern expects cbpmPropertyTypeLabel with 2 args;
+1 MAL pre-existing WP05 team review test lacks window in its VM fixture.
+8 skips after update: 7 previous fixture/PHP/QuickJS skips and 1 new PHP full-list live-render fixture.
+Separate new Chromium interaction test was attempted, but installed /usr/bin/chromium launcher cannot execute missing /usr/lib/chromium/chromium. No browser assertions ran. Actual Electron, real PHP, MySQL, live publication/browser parity and visual acceptance are not claimed. User should verify on real install after updating WSET, then MAL, then preview/publish. No server update required if already on Property Service 0.4.13. No deployment performed.
+These are complete source archives; focused change acceptance passes in available environment; full runtime acceptance remains outstanding.
+
+Regression scope:
+WSET: preview-publication-wp07, property-translation-integrity-wp07a, server-lifecycle-v318, native-workspace-v297, own-property-agent-v341, feed-reliability-v312, feed-publication-v313, feed-stability-v314, property-ui-restoration-v356, furniture-translation-wp03, rental-translation-wp04, general-ui-translation-wp05, dynamic-content-localization-wp06, translation-registry-wp01.
+MAL: coastal-air-content-team, portrait-parity, contact-layout, contact-export, native-shared-layout, property-development-v73, new-resale-filtering-v81, property-translation-wp02, preview-publication-wp07, essence-contract, property-ui-restoration-v104, furniture-translation-wp03, rental-translation-wp04, general-ui-translation-wp05, complete-property-highlights-v105.
+Template: template-library-rc45, workspace-rc47, template-gallery-rc49 against exact final MAL-12 archive.

@@ -1,0 +1,4 @@
+Using actual template hero-motion.webm plus MP4 test fixture.
+PASS: actual MP4 and WebM decoded to JPEG; duration; invalid MP4 fallback; no autoplay video elements in cards.
+PASS: equal cards at 4 widths, grid/list switch and existing details player.
+PASS: persistent disk cache reused after page reload without fetching valid video bytes.

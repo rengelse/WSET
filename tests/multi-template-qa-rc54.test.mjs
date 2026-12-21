@@ -18,7 +18,7 @@ import {startTemplateGalleryPreview} from '../designer/core/template-gallery-pre
 import {verifyManualZips,verifyPublicationRoutes,verifyPublicationManifest,verifyPropertyPublication,applyPublicationDesign,zipFiles} from '../designer/core/website-generator.mjs';
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const seed=()=>migrateProjectForDesigner(JSON.parse(requireSeed));
-const requireSeed=await readFile(new URL('../designer/compat/website-seed.json',import.meta.url),'utf8');
+const requireSeed=await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8');
 const base=legacyTemplateDescriptor('1.4.4-rc.28.1');
 const technical={...base,id:'property.qa-fixture',name:'Technical QA only'};
 const adapt=r=>({...r,html:r.html.replaceAll('page-hero','qa-hero')});
@@ -34,7 +34,7 @@ test('Manifest hashes cover every public file and agree with the embedded manife
 test('Private files, disabled property PHP routes and disabled assistant code cannot pass export validation',()=>{
  const site=seed();site.sitePages.find(p=>p.id==='properties').enabled=false;site.smartAssistant.enabled=false;
  const pub=new Map([['index.html',buffer('site')],['assets/css/styles.css',buffer('style')],['assets/js/site.js',buffer('script')],['assets/images/image.webp',buffer('image')]]);
- const priv=new Map(['app/properties/cbpm-repository.php','storage/imports/New/','storage/imports/Existing/','storage/imports/Existing/images/','app/assistant/','app/assistant/status.php'].map(n=>[n,buffer(n.endsWith('/')?'':'disabled')]));
+ const priv=new Map(['app/properties/cbpm-repository.php','storage/imports/','storage/imports/Property/','storage/imports/Property/New/','storage/imports/Property/Existing/','storage/imports/Property/Existing/images/','storage/imports/Interior/','storage/imports/Interior/Furniture/','app/assistant/','app/assistant/status.php'].map(n=>[n,buffer(n.endsWith('/')?'':'disabled')]));
  verifyManualZips(zip(pub),zip(priv),site);
  pub.set('assets/project/website.json',buffer('private'));assert.throws(()=>verifyManualZips(zip(pub),zip(priv),site),/privat fil/);pub.delete('assets/project/website.json');
  pub.set('no/eiendommer/index.php',buffer('stale catalogue'));assert.throws(()=>verifyPropertyPublication(pub,site),/skjult/);pub.delete('no/eiendommer/index.php');

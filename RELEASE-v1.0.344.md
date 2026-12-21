@@ -1,0 +1,12 @@
+# WSET v1.0.344 – Property Editor UI Consolidation
+
+Baseline: v1.0.343. Scope limited to the approved editor adjustments. No server, database, API or other register changes.
+
+- Language buttons use the existing bundled SVG flags, one language code and existing translation status. Original language, translation and manual-translation protection remain available. Toolbar actions are aligned to the language buttons; narrow windows can wrap.
+- Redigering and Forhåndsvisning controls removed; the existing WYSIWYG view is always displayed. Existing pencil controls retained.
+- Forkast replaces Slett kladd. Unsaved new adverts are discarded without creating a record. Saved, explicitly unpublished drafts can be deleted only after confirmation, using the existing revision-checked draft deletion route. Failed deletion leaves editor open. Published adverts only discard local edits and return to the register; no deletion. Unconfirmed draft saves block discard.
+- Existing image administration is presented in a modal, accessible from the gallery pencil and the existing Plantegning tab (pencil). All original image controls retained. The shared image/floorplan modal uses Ferdig to close, not an additional save or rollback transaction. Image import still saves the draft first, as before; order/type/removal are saved via the existing draft-save workflow. Published-property media remains read-only.
+- The existing Om boligen, Høydepunkter, facts, location, status, property information, agent and gallery layouts are retained. No independent facilities card or rearrangement. Only the floorplan administration action changes to a pencil. No new production files. Package and footer version 1.0.344.
+
+## Verification
+41 targeted Node tests and 7 Chromium scripts passed. New regression covers real bundled SVG flags, toolbar alignment, unchanged listing card markup and gallery/tab dimensions during modal opening, existing image import/order/type handling, floorplan modal/Escape, revision-checked draft discard success and conflict, unsaved draft discard and published discard without writes. Four previously unregistered v342 browser scripts were added to the test inventory along with the new test. Source inventory and Electron Builder configuration passed. Actual Chromium screenshots use simulated IPC, sample data and existing bundled sample imagery in the register workspace; not a full Windows Electron execution. Full regression, Windows NSIS and live production tests were not performed. Local Node 22.16.0 is older than the declared minimum.

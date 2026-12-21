@@ -1,0 +1,28 @@
+﻿Forbedrings-ID;Prioritet;Test-ID-er;Testantall;Status
+F01;P0;E17-N,E17-F,X03;3;"Delvis verifisert – simulert server / komponenttest; reell E2E åpen"
+F02;P0;E14-N,E14-F,E16-N,E16-F,E17-N,E17-F,X03;7;"Delvis verifisert – simulert server / komponenttest; reell E2E åpen"
+F03;P0;E05-N,E05-F,E14-N,E14-F,E17-N,E17-F;6;"Delvis verifisert – simulert server / komponenttest; reell E2E åpen"
+F04;P1;E18-N,E18-F;2;"Delvis verifisert – simulert server / komponenttest; reell E2E åpen"
+F05;P0;E01-N,E01-F,E02-N,E02-F,E05-N,E05-F,E06-N,E06-F,E14-N,E14-F,E15-N,E15-F;12;"Delvis verifisert – WP02 komponenttest / simulert transport; E2E åpen"
+F06;P1;E02-N,E02-F,E24-N,E24-F;4;Åpen – ingen komplett akseptanse
+F07;P1;E10-N,E10-F;2;"Delvis verifisert – WP02 komponenttest / simulert transport; E2E åpen"
+F08;P1;E06-N,E06-F,E07-N,E07-F,E10-N,E10-F,E11-N,E11-F,X01,X02;10;"Delvis verifisert – WP02 komponenttest / simulert transport; E2E åpen"
+F09;P0;E12-N,E12-F;2;"Delvis verifisert – WP02 komponenttest / simulert transport; E2E åpen"
+F10;P1;E07-N,E07-F,E10-N,E10-F,E11-N,E11-F,E34-N,E34-F;8;"Delvis verifisert – WP02 komponenttest / simulert transport; E2E åpen"
+F11;P0;E35-N,E35-F,K01-N,K01-F,K02-N,K02-F,K03-N,K03-F,K04-N,K04-F,K05-N,K05-F,K06-N,K06-F,K07-N,K07-F,K08-N,K08-F,K09-N,K09-F,K10-N,K10-F,K11-N,K11-F,K12-N,K12-F,K13-N,K13-F,K14-N,K14-F,K15-N,K15-F,K16-N,K16-F,K17-N,K17-F,K18-N,K18-F,K19-N,K19-F,K20-N,K20-F,K21-N,K21-F,K22-N,K22-F,X01,X02,Q02,Q03;50;Åpen – ingen komplett akseptanse
+F12;P0;E04-N,E04-F,E13-N,E13-F,E20-N,E20-F,E22-N,E22-F,E28-N,E28-F,E28-S7;11;Åpen – ingen komplett akseptanse
+F13;P0;E16-N,E16-F,E19-N,E19-F,E21-N,E21-F,E22-N,E22-F,E28-S6;9;Åpen – ingen komplett akseptanse
+F14;P0;E25-N,E25-F,E26-N,E26-F,E27-N,E27-F,E35-N,E35-F,X01,X02,E25-S1;11;Åpen – ingen komplett akseptanse
+F15;P0;E13-N,E13-F,E25-N,E25-F,E34-N,E34-F,E25-S1;7;Åpen – ingen komplett akseptanse
+F16;P0;E09-N,E09-F,E21-N,E21-F,E22-N,E22-F,E23-N,E23-F,E26-N,E26-F,E27-N,E27-F,E28-N,E28-F,E30-N,E30-F,E31-N,E31-F,E32-N,E32-F,E36-N,E36-F,X03,E28-S1,E28-S2,E28-S3,E28-S4,E28-S5,E28-S6,E28-S7,E25-S1;31;Åpen – ingen komplett akseptanse
+F17;P1;Q01;1;Åpen – ingen komplett akseptanse
+F18;P0;Q01,Q02,Q03,Q04,Q05;5;Åpen – ingen komplett akseptanse
+F19;P1;Q01;1;Åpen – ingen komplett akseptanse
+F20;P0;E09-N,E09-F,E29-N,E29-F,E30-N,E30-F,E31-N,E31-F,E36-N,E36-F,X03;11;Åpen – ingen komplett akseptanse
+F21;P1;E01-N,E01-F,E03-N,E03-F,E04-N,E04-F,E06-N,E06-F,E08-N,E08-F,E10-N,E10-F,E11-N,E11-F,X01,X02,X03;17;"Delvis verifisert – WP02 komponenttest / simulert transport; E2E åpen"
+F22;P0;E12-N,E12-F,E15-N,E15-F,E23-N,E23-F,E24-N,E24-F,E33-N,E33-F,E34-N,E34-F,E35-N,E35-F,E28-S6,Q04,Q05;17;Åpen – ingen komplett akseptanse
+F23;P1;Q02,Q04;2;Åpen – ingen komplett akseptanse
+F24;P1;K01-N,K01-F,K02-N,K02-F,K03-N,K03-F,K04-N,K04-F,K05-N,K05-F,K06-N,K06-F,K07-N,K07-F,K08-N,K08-F,K09-N,K09-F,K10-N,K10-F,K11-N,K11-F,K12-N,K12-F,K13-N,K13-F,K14-N,K14-F,K15-N,K15-F,K16-N,K16-F,K17-N,K17-F,K18-N,K18-F,K19-N,K19-F,K20-N,K20-F,K21-N,K21-F,K22-N,K22-F,Q02,Q03,Q04,Q05;48;Åpen – ingen komplett akseptanse
+F25;P0;E04-N,E04-F,E06-N,E06-F,E08-N,E08-F,E09-N,E09-F,E30-N,E30-F,X01,X02,Q04,Q05;14;"Delvis verifisert – WP02 komponenttest / simulert transport; E2E åpen"
+F26;P0;E28-N,E28-F,E28-S1,E28-S2,E28-S3,E28-S4,E28-S5,E28-S6,E28-S7;9;Åpen – ingen komplett akseptanse
+F27;P0;Q04,Q05;2;"Åpen – eventuell backup av egne annonser; P1 foreslått"

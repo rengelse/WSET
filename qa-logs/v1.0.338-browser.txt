@@ -1,0 +1,24 @@
+
+== shell-final ==
+PASS: actual app shell, account/project navigation, file manager, profile guards and hidden shared configuration, database panel, shared KPI classes, diagnostics toolbar lifecycle, history, return to overview.
+
+== files-final ==
+PASS: profile create/test, connection, local navigation, multi-select, queue, history, context rename, four viewport widths (simulated IPC).
+
+== history-final ==
+PASS: collapsed sessions, file details, counts, empty/unknown sessions, filters, legacy, polling, responsive widths (mocked IPC).
+
+== lifecycle-final ==
+PASS: explicit check, webroot, existing config, service installation, missing disabled tasks, publication navigation, runtime upgrade, no hidden polling (mock IPC).
+
+== tasks-final ==
+PASS: Server Manager scheduled-task tab, connect, configure, list, pause/activate, preset, create disabled, edit schedule, delete, disconnect and permissions (mock IPC).
+
+== diagnostics-final ==
+PASS: diagnostics opens once, refresh, scoped metrics, bounded log browser, literal log text, cancel on tab change, database navigation, no status or diagnostic polling after unmount, active transfer preserved, idle connection released.
+
+== shared ==
+PASS: shared configuration UI retired; no requests with or without authorization (simulated IPC).
+
+== ssh ==
+PASS: real Chromium/xterm renderer, simulated IPC – connect, open, keyboard/UTF-8 PTY input, paste, 2 sessions, resize, close, tab/project permission UI. Lab-compatible local xterm ESM (not pinned npm package).

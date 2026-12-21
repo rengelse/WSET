@@ -1,0 +1,1 @@
+PASS: real renderer dialog with simulated IPC – active automatic status, no import, missing module blocks, disabled hides and exports, no extra module lookup.

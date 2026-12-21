@@ -1,0 +1,16 @@
+# WSET v1.0.258 – Server Feed State Integrity & Regression Recovery
+
+Baseline WSET 1.0.257, comparison with 1.0.256; companion MAL-12 1.0.86 (required for server-mode recovery). No license/module/manifest changes.
+
+## Corrections
+- The v1.0.85 PHP prefetch callback returned supplier XML for every requested URL, including the official Kyero XSD. The callback now distinguishes the two resources, with both fetched outside the publication lock. This is a specific code regression; actual format and server error for the user's feed are not independently verified.
+- Explicit server-mode publication checks the authoritative source, URL, authentication, category, area, automation policy, successful validation digest and snapshot. If server state needs recovery, WSET performs one normal configured server synchronization, then verifies the new state. Reuse already validated matching snapshots. No flags cleared without validation; no manual configuration overwritten; no automatic publication of new listings.
+- Server snapshot can be pulled even if the local refresh flag is true. Changed snapshot requires renewed selection; published identities are rechecked against the fresh authoritative register, not the local XML. Existing reviews and manual decisions preserved; the explicit pull/sync retains existing review migration, automatic preflight only reconciles remote decisions locally.
+- Mass approvals keep the v257 chunking (100 rows / 1 MiB), original safety and transaction checks and permanent row-level error reasons. A single shared error is displayed once with a count; max three error types in the notification. Further errors are available on individual listings.
+- Local read-only test explicitly marked local; synchronization page distinguishes local and remote state. A test does not change publication readiness.
+
+## Tests
+110 targeted WSET tests passed, 0 failed, 0 skipped (10 new tests). Mocked gateway: 500 selected, valid ready snapshot reuse, blocked server recovered, blocked local pull, URL/auth/policy mismatches, changed snapshot and failed recovery. With 431 matching authoritative records out of 500, 69 remain selectable. This is a synthetic test, not evidence of the user's live register. 293 runtime files verified. MAL-12 231 passed, 0 failed, 5 skipped in 236-test suite; PHP syntax and non-DOM functions executed. Actual full PHP XML transaction test is included but skipped because PHP CLI lacks DOM/XMLReader; cURL also absent and apt package download unavailable (DNS). No real hosting or provider test. Node 22.16.0 below declared minimum; Windows installer not built.
+
+## Installation
+Back up and install cumulative v1.0.86 PHP patch (compatible with v1.0.84 and v1.0.85), update template to v1.0.86, build WSET v1.0.258. Do not overwrite config.json, operators.json, URL credentials, private XML, images, or cron configuration. Use Synkroniser nå if queue is blocked locally; then open Eiendomsfeed and check actual register before retry. If the snapshot changed, select current rows again. Server-mode price automation is still subject to existing settings and safeguards. Exact cause of original 69 rejections and the user's live error remains unconfirmed.

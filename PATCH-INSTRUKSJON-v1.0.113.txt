@@ -1,0 +1,5 @@
+WSET v1.0.113 — FULL SOURCE
+1. Back up the existing source folder and keep WSET project/data folders separate.
+2. Extract FULL SOURCE into a clean source directory (or overwrite the v1.0.112 source directory, never the project/data directory).
+3. Use the existing WSET dependency installation/build routine. Check that package.json and the application show 1.0.113.
+4. Import MAL-12 v1.0.37 from the template library and create a test project. Verify hierarchy and saved section flags. Edit profile links under Innstillinger > Bedriftsprofil, save, reopen and preview.

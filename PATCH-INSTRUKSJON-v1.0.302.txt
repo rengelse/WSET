@@ -1,0 +1,2 @@
+WSET v1.0.302 – UPDATE
+Kun for v1.0.301. Stopp WSET. Ta backup av programmappe og kundeprosjekter. Pakk ut UPDATE over programkatalogen, ikke over kundeprosjektet. Ingen filslettinger i denne versjonen. Start WSET med støttet Node/Electron-miljø. Test prosjektåpning, lagring, Lagre som og prosjekteksport. Ikke slett historiske data. Testkandidat, ikke produksjonsgodkjent. Se recovery/V302/acceptance-matrix.md.

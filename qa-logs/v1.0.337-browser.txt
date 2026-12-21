@@ -1,0 +1,4 @@
+PASS: media menus and IPC dispatch, category assignment, filtering, sort, selection, removal protection, video, pagination, responsive layout, navigation. Simulated IPC.
+PASS: rentals actual application shell, exact Overview KPI computed styles, 18px checkboxes, tab-specific new/publish, pending filters, published data isolation.
+PASS: furniture actual application shell, exact Overview KPI computed styles, 18px checkboxes, tab-specific new/publish, pending filters, published data isolation.
+PASS: approved overview layout, existing activity data and chart, tasks, notifications and mode access (simulated IPC); limited=False

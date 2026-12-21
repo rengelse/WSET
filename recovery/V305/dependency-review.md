@@ -1,0 +1,19 @@
+# Native contract/dependency review (v1.0.305)
+
+Source basis: v1.0.304 FULL SOURCE; actual MAL-12 v1.0.96 (unpacked original ZIP). No change to template, Property Service, database, customer data or runtime permissions.
+
+- `designer/core/unified-access.cjs`: removed unused `feedRoute` (unexported, no consumers in designer). Exact `contentRight` classification and access checks retained. Do not infer that old route names in a rights classifier are a registered IPC handler.
+- `designer/main.cjs`: active narrow `wset:property-service` IPC uses `psRequire`, `routePermission`, category-specific publication rights, session/account checks and `psWrites`/`inFlight`. The three `wset:property:address-*` geocoder handlers are active and must not be removed as generic legacy routes.
+- `designer/core/project-operation-gate.cjs`: old feed-route special cases still present. No corresponding active registration found in main/preload. Existing historical scheduler tests directly exercise these names. Retained this release pending conversion of tests to the native transaction boundary. Do not remove shared locking modes, because other modules still use them.
+- `designer/core/operation-lifecycle.cjs`: old operation labels and routine classifications remain. They need to be separated from native polling/lifecycle requirements; current tests directly exercise them. No blanket replacement of scheduler behavior made.
+- `designer/core/project-workspace-events.cjs` and `designer/ui/app.js`: retain historical event name compatibility so existing activity records are interpreted correctly; not an active XML register.
+
+## Four migrated test files
+
+- `dynamic-catalog-preview-v1`: use actual native MAL-12 renderer and catalogue routes; verify published-only list/detail, exact slugs, disabled catalogues, privacy, price text, customized escaped content, native asset access. Retired `injectCataloguePreview` helper is no longer a current contract (host no longer injects catalogue markup); replaced by testing native rendering itself. Original V304 tests remain in original release for history. This is not evidence of all old renderer markup being reproduced exactly.
+- `universal-preview-language-v1.0.115`: native MAL-12 fixture copy and bound renderer for gallery/preview; no fallback on missing asset. Explicit 2 MiB asset cap from current `preview-catalogue-assets.mjs`, symlinks rejected, disabled and private routes rejected. Older archive-specific tests preserved with their own skip conditions. Uses test executor (Node VM), not production QuickJS.
+- `currency-core-decoupling-v1.0.111` and `universal-website-capabilities-v1.0.110`: actual native website content, test-only catalogue and signed test modules; preview uses real native renderer, private fragments use native renderer. The neutral price markup assertions deliberately remain, and fail on actual supplied MAL-12. No test-only renderer substitutes or injected price attributes. Signed commercial Currency & Pricing module archive remains absent. Some assertions following the first failed price assertion in compound tests have not executed; do not count them as verified.
+
+## Open actual contract mismatch: furniture pricing
+
+The supplied MAL-12 `src/lib/furniture-pages.mjs` renders furniture price text but no `data-wset-price`, `data-wset-currency`, `data-wset-price-kind` markup. The WSET price contract is `designer/core/price-contract.mjs`; `reviewed-renderer.mjs` annotates property prices only. The recovered tests fail on missing neutral price attributes in live preview and native private fragments. Requires a dedicated MAL-12 repair (including renderer integrity manifests, runtime parity and tests), or a formally approved generic contract fix. This release makes no such change. The actual commercial module has not been run, so the observed issue is a markup contract regression, not a confirmed live payment/conversion incident.

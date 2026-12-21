@@ -1,0 +1,244 @@
+TAP version 13
+# Subtest: both fixed services are available, with distinct development databases and URLs
+ok 1 - both fixed services are available, with distinct development databases and URLs
+  ---
+  duration_ms: 2.024768
+  type: 'test'
+  ...
+# Subtest: both trusted adapters install via private stdin and return sanitized status
+ok 2 - both trusted adapters install via private stdin and return sanitized status
+  ---
+  duration_ms: 1.604948
+  type: 'test'
+  ...
+# Subtest: reject wrong account, DB, host, project ID and SSH fingerprint before transport
+ok 3 - reject wrong account, DB, host, project ID and SSH fingerprint before transport
+  ---
+  duration_ms: 1.034632
+  type: 'test'
+  ...
+# Subtest: read-only empty status and server errors fail closed, including unknown transport outcomes
+ok 4 - read-only empty status and server errors fail closed, including unknown transport outcomes
+  ---
+  duration_ms: 1.825669
+  type: 'test'
+  ...
+# Subtest: install cannot claim success with missing files or another service response
+ok 5 - install cannot claim success with missing files or another service response
+  ---
+  duration_ms: 0.617877
+  type: 'test'
+  ...
+# Subtest: HTTPS verifies the exact service and project binding with no redirects
+ok 6 - HTTPS verifies the exact service and project binding with no redirects
+  ---
+  duration_ms: 36.824346
+  type: 'test'
+  ...
+# Subtest: bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+ok 7 - bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+  ---
+  duration_ms: 186.831261
+  type: 'test'
+  ...
+# Subtest: PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+ok 8 - PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+  ---
+  duration_ms: 79.839408
+  type: 'test'
+  ...
+# Subtest: schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+ok 9 - schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+  ---
+  duration_ms: 3.407401
+  type: 'test'
+  ...
+# Subtest: database catalog persists multiple custom profiles independently, masks secrets and removes local entry only
+ok 10 - database catalog persists multiple custom profiles independently, masks secrets and removes local entry only
+  ---
+  duration_ms: 197.699679
+  type: 'test'
+  ...
+# Subtest: project, user, host and fingerprint isolation
+ok 11 - project, user, host and fingerprint isolation
+  ---
+  duration_ms: 11.552322
+  type: 'test'
+  ...
+# Subtest: password reuse only for identical database endpoint and user
+ok 12 - password reuse only for identical database endpoint and user
+  ---
+  duration_ms: 1.356515
+  type: 'test'
+  ...
+# Subtest: connection test receives credentials only as private stdin; response has no password
+ok 13 - connection test receives credentials only as private stdin; response has no password
+  ---
+  duration_ms: 4.107962
+  type: 'test'
+  ...
+# Subtest: trusted installer adapter rejects unsupported targets and unconfigured catalog services
+ok 14 - trusted installer adapter rejects unsupported targets and unconfigured catalog services
+  ---
+  duration_ms: 1.56652
+  type: 'test'
+  ...
+# Subtest: shared database profiles can be linked to multiple service roles without duplicating credentials
+ok 15 - shared database profiles can be linked to multiple service roles without duplicating credentials
+  ---
+  duration_ms: 91.65239
+  type: 'test'
+  ...
+# Subtest: parses measured scope, visible processes and worker counts; unknown does not become zero
+ok 16 - parses measured scope, visible processes and worker counts; unknown does not become zero
+  ---
+  duration_ms: 4.39947
+  type: 'test'
+  ...
+# Subtest: fixed shell probe runs on local Linux
+ok 17 - fixed shell probe runs on local Linux
+  ---
+  duration_ms: 68.847904
+  type: 'test'
+  ...
+# Subtest: snapshot inspects only runtime version, log listing and read explicit
+ok 18 - snapshot inspects only runtime version, log listing and read explicit
+  ---
+  duration_ms: 4.562385
+  type: 'test'
+  ...
+# Subtest: log access rejects traversal, non-log files, symlinks and out-of-account roots
+ok 19 - log access rejects traversal, non-log files, symlinks and out-of-account roots
+  ---
+  duration_ms: 1.661423
+  type: 'test'
+  ...
+# Subtest: cancelled requests do not initiate diagnostics
+ok 20 - cancelled requests do not initiate diagnostics
+  ---
+  duration_ms: 0.866861
+  type: 'test'
+  ...
+# Subtest: SFTP uses fixed command, no idle keepalive, cancels only probe channel
+ok 21 - SFTP uses fixed command, no idle keepalive, cancels only probe channel
+  ---
+  duration_ms: 5.729286
+  type: 'test'
+  ...
+# Subtest: idle release checks identity and refuses to close during active server I/O
+ok 22 - idle release checks identity and refuses to close during active server I/O
+  ---
+  duration_ms: 62.327128
+  type: 'test'
+  ...
+# Subtest: actual DB version is opt-in to existing read-only connection test
+ok 23 - actual DB version is opt-in to existing read-only connection test
+  ---
+  duration_ms: 1.255333
+  type: 'test'
+  ...
+# Subtest: clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+ok 24 - clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+  ---
+  duration_ms: 5.030174
+  type: 'test'
+  ...
+# Subtest: reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+ok 25 - reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+  ---
+  duration_ms: 0.732519
+  type: 'test'
+  ...
+# Subtest: actual manager uses the verified transport and refuses wrong profile
+ok 26 - actual manager uses the verified transport and refuses wrong profile
+  ---
+  duration_ms: 23.061939
+  type: 'test'
+  ...
+# Subtest: worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+ok 27 - worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+  ---
+  duration_ms: 0.989504
+  type: 'test'
+  ...
+# Subtest: no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+ok 28 - no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+  ---
+  duration_ms: 0.449635
+  type: 'test'
+  ...
+# Subtest: upgrade requires verified adapter and paused property tasks, but not unrelated cron tasks
+ok 29 - upgrade requires verified adapter and paused property tasks, but not unrelated cron tasks
+  ---
+  duration_ms: 0.301903
+  type: 'test'
+  ...
+# Subtest: pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.8
+ok 30 - pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.8
+  ---
+  duration_ms: 144.953893
+  type: 'test'
+  ...
+# Subtest: SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+ok 31 - SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+  ---
+  duration_ms: 4.907811
+  type: 'test'
+  ...
+# Subtest: clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+ok 32 - clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+  ---
+  duration_ms: 53.421202
+  type: 'test'
+  ...
+# Subtest: only explicit shareable profile fields, no credentials, identity or local paths
+ok 33 - only explicit shareable profile fields, no credentials, identity or local paths
+  ---
+  duration_ms: 2.095363
+  type: 'test'
+  ...
+# Subtest: validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+ok 34 - validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+  ---
+  duration_ms: 0.469885
+  type: 'test'
+  ...
+# Subtest: scope isolates account, license, service and project
+ok 35 - scope isolates account, license, service and project
+  ---
+  duration_ms: 1.182654
+  type: 'test'
+  ...
+# Subtest: local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+ok 36 - local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+  ---
+  duration_ms: 1.172308
+  type: 'test'
+  ...
+# Subtest: existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+ok 37 - existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+  ---
+  duration_ms: 21.407988
+  type: 'test'
+  ...
+# Subtest: dedicated managed client sends signed metadata action only, no configuration or supplied customer
+ok 38 - dedicated managed client sends signed metadata action only, no configuration or supplied customer
+  ---
+  duration_ms: 25.344271
+  type: 'test'
+  ...
+# Subtest: new IPC requires project admin and server management
+ok 39 - new IPC requires project admin and server management
+  ---
+  duration_ms: 1.010385
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 851.917742

@@ -1,0 +1,147 @@
+TAP version 13
+# Subtest: Generic localized contract, strict validation and lossless legacy migration
+ok 1 - Generic localized contract, strict validation and lossless legacy migration
+  ---
+  duration_ms: 3.4005
+  type: 'test'
+  ...
+# Subtest: Only active site locales are required and publicly emitted; new languages invalidate approval
+ok 2 - Only active site locales are required and publicly emitted; new languages invalidate approval
+  ---
+  duration_ms: 2.664719
+  type: 'test'
+  ...
+# Subtest: Manifest cannot declare executable tabs or invalid localized keys
+ok 3 - Manifest cannot declare executable tabs or invalid localized keys
+  ---
+  duration_ms: 1.386992
+  type: 'test'
+  ...
+# Subtest: Declarative localized sections partition fields strictly; legacy definitions remain accepted
+ok 4 - Declarative localized sections partition fields strictly; legacy definitions remain accepted
+  ---
+  duration_ms: 1.746624
+  type: 'test'
+  ...
+# Subtest: Blank default opt-in fills only supported fields, preserving nonempty content and legacy behavior
+ok 5 - Blank default opt-in fills only supported fields, preserving nonempty content and legacy behavior
+  ---
+  duration_ms: 0.693607
+  type: 'test'
+  ...
+# Subtest: Review placeholder validation is opt-in, scoped to active locales, and invalidates approval
+ok 6 - Review placeholder validation is opt-in, scoped to active locales, and invalidates approval
+  ---
+  duration_ms: 0.405161
+  type: 'test'
+  ...
+# Subtest: unknown identity and changed renderer source are discovered without a Core registry; no optional catalogue required
+ok 7 - unknown identity and changed renderer source are discovered without a Core registry; no optional catalogue required
+  ---
+  duration_ms: 137.127534
+  type: 'test'
+  ...
+# Subtest: graph blocks external imports, dynamic import, traversal and missing mandatory methods before execution
+ok 8 - graph blocks external imports, dynamic import, traversal and missing mandatory methods before execution
+  ---
+  duration_ms: 3.953704
+  type: 'test'
+  ...
+# Subtest: graph detects a source edit after project binding and isolates per-project snapshots
+ok 9 - graph detects a source edit after project binding and isolates per-project snapshots
+  ---
+  duration_ms: 54.391929
+  type: 'test'
+  ...
+# Subtest: data projection does not deliver app secrets or drafts to guest
+ok 10 - data projection does not deliver app secrets or drafts to guest
+  ---
+  duration_ms: 3.399908
+  type: 'test'
+  ...
+# Subtest: when WASM is missing, production executor fails closed (no Node VM fallback)
+ok 11 - when WASM is missing, production executor fails closed (no Node VM fallback)
+  ---
+  duration_ms: 0.316778
+  type: 'test'
+  ...
+# Subtest: REAL WASM security and resource gate
+ok 12 - REAL WASM security and resource gate # SKIP
+  ---
+  duration_ms: 0.270238
+  type: 'test'
+  ...
+# MAL-01: 42 raw routes and shell checks
+# Subtest: MAL-01 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 13 - MAL-01 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 4077.440344
+  type: 'test'
+  ...
+# MAL-02: 42 raw routes and shell checks
+# Subtest: MAL-02 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 14 - MAL-02 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 3095.448893
+  type: 'test'
+  ...
+# MAL-03: 45 raw routes and shell checks
+# Subtest: MAL-03 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 15 - MAL-03 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 3929.013526
+  type: 'test'
+  ...
+# MAL-12: 99 raw routes and shell checks
+# Subtest: MAL-12 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 16 - MAL-12 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 12222.556911
+  type: 'test'
+  ...
+# Subtest: actual four template ZIP imports plus previously unknown v2 template ZIP and changed renderer version
+ok 17 - actual four template ZIP imports plus previously unknown v2 template ZIP and changed renderer version
+  ---
+  duration_ms: 2060.179087
+  type: 'test'
+  ...
+# Subtest: bridge returns data-only failures; guest can catch invalid URL and continue
+ok 18 - bridge returns data-only failures; guest can catch invalid URL and continue
+  ---
+  duration_ms: 2.025004
+  type: 'test'
+  ...
+# Subtest: renderer failure reports method and page without retrying unisolated
+ok 19 - renderer failure reports method and page without retrying unisolated
+  ---
+  duration_ms: 1.09341
+  type: 'test'
+  ...
+# Preview: [WSET_RENDER_UNAVAILABLE] Isolert malrenderer er utilgjengelig. Installer WSET med QuickJS-runtime. Ingen uisolert reservekjøring. (renderPage / no / home)
+# Subtest: actual missing-runtime failure is visible in project Preview and gallery
+ok 20 - actual missing-runtime failure is visible in project Preview and gallery
+  ---
+  duration_ms: 169.326734
+  type: 'test'
+  ...
+# Subtest: Unicode hyphen compatibility rewrite preserves matching, flags, comments, strings and escaped backslashes
+ok 21 - Unicode hyphen compatibility rewrite preserves matching, flags, comments, strings and escaped backslashes
+  ---
+  duration_ms: 14.644988
+  type: 'test'
+  ...
+# Subtest: REAL WASM Unicode hyphen regression, through the universal compiler
+ok 22 - REAL WASM Unicode hyphen regression, through the universal compiler # SKIP
+  ---
+  duration_ms: 0.076776
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 26126.571324

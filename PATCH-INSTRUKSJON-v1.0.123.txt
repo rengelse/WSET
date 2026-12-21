@@ -1,0 +1,3 @@
+WSET v1.0.123 – Universal Analytics Module Decoupling
+Base: WSET v1.0.122 Unified Renderer & Localized Settings (user supplied).
+Full source archive, not a module. Back up project and module library; replace the source tree using the normal WSET release workflow. Do not overwrite user project data or server storage. Build with the supported Node runtime from package.json. Existing Analytics 1.4.0 remains valid. Analytics 1.4.1 source candidate requires maintained publisher signing before normal import. See RELEASE-v1.0.123.md and ANALYTICS-SIGNED-RELEASE-v1.md.

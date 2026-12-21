@@ -1,0 +1,1 @@
+PASS: five viewport widths, restricted account, existing menu actions, outside/Escape close, keyboard focus, NO/EN/ES persistence and flags; Chromium renderer, simulated IPC.

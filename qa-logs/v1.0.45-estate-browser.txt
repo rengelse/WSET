@@ -1,0 +1,1 @@
+PASS: actual collector + host consent + actual patched live search: renewed consent, no pre-consent/post-withdrawal events, real AJAX search recorded, sort and pagination excluded. Dashboard fixture, scope switch, offline cache, four viewport widths. Transport and origin/storage simulated.

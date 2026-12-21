@@ -1,0 +1,45 @@
+{
+  "baseline": {
+    "passed": 1476,
+    "skipped": 269,
+    "failed": 48
+  },
+  "current": {
+    "passed": 1494,
+    "skipped": 273,
+    "failed": 47
+  },
+  "newly_exposed_failure_identities": [
+    [
+      "currency-core-decoupling-v1.0.111.test.mjs",
+      "Core no longer contains legacy engine or settings command, and neutral original prices remain"
+    ],
+    [
+      "universal-website-capabilities-v1.0.110.test.mjs",
+      "Live HTTP preview: installed assets, settings, disabled and unapproved modules, no PHP or private file access"
+    ],
+    [
+      "universal-website-capabilities-v1.0.110.test.mjs",
+      "Private furniture fragments retain neutral price markup and PHP shells inherit module assets"
+    ]
+  ],
+  "recovered_startup_failures": [
+    [
+      "currency-core-decoupling-v1.0.111.test.mjs",
+      "tests/currency-core-decoupling-v1.0.111.test.mjs"
+    ],
+    [
+      "dynamic-catalog-preview-v1.test.mjs",
+      "tests/dynamic-catalog-preview-v1.test.mjs"
+    ],
+    [
+      "universal-preview-language-v1.0.115.test.mjs",
+      "tests/universal-preview-language-v1.0.115.test.mjs"
+    ],
+    [
+      "universal-website-capabilities-v1.0.110.test.mjs",
+      "tests/universal-website-capabilities-v1.0.110.test.mjs"
+    ]
+  ],
+  "note": "Recovered files now run; 3 missing-price-markup assertions are newly observable, not evidence of a V305 runtime regression."
+}

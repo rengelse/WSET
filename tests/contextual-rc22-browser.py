@@ -55,7 +55,7 @@ with sync_playwright() as p:
     pg.locator('#undo-btn').click();frame.get_by_role('heading',name='Før innsjekk',exact=True).wait_for(timeout=5000);pg.wait_for_function("document.querySelector('[data-context-text]')?.value==='Før innsjekk'")
     pg.locator('#redo-btn').click();heading.wait_for(timeout=5000);pg.wait_for_function("document.querySelector('[data-context-text]')?.value==='Klargjøring før ankomst'")
     panel.locator('[data-design-reset]').click();pg.wait_for_timeout(300);assert heading.evaluate('el=>getComputedStyle(el).color')=='rgb(18, 52, 86)';assert panel.locator('[data-design-property=font]').input_value()=='georgia'
-    pg.locator('[data-area=overview]').click();pg.locator('[data-area=website]').click();panel.wait_for(timeout=5000);assert panel.locator('[data-context-text]').input_value()=='Klargjøring før ankomst'
+    pg.locator('#primary-navigation [data-area=library]').click();pg.locator('[data-sites-tab=overview]').click();pg.locator('[data-area=website]').click();panel.wait_for(timeout=5000);assert panel.locator('[data-context-text]').input_value()=='Klargjøring før ankomst'
     panel.locator('[data-context-back]').click();assert pg.locator('#inspector-panel-tabs').is_visible();assert pg.locator('details[data-copy-group="Kort 01"]').count()==1
     assert not errors,errors
     print('PASS: real iframe, computed styles, contextual selection, individual styling, panel and inline editing, undo/redo, reset, navigation and full section fallback (mock IPC; synthetic template CSS).');browser.close()

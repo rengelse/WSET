@@ -1,0 +1,5 @@
+WSET v1.0.190 – Universal Module Deployment & Lifecycle Management
+Bygg: npm run dist
+Målrettet test: npm run test:module-deployment
+Se RELEASE-v1.0.190.md for omfang, begrensninger og testresultater.
+Ingen påkrevd oppdatering av nettsidemaler eller eksisterende moduler.

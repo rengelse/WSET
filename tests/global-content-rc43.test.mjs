@@ -9,7 +9,7 @@ import {propertyPageShell} from '../designer/engines/cbpm-astro-v1/lib/property-
 import {languageEntries,createLanguagePack,applyLanguagePack} from '../designer/engines/cbpm-astro-v1/lib/i18n-core.mjs';
 import {globalDefaults,applyGlobalMarkup,validateGlobalContent} from '../designer/engines/cbpm-astro-v1/lib/global-content.mjs';
 import {applyGlobalPublication} from '../designer/core/global-content-publication.mjs';
-const seed=()=>migrateProjectForDesigner(JSON.parse(readFileSync(new URL('../designer/compat/website-seed.json',import.meta.url))));
+const seed=()=>migrateProjectForDesigner(JSON.parse(readFileSync(new URL('./fixtures/website-seed.json',import.meta.url))));
 const edit=(site,section,field,value,locale,id)=>applyEditorCommand(site,{action:'global-content:update',section,field,value,...(locale?{locale}:{}),...(id?{id}:{})}).site;
 const html=(site,locale='no',page='home')=>renderDynamicSite({site,locale,page}).html;
 const hash=b=>createHash('sha256').update(b).digest('hex');

@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: Publish and dated backups contain exact deployment bytes, private roots and empty directories; new build removes obsolete files
+ok 1 - Publish and dated backups contain exact deployment bytes, private roots and empty directories; new build removes obsolete files
+  ---
+  duration_ms: 229.527287
+  type: 'test'
+  ...
+# Subtest: Failed validation or revision change leaves Publish and backup history untouched
+ok 2 - Failed validation or revision change leaves Publish and backup history untouched
+  ---
+  duration_ms: 95.154858
+  type: 'test'
+  ...
+# Subtest: Restore rejects wrong project and corrupted archive; no writes to current Publish
+ok 3 - Restore rejects wrong project and corrupted archive; no writes to current Publish
+  ---
+  duration_ms: 60.572032
+  type: 'test'
+  ...
+# Subtest: Publish symlink is rejected and interrupted activation recovers prior folder
+ok 4 - Publish symlink is rejected and interrupted activation recovers prior folder
+  ---
+  duration_ms: 84.724745
+  type: 'test'
+  ...
+# Subtest: FTP starts in Publish, preserves project profile scope, and creates empty workspace
+ok 5 - FTP starts in Publish, preserves project profile scope, and creates empty workspace
+  ---
+  duration_ms: 19.562563
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 666.317357

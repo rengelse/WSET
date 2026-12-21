@@ -1,0 +1,3 @@
+{"template":"property.nordic-modern","enabled":true,"module":"2.0.0","publicFiles":402,"privateFiles":99,"exportMatches":true,"publicationPlan":true}
+{"template":"property.nordic-modern","enabled":false,"module":null,"publicFiles":397,"privateFiles":19,"exportMatches":true,"publicationPlan":true}
+PASS: project settings → module resolution → actual offline two-ZIP generation → publication readiness, enabled and disabled, with stale export rejected.

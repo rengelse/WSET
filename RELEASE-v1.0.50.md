@@ -1,0 +1,20 @@
+# WSET v1.0.50 — Automatic Local Currency Pricing
+
+## Usage
+Nettstedinnstillinger → Valuta og prisvisning → Vis pris i lokal valuta. Save, generate and publish the new website. Opt-in, disabled for existing projects until explicitly enabled. No new template ZIPs, Analytics or Smart Assistant module versions are required. EUR remains the original displayed property price; a secondary, approximate line uses the selected language and shows the ECB fixing date. Non-EUR source prices, missing or zero prices are not converted. Filters, sorting, XML feeds and database remain unchanged. No currency selector and no visitor storage, tracking or third-party browser requests. Compact map marker labels remain in original EUR; property map popup prices receive the secondary line.
+
+## Rates
+Official ECB daily EUR reference XML: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml. Language mapping: no/nb/nn NOK, sv SEK, da DKK, en GBP, pl PLN, cs CZK, hu HUF, ro RON, is ISK; supported regional English variants en-US USD, en-CA CAD, en-AU AUD. Euro-zone languages show EUR only. Unknown locales and Russian have no conversion (ECB suspended RUB reference rate). No synthetic or static sample rates in runtime. Reference rates are informational, not real-time tradable rates.
+
+A generated public read-only `/api/property/wset-rates.php` endpoint returns only public rate JSON, no property, analytics, credentials or user data. It makes a bounded HTTPS call to the fixed ECB URL, with certificate validation and redirects disabled. A private cache in `storage/wset-currency/rates.json` is created automatically by PHP on first use. Refresh attempts are throttled to once per hour; cache updates are atomic and protected by a nonblocking file lock. ECB publishes daily on business days. On outage a last valid dated rate is used for at most eight days measured from the fixing date's UTC midnight; beyond that, or if no valid currency exists, only the original price appears. On the webhost PHP must have outbound HTTPS/allow_url_fopen enabled and write access to private storage. The endpoint fails closed when document root/storage placement cannot be validated. Preview uses a separate in-memory cache, not the user's server data or secret credentials.
+
+## Implementation
+One WSET-owned `local-currency.mjs` component handles the typed display setting, PHP and JS runtime, shared adapters and preview cache. The generated public archives are adapted after existing Analytics adapters and existing design validation; original template files and project data are not changed by publication. `cbpm-publication-manifest.json` is updated for every generated/modified file. WSET's packaging allowlist includes the new module. Existing Analytics installation, hero video, navigation and property data contracts are unchanged.
+
+## Verification and limitations
+- All ten actual template archives tested for PHP/JS adapters and manifest hashes; PHP syntax checked; existing marking/Analytics renderer adapters remain compatible.
+- All ten WSET renderer profiles checked for catalogue/detail preview opt-in and preservation of original values.
+- Actual Chromium DOM checks of Norwegian, Swedish, Danish, English, euro and unsupported Russian locales; mobile and desktop widths; dynamic DOM additions. Simulated rate response.
+- Actual PHP parser/cache and endpoint tested with fixture rates, cache expiry, failure fallback, root validation; not a live ECB/network test.
+- Cinematic Estates offline publication test using actual staging and packaging scripts, two language versions, fake Astro/MapLibre dependencies. Full Astro production build, actual Windows installer and Alwaysdata live rates remain to be tested. An initial exhaustive offline export run for all ten templates timed out; replaced with targeted Cinematic export and separate ten-template adapter/preview tests.
+- Final selected Node regression run: 76 passed, 0 failed, 0 skipped. See `qa-logs/v1.0.50-regression.log` and `qa-logs/v1.0.50-currency-browser.log`.

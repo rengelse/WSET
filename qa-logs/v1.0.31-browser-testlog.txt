@@ -1,0 +1,1 @@
+PASS: startup My Websites; archived version exact selection/delete; Projects fallback; active project root; manual folder survives page changes and connect; A-B-A project switch resets local folder and history. Chromium with mocked IPC.

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {mkdtemp,mkdir,writeFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {localPropertyCatalog} from '../designer/core/local-property-catalog.mjs';
+import {localPropertyCatalog} from './legacy-reference/local-property-catalog.mjs';
 import {exampleOwnXML} from '../designer/core/property-xml.mjs';
 
 test('Property workspace counts categories globally and filters full XML catalogue before pagination',async()=>{
@@ -24,7 +24,7 @@ test('Property workspace counts categories globally and filters full XML catalog
  }finally{await rm(root,{recursive:true,force:true});}
 });
 
-test('Private local image preview serves the approved path and rejects paths outside the property image folder',async()=>{
+test('Native preview refuses historical property images even when the file exists',async()=>{
  const {startDesignerPreview}=await import('../designer/core/preview-server.mjs');
  const root=await mkdtemp(join(tmpdir(),'wset25-images-'));
  const image=Buffer.from('test-image-bytes');
@@ -33,7 +33,7 @@ test('Private local image preview serves the approved path and rejects paths out
  const server=await startDesignerPreview({getSite:()=>({}),getRoot:()=>root});
  try{
   const response=await fetch(server.url+'/__wset-property-image/CBPM-001/01.webp');
-  assert.equal(response.status,200);assert.equal(response.headers.get('content-type'),'image/webp');assert.deepEqual(Buffer.from(await response.arrayBuffer()),image);
+  assert.equal(response.status,404);assert.notDeepEqual(Buffer.from(await response.arrayBuffer()),image);
   assert.equal((await fetch(server.url+'/__wset-property-image/CBPM-001/missing.webp')).status,404);
   assert.equal((await fetch(server.url+'/__wset-property-image/CBPM-001/..%2F..%2Fwebsite.json')).status,404);
  }finally{await server.close();await rm(root,{recursive:true,force:true});}

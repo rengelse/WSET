@@ -1,0 +1,3 @@
+WSET v1.0.337 – UI Improvement & Media Library Consolidation
+UPDATE requires WSET v1.0.336. Close WSET, take backup, extract with overwrite. No files removed.
+Client UI only. No server or database changes. See RELEASE-v1.0.337.md.

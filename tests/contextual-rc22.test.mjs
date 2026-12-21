@@ -1,15 +1,17 @@
-import test from 'node:test';
+import nodeTest from 'node:test';
+import {nativeTest} from './helpers/native-test-renderer.mjs';
+const test=(name,fn)=>nodeTest(name,nativeTest(()=>{heading=find('rental-process','Før ankomst');button=find('rental-cta','Ta kontakt');return fn();}));
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {migrateProjectForDesigner} from '../designer/core/project-migrations.mjs';
 import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
 import {inlineTargets} from '../designer/core/inline-editing.mjs';
 import {elementStyleSupported,pageDesignCss} from '../designer/core/design-styles.mjs';
-import {renderDynamicSite} from '../designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs';
-const site=migrateProjectForDesigner(JSON.parse(readFileSync(new URL('../designer/compat/website-seed.json',import.meta.url))));
+import {renderDynamicSite} from '../designer/core/renderer-runtime.mjs';
+const site=migrateProjectForDesigner(JSON.parse(readFileSync(new URL('./fixtures/website-seed.json',import.meta.url))));
 const find=(sectionId,text)=>inlineTargets(site,'rental','no')[sectionId].find(t=>t.value===text);
 const update=(s,sectionId,target,property,value)=>applyEditorCommand(s,{action:'design:update',scope:'element',role:'heading',pageId:'rental',sectionId,locale:'no',targetId:target.id,property,value}).site;
-const heading=find('rental-process','Før ankomst'),button=find('rental-cta','Ta kontakt');
+let heading,button;
 test('Individual underline and fractional size remain isolated, valid and resettable',()=>{
  let s=update(site,'rental-process',heading,'decoration','underline');s=update(s,'rental-process',heading,'size',23.5);
  assert.match(pageDesignCss(s,'rental','no'),/h3:nth-child\(2\)\{font-size:23\.5px !important;text-decoration-line:underline !important/);

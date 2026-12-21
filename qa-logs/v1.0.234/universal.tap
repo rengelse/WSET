@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: kyero-3: complete supplier DEMO and snapshot
+ok 1 - kyero-3: complete supplier DEMO and snapshot
+  ---
+  duration_ms: 82.032971
+  type: 'test'
+  ...
+# Subtest: redsp-3: complete supplier DEMO and snapshot
+ok 2 - redsp-3: complete supplier DEMO and snapshot
+  ---
+  duration_ms: 102.923568
+  type: 'test'
+  ...
+# Subtest: redsp-4: complete supplier DEMO and snapshot
+ok 3 - redsp-4: complete supplier DEMO and snapshot
+  ---
+  duration_ms: 88.902553
+  type: 'test'
+  ...
+# Subtest: development identities are source-scoped; variants remain distinct; unknown input retained
+ok 4 - development identities are source-scoped; variants remain distinct; unknown input retained
+  ---
+  duration_ms: 1.372858
+  type: 'test'
+  ...
+# Subtest: approval preserves extended data and exact private XML; blocks restricted or unspecified V4
+ok 5 - approval preserves extended data and exact private XML; blocks restricted or unspecified V4
+  ---
+  duration_ms: 98.729561
+  type: 'test'
+  ...
+# Subtest: format change never overwrites a newer approved price
+ok 6 - format change never overwrites a newer approved price
+  ---
+  duration_ms: 57.045356
+  type: 'test'
+  ...
+# Subtest: no record or image count truncation in parser
+ok 7 - no record or image count truncation in parser
+  ---
+  duration_ms: 1591.162984
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2132.821329

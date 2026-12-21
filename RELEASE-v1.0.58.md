@@ -1,0 +1,7 @@
+# WSET v1.0.58 – Dynamic Module UI & Reporting
+
+Extends the optional signed universal v2 manifest with declarative panels and actions. Existing module cards support project-specific report panels with numeric metrics, tables, messages, timestamps, refresh and explicit manual actions. The host owns rendering and validates every report action against the selected signed module. Manual WebAssembly reports use the existing bounded worker; no OS, network, arbitrary desktop JS/HTML or package writes from panel actions. Report records are scoped to exact project, module checksum/version and settings hash. Older reports without a settings hash are not displayed as current. No external services or database.
+
+Legacy module adapters, website templates and previous module ZIPs are unchanged. New UI extensions require WSET 1.0.58. See UNIVERSAL-MODULE-UI-CONTRACT-v2.md. Reports and UI are local to WSET, not published. CSS is restricted to module cards; other workspaces are unchanged.
+
+Build on Windows with `npm install`, then `npm run dist` as before. Tests: `node --test tests/universal-ui-v2.test.mjs` plus existing module/runtime/packaging tests. Chromium renderer smoke test uses a simulated IPC bridge; actual module import, action execution and report persistence are tested independently in Node. Full Electron/Windows, Astro online build and Alwaysdata deployment are not verified here. External API support, secret handling, advanced reporting components and legacy migration remain pending.

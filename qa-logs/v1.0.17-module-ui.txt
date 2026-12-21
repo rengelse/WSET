@@ -1,0 +1,2 @@
+PASS: shared navigation, all three existing pages, empty library, remembered tab, active navigation state.
+PASS: global cards at four widths, no project UI, project independence, details, import without attachment, archive protection, cancellation and restoration (mock IPC).

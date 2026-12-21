@@ -1,4 +1,6 @@
-import test from 'node:test';
+import nodeTest from 'node:test';
+import {nativeTest} from './helpers/native-test-renderer.mjs';
+const test=(name,fn)=>nodeTest(name,nativeTest(fn));
 import assert from 'node:assert/strict';
 import {readFile,mkdtemp,mkdir,writeFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
@@ -8,8 +10,8 @@ import {buildMediaCatalog,verifyLegacyRemoval} from '../designer/core/media-cata
 import {mediaReferences} from '../designer/core/media-references.mjs';
 import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
 import {createEditorHistory} from '../designer/core/editor-history.mjs';
-import {renderDynamicSite} from '../designer/engines/cbpm-astro-v1/lib/dynamic-site.mjs';
-const raw=await readFile(new URL('../designer/compat/website-seed.json',import.meta.url),'utf8');
+import {renderDynamicSite} from '../designer/core/renderer-runtime.mjs';
+const raw=await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8');
 const seed=()=>migrateProjectForDesigner(JSON.parse(raw));
 const edit=(s,c)=>applyEditorCommand(s,c).site;
 test('Detach shared portrait only from selected employee, preserve source, undo/redo',()=>{
@@ -28,6 +30,6 @@ test('Unused legacy image hidden from catalog, file remains, undo restores, sour
  const root=await mkdtemp(join(tmpdir(),'wset31-'));try{
   const s=seed(),src='/assets/unused-extra.webp',id='asset-unused-extra-webp';await mkdir(join(root,'public/assets'),{recursive:true});await mkdir(join(root,'src'));await writeFile(join(root,'public/assets/unused-extra.webp'),'original');assert(await verifyLegacyRemoval(root,s,id,src));
   const n=edit(s,{action:'media:remove',id,src});assert(!buildMediaCatalog(n,[src]).some(m=>m.id===id));assert.equal(await readFile(join(root,'public/assets/unused-extra.webp'),'utf8'),'original');const history=createEditorHistory();history.record(s,n);assert(buildMediaCatalog(history.undo(n),[src]).some(m=>m.id===id));
-  await writeFile(join(root,'src/page.astro'),`<img src="${src}">`);await assert.rejects(verifyLegacyRemoval(root,s,id,src),/avhengighet/);assert.throws(()=>edit(s,{action:'media:remove',id:'asset-hero-webp',src:'/assets/hero.webp'}));assert.throws(()=>edit(s,{action:'media:remove',id:'asset-foo-webp',src:'/storage/imports/Existing/images/foo.webp'}));
+  await writeFile(join(root,'src/page.astro'),`<img src="${src}">`);await assert.rejects(verifyLegacyRemoval(root,s,id,src),/avhengighet/);assert.throws(()=>edit(s,{action:'media:remove',id:'asset-hero-webp',src:'/assets/hero.webp'}));assert.throws(()=>edit(s,{action:'media:remove',id:'asset-foo-webp',src:'/storage/imports/Property/Existing/images/foo.webp'}));
  }finally{await rm(root,{recursive:true,force:true});}
 });

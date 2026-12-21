@@ -1,0 +1,1 @@
+PASS: Chromium with actual collector and host consent UI: no events before approval or after withdrawal, explicit decline retained across reload. Dashboard shows fixture totals, breakdowns, offline cache and four viewport widths. API transport and consent origin/storage simulated.

@@ -1,0 +1,12 @@
+// Historical V305 local queue projection, not used by WSET or native release acceptance.
+// Pure projection of a completed queue analysis; never contacts IPC or parses XML.
+export function projectQueueView(snapshot,{page=1,pageSize=25,query='',source='',type='',status='',category=''}={}){
+ const q=String(query).trim().toLowerCase().slice(0,200),size=[10,25,50,100].includes(pageSize)?pageSize:25;
+ const scoped=category?snapshot.rows.filter(r=>r.category===category):snapshot.rows;
+ const pending=scoped.filter(r=>r.reviewStatus!=='rejected');
+ const counts=category?{pending:pending.length,new:pending.filter(r=>r.changeType==='new'&&!r.possibleDuplicate).length,draft:pending.filter(r=>r.reviewStatus==='draft').length,duplicate:pending.filter(r=>r.possibleDuplicate).length,price:pending.filter(r=>r.changeType==='price').length,changed:pending.filter(r=>r.changeType==='changed').length,missing:pending.filter(r=>r.changeType==='missing').length,returned:pending.filter(r=>r.changeType==='returned').length,link:pending.filter(r=>r.changeType==='link').length,rejected:scoped.length-pending.length}:snapshot.counts;
+ const filters=category?{sources:(snapshot.filters?.sources||[]).filter(s=>scoped.some(r=>r.code===s.code)),types:[...new Set(scoped.map(r=>r.type).filter(Boolean))].sort((a,b)=>a.localeCompare(b))}:snapshot.filters;
+ const filtered=scoped.filter(r=>(status==='rejected'?r.reviewStatus==='rejected':r.reviewStatus!=='rejected')&&(!source||r.code===source)&&(!type||r.type===type)&&(!category||r.category===category)&&(!status||status==='rejected'||(status==='new'?r.changeType==='new'&&!r.possibleDuplicate:status==='duplicate'?r.possibleDuplicate:status===r.reviewStatus||status===r.changeType))&&(!q||[r.id,r.reference,r.type,r.town,r.source].some(v=>String(v||'').toLowerCase().includes(q))));
+ const pages=Math.max(1,Math.ceil(filtered.length/size)),p=Math.max(1,Math.min(pages,Number.isSafeInteger(page)?page:1));
+ return {filtered,view:{counts,filters,registerSource:snapshot.registerSource,queueState:snapshot.queueState,countsKnown:snapshot.countsKnown,actionsAllowed:snapshot.actionsAllowed,queueErrors:snapshot.queueErrors||[],registerAt:snapshot.registerAt,queueRevision:snapshot.queueRevision,refreshPending:snapshot.refreshPending,automaticPriceErrors:snapshot.automaticPriceErrors||[],total:filtered.length,page:p,pages,pageSize:size,rows:filtered.slice((p-1)*size,p*size)}};
+}

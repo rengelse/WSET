@@ -1,0 +1,1 @@
+PASS: initial transient IPC error auto-retries; new, restored and removed projects update count and cards without reopening dashboard.

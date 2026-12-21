@@ -1,0 +1,12 @@
+{
+  "schema": "wset-website-security-module-v1",
+  "contractVersion": 1,
+  "id": "website-security-production-protection",
+  "name": "Website Security & Production Protection",
+  "description": "Produksjonsoptimalisering og sikkerhetskontroll av nettsted",
+  "icon": "puzzle",
+  "version": "1.7.0",
+  "scope": "hybrid",
+  "deployment": "local-only",
+  "adapter": "website-security-v1"
+}

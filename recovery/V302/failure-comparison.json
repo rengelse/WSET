@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "passed": 1431,
+    "skipped": 270,
+    "failed": 59
+  },
+  "current": {
+    "passed": 1440,
+    "skipped": 271,
+    "failed": 55
+  },
+  "new_failure_identities": [],
+  "no_longer_failing_identities": [
+    [
+      "automatic-price-integrity-v249.test.mjs",
+      "F25 disabled URL source cannot create automatic price jobs; public physical XML import is rejected"
+    ],
+    [
+      "automatic-price-integrity-v249.test.mjs",
+      "main preflight precedes job scheduling and UI loading; overview still counts published register"
+    ],
+    [
+      "automatic-price-integrity-v249.test.mjs",
+      "v250 price retry scheduler is independent from queue handler, uses verified target and rechecks snapshots"
+    ],
+    [
+      "independent-price-sync-v254.test.mjs",
+      "WSET production flow uses server reconciliation; legacy price helper remains independent"
+    ]
+  ],
+  "note": "Comparison by basename and test name, not causal proof. Four changed legacy test contracts, not four confirmed production bug fixes."
+}

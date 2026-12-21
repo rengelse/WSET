@@ -1,0 +1,1 @@
+PASS: settings panel launches shared progress modal; real counters, unknown totals, request isolation, elapsed time, safe cancellation, final states, rollback log, listener cleanup and EN/ES.

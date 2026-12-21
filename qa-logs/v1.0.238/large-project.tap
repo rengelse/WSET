@@ -1,0 +1,73 @@
+TAP version 13
+# Subtest: portable export is compatible with existing ZIP format, filters, import and original content
+ok 1 - portable export is compatible with existing ZIP format, filters, import and original content
+  ---
+  duration_ms: 265.526483
+  type: 'test'
+  ...
+# Subtest: disk streaming handles a binary file exceeding legacy 65 MiB limit
+ok 2 - disk streaming handles a binary file exceeding legacy 65 MiB limit
+  ---
+  duration_ms: 1940.209167
+  type: 'test'
+  ...
+# Subtest: cancelled export keeps old output and removes partial file; cancelled import leaves no project
+ok 3 - cancelled export keeps old output and removes partial file; cancelled import leaves no project
+  ---
+  duration_ms: 110.734252
+  type: 'test'
+  ...
+# Subtest: unsafe paths, CRC corruption, size lies and excessive archive size fail before publishing
+ok 4 - unsafe paths, CRC corruption, size lies and excessive archive size fail before publishing
+  ---
+  duration_ms: 107.18798
+  type: 'test'
+  ...
+# Subtest: project changed during export or permission removed before commit retains prior archive
+ok 5 - project changed during export or permission removed before commit retains prior archive
+  ---
+  duration_ms: 130.352093
+  type: 'test'
+  ...
+# Large ZIP actual bytes: 1111518936 peak RSS MiB: 111
+# Subtest: large ZIP exceeds old 512 MiB archive limit and round-trips with bounded memory
+ok 6 - large ZIP exceeds old 512 MiB archive limit and round-trips with bounded memory
+  ---
+  duration_ms: 18914.14765
+  type: 'test'
+  ...
+# Subtest: original backup ZIP remains compatible; hash mismatch rejected before final rename
+ok 7 - original backup ZIP remains compatible; hash mismatch rejected before final rename
+  ---
+  duration_ms: 136.326235
+  type: 'test'
+  ...
+# Subtest: portable project ZIP accepted by unchanged Universal License Server ZIP validator
+ok 8 - portable project ZIP accepted by unchanged Universal License Server ZIP validator
+  ---
+  duration_ms: 66.932826
+  type: 'test'
+  ...
+# (node:19628) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: WSET project version is authoritative on Universal License Server v1.0.1
+ok 9 - WSET project version is authoritative on Universal License Server v1.0.1
+  ---
+  duration_ms: 322.268034
+  type: 'test'
+  ...
+# Subtest: v238 project settings, logo, queue and profile portability without machine credentials
+ok 10 - v238 project settings, logo, queue and profile portability without machine credentials
+  ---
+  duration_ms: 157.619535
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 22272.074282

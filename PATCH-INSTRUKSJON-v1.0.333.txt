@@ -1,0 +1,3 @@
+WSET v1.0.333 – Extended Property Information
+UPDATE requires WSET v1.0.332. Close WSET, take backup, extract with overwrite. No files removed.
+Property Service v0.4.11 remains unchanged. No server deployment needed. See RELEASE-v1.0.333.md.

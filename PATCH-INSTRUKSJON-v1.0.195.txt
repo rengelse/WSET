@@ -1,0 +1,1 @@
+Komplett kildekode basert på v1.0.194. Bygg og installer med npm run dist som normalt. Behold eksisterende WSET-prosjekter, Backup-mapper, modulpakker og nettsidemaler. Ingen full nettsidepublisering nødvendig for å bruke fremdriftsdialogen. Test: Innstillinger → Smart Assistant → Verifiser serverinstallasjon / Installer / reparer modul.

@@ -1,0 +1,3 @@
+PASS: switch, identity, localized preview, individual shortcut pairs, advanced settings, topbar save and incomplete shortcut protection, four widths, off/on preserves settings, no selected module blocks activation. Simulated IPC; editor commands executed by real core.
+PASS: equal active and archived card dimensions at four widths, selected version in Details, global website version choice, shared styled dialog, Escape/cancel, explicit exact deletion, preserved other version, archive cancellation, reversed cancel index. Simulated IPC.
+PASS: nine categories, one menu, no duplicated contact/status/save, core-backed company/contact/identity/appearance/SEO/legal/footer/assistant, global topbar save, overview status, four viewport widths. Simulated IPC.

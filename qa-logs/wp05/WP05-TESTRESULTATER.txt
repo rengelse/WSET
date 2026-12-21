@@ -1,0 +1,35 @@
+WP05 – General UI Translation Integration
+WSET v1.0.352 / MAL-12 v1.0.101
+Baseline: WSET v1.0.351 / MAL-12 v1.0.100 (complete verified WP04 archives).
+Environment: Node v24.24.0, native MAL renderer via the existing WSET test executor.
+Date: 17.12.2026
+
+Tests                                      Total  PASS  FAIL  SKIP
+New MAL WP05                                   7     7     0     0
+New WSET WP05                                  2     2     0     0
+MAL WP01–WP04 regression                     67    60     3     4
+WSET WP01–WP04 regression                    72    65     4     3
+MAL additional UI regression                 60    57     0     3
+WSET additional regression                    6     4     2     0
+TOTAL                                        214   195     9    10
+
+All 205 regression cases have identical outcomes to WP04 on the same selections.
+All 9 new WP05 tests pass. No new regression failures.
+
+Known baseline limitations:
+- Six PHP-dependent test failures: PHP CLI is unavailable in this environment.
+- One historical WP02 source-signature assertion fails in the unchanged property catalogue test.
+- Two historical WSET RC43/RC46 tests refer to the removed legacy renderer and are not in the active suite:
+  global-content-rc43.test.mjs and template-renderer-rc46.test.mjs.
+- Ten skipped tests include PHP, unavailable data fixtures and QuickJS-dependent browser test.
+- Not executed: Windows/Electron production host, live Translation Engine provider call, real PHP/DB, browser UI or live published site; Astro full build requires unavailable npm dependencies.
+- Existing PHP/contact/server architecture, all CSS and translation engine are byte-identical to WP04.
+
+Project validation: PASS, 34 pages, 99 static routes, 3 configured default languages.
+Offline generation: 108 static pages, 99 route smoke check PASS.
+Native source tests use the actual renderer with Node VM trusted test executor (not the production QuickJS).
+Tested existing configured languages and custom Polish registry values, translation batch, manual edits,
+preview, generated document JSON, HTML escaping, team/dialog, contact enquiry, carousel and navigation.
+62 common mapping rows, 49 unique keys, 17 newly registered previously bypassed texts.
+187 additional existing-language seed values, migrated from old code or new source keys; existing catalogue values retained.
+No new translator, API, dependencies, data schema, CSS, PHP or runtime architecture.

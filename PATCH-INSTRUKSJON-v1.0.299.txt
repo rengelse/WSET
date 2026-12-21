@@ -1,0 +1,9 @@
+WSET v1.0.299 – UPDATE
+Install only over exact v1.0.298 FULL SOURCE. Backup source and project separately. Close WSET.
+1. Verify the source folder package.json version is 1.0.298.
+2. Verify the original SHA-256 of each of the four files in DELETE-MANIFEST-v1.0.299.txt. If a file differs, stop and use a fresh FULL SOURCE folder instead.
+3. Delete exactly those four files in the WSET source folder. Do not delete project folders, database or archives.
+4. Extract the UPDATE ZIP into the source root, replacing matching files.
+5. Check package.json version 1.0.299 and verify the update hashes.
+A plain overlay without deletion is NOT a complete update. A fresh FULL SOURCE folder is recommended.
+Not a signed installer or final production acceptance. See RELEASE-v1.0.299.md.

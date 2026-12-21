@@ -1,0 +1,9 @@
+npm error code ELSPROBLEMS
+npm error missing: basic-ftp@6.2.6, required by wset-editor@1.0.24
+npm error missing: electron-builder@26.18.0, required by wset-editor@1.0.24
+npm error missing: electron-updater@6.8.12, required by wset-editor@1.0.24
+npm error missing: electron@45.4.1, required by wset-editor@1.0.24
+npm error missing: maplibre-gl@5.15.0, required by wset-editor@1.0.24
+npm error missing: sharp@^0.34.5, required by wset-editor@1.0.24
+npm error missing: ssh2@1.17.0, required by wset-editor@1.0.24
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-11-25T21_03_08_517Z-debug-0.log

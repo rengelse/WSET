@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 8.2047
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.969647
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 7.728825
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 17.807573
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 8.605515
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 3.226542
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 15.88213
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 2.100223
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 6.056516
+  type: 'test'
+  ...
+# Subtest: signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+ok 10 - signed new capability is importable; rejects credentials in public settings and unsafe manifest changes
+  ---
+  duration_ms: 12.008428
+  type: 'test'
+  ...
+# Subtest: encrypted key never enters generated files, project, response or result; signed deployment executes once
+ok 11 - encrypted key never enters generated files, project, response or result; signed deployment executes once
+  ---
+  duration_ms: 215.627628
+  type: 'test'
+  ...
+# Subtest: target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+ok 12 - target and release isolation; no inherited secrets for changed origin, root, fingerprint or release
+  ---
+  duration_ms: 91.935075
+  type: 'test'
+  ...
+# Subtest: wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+ok 13 - wrong owner, tampered dependency, active lock, unsupported transport and cancellation block the call
+  ---
+  duration_ms: 101.482641
+  type: 'test'
+  ...
+# Subtest: transport failure is sanitized and never retried
+ok 14 - transport failure is sanitized and never retried
+  ---
+  duration_ms: 100.330082
+  type: 'test'
+  ...
+# Subtest: real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+ok 15 - real PHP CLI fixture uses stdin; no secret in argv; output is restricted by host
+  ---
+  duration_ms: 93.70647
+  type: 'test'
+  ...
+# Subtest: unsupported profile, unsafe account path and invalid HTTPS origin rejected
+ok 16 - unsupported profile, unsafe account path and invalid HTTPS origin rejected
+  ---
+  duration_ms: 0.490868
+  type: 'test'
+  ...
+# Subtest: post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+ok 17 - post-publication capability requires explicit visible false-default opt-in, known action and exact permission
+  ---
+  duration_ms: 3.152983
+  type: 'test'
+  ...
+# Subtest: committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+ok 18 - committed automatic action respects opt-in, approved deployment, current project, and sanitized outcome
+  ---
+  duration_ms: 74.475722
+  type: 'test'
+  ...
+# Subtest: automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+ok 19 - automatic action does not repeat uncertain PHP result, and rejects tampered deployment
+  ---
+  duration_ms: 72.003518
+  type: 'test'
+  ...
+# Subtest: RC36 supplier status scoped by source and ID, rejects invalid values, exports only managed category
+ok 20 - RC36 supplier status scoped by source and ID, rejects invalid values, exports only managed category
+  ---
+  duration_ms: 3.048758
+  type: 'test'
+  ...
+# Subtest: RC36 same identity retained after supplier refresh; XML untouched; hidden filtered from preview and sidecar exported
+ok 21 - RC36 same identity retained after supplier refresh; XML untouched; hidden filtered from preview and sidecar exported
+  ---
+  duration_ms: 138.642826
+  type: 'test'
+  ...
+# Subtest: RC36 own listing markings are published only on prepare; register update also synchronizes draft and approved snapshot
+ok 22 - RC36 own listing markings are published only on prepare; register update also synchronizes draft and approved snapshot
+  ---
+  duration_ms: 4.098499
+  type: 'test'
+  ...
+# Subtest: RC36 explicit address search, no implicit first selection, valid coordinate results, cache and errors
+ok 23 - RC36 explicit address search, no implicit first selection, valid coordinate results, cache and errors
+  ---
+  duration_ms: 24.319014
+  type: 'test'
+  ...
+# Subtest: RC36 refuses incompatible PHP template rather than silently exporting unmarked runtime
+ok 24 - RC36 refuses incompatible PHP template rather than silently exporting unmarked runtime
+  ---
+  duration_ms: 0.375817
+  type: 'test'
+  ...
+# Subtest: RC35 approved snapshot, stable identity, escaped XML, multilingual data and draft exclusion
+ok 25 - RC35 approved snapshot, stable identity, escaped XML, multilingual data and draft exclusion
+  ---
+  duration_ms: 10.108172
+  type: 'test'
+  ...
+# Subtest: RC35 generated XML + private images, combined export, supplier unchanged and withdrawal manifest
+ok 26 - RC35 generated XML + private images, combined export, supplier unchanged and withdrawal manifest
+  ---
+  duration_ms: 137.864142
+  type: 'test'
+  ...
+# Subtest: legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+ok 27 - legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+  ---
+  duration_ms: 10.43122
+  type: 'test'
+  ...
+# Subtest: server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+ok 28 - server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+  ---
+  duration_ms: 7.957354
+  type: 'test'
+  ...
+# Subtest: export verifier rejects missing routes and legacy locked false flags
+ok 29 - export verifier rejects missing routes and legacy locked false flags
+  ---
+  duration_ms: 5.254097
+  type: 'test'
+  ...
+# Subtest: source config scoped to project; rejects duplicate and identity change
+ok 30 - source config scoped to project; rejects duplicate and identity change
+  ---
+  duration_ms: 19.535134
+  type: 'test'
+  ...
+# Subtest: test only is read-only; staged mixed feed does not create public files
+ok 31 - test only is read-only; staged mixed feed does not create public files
+  ---
+  duration_ms: 32.374343
+  type: 'test'
+  ...
+# Subtest: per-property approval, category splitting, private data excluded and stable ID
+ok 32 - per-property approval, category splitting, private data excluded and stable ID
+  ---
+  duration_ms: 78.147274
+  type: 'test'
+  ...
+# Subtest: price update retains editorial text, does not publish new IDs or remove missing
+ok 33 - price update retains editorial text, does not publish new IDs or remove missing
+  ---
+  duration_ms: 67.925925
+  type: 'test'
+  ...
+# Subtest: invalid, empty and stale snapshot cannot replace approved catalogue
+ok 34 - invalid, empty and stale snapshot cannot replace approved catalogue
+  ---
+  duration_ms: 52.814373
+  type: 'test'
+  ...
+# Subtest: multi-source identity, filter and monthly rental exclusion
+ok 35 - multi-source identity, filter and monthly rental exclusion
+  ---
+  duration_ms: 28.582858
+  type: 'test'
+  ...
+# Subtest: strict v3 business rules, public IPv4 restrictions
+ok 36 - strict v3 business rules, public IPv4 restrictions
+  ---
+  duration_ms: 1.008054
+  type: 'test'
+  ...
+# Subtest: encrypted URL and Basic credentials, masked IPC view and request headers
+ok 37 - encrypted URL and Basic credentials, masked IPC view and request headers
+  ---
+  duration_ms: 28.636208
+  type: 'test'
+  ...
+# Subtest: Bearer and API-key credential replacement and removal
+ok 38 - Bearer and API-key credential replacement and removal
+  ---
+  duration_ms: 30.980271
+  type: 'test'
+  ...
+# Subtest: legacy direct URL migrates without changing source identity
+ok 39 - legacy direct URL migrates without changing source identity
+  ---
+  duration_ms: 14.52231
+  type: 'test'
+  ...
+# Subtest: credentials fail closed without secure storage, invalid headers or invalid Basic username
+ok 40 - credentials fail closed without secure storage, invalid headers or invalid Basic username
+  ---
+  duration_ms: 2.139931
+  type: 'test'
+  ...
+# Subtest: network failure messages cannot leak raw URL or authentication
+ok 41 - network failure messages cannot leak raw URL or authentication
+  ---
+  duration_ms: 13.003337
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 993.169668

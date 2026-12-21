@@ -1,0 +1,134 @@
+WSET v1.0.391 – Build Workflow & GitHub Update Continuity
+21.12.2026 | Node v24.24.0 / Linux
+
+Eksakt baseline: WSET v1.0.390 FULL SOURCE.
+SHA-256: 238e41e4952fc7329829cff74e3763d49a922f324d5857d55fb66d7e783c9eda
+
+Resultat, avsluttende målrettet regresjon:
+71 tester: 68 bestått, 0 feil, 3 hoppet over (manglende native testfixtures).
+346 Node-testfiler i aktivt inventar; hele pakken er ikke kjørt.
+Første parallellkjøring hadde én portkollisjon (127.0.0.1:8790).
+Seriell omkjøring eliminerte konflikten; avsluttende regresjon har 0 feil.
+Separat browser-test kunne ikke startes: Chromium-binær mangler på verten.
+Den faktiske dialog-JavaScript-koden er likevel testet med simulert DOM/IPC.
+
+Fem nye tester:
+- Ordinær npm run dist uten krav om sertifikat: ekte npm-livssyklus,
+  test-builder, ekte lisensforberedelse, ekte releaseverifisering, dist-mappe,
+  uendrede GitHub-filer, og kontroll av manipulert installer.
+- npm run dist:production beholder obligatorisk signeringskrav og gjenoppretter
+  lisensprofilen etter mislykket signering; neste ordinære bygg påvirkes ikke.
+- Signert byggebane (simulert sertifikat) beholder samme utdata og lisensprofil.
+- Faktisk hovedprosess knytter oppdateringsstatus til pakket Windows-
+  produksjonsutgave; utvikling, lokal og test forblir deaktivert.
+- Faktisk dialoglogikk: aktiv sjekkknapp og tilgjengelig oppdatering,
+  deaktivert knapp i testutgave, ingen automatisk nedlasting uten godkjenning.
+
+Regresjon dekker også ekte ULS v1.0.10 og LPM v1.9.1 i isolerte testmiljøer,
+lisensbinding, offlineinnlogging, PIN, tilbakekalling, oppdateringsbekreftelse
+og SHA-512-kontroll av nedlastede filer, samt eksisterende NSIS/ASAR-kontrakt.
+
+Uendret GitHub: rengelse/WSET, latest, v1.0.391,
+WSET-Setup-1.0.391.exe, WSET-Setup-1.0.391.exe.blockmap, latest.yml.
+Ingen opplasting utført. Ingen faktisk Windows/NSIS-byggekjøring utført:
+electron-builder-fixture simulerer artefakter; npm og verifikasjon kjøres ekte.
+Ingen faktisk live GitHub-oppdatering eller live ULS-innlogging utført.
+En manuell installasjon av 1.0.391 er nødvendig fra 1.0.390 fordi dens
+oppdateringsmotor er deaktivert i hovedprosessen.
+
+Inventar: 3347 baselinefiler, 3338 byteidentiske og 9 endret:
+  designer/core/application-updater.cjs
+  designer/main.cjs
+  designer/ui/application-updater.js
+  designer/ui/index.html (kun versjon)
+  electron-builder.cjs
+  package.json (kun versjon)
+  scripts/build-production.cjs
+  tests/active-test-suite.json
+  tests/production-license-integration-v390.test.mjs
+Nye filer: målrettet test, utgivelsesnotat og QA-logger/-rapport.
+Ingen øvrige programmoduler, CSS, maler, lisensprofil eller prosjektdata endret.
+Offentlig lisensprofil: https://cbpms.alwaysdata.net; produksjon;
+SHA-256: 2da9d80ccd63a1eea78c3d4965b23a31e19c3291ebd85e7d166b58468205bc0f.
+Kodesignering og lisenssignering er adskilte mekanismer.
+
+--- AVSLUTTENDE REGRESJONSLOGG ---
+✔ identical PINs resolve only explicit account; remembered email migrates and follows successful login (3610.446712ms)
+✔ five incorrect PIN attempts persist across restart and affect only selected account (4050.634548ms)
+✔ ambiguous aliases fail closed instead of selecting a different account (3909.374185ms)
+✔ Windows package identity, dedicated install policy, single latest channel (23.384082ms)
+✔ Reject Windows program paths, their parents and descendants, not siblings (2.629065ms)
+✔ Reject nonexistent children and aliases to program files (45.884086ms)
+✔ Preserve rc55 pointer byte-for-byte and never copy project content (34.442056ms)
+✔ Ambiguous legacy roots and malformed pointers fail closed (17.192225ms)
+✔ Reject forbidden workspace before any migration or pointer write (8.422911ms)
+✔ Release verifier checks version, hash, size and rejects separate RC manifests (31.291754ms)
+✔ Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets (4.825962ms)
+✔ Installer default agrees with package identity, old owned install can remain, both roots reserved (7.07101ms)
+✔ RC numeric ordering and stable versions; reject unknown or malformed tags (3.700451ms)
+✔ manifest must match exact release and single expected installer/hash/size (0.801413ms)
+✔ check is read-only; approved download, progress, preparation and silent restart (3.484243ms)
+✔ cancel, busy and failed save block download, release lock (2.452175ms)
+✔ download errors and failed preparation never install; retry requires new check (1.379166ms)
+✔ missing release, network errors and development mode do not download (1.013212ms)
+✔ check and install cannot overlap; installer error unlocks (36.825832ms)
+✔ resume marker lives only in runtime; exact version, workspace and project identity required (74.68229ms)
+✔ Windows: package verification extracts and validates the public key using the native ASAR path (15.205936ms)
+✔ Windows: missing archive entry or signing key still blocks the build (1.180615ms)
+✔ POSIX: package verification extracts and validates the public key using the native ASAR path (0.936369ms)
+✔ POSIX: missing archive entry or signing key still blocks the build (0.562975ms)
+✔ npm run dist, without signing certificate, keeps production license and standard dist assets (2181.805828ms)
+✔ npm run dist:production still requires signing and restores the original license profile on failure (5277.569462ms)
+✔ explicit signed build passes strict policy to builder and preserves output and license profile (2795.498655ms)
+✔ GitHub updater is enabled in packaged Windows production only (main process wiring) (9.101162ms)
+✔ actual update dialog allows check in production, reports new release, and stays disabled outside supported edition (9.473692ms)
+✔ Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke (11009.212674ms)
+✔ commercial website editing remains separate from explicit module and feed rights (6.411953ms)
+✔ user module package sync never mutates existing project configuration (0.686211ms)
+✔ build reads only public key from the configured local database, pins it, and refuses silent replacement (87.243556ms)
+✔ missing/malformed key, wrong server and unavailable key vault are rejected before first-password request (7.031781ms)
+✔ first password accepted on server but account response rejected is classified as changed (12.718797ms)
+✔ actual ULM 1.6.2: first-password change, local enrollment, restart without server contact (3890.583621ms)
+✔ main guards the actual first-password flow before consuming it and prompts server login on partial success (22.471442ms)
+✔ interrupted initial-password request is marked uncertain, not confirmed (3.449537ms)
+✔ Build preflight rejects the exact v1.0.46 omission from the allowlist (17.701255ms)
+✔ Server manager imports in an isolated directory staged from the builder allowlist (1073.622668ms)
+✔ SMTP deployment is explicitly approved, packaged and importable; missing or unexpected files still fail closed (744.604765ms)
+✔ SEO publication engine is explicitly approved, packaged and loadable from staged files (1020.357497ms)
+✔ Property Service integration files are explicitly approved and staged; missing or unexpected files fail closed (1009.355939ms)
+✔ Global KPI component is explicitly approved and included in the builder file list (8.626535ms)
+✔ Property Service v0.4.16 and all supported upgrade packages are approved, staged and hash-verified (531.852262ms)
+✔ Installer streamed from disk; same-size tampering, wrong name and symlink rejected (110.611244ms)
+✔ Updater refuses release/manifest size mismatch before download (9.97114ms)
+✔ Updater checks real downloaded bytes and does not launch a tampered installer (14.165031ms)
+✔ Installer modified during install preparation is rejected (8.221535ms)
+✔ Release verifier rejects duplicate manifest scalars and linked blockmap (38.451725ms)
+✔ Feed parsing cache keyed by fresh content and source, returns isolated results, evicts bounded entries (10.22157ms)
+﹣ Actual template library coalesces concurrent lists, digest-bound thumbnail does not authorize changed archive (0.154107ms) # SKIP
+﹣ Actual dynamic renderer alias uses local homepage API and map CSP (0.061693ms) # SKIP
+✔ Streaming export digest equals actual content and rejects linked or oversized files (64.825845ms)
+﹣ Local catalogue and preview reread changed XML bytes, share no mutable cached records (1.60945ms) # SKIP
+✔ Media catalogue preserves conservative unknown references for large legacy galleries (41.575624ms)
+✔ production profile pins exported public signing key, API /v1 and ignores old local settings and session (240.539234ms)
+✔ production builder preserves pinned profile and module trust, requires explicit key on URL switch, and verifies staged ASAR profile (7.876399ms)
+✔ ULS v1.0.10 TLS integration: switching origin requires enrollment but preserves installation, offline license and revocation (3914.657376ms)
+✔ all 16 combinations, with and without website.edit, enforce each IPC variant (16.617496ms)
+✔ missing, expired, wrong license and malformed type fail closed (2.644152ms)
+✔ no implicit grants, manifest and UI agree, final transfer revalidates (10.730119ms)
+✔ Universal License Server imports additions without overwriting existing matrix (877.729719ms)
+✔ License & Product Manager imports additions without overwriting existing matrix (678.822983ms)
+✔ Locked dirty update waits for one exact confirmation, saves before downloading and silently restarts (16.00203ms)
+✔ Cancel or renderer loss unlocks without saving, downloading or installing (5.796079ms)
+✔ Discard is explicit and clean updates accept install only (2.09337ms)
+✔ Failed save, busy guard and timeout do not download; stale confirmation cannot approve retry (23.343285ms)
+✔ Failed delivery rejects and cleans pending challenge (1.63556ms)
+✔ fixed local and production releases use standard installer names and no end-user test server selector (46.973613ms)
+✔ local module choices persist but user sync never modifies project activation (17.078277ms)
+ℹ tests 71
+ℹ suites 0
+ℹ pass 68
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 3
+ℹ todo 0
+ℹ duration_ms 52182.542489

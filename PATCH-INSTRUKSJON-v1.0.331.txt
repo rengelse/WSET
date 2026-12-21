@@ -1,0 +1,4 @@
+WSET v1.0.331 – Feed Identity & Source Integrity
+UPDATE krever v1.0.330. Lukk WSET, ta sikkerhetskopi, pakk ut med overskriving. Ingen filer slettes.
+Property Service må oppgraderes til 0.4.10. Bruk Server Manager eller separat WSET-Property-Service-v0.4.10-UPDATE.zip (krever 0.4.9). Pause relevante eiendomsjobber, lukk andre WSET-klienter og ta databasebackup før oppgradering. Aktiver tidligere aktive jobber igjen etter verifisering. Ingen skjemamigrering, ny API-nøkkel eller obligatorisk oppgaveadapter.
+Se RELEASE-v1.0.331.md.

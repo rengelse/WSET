@@ -1,0 +1,51 @@
+WSET v1.0.390 – Production License Server Integration
+21.12.2026 / Baseline: vedlagte WSET v1.0.389 FULL SOURCE.
+
+Produksjon som standard: https://cbpms.alwaysdata.net (POST /v1).
+Utgivelsesprofilen inneholder KUN den offentlige Ed25519-nøkkelen fra
+verifisert ULS v1.0.10-migrering; SHA-256 =
+2da9d80ccd63a1eea78c3d4965b23a31e19c3291ebd85e7d166b58468205bc0f.
+Ingen serverdatabase, passord eller privat signeringsnøkkel følger med.
+
+Eksisterende hovedprosess og lisensmekanisme brukes. Ingen endring av
+rettighetsmotor, klient-API, prosjektdata, UI (kun versjonstekst),
+MAL-12, moduler, publisering eller ULS. Produksjonsprofilen er låst
+mot brukerendring og lokal automatisert fallback. Adresse og nøkkel
+konfigureres på bygge-/utgivelsesnivå, ikke av sluttbruker.
+Byggeprosessen beholder eksisterende modultrust og sjekker at ASAR
+inneholder faktisk valgt utgivelsesprofil. Eksisterende krav til
+Windows-kodesignering i produksjon er uendret.
+
+BRUK PÅ PC
+1) Avslutt tidligere WSET og behold eksisterende prosjektmapper og appdata.
+2) Pakk ut FULL SOURCE v1.0.390; bruk vanlig bygge-/startprosedyre.
+   Fra den utpakkede programroten (Node og npm):
+     npm install
+     npm run designer
+   Hvis avhengighetene allerede er installert i oppdatert programmappe,
+   er ny npm install normalt unødvendig.
+   For signert Windows-produksjonsinstaller: npm run dist
+   eller npm run dist:production. Eksisterende signeringskonfigurasjon
+   må være tilgjengelig; ingen automatisk publisering.
+3) På første oppstart på ny URL: logg inn med eksisterende WSET-kontopassord.
+   Sett opp lokal PIN på nytt ved behov. Ikke bruk det gamle PIN-beviset
+   fra lokal URL, og ikke nullstill server, konto, enhet eller prosjekter.
+   Samme enhetsnøkkel beholdes når eksisterende Electron userData
+   beholdes. Offlinekonto er sikkerhetsmessig scopet til offentlig
+   nøkkel + server-URL, og krever ny online enrollment på ny adresse.
+4) Test Synkroniser lisens, prosjekter, MAL/moduler og offlineoppstart
+   etter første vellykkede aktivering.
+
+LOKAL UTVIKLING (kun separat testinstallasjon, ingen parallell lokal
+drift av den migrerte lisensdatabasen):
+I en separat kildekopi kan administrator kopiere
+WSET-LICENSE-PROFILE-LOCAL.json over designer/core/release-license-config.json
+og kjøre npm run license:configure -- --local-data-dir "TESTDATAMAPPE".
+Bruk separat testserver/testidentitet, ikke tidligere produksjonsdata.
+Ingen automatisk overgang mellom lokal og ekstern server.
+Produksjonsprofil kan bygges på nytt med eksplisitt URL og betrodd offentlig
+nøkkel gjennom WSET_PRODUCTION_LICENSE_URL og WSET_OFFLINE_SIGNING_KEY.
+Modultrust kan eksplisitt velges med WSET_PRODUCTION_MODULE_TRUST_FILE.
+
+Ingen endring på Alwaysdata eller ULS kreves for denne klientoppdateringen.
+Ingen Windows-installer eller live innlogging levert i denne kildepakken.

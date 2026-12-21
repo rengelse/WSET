@@ -1,0 +1,47 @@
+WSET v1.0.360 – APP-WP02 – Property, Furniture, Rental & Editor Integration
+17.12.2026
+Authoritative baseline: WSET v1.0.359; MAL remains v1.0.105.
+
+Scope:
+- Application language (NO / EN / ES) only. Existing 1,484 static message
+  values and 35 named templates are unchanged. 474 additional exact messages
+  and 50 new scoped named templates integrate workspace chrome, register
+  actions, property edit/translation statuses, furniture and rental edit
+  controls, media and language-workspace messages.
+- The existing app-i18n registry and live DOM bindings are extended, not
+  replaced. Dynamic counts and explicit typed price/date display values use
+  the active application locale. They are not used for data storage or
+  changing filter/sort keys. No workspace rebuild on language changes.
+- Property titles, descriptions, feature text, employee data, supplier names,
+  references, project data, filenames and selected website language names in
+  addressed render paths are marked as literal content, using the existing
+  data-no-translate contract. The rental detail preview keeps its existing
+  website-language registry (including manually overridden website labels).
+  Furniture editor controls use app language; product data follows the
+  selected content language. The published site is not changed.
+- No CSS, database, IPC, template/runtime, license, Translation Engine or
+  published-website change. No translation request is triggered by an app
+  language switch. v1.0.359's strict native runtime profiles remain intact.
+- APP-WP02-APPLICATION-LANGUAGE-MAPPING.tsv records the newly added exact UI
+  strings. APP-WP02 tests verify app locale roundtrip, scoped messages, raw
+  content collision protection, locale formatting and actual workspace render
+  paths using mocked IPC; previous tests cover content integrity.
+
+Verification:
+  APP-WP02 test suite: 7 passed, 0 failed.
+  Focused translation, property, media, editor, preview, publication and
+  runtime profile regression: 59 passed, 0 failed, 5 skipped.
+  Additional property, rental and furniture register regression:
+  54 passed, 0 failed, 2 skipped.
+  Packaging suite: 31 passed, 0 failed, 1 skipped.
+  Source inventory and exact baseline ZIP comparison checked.
+  An additional legacy Furniture PHP validator test could not run in this
+  environment (PHP executable missing; see test report).
+  Chromium executable is broken in this environment; no live browser,
+  Electron/Windows installer, real server or production deployment tested.
+
+Remaining scope:
+  APP-WP03 server, settings, module/operation messages and deeper residual
+  application language review. Final full three-language click-through in
+  Windows and live environment remains required. This is not a claim that
+  every possible provider/remote error is translated.

@@ -1,0 +1,2 @@
+WSET v1.0.329 – Unrestricted Draft Management (development candidate)
+UPDATE krever v1.0.328. Lukk WSET, ta sikkerhetskopi og pakk ut med overskriving. Ingen filer slettes. I Server Manager: Kontroller alle, oppgrader Furniture Service og Rental Service til 1.2.2, kontroller API-status. Ingen endring av databaseskjema. Test tomt utkast før produksjon. Se RELEASE-v1.0.329.md for begrensninger.

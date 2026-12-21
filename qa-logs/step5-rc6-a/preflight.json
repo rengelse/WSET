@@ -1,0 +1,20 @@
+{
+  "node": {
+    "version": "22.16.0",
+    "required": ">=22.23.4"
+  },
+  "php": {
+    "version": "8.4.24",
+    "missing": [
+      "dom",
+      "xmlreader",
+      "curl"
+    ]
+  },
+  "gates": {
+    "node": false,
+    "php": true,
+    "phpExtensions": false,
+    "dependencyLockfile": false
+  }
+}

@@ -1,0 +1,226 @@
+TAP version 13
+# Subtest: furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 1 - furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 54.454487
+  type: 'test'
+  ...
+# Subtest: furniture fails closed on revision conflict and invalid distribution acknowledgement
+ok 2 - furniture fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 1.880513
+  type: 'test'
+  ...
+# Subtest: furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 3 - furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 50.179432
+  type: 'test'
+  ...
+# Subtest: furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 4 - furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 26.115843
+  type: 'test'
+  ...
+# Subtest: rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 5 - rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 2.552395
+  type: 'test'
+  ...
+# Subtest: rentals fails closed on revision conflict and invalid distribution acknowledgement
+ok 6 - rentals fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 2.849253
+  type: 'test'
+  ...
+# Subtest: rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 7 - rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 25.300331
+  type: 'test'
+  ...
+# Subtest: rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 8 - rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 45.373545
+  type: 'test'
+  ...
+# Subtest: one presentation renderer for the operational overview, editing overview, property, content and diagnostics
+ok 9 - one presentation renderer for the operational overview, editing overview, property, content and diagnostics
+  ---
+  duration_ms: 54.901781
+  type: 'test'
+  ...
+# Subtest: overview palette roles are stable and independent of filter selection
+ok 10 - overview palette roles are stable and independent of filter selection
+  ---
+  duration_ms: 2.660348
+  type: 'test'
+  ...
+# Subtest: text and action attributes are escaped; disabled and routing preserved
+ok 11 - text and action attributes are escaped; disabled and routing preserved
+  ---
+  duration_ms: 0.269836
+  type: 'test'
+  ...
+# Subtest: read-only diagnostics preserve progress, omit nonfinite progress, adapt long text
+ok 12 - read-only diagnostics preserve progress, omit nonfinite progress, adapt long text
+  ---
+  duration_ms: 0.232911
+  type: 'test'
+  ...
+# Subtest: dynamic publication status IDs are preserved
+ok 13 - dynamic publication status IDs are preserved
+  ---
+  duration_ms: 0.148444
+  type: 'test'
+  ...
+# Subtest: Seven local calendar days; property actions only, correct totals and dates
+ok 14 - Seven local calendar days; property actions only, correct totals and dates
+  ---
+  duration_ms: 9.429667
+  type: 'test'
+  ...
+# Subtest: Empty historical data is not replaced with example values or website metrics
+ok 15 - Empty historical data is not replaced with example values or website metrics
+  ---
+  duration_ms: 0.602057
+  type: 'test'
+  ...
+# Subtest: PIN setup, salted persistent hash, project/session isolation and relock on restart
+ok 16 - PIN setup, salted persistent hash, project/session isolation and relock on restart
+  ---
+  duration_ms: 164.11916
+  type: 'test'
+  ...
+# Subtest: Inactivity expires and activity extends; incorrect PIN rate limit
+ok 17 - Inactivity expires and activity extends; incorrect PIN rate limit
+  ---
+  duration_ms: 625.910965
+  type: 'test'
+  ...
+# Subtest: Protected editing commands and full website publication; content and module operations remain available
+ok 18 - Protected editing commands and full website publication; content and module operations remain available
+  ---
+  duration_ms: 0.732945
+  type: 'test'
+  ...
+# Subtest: Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+ok 19 - Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+  ---
+  duration_ms: 23.590764
+  type: 'test'
+  ...
+# Subtest: contact form settings and secret changes are protected, operational feed settings remain unlocked
+ok 20 - contact form settings and secret changes are protected, operational feed settings remain unlocked
+  ---
+  duration_ms: 0.384249
+  type: 'test'
+  ...
+# Subtest: Property workflow stays outside website PIN boundary
+ok 21 - Property workflow stays outside website PIN boundary
+  ---
+  duration_ms: 1.481893
+  type: 'test'
+  ...
+# Subtest: Website unlock and property operations do not wait on each other at scheduler boundary
+ok 22 - Website unlock and property operations do not wait on each other at scheduler boundary
+  ---
+  duration_ms: 1.633681
+  type: 'test'
+  ...
+# Subtest: Topbar mode switch preserves active property workspace
+ok 23 - Topbar mode switch preserves active property workspace
+  ---
+  duration_ms: 32.394309
+  type: 'test'
+  ...
+# Subtest: price reduction expiration, renewal, price increase and manual badges
+ok 24 - price reduction expiration, renewal, price increase and manual badges
+  ---
+  duration_ms: 2.38919
+  type: 'test'
+  ...
+# Subtest: changing status does not convert automatic badge to permanent manual badge
+ok 25 - changing status does not convert automatic badge to permanent manual badge
+  ---
+  duration_ms: 0.992375
+  type: 'test'
+  ...
+# Subtest: WSET mode publishes a confirmed price via guarded SFTP transaction and does not rewrite descriptions or IDs
+ok 26 - WSET mode publishes a confirmed price via guarded SFTP transaction and does not rewrite descriptions or IDs
+  ---
+  duration_ms: 341.082421
+  type: 'test'
+  ...
+# Subtest: RC5C one batch updates two selected prices and preserves same external ID in another source
+ok 27 - RC5C one batch updates two selected prices and preserves same external ID in another source
+  ---
+  duration_ms: 94.197118
+  type: 'test'
+  ...
+# Subtest: v250 scheduled reconciliation updates actual mock-remote XML after manual non-price edit and transient failure, without opening queue
+ok 28 - v250 scheduled reconciliation updates actual mock-remote XML after manual non-price edit and transient failure, without opening queue
+  ---
+  duration_ms: 422.733676
+  type: 'test'
+  ...
+# Subtest: parses measured scope, visible processes and worker counts; unknown does not become zero
+ok 29 - parses measured scope, visible processes and worker counts; unknown does not become zero
+  ---
+  duration_ms: 3.248865
+  type: 'test'
+  ...
+# Subtest: fixed shell probe runs on local Linux
+ok 30 - fixed shell probe runs on local Linux
+  ---
+  duration_ms: 57.647498
+  type: 'test'
+  ...
+# Subtest: snapshot inspects only runtime version, log listing and read explicit
+ok 31 - snapshot inspects only runtime version, log listing and read explicit
+  ---
+  duration_ms: 2.96055
+  type: 'test'
+  ...
+# Subtest: log access rejects traversal, non-log files, symlinks and out-of-account roots
+ok 32 - log access rejects traversal, non-log files, symlinks and out-of-account roots
+  ---
+  duration_ms: 1.078494
+  type: 'test'
+  ...
+# Subtest: cancelled requests do not initiate diagnostics
+ok 33 - cancelled requests do not initiate diagnostics
+  ---
+  duration_ms: 2.052923
+  type: 'test'
+  ...
+# Subtest: SFTP uses fixed command, no idle keepalive, cancels only probe channel
+ok 34 - SFTP uses fixed command, no idle keepalive, cancels only probe channel
+  ---
+  duration_ms: 9.633745
+  type: 'test'
+  ...
+# Subtest: idle release checks identity and refuses to close during active server I/O
+ok 35 - idle release checks identity and refuses to close during active server I/O
+  ---
+  duration_ms: 47.445656
+  type: 'test'
+  ...
+# Subtest: actual DB version is opt-in to existing read-only connection test
+ok 36 - actual DB version is opt-in to existing read-only connection test
+  ---
+  duration_ms: 3.254103
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1505.615161

@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: prepared transport stages private files; no live status change until PHP command succeeds
+ok 1 - prepared transport stages private files; no live status change until PHP command succeeds
+  ---
+  duration_ms: 428.010778
+  type: 'test'
+  ...
+# Subtest: no PHP capability: reject without staging or direct-write fallback
+ok 2 - no PHP capability: reject without staging or direct-write fallback
+  ---
+  duration_ms: 247.020347
+  type: 'test'
+  ...
+# Subtest: lost server response: preserve private stage and never replay or fall back
+ok 3 - lost server response: preserve private stage and never replay or fall back
+  ---
+  duration_ms: 197.015713
+  type: 'test'
+  ...
+# Subtest: authenticated HTTPS path does not execute SSH or directly replace live files
+ok 4 - authenticated HTTPS path does not execute SSH or directly replace live files
+  ---
+  duration_ms: 322.999153
+  type: 'test'
+  ...
+# Subtest: manual FTP cannot bypass property commit but other modules retain ordinary transfer
+ok 5 - manual FTP cannot bypass property commit but other modules retain ordinary transfer
+  ---
+  duration_ms: 29.84454
+  type: 'test'
+  ...
+# Subtest: RC6-E existing server file name with spaces and uppercase XML extension preserves canonical source and publication
+ok 6 - RC6-E existing server file name with spaces and uppercase XML extension preserves canonical source and publication
+  ---
+  duration_ms: 235.895491
+  type: 'test'
+  ...
+# Subtest: RC6-E abandoned PHP phase triggers a single authenticated recovery, never a replay of prior commit
+ok 7 - RC6-E abandoned PHP phase triggers a single authenticated recovery, never a replay of prior commit
+  ---
+  duration_ms: 3393.493118
+  type: 'test'
+  ...
+# Subtest: RC6-E rejects recovery on a different pinned host before invoking PHP
+ok 8 - RC6-E rejects recovery on a different pinned host before invoking PHP
+  ---
+  duration_ms: 3180.386575
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8792.07882

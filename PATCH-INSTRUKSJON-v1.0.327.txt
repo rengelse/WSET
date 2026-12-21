@@ -1,0 +1,2 @@
+WSET v1.0.327 – Unified Editor Design & Functionality
+UPDATE krever v1.0.326. Lukk WSET; sikkerhetskopier prosjekt og kildekode. Pakk ut med overskriving i eksisterende kildekodemappe. Ingen filer skal slettes. Kildekode, ikke Windows-installasjonsprogram. Ingen nye tjenesteversjoner; Furniture/Rental Service 1.2.1 og Property Service 0.4.8 beholdes. Se RELEASE-v1.0.327.md. API 404 på live server er ikke korrigert eller verifisert her.

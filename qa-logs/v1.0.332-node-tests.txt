@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: New and Existing snapshots remain valid through independent acquisition failure
+ok 1 - New and Existing snapshots remain valid through independent acquisition failure
+  ---
+  duration_ms: 32.614383
+  type: 'test'
+  ...
+# Subtest: harmless settings preserve source identity; URL and scope changes do not
+ok 2 - harmless settings preserve source identity; URL and scope changes do not
+  ---
+  duration_ms: 27.634557
+  type: 'test'
+  ...
+# Subtest: queue identity does not change on failure or successful no-op refresh
+ok 3 - queue identity does not change on failure or successful no-op refresh
+  ---
+  duration_ms: 31.751766
+  type: 'test'
+  ...
+# Subtest: publication uses same validation rule as queue, and safe config update is constrained to prior validated revision
+ok 4 - publication uses same validation rule as queue, and safe config update is constrained to prior validated revision
+  ---
+  duration_ms: 11.493305
+  type: 'test'
+  ...
+# Subtest: runtime is pinned and UI has no status block before category buttons
+ok 5 - runtime is pinned and UI has no status block before category buttons
+  ---
+  duration_ms: 17.741696
+  type: 'test'
+  ...
+# Subtest: actual publication snapshot guard permits a confirmed Existing snapshot with FEED_DNS and rejects a stale pin
+ok 6 - actual publication snapshot guard permits a confirmed Existing snapshot with FEED_DNS and rejects a stale pin
+  ---
+  duration_ms: 27.54061
+  type: 'test'
+  ...
+# Subtest: batch proceeds after failure, skips duplicate supplier and cancelled job
+ok 7 - batch proceeds after failure, skips duplicate supplier and cancelled job
+  ---
+  duration_ms: 31.154267
+  type: 'test'
+  ...
+# Subtest: batch respects budget and category lock names differ
+ok 8 - batch respects budget and category lock names differ
+  ---
+  duration_ms: 30.650268
+  type: 'test'
+  ...
+# Subtest: existing snapshot source tree yields ordered HTTPS thumbnails, dedup and gallery
+ok 9 - existing snapshot source tree yields ordered HTTPS thumbnails, dedup and gallery
+  ---
+  duration_ms: 39.014204
+  type: 'test'
+  ...
+# Subtest: new lightweight status retains imports.read and recovery bytes are pinned
+ok 10 - new lightweight status retains imports.read and recovery bytes are pinned
+  ---
+  duration_ms: 48.004444
+  type: 'test'
+  ...
+# Subtest: v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+ok 11 - v314 real PHP configuration and job fence, fixed supplier, shared lock and diagnostic compatibility
+  ---
+  duration_ms: 37.726745
+  type: 'test'
+  ...
+# Subtest: WSET accepts v0.4.11 and retains previous compatible server versions
+ok 12 - WSET accepts v0.4.11 and retains previous compatible server versions
+  ---
+  duration_ms: 41.480809
+  type: 'test'
+  ...
+# Subtest: a real source change makes automatic WSET feed due without waiting for the old interval
+ok 13 - a real source change makes automatic WSET feed due without waiting for the old interval
+  ---
+  duration_ms: 0.677656
+  type: 'test'
+  ...
+# Subtest: both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+ok 14 - both streaming query paths share driver compatibility helper and final snapshot uses current compatible revision
+  ---
+  duration_ms: 13.424228
+  type: 'test'
+  ...
+# Subtest: public JSON remains parseable even with a PHP deprecation logged during response generation
+ok 15 - public JSON remains parseable even with a PHP deprecation logged during response generation
+  ---
+  duration_ms: 20.507729
+  type: 'test'
+  ...
+# Subtest: actual MediaELX fixture: real PHP normalizer, canonical model, public projection, security and recovery boundaries
+ok 16 - actual MediaELX fixture: real PHP normalizer, canonical model, public projection, security and recovery boundaries
+  ---
+  duration_ms: 29.670485
+  type: 'test'
+  ...
+# Subtest: actual original XML through PHP XMLReader and full MediaELX adapter
+ok 17 - actual original XML through PHP XMLReader and full MediaELX adapter # SKIP
+  ---
+  duration_ms: 0.142346
+  type: 'test'
+  ...
+# Subtest: deployment candidate scope: only verified CBPM SFTP, never CB1, FTP or arbitrary user
+ok 18 - deployment candidate scope: only verified CBPM SFTP, never CB1, FTP or arbitrary user
+  ---
+  duration_ms: 1.658502
+  type: 'test'
+  ...
+# Subtest: recovery payload contains exact pinned runtime only, no config, token, fixtures or verify scripts
+ok 19 - recovery payload contains exact pinned runtime only, no config, token, fixtures or verify scripts
+  ---
+  duration_ms: 20.429817
+  type: 'test'
+  ...
+# Subtest: actual bundled PHP bootstrap: missing service, config, valid-config unauthorized and broken service distinguished
+ok 20 - actual bundled PHP bootstrap: missing service, config, valid-config unauthorized and broken service distinguished
+  ---
+  duration_ms: 158.410702
+  type: 'test'
+  ...
+# Subtest: WSET client supplies actionable 503 diagnostics and preserves error code
+ok 21 - WSET client supplies actionable 503 diagnostics and preserves error code
+  ---
+  duration_ms: 26.01558
+  type: 'test'
+  ...
+# Subtest: v308 DB inspection command runs as PHP CLI, no credential output even on failure
+ok 22 - v308 DB inspection command runs as PHP CLI, no credential output even on failure
+  ---
+  duration_ms: 28.058805
+  type: 'test'
+  ...
+# Subtest: v308 validates database target and refuses unknown DB inspection; never uses server data as credentials
+ok 23 - v308 validates database target and refuses unknown DB inspection; never uses server data as credentials
+  ---
+  duration_ms: 1.318897
+  type: 'test'
+  ...
+# Subtest: v308 actual PHP install probe refuses missing configuration, CLI mode is mandatory
+ok 24 - v308 actual PHP install probe refuses missing configuration, CLI mode is mandatory
+  ---
+  duration_ms: 90.135467
+  type: 'test'
+  ...
+# Subtest: endpoint canonicalizes HTTPS and refuses insecure or redirected routes
+ok 25 - endpoint canonicalizes HTTPS and refuses insecure or redirected routes
+  ---
+  duration_ms: 1.077582
+  type: 'test'
+  ...
+# Subtest: handshake requires v0.4.5, development scope and exact project
+ok 26 - handshake requires v0.4.5, development scope and exact project
+  ---
+  duration_ms: 25.208754
+  type: 'test'
+  ...
+# Subtest: token remains request header; no redirect and no query secret
+ok 27 - token remains request header; no redirect and no query secret
+  ---
+  duration_ms: 0.731568
+  type: 'test'
+  ...
+# Subtest: reject route smuggling, invalid method, invalid category before transport
+ok 28 - reject route smuggling, invalid method, invalid category before transport
+  ---
+  duration_ms: 0.498585
+  type: 'test'
+  ...
+# Subtest: server failure surfaces sanitized code, no response body or secrets
+ok 29 - server failure surfaces sanitized code, no response body or secrets
+  ---
+  duration_ms: 0.678087
+  type: 'test'
+  ...
+# Subtest: transport failure never retries or falls back
+ok 30 - transport failure never retries or falls back
+  ---
+  duration_ms: 0.482691
+  type: 'test'
+  ...
+# Subtest: permissions separate read, import, publish, price and delete
+ok 31 - permissions separate read, import, publish, price and delete
+  ---
+  duration_ms: 0.729104
+  type: 'test'
+  ...
+# Subtest: native mode cannot be toggled by environment; legacy operations are removed
+ok 32 - native mode cannot be toggled by environment; legacy operations are removed
+  ---
+  duration_ms: 16.755733
+  type: 'test'
+  ...
+# Subtest: initial connection discovers the project; subsequent connection pins it
+ok 33 - initial connection discovers the project; subsequent connection pins it
+  ---
+  duration_ms: 3.074506
+  type: 'test'
+  ...
+# Subtest: encrypted account/project connection survives a new store instance and is isolated
+ok 34 - encrypted account/project connection survives a new store instance and is isolated
+  ---
+  duration_ms: 13.948051
+  type: 'test'
+  ...
+# Subtest: no plaintext key storage and no unsafe endpoint
+ok 35 - no plaintext key storage and no unsafe endpoint
+  ---
+  duration_ms: 2.815874
+  type: 'test'
+  ...
+# Subtest: scheduler only selects due active WSET-mode feeds with no active job
+ok 36 - scheduler only selects due active WSET-mode feeds with no active job
+  ---
+  duration_ms: 0.718117
+  type: 'test'
+  ...
+# Subtest: provider write permissions and license catalogue compatibility fail closed
+ok 37 - provider write permissions and license catalogue compatibility fail closed
+  ---
+  duration_ms: 0.630666
+  type: 'test'
+  ...
+# Subtest: original workspace routes are authenticated and category permissions retained
+ok 38 - original workspace routes are authenticated and category permissions retained
+  ---
+  duration_ms: 0.258381
+  type: 'test'
+  ...
+# Subtest: publication recovery endpoints require read/import access and publication permission
+ok 39 - publication recovery endpoints require read/import access and publication permission
+  ---
+  duration_ms: 0.30373
+  type: 'test'
+  ...
+# Subtest: live own edits require publication and hidden right; export read only
+ok 40 - live own edits require publication and hidden right; export read only
+  ---
+  duration_ms: 0.250449
+  type: 'test'
+  ...
+# Subtest: permanent deletion requires delete and publication permissions, not read alone
+ok 41 - permanent deletion requires delete and publication permissions, not read alone
+  ---
+  duration_ms: 0.242037
+  type: 'test'
+  ...
+# Subtest: new endpoints require scoped import or feed rights
+ok 42 - new endpoints require scoped import or feed rights
+  ---
+  duration_ms: 0.392515
+  type: 'test'
+  ...
+# Subtest: fixed profiles are category-specific and unknown profiles are rejected
+ok 43 - fixed profiles are category-specific and unknown profiles are rejected
+  ---
+  duration_ms: 0.466987
+  type: 'test'
+  ...
+# Subtest: fixed supplier writes keep identity, ignore archives and reject duplicates or stale creation
+ok 44 - fixed supplier writes keep identity, ignore archives and reject duplicates or stale creation
+  ---
+  duration_ms: 0.614811
+  type: 'test'
+  ...
+# Subtest: retired supplier lifecycle endpoints cannot reach the transport
+ok 45 - retired supplier lifecycle endpoints cannot reach the transport
+  ---
+  duration_ms: 0.412464
+  type: 'test'
+  ...
+# Subtest: feed URL reveal is configuration-only, not a general read operation
+ok 46 - feed URL reveal is configuration-only, not a general read operation
+  ---
+  duration_ms: 0.233644
+  type: 'test'
+  ...
+# Subtest: clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+ok 47 - clean account: read-only check, explicit creation of webroot, idempotent, no other paths touched
+  ---
+  duration_ms: 2.906411
+  type: 'test'
+  ...
+# Subtest: reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+ok 48 - reject other providers, account paths, mismatched SSH fingerprint, unsafe webroot and non-canonical account
+  ---
+  duration_ms: 1.119305
+  type: 'test'
+  ...
+# Subtest: actual manager uses the verified transport and refuses wrong profile
+ok 49 - actual manager uses the verified transport and refuses wrong profile
+  ---
+  duration_ms: 39.792558
+  type: 'test'
+  ...
+# Subtest: worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+ok 50 - worker planner creates only missing categories, disabled, preserves existing schedule and unrelated tasks
+  ---
+  duration_ms: 1.356765
+  type: 'test'
+  ...
+# Subtest: no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+ok 51 - no creation on missing adapter, ambiguous duplicate, wrong user or active legacy/shared worker
+  ---
+  duration_ms: 0.63449
+  type: 'test'
+  ...
+# Subtest: upgrade does not require adapter; known active tasks still block
+ok 52 - upgrade does not require adapter; known active tasks still block
+  ---
+  duration_ms: 0.453467
+  type: 'test'
+  ...
+# Subtest: pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.11
+ok 53 - pinned upgrade package has valid shell syntax, PHP lint, and payload matches bundled v0.4.11
+  ---
+  duration_ms: 145.278744
+  type: 'test'
+  ...
+# Subtest: SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+ok 54 - SSH upgrade sends fixed command and pinned archive, not renderer commands or credentials
+  ---
+  duration_ms: 6.393021
+  type: 'test'
+  ...
+# Subtest: clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+ok 55 - clean recovery plan includes private runtime, config and gateway, initializes only an explicitly approved empty DB
+  ---
+  duration_ms: 53.362271
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 817.5488

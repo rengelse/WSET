@@ -1,0 +1,1 @@
+PASS: actual renderer, mocked IPC; filters, detail tabs, draft retention, bulk approval/rejection, server guard, rejected view, grid and responsive width.

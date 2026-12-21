@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<furnitureCatalog version="1">
+  <suppliers>
+    <supplier id="supplier-demo"><name>Eksempelleverandør</name><status>active</status></supplier>
+  </suppliers>
+  <packages>
+    <package id="package-demo-001">
+      <supplierId>supplier-demo</supplierId>
+      <slug>eksempel-coastal</slug>
+      <category>complete</category>
+      <status>draft</status>
+      <isDemo>true</isDemo>
+      <title><text lang="no">Coastal Demo</text><text lang="en">Coastal Demo</text></title>
+      <summary><text lang="no">Eksempel på en selvstendig møbelpakke.</text></summary>
+      <description><text lang="no">Fiktivt eksempel, ikke et reelt leverandørtilbud.</text></description>
+      <bedrooms>2</bedrooms>
+      <price kind="from" amount="12900"/>
+      <rooms>
+        <room><title><text lang="no">Stue</text></title>
+          <item quantity="1"><label><text lang="no">Sofa</text></label></item>
+          <item quantity="1"><label><text lang="no">Salongbord</text></label></item>
+        </room>
+      </rooms>
+    </package>
+  </packages>
+</furnitureCatalog>

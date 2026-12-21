@@ -1,0 +1,2 @@
+WSET v1.0.186 – Universal Post-Publication Automation
+Pakk ut komplett kildekode i egen mappe eller overskriv v1.0.185-kilden. Kjør npm install og npm run dist med støttet Node-versjon. Ikke slett prosjektdata. Ingen modul- eller maloppdatering kreves for eksisterende funksjonalitet. Ny automatisk handling krever en kompatibel, godkjent modulversjon med eksplisitt aktivering. Se RELEASE-v1.0.186.md.

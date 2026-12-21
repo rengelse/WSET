@@ -1,0 +1,244 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 10.45493
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.670094
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 15.161074
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 13.438678
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 4.686625
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 1.632499
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 11.539255
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.70518
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 3.711825
+  type: 'test'
+  ...
+# Subtest: private catalogue retains original IDs, private data and revision only in local project
+ok 10 - private catalogue retains original IDs, private data and revision only in local project
+  ---
+  duration_ms: 3.416107
+  type: 'test'
+  ...
+# Subtest: only non-demo published packages with active suppliers and cover are eligible
+ok 11 - only non-demo published packages with active suppliers and cover are eligible
+  ---
+  duration_ms: 0.202085
+  type: 'test'
+  ...
+# Subtest: reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+ok 12 - reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+  ---
+  duration_ms: 0.81986
+  type: 'test'
+  ...
+# Subtest: HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+ok 13 - HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+  ---
+  duration_ms: 18.427534
+  type: 'test'
+  ...
+# Subtest: media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+ok 14 - media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+  ---
+  duration_ms: 20.695916
+  type: 'test'
+  ...
+# Subtest: private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+ok 15 - private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+  ---
+  duration_ms: 13.282592
+  type: 'test'
+  ...
+# Subtest: PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+ok 16 - PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+  ---
+  duration_ms: 36.014731
+  type: 'test'
+  ...
+# Subtest: actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO
+ok 17 - actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO # SKIP
+  ---
+  duration_ms: 0.137218
+  type: 'test'
+  ...
+# Subtest: new package and supplier from an empty remote register, no local manifest or cover required for draft
+ok 18 - new package and supplier from an empty remote register, no local manifest or cover required for draft
+  ---
+  duration_ms: 4.771037
+  type: 'test'
+  ...
+# Subtest: opening selected package downloads only unique selected images, validates hash and returns actual public state
+ok 19 - opening selected package downloads only unique selected images, validates hash and returns actual public state
+  ---
+  duration_ms: 1.242049
+  type: 'test'
+  ...
+# Subtest: editing one package keeps all other records, supplier and media; does not distribute; preserves disabled translations
+ok 20 - editing one package keeps all other records, supplier and media; does not distribute; preserves disabled translations
+  ---
+  duration_ms: 1.05749
+  type: 'test'
+  ...
+# Subtest: product and cover media uploaded once by content hash and full planned catalogue accepted by PHP validator
+ok 21 - product and cover media uploaded once by content hash and full planned catalogue accepted by PHP validator
+  ---
+  duration_ms: 15.161879
+  type: 'test'
+  ...
+# Subtest: reject stale revision, identity collision, invalid media, DEMO/status changes and duplicate supplier before upload
+ok 22 - reject stale revision, identity collision, invalid media, DEMO/status changes and duplicate supplier before upload
+  ---
+  duration_ms: 1.659801
+  type: 'test'
+  ...
+# Subtest: existing DEMO identity cannot be silently converted; published status cannot be altered in editor
+ok 23 - existing DEMO identity cannot be silently converted; published status cannot be altered in editor
+  ---
+  duration_ms: 0.244951
+  type: 'test'
+  ...
+# Subtest: IPC input allowlist and project-bound wiring; visual editor uses no local or FTP operations
+ok 24 - IPC input allowlist and project-bound wiring; visual editor uses no local or FTP operations
+  ---
+  duration_ms: 11.297018
+  type: 'test'
+  ...
+# Subtest: actual supplied furniture DEMO opens with original media, and single edit preserves other packages and DEMO flag
+ok 25 - actual supplied furniture DEMO opens with original media, and single edit preserves other packages and DEMO flag # SKIP
+  ---
+  duration_ms: 0.162506
+  type: 'test'
+  ...
+# Subtest: discard only one unpublished ordinary package, keeping suppliers, other packages and shared assets
+ok 26 - discard only one unpublished ordinary package, keeping suppliers, other packages and shared assets
+  ---
+  duration_ms: 1.174837
+  type: 'test'
+  ...
+# Subtest: empty database creates native draft identity without catalogue files
+ok 27 - empty database creates native draft identity without catalogue files
+  ---
+  duration_ms: 1.324383
+  type: 'test'
+  ...
+# Subtest: open only selected record and verified images; published state distinct
+ok 28 - open only selected record and verified images; published state distinct
+  ---
+  duration_ms: 1.470124
+  type: 'test'
+  ...
+# Subtest: single record edit preserves every other record, media and publication
+ok 29 - single record edit preserves every other record, media and publication
+  ---
+  duration_ms: 2.165886
+  type: 'test'
+  ...
+# Subtest: new record image content-addressed; old references preserved; new record not distributed
+ok 30 - new record image content-addressed; old references preserved; new record not distributed
+  ---
+  duration_ms: 0.702272
+  type: 'test'
+  ...
+# Subtest: stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+ok 31 - stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+  ---
+  duration_ms: 1.007354
+  type: 'test'
+  ...
+# Subtest: editor requests reject arbitrary input and malformed revision
+ok 32 - editor requests reject arbitrary input and malformed revision
+  ---
+  duration_ms: 0.276178
+  type: 'test'
+  ...
+# Subtest: actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+ok 33 - actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+  ---
+  duration_ms: 9.930311
+  type: 'test'
+  ...
+# Subtest: discard is revision-checked, only removes selected unpublished non-demo rental and preserves public entries/assets
+ok 34 - discard is revision-checked, only removes selected unpublished non-demo rental and preserves public entries/assets
+  ---
+  duration_ms: 1.435341
+  type: 'test'
+  ...
+# Subtest: rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 35 - rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 51.383474
+  type: 'test'
+  ...
+# Subtest: rentals older runtime is rejected explicitly, not silently used to save drafts
+ok 36 - rentals older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 19.888163
+  type: 'test'
+  ...
+# Subtest: furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 37 - furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 39.033613
+  type: 'test'
+  ...
+# Subtest: furniture older runtime is rejected explicitly, not silently used to save drafts
+ok 38 - furniture older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 0.853
+  type: 'test'
+  ...
+# Subtest: own property draft endpoint accepts empty private content; publication validation remains strict
+ok 39 - own property draft endpoint accepts empty private content; publication validation remains strict
+  ---
+  duration_ms: 16.823959
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 355.431542

@@ -1,0 +1,364 @@
+TAP version 13
+# Subtest: Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+ok 1 - Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+  ---
+  duration_ms: 807.589972
+  type: 'test'
+  ...
+# Subtest: Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+ok 2 - Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+  ---
+  duration_ms: 663.966798
+  type: 'test'
+  ...
+# Subtest: Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore
+ok 3 - Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore # SKIP
+  ---
+  duration_ms: 0.390859
+  type: 'test'
+  ...
+# Subtest: Signed Analytics and Website Security coexist on actual CBPM export
+ok 4 - Signed Analytics and Website Security coexist on actual CBPM export # SKIP
+  ---
+  duration_ms: 0.117197
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 5 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 7.574812
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 6 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.999644
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 7 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 7.36009
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 8 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 12.764625
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 9 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 7.691419
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 10 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 2.927396
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 11 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 14.445685
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 12 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.536182
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 13 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 5.8592
+  type: 'test'
+  ...
+# Subtest: Actual Smart Assistant source: signed updates, compatibility, approval, rollback and unchanged project
+ok 14 - Actual Smart Assistant source: signed updates, compatibility, approval, rollback and unchanged project
+  ---
+  duration_ms: 2078.642519
+  type: 'test'
+  ...
+# Subtest: Reject modified signatures, missing signatures, legacy replacement and revoked approvals
+ok 15 - Reject modified signatures, missing signatures, legacy replacement and revoked approvals
+  ---
+  duration_ms: 574.547033
+  type: 'test'
+  ...
+# Subtest: Signed assistant source changes preserve Analytics patch ABI without relaxing legacy hash or anchor checks
+ok 16 - Signed assistant source changes preserve Analytics patch ABI without relaxing legacy hash or anchor checks
+  ---
+  duration_ms: 54.843107
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security false, estate false
+ok 17 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security false, estate false # SKIP
+  ---
+  duration_ms: 0.138108
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate false
+ok 18 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate false # SKIP
+  ---
+  duration_ms: 0.070587
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate true
+ok 19 - Actual CBPM offline generation with signed Smart Assistant, Analytics AI and Publish/Backup, security true, estate true # SKIP
+  ---
+  duration_ms: 0.274733
+  type: 'test'
+  ...
+# Subtest: Signed translation update and rollback, content-bound approval and unchanged settings location
+ok 20 - Signed translation update and rollback, content-bound approval and unchanged settings location
+  ---
+  duration_ms: 337.402309
+  type: 'test'
+  ...
+# Subtest: Signed runtime rejects file tampering, wrong version and replacement of pinned version
+ok 21 - Signed runtime rejects file tampering, wrong version and replacement of pinned version
+  ---
+  duration_ms: 51.218891
+  type: 'test'
+  ...
+# Subtest: Publisher revocation and grant removal fail closed; same version with new signed contents needs new grant
+ok 22 - Publisher revocation and grant removal fail closed; same version with new signed contents needs new grant
+  ---
+  duration_ms: 108.810615
+  type: 'test'
+  ...
+# Subtest: Legacy declarative v1 module remains selectable without publisher, grant or settings migration
+ok 23 - Legacy declarative v1 module remains selectable without publisher, grant or settings migration
+  ---
+  duration_ms: 43.153701
+  type: 'test'
+  ...
+# Subtest: Actual extracted Translation Engine runtime preserves settings and translates through mocked local Ollama
+ok 24 - Actual extracted Translation Engine runtime preserves settings and translates through mocked local Ollama
+  ---
+  duration_ms: 179.725404
+  type: 'test'
+  ...
+# Subtest: Legacy tasks retain exact text, completion and stable ids, without invented timestamps
+ok 25 - Legacy tasks retain exact text, completion and stable ids, without invented timestamps
+  ---
+  duration_ms: 4.268386
+  type: 'test'
+  ...
+# Subtest: Task properties round-trip, status determines checkbox, subtasks preserved
+ok 26 - Task properties round-trip, status determines checkbox, subtasks preserved
+  ---
+  duration_ms: 0.971062
+  type: 'test'
+  ...
+# Subtest: Filters include overdue open tasks, isolate hidden tasks, and exclude completed important tasks
+ok 27 - Filters include overdue open tasks, isolate hidden tasks, and exclude completed important tasks
+  ---
+  duration_ms: 0.393592
+  type: 'test'
+  ...
+# Subtest: Reminders use local calendar and ignore completed tasks
+ok 28 - Reminders use local calendar and ignore completed tasks
+  ---
+  duration_ms: 0.430778
+  type: 'test'
+  ...
+# Subtest: Invalid dates and unexpected enum values safely normalize
+ok 29 - Invalid dates and unexpected enum values safely normalize
+  ---
+  duration_ms: 0.473753
+  type: 'test'
+  ...
+# Subtest: Existing storage keys and package inventory remain compatible
+ok 30 - Existing storage keys and package inventory remain compatible
+  ---
+  duration_ms: 4.335416
+  type: 'test'
+  ...
+# Subtest: Dashboard summarizes saved data and exposes no brand credentials or full site
+ok 31 - Dashboard summarizes saved data and exposes no brand credentials or full site
+  ---
+  duration_ms: 41.854514
+  type: 'test'
+  ...
+# Subtest: Local admin information persists and register rebuild does not modify website
+ok 32 - Local admin information persists and register rebuild does not modify website
+  ---
+  duration_ms: 41.837228
+  type: 'test'
+  ...
+# Subtest: Dashboard updates are validated, scoped to known ID, serialized
+ok 33 - Dashboard updates are validated, scoped to known ID, serialized
+  ---
+  duration_ms: 27.163329
+  type: 'test'
+  ...
+# Subtest: Covers use saved local raster only and reject traversal, links and non-images
+ok 34 - Covers use saved local raster only and reject traversal, links and non-images
+  ---
+  duration_ms: 22.530726
+  type: 'test'
+  ...
+# Subtest: Malformed site is flagged without failing entire dashboard
+ok 35 - Malformed site is flagged without failing entire dashboard
+  ---
+  duration_ms: 13.922097
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01 project cover and local metadata excluded from export
+ok 36 - Actual Mal 01 project cover and local metadata excluded from export # SKIP
+  ---
+  duration_ms: 0.115344
+  type: 'test'
+  ...
+# Subtest: Default progress, applicable checkpoints, approval and stale validation
+ok 37 - Default progress, applicable checkpoints, approval and stale validation
+  ---
+  duration_ms: 2.111379
+  type: 'test'
+  ...
+# Subtest: Invalid fields rejected; approval date changes only on approval transition
+ok 38 - Invalid fields rejected; approval date changes only on approval transition
+  ---
+  duration_ms: 0.424358
+  type: 'test'
+  ...
+# Subtest: Local project lifecycle survives registry rebuild; metadata updates do not erase history
+ok 39 - Local project lifecycle survives registry rebuild; metadata updates do not erase history
+  ---
+  duration_ms: 85.597782
+  type: 'test'
+  ...
+# Subtest: Export, property transfer and failed website transfer are not successful website publication
+ok 40 - Export, property transfer and failed website transfer are not successful website publication
+  ---
+  duration_ms: 16.757956
+  type: 'test'
+  ...
+# Subtest: Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+ok 41 - Transfer outcome distinguishes allowed skips, errors, cancellation and incomplete jobs
+  ---
+  duration_ms: 0.342015
+  type: 'test'
+  ...
+# Subtest: Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP
+ok 42 - Actual Mal 01: saved validator, invalidation after edit and private metadata excluded from project ZIP # SKIP
+  ---
+  duration_ms: 0.085038
+  type: 'test'
+  ...
+# Subtest: Contract v2: independently signed program + private data, five real lifecycle handlers
+ok 43 - Contract v2: independently signed program + private data, five real lifecycle handlers
+  ---
+  duration_ms: 294.102543
+  type: 'test'
+  ...
+# Subtest: Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+ok 44 - Import rejects traversal, illegal phases, permissions, unknown operation, and unexpected schema
+  ---
+  duration_ms: 8.860428
+  type: 'test'
+  ...
+# Subtest: Undeclared executable outputs rejected and package mutations rolled back
+ok 45 - Undeclared executable outputs rejected and package mutations rolled back
+  ---
+  duration_ms: 138.400558
+  type: 'test'
+  ...
+# Subtest: Configuration gate, missing files, revoked trust, collision and disabled module
+ok 46 - Configuration gate, missing files, revoked trust, collision and disabled module
+  ---
+  duration_ms: 123.394933
+  type: 'test'
+  ...
+# Subtest: WebAssembly runtime denies foreign imports, bounded time and internal memory
+ok 47 - WebAssembly runtime denies foreign imports, bounded time and internal memory
+  ---
+  duration_ms: 191.076938
+  type: 'test'
+  ...
+# Subtest: Actual CBPM package: runtime private/public data, manifest, and direct publication plan
+ok 48 - Actual CBPM package: runtime private/public data, manifest, and direct publication plan # SKIP
+  ---
+  duration_ms: 0.311239
+  type: 'test'
+  ...
+# Subtest: Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+ok 49 - Generic signed PHP module: consent per exact version, private code, public method-guarded wrapper
+  ---
+  duration_ms: 267.959345
+  type: 'test'
+  ...
+# Subtest: Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure
+ok 50 - Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure # SKIP
+  ---
+  duration_ms: 0.112269
+  type: 'test'
+  ...
+# Subtest: Actual CBPM + approved v2 PHP module + existing Website Security: final private and public integrity
+ok 51 - Actual CBPM + approved v2 PHP module + existing Website Security: final private and public integrity # SKIP
+  ---
+  duration_ms: 0.089495
+  type: 'test'
+  ...
+# Subtest: Unknown signed module declares panels, generation metrics and manual WASM report
+ok 52 - Unknown signed module declares panels, generation metrics and manual WASM report
+  ---
+  duration_ms: 249.860805
+  type: 'test'
+  ...
+# Subtest: Project, active version, settings and action boundaries
+ok 53 - Project, active version, settings and action boundaries
+  ---
+  duration_ms: 132.20713
+  type: 'test'
+  ...
+# Subtest: Manifest rejects arbitrary HTML, commands, URLs, unauthorized output and unknown report source
+ok 54 - Manifest rejects arbitrary HTML, commands, URLs, unauthorized output and unknown report source
+  ---
+  duration_ms: 4.001083
+  type: 'test'
+  ...
+# Subtest: Invalid or foreign report entries filtered; changed settings invalidate generation reports
+ok 55 - Invalid or foreign report entries filtered; changed settings invalidate generation reports
+  ---
+  duration_ms: 92.966384
+  type: 'test'
+  ...
+# Subtest: Library displays saved business name, and unavailable projects retain a fallback label
+ok 56 - Library displays saved business name, and unavailable projects retain a fallback label
+  ---
+  duration_ms: 25.707567
+  type: 'test'
+  ...
+# Subtest: Preview has local editing script and stable section IDs, public renderer does not
+ok 57 - Preview has local editing script and stable section IDs, public renderer does not
+  ---
+  duration_ms: 63.472187
+  type: 'test'
+  ...
+# Subtest: Preview bridge and selection CSS served by WSET, not imported website
+ok 58 - Preview bridge and selection CSS served by WSET, not imported website
+  ---
+  duration_ms: 54.362743
+  type: 'test'
+  ...
+# Subtest: No export history does not create a false changes-after-export issue
+ok 59 - No export history does not create a false changes-after-export issue
+  ---
+  duration_ms: 8.427766
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 49
+# fail 0
+# cancelled 0
+# skipped 10
+# todo 0
+# duration_ms 2854.885268

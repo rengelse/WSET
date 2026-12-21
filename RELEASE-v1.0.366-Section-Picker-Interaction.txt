@@ -1,0 +1,17 @@
+WSET v1.0.366 – Section Picker Interaction
+Baseline: WSET v1.0.365 / MAL-12 v1.0.108.
+Feil: snarveien «Legg til seksjon» nullstilte seksjonsvalget og forsøkte å
+rulle til seksjonsvelgeren, uten å åpne et skjult redigeringspanel.
+Korreksjon: lagrer pågående feltendringer via eksisterende funksjoner,
+åpner høyre redigeringspanel, velger Innhold, ruller til seksjonsvelgeren
+og gir den fokus. Eksisterende section:add-kommando brukes uendret.
+Validerer valgt type og prosjekt-/sidekontekst; hindrer dobbeltinnsending.
+Ingen endringer i MAL, backend, publisering, oversettelsesmotor eller CSS.
+Nye meldinger registrert på norsk, engelsk og spansk.
+Bygg: npm run dist (vanlig Windows-byggeprosess).
+Behold MAL-12 v1.0.108. Ingen oppgradering av Property Service nødvendig.
+Kontroll: 39 relevante automatiske tester bestått, 0 feil, 0 hoppet over.
+6 nye seksjonsvelgertester kjører faktiske UI-funksjoner med simulert DOM.
+Testene omfatter eksisterende seksjonspresentasjon, eiendomsforhåndsvisning,
+språk, stil og pakkeidentitet. Kildeinventar og JS-syntaks kontrollert.
+Ikke verifisert i faktisk Windows/Electron-vindu eller med brukerens prosjekt.

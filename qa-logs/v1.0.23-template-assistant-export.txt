@@ -1,0 +1,176 @@
+01: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 402,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+02: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 402,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+03: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 403,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+04: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 403,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+05: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 403,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+06: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 405,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+07: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 405,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+08: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 405,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+09: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 406,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+10: exit=0, PHP runtime load and locale check passed; {"mode": "real-estate", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation", "catalogue.search", "catalogue.detail", "catalogue.compare", "catalogue.recommend", "catalogue.map", "catalogue.enquiry", "catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 405,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
+generic: exit=0, PHP runtime load and locale check passed; {"mode": "generic-business", "records": 88, "capabilities": ["conversation", "website.pages", "website.services", "website.contact", "navigation"]}
+{
+  "configs": 143,
+  "publicFiles": 201,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.

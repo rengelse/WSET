@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rentalCatalog version="1">
+  <rental id="RNT-001">
+    <slug>villa-mar-azul</slug>
+    <reference>RNT-001</reference>
+    <isDemo>true</isDemo>
+    <status>published</status>
+    <title>
+      <text lang="no">Villa Mar Azul</text>
+      <text lang="en">Villa Mar Azul</text>
+      <text lang="es">Villa Mar Azul</text>
+    </title>
+    <description>
+      <text lang="no">Fiktiv utleiebolig i Moraira med plass til 6 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.</text>
+      <text lang="en">Fictional rental home in Moraira for 6 guests. Images, price and details are illustrative. No confirmed availability.</text>
+      <text lang="es">Vivienda de alquiler ficticia en Moraira para 6 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada.</text>
+    </description>
+    <type>villa</type>
+    <town>Moraira</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <guests>6</guests>
+    <beds>3</beds>
+    <baths>2</baths>
+    <areaM2>180</areaM2>
+    <price currency="EUR" unit="night">
+      <from>185</from>
+    </price>
+    <media>
+      <cover>images/RNT-001/01.webp</cover>
+      <gallery>
+        <image>images/RNT-001/01.webp</image>
+        <image>images/RNT-001/02.webp</image>
+        <image>images/RNT-001/03.webp</image>
+        <image>images/RNT-001/04.webp</image>
+        <image>images/RNT-001/05.webp</image>
+      </gallery>
+    </media>
+    <amenities>
+      <amenity>private-pool</amenity>
+      <amenity>sea-view</amenity>
+      <amenity>wifi</amenity>
+      <amenity>air-conditioning</amenity>
+    </amenities>
+    <houseRules>
+      <text lang="no">Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.</text>
+      <text lang="en">Example: check-in 16:00, check-out 10:00. No smoking.</text>
+      <text lang="es">Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar.</text>
+    </houseRules>
+  </rental>
+  <rental id="RNT-002">
+    <slug>apartamento-bellavista</slug>
+    <reference>RNT-002</reference>
+    <isDemo>true</isDemo>
+    <status>published</status>
+    <title>
+      <text lang="no">Apartamento Bellavista</text>
+      <text lang="en">Apartamento Bellavista</text>
+      <text lang="es">Apartamento Bellavista</text>
+    </title>
+    <description>
+      <text lang="no">Fiktiv utleiebolig i Calpe med plass til 4 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.</text>
+      <text lang="en">Fictional rental home in Calpe for 4 guests. Images, price and details are illustrative. No confirmed availability.</text>
+      <text lang="es">Vivienda de alquiler ficticia en Calpe para 4 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada.</text>
+    </description>
+    <type>apartment</type>
+    <town>Calpe</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <guests>4</guests>
+    <beds>2</beds>
+    <baths>2</baths>
+    <areaM2>85</areaM2>
+    <price currency="EUR" unit="night">
+      <from>95</from>
+    </price>
+    <media>
+      <cover>images/RNT-002/01.webp</cover>
+      <gallery>
+        <image>images/RNT-002/01.webp</image>
+        <image>images/RNT-002/02.webp</image>
+        <image>images/RNT-002/03.webp</image>
+        <image>images/RNT-002/04.webp</image>
+        <image>images/RNT-002/05.webp</image>
+      </gallery>
+    </media>
+    <amenities>
+      <amenity>shared-pool</amenity>
+      <amenity>terrace</amenity>
+      <amenity>wifi</amenity>
+    </amenities>
+    <houseRules>
+      <text lang="no">Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.</text>
+      <text lang="en">Example: check-in 16:00, check-out 10:00. No smoking.</text>
+      <text lang="es">Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar.</text>
+    </houseRules>
+  </rental>
+  <rental id="RNT-003">
+    <slug>casa-mediterranea</slug>
+    <reference>RNT-003</reference>
+    <isDemo>true</isDemo>
+    <status>published</status>
+    <title>
+      <text lang="no">Casa Mediterránea</text>
+      <text lang="en">Casa Mediterránea</text>
+      <text lang="es">Casa Mediterránea</text>
+    </title>
+    <description>
+      <text lang="no">Fiktiv utleiebolig i Altea med plass til 8 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.</text>
+      <text lang="en">Fictional rental home in Altea for 8 guests. Images, price and details are illustrative. No confirmed availability.</text>
+      <text lang="es">Vivienda de alquiler ficticia en Altea para 8 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada.</text>
+    </description>
+    <type>villa</type>
+    <town>Altea</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <guests>8</guests>
+    <beds>4</beds>
+    <baths>3</baths>
+    <areaM2>210</areaM2>
+    <price currency="EUR" unit="night">
+      <from>210</from>
+    </price>
+    <media>
+      <cover>images/RNT-003/01.webp</cover>
+      <gallery>
+        <image>images/RNT-003/01.webp</image>
+        <image>images/RNT-003/02.webp</image>
+        <image>images/RNT-003/03.webp</image>
+        <image>images/RNT-003/04.webp</image>
+        <image>images/RNT-003/05.webp</image>
+      </gallery>
+    </media>
+    <amenities>
+      <amenity>terrace</amenity>
+      <amenity>sea-view</amenity>
+      <amenity>air-conditioning</amenity>
+    </amenities>
+    <houseRules>
+      <text lang="no">Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.</text>
+      <text lang="en">Example: check-in 16:00, check-out 10:00. No smoking.</text>
+      <text lang="es">Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar.</text>
+    </houseRules>
+  </rental>
+  <rental id="RNT-004">
+    <slug>villa-sol-y-mar</slug>
+    <reference>RNT-004</reference>
+    <isDemo>true</isDemo>
+    <status>published</status>
+    <title>
+      <text lang="no">Villa Sol y Mar</text>
+      <text lang="en">Villa Sol y Mar</text>
+      <text lang="es">Villa Sol y Mar</text>
+    </title>
+    <description>
+      <text lang="no">Fiktiv utleiebolig i Jávea med plass til 6 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.</text>
+      <text lang="en">Fictional rental home in Jávea for 6 guests. Images, price and details are illustrative. No confirmed availability.</text>
+      <text lang="es">Vivienda de alquiler ficticia en Jávea para 6 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada.</text>
+    </description>
+    <type>villa</type>
+    <town>Jávea</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <guests>6</guests>
+    <beds>3</beds>
+    <baths>2</baths>
+    <areaM2>160</areaM2>
+    <price currency="EUR" unit="night">
+      <from>195</from>
+    </price>
+    <media>
+      <cover>images/RNT-004/01.webp</cover>
+      <gallery>
+        <image>images/RNT-004/01.webp</image>
+        <image>images/RNT-004/02.webp</image>
+        <image>images/RNT-004/03.webp</image>
+        <image>images/RNT-004/04.webp</image>
+        <image>images/RNT-004/05.webp</image>
+      </gallery>
+    </media>
+    <amenities>
+      <amenity>private-pool</amenity>
+      <amenity>sea-view</amenity>
+      <amenity>wifi</amenity>
+    </amenities>
+    <houseRules>
+      <text lang="no">Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.</text>
+      <text lang="en">Example: check-in 16:00, check-out 10:00. No smoking.</text>
+      <text lang="es">Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar.</text>
+    </houseRules>
+  </rental>
+  <rental id="RNT-005">
+    <slug>atico-panorama</slug>
+    <reference>RNT-005</reference>
+    <isDemo>true</isDemo>
+    <status>published</status>
+    <title>
+      <text lang="no">Ático Panorama</text>
+      <text lang="en">Ático Panorama</text>
+      <text lang="es">Ático Panorama</text>
+    </title>
+    <description>
+      <text lang="no">Fiktiv utleiebolig i Benidorm med plass til 4 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.</text>
+      <text lang="en">Fictional rental home in Benidorm for 4 guests. Images, price and details are illustrative. No confirmed availability.</text>
+      <text lang="es">Vivienda de alquiler ficticia en Benidorm para 4 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada.</text>
+    </description>
+    <type>penthouse</type>
+    <town>Benidorm</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <guests>4</guests>
+    <beds>2</beds>
+    <baths>2</baths>
+    <areaM2>100</areaM2>
+    <price currency="EUR" unit="night">
+      <from>125</from>
+    </price>
+    <media>
+      <cover>images/RNT-005/01.webp</cover>
+      <gallery>
+        <image>images/RNT-005/01.webp</image>
+        <image>images/RNT-005/02.webp</image>
+        <image>images/RNT-005/03.webp</image>
+        <image>images/RNT-005/04.webp</image>
+      </gallery>
+    </media>
+    <amenities>
+      <amenity>sea-view</amenity>
+      <amenity>terrace</amenity>
+      <amenity>air-conditioning</amenity>
+    </amenities>
+    <houseRules>
+      <text lang="no">Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.</text>
+      <text lang="en">Example: check-in 16:00, check-out 10:00. No smoking.</text>
+      <text lang="es">Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar.</text>
+    </houseRules>
+  </rental>
+  <rental id="RNT-006">
+    <slug>casa-palmeras</slug>
+    <reference>RNT-006</reference>
+    <isDemo>true</isDemo>
+    <status>published</status>
+    <title>
+      <text lang="no">Casa Palmeras</text>
+      <text lang="en">Casa Palmeras</text>
+      <text lang="es">Casa Palmeras</text>
+    </title>
+    <description>
+      <text lang="no">Fiktiv utleiebolig i Torrevieja med plass til 6 gjester. Bilder, pris og opplysninger er illustrative. Ingen bekreftet tilgjengelighet.</text>
+      <text lang="en">Fictional rental home in Torrevieja for 6 guests. Images, price and details are illustrative. No confirmed availability.</text>
+      <text lang="es">Vivienda de alquiler ficticia en Torrevieja para 6 huéspedes. Imágenes, precio y datos ilustrativos. Sin disponibilidad confirmada.</text>
+    </description>
+    <type>house</type>
+    <town>Torrevieja</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <guests>6</guests>
+    <beds>3</beds>
+    <baths>2</baths>
+    <areaM2>130</areaM2>
+    <price currency="EUR" unit="night">
+      <from>145</from>
+    </price>
+    <media>
+      <cover>images/RNT-006/01.webp</cover>
+      <gallery>
+        <image>images/RNT-006/01.webp</image>
+        <image>images/RNT-006/02.webp</image>
+        <image>images/RNT-006/03.webp</image>
+        <image>images/RNT-006/04.webp</image>
+        <image>images/RNT-006/05.webp</image>
+      </gallery>
+    </media>
+    <amenities>
+      <amenity>terrace</amenity>
+      <amenity>air-conditioning</amenity>
+      <amenity>wifi</amenity>
+    </amenities>
+    <houseRules>
+      <text lang="no">Eksempel: innsjekking 16:00, utsjekking 10:00. Røyking ikke tillatt.</text>
+      <text lang="en">Example: check-in 16:00, check-out 10:00. No smoking.</text>
+      <text lang="es">Ejemplo: entrada a las 16:00, salida a las 10:00. No fumar.</text>
+    </houseRules>
+  </rental>
+</rentalCatalog>

@@ -1,0 +1,4 @@
+WSET v1.0.81 – SOURCE PATCH
+Kopier innholdet fra patch-arkivet over kildekoden til v1.0.80 med samme mappestruktur.
+Sikkerhetskopier eksisterende kildekode først. Ingen kundedata eller nettstedprosjekter skal slettes.
+NB: Tilknytning fra selvstendig innholdsregister til eksisterende nettsteder er ikke del av denne versjonen.

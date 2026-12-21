@@ -1,0 +1,65 @@
+﻿file;test;source_line;observed_error;classification;new_in_v305
+assistant-industry-v1.test.mjs;tests/assistant-industry-v1.test.mjs;1;test failed;Test startup failure;False
+background-job-engine-rc4-v240.test.mjs;RC4 UI uses full editor, common save, separate check column and global tray;10;The input did not match the regular expression /property-editor:save/;Assertion mismatch / open;False
+currency-core-decoupling-v1.0.111.test.mjs;Core no longer contains legacy engine or settings command, and neutral original prices remain;34;"The input did not match the regular expression /data-wset-price=""19990""/";Native furniture price markup contract;True
+feed-runtime-recovery-v265.test.mjs;tests/feed-runtime-recovery-v265.test.mjs;1;test failed;Test startup failure;False
+global-content-rc43.test.mjs;tests/global-content-rc43.test.mjs;1;test failed;Test startup failure;False
+local-feed-test-v260.test.mjs;"actual IPC callback tests a disabled legacy supplier without any webhotel call or source/register writes; connection history allowed";8;callback is not a function;Removed handler or symbol reference;False
+local-feed-test-v260.test.mjs;non-test synchronisation still routes to server gateway;11;callback is not a function;Removed handler or symbol reference;False
+multi-template-qa-rc54.test.mjs;tests/multi-template-qa-rc54.test.mjs;1;test failed;Test startup failure;False
+nordic-industry-merge-v1.test.mjs;tests/nordic-industry-merge-v1.test.mjs;1;test failed;Test startup failure;False
+property-background-rc3-v240.test.mjs;RC3 navigation and progress panel are not modal during queue processing;28;The input did not match the regular expression /function refreshQueue\([^)]*\)\{if\(queueBusy\|\|queueRefreshing\|\|queueChecking\)return/;Assertion mismatch / open;False
+property-background-rc3-v240.test.mjs;RC3 shared writes and unclassified actions retain conservative gate;23;"Expected values to be strictly equal:
++ actual - expected
+
++ 'property'
+- 'write'
+";Assertion mismatch / open;False
+property-feed-workflow-v266.test.mjs;"F06 actual renderer removes routine banners; keeps actual action failure display and unknown count";50;The input did not match the regular expression /summarizeQueueErrors\(errors\)/;Assertion mismatch / open;False
+property-feed-workflow-v266.test.mjs;F29 actual IPC approves pending source without starting acquisition;39;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-feed-workflow-v266.test.mjs;F29 actual IPC publishes pending source without starting acquisition;39;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe auth before any publishing;44;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe disabled-remote before any publishing;44;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe missing before any publishing;44;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe refresh before any publishing;44;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-feed-workflow-v266.test.mjs;F29 actual action rejects unsafe url before any publishing;44;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-feed-workflow-v266.test.mjs;F29 changed digest is rejected before publication;48;approvalIPC(...) is not a function;Removed handler or symbol reference;False
+property-pipeline-v282.test.mjs;actual IPC: explicit 431 publish selections use one PHP transaction, no local approval;10;h is not a function;Removed handler or symbol reference;False
+property-pipeline-v282.test.mjs;"actual IPC: missing intent or wrong category rejected; explicit 431 local approvals never sent";9;h is not a function;Removed handler or symbol reference;False
+property-pipeline-v282.test.mjs;v283 actual IPC: pre-start lock denial does not reload register or send another write;12;h is not a function;Removed handler or symbol reference;False
+property-queue-recovery-v262.test.mjs;F02/F04 actual main read helper preserves scoped data and rejects changed target;25;supplierQueueView is not defined;Removed handler or symbol reference;False
+property-queue-recovery-v262.test.mjs;main routes share read helper, do not call publication preparation in queue handler;23;The input did not match the regular expression /supplierQueueView\(project,context,\{category\}\)/;Assertion mismatch / open;False
+property-register-legacy-rc2-v240.test.mjs;RC2 main flow: no register permission and cancellation both block publication without changing local binding;54;propertyRegisterContext is not defined;Removed handler or symbol reference;False
+property-register-legacy-rc2-v240.test.mjs;"RC2 main flow: refresh rejects old unverified data; approval confirms once, caches fresh zero, then uses current server automatically";47;propertyRegisterContext is not defined;Removed handler or symbol reference;False
+property-settings-v270.test.mjs;"F51 actual save handler attempts existing server connection without provisioning for local mode; local offline save remains independent";13;fn is not a function;Removed handler or symbol reference;False
+property-settings-v270.test.mjs;F53 actual PHP status handler records gateway failure before status request, and success without feed acquisition or provisioning;11;"The expression evaluated to a falsy value:
+
+  assert.ok(start>=0&&end>start)
+";Assertion mismatch / open;False
+property-settings-v270.test.mjs;"F53 actual register verify handler writes a measured success and failed attempt; cancelled operations do not produce success";10;"The expression evaluated to a falsy value:
+
+  assert.ok(start>=0&&end>start)
+";Assertion mismatch / open;False
+rc5-view-and-access.test.mjs;"UI filter routes never call refreshQueue, register filters request view-only; duplicate footer meter removed";14;"The expression evaluated to a falsy value:
+
+  assert.ok(line)
+";Assertion mismatch / open;False
+rc5b-resource-scheduler.test.mjs;"IPC scheduling uses one gate and rechecks captured identity; transfer waits are not normal busy errors";12;The input did not match the regular expression /operations\.run\(scopedMode,fn,\{signal:queueController\.signal/;Assertion mismatch / open;False
+rc5b-resource-scheduler.test.mjs;RC6: register view is bound to the authenticated connection, not only profile ID;14;The input did not match the regular expression /snap\.connection===connection\.connection/;Assertion mismatch / open;False
+separated-property-feeds-v252.test.mjs;both routes use same feed permission and backend enforces source policy on save and apply;26;The input did not match the regular expression /return mod\.saveUnifiedSupplierSettings\(project.root,input,/;Assertion mismatch / open;False
+server-feed-state-v258.test.mjs;"UI groups repeated errors; persistent per-row cause remains available";28;The input did not match the regular expression /summarizeQueueErrors\(errors\)/;Assertion mismatch / open;False
+smart-feed-operations-v268.test.mjs;F41 routine overview uses cache-only path and opens notification panel without requesting queue;19;"The input did not match the regular expression /const refresh=input\?\.force===true;/";Assertion mismatch / open;False
+streamlined-workflows-v248.test.mjs;routine approval prompts removed but identity, delete and build checks stay;15;The input did not match the regular expression /title:'Bekreft boligkoblinger'/;Assertion mismatch / open;False
+template-assistant-merge-v1.test.mjs;tests/template-assistant-merge-v1.test.mjs;1;test failed;Test startup failure;False
+template-compatibility-rc51.test.mjs;tests/template-compatibility-rc51.test.mjs;1;test failed;Test startup failure;False
+template-module-contract-v1.test.mjs;tests/template-module-contract-v1.test.mjs;1;test failed;Test startup failure;False
+template-renderer-rc46.test.mjs;tests/template-renderer-rc46.test.mjs;1;test failed;Test startup failure;False
+template-switching-rc52.test.mjs;tests/template-switching-rc52.test.mjs;1;test failed;Test startup failure;False
+universal-media-capabilities-v2.test.mjs;tests/universal-media-capabilities-v2.test.mjs;1;test failed;Test startup failure;False
+universal-media-v1.test.mjs;tests/universal-media-v1.test.mjs;1;test failed;Test startup failure;False
+universal-rc23.test.mjs;tests/universal-rc23.test.mjs;1;test failed;Test startup failure;False
+universal-website-capabilities-v1.0.110.test.mjs;Live HTTP preview: installed assets, settings, disabled and unapproved modules, no PHP or private file access;40;"The input did not match the regular expression /data-wset-price=""19990"" data-wset-currency=""EUR"" data-wset-price-kind=""from""/";Native furniture price markup contract;True
+universal-website-capabilities-v1.0.110.test.mjs;Private furniture fragments retain neutral price markup and PHP shells inherit module assets;41;"The expression evaluated to a falsy value:
+
+  assert.ok(fragments.some(([n,v])=>n.endsWith('card.html')&&v.toString().includes('data-wset-price=""19990""')))
+";Native furniture price markup contract;True

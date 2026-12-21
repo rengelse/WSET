@@ -1,0 +1,399 @@
+TAP version 13
+# file:///tmp/w148/tests/analytics-decoupling-v1.0.123.test.mjs:16
+# import {ensureFurnitureBuildShell,installFurniturePublicRuntime} from '../designer/core/furniture-private-publication.mjs';
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^
+# SyntaxError: The requested module '../designer/core/furniture-private-publication.mjs' does not provide an export named 'ensureFurnitureBuildShell'
+#     at ModuleJob._instantiate (node:internal/modules/esm/module_job:182:21)
+#     at async ModuleJob.run (node:internal/modules/esm/module_job:266:5)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: tests/analytics-decoupling-v1.0.123.test.mjs
+not ok 1 - tests/analytics-decoupling-v1.0.123.test.mjs
+  ---
+  duration_ms: 125.451677
+  type: 'test'
+  location: '/tmp/w148/tests/analytics-decoupling-v1.0.123.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database
+ok 2 - Signed v1.5.1 with actual PCC: independent install, byte-identical repair, fail-closed PHP, ownership and preserved database
+  ---
+  duration_ms: 1652.643953
+  type: 'test'
+  ...
+# Subtest: Central installation failure rolls back and leaves private config absent
+ok 3 - Central installation failure rolls back and leaves private config absent
+  ---
+  duration_ms: 587.397863
+  type: 'test'
+  ...
+# Subtest: Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent
+ok 4 - Manual central deployment without ownership manifest cannot be downgraded to independent legacy consent
+  ---
+  duration_ms: 429.257965
+  type: 'test'
+  ...
+# Subtest: standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database
+ok 5 - standalone actual v1.3.0 runtime: install and repair without HTML, full export or assistant; preserve owner and database # SKIP
+  ---
+  duration_ms: 0.878825
+  type: 'test'
+  ...
+# Subtest: standalone rejects foreign manifest, and rolls back failed initial transfer
+ok 6 - standalone rejects foreign manifest, and rolls back failed initial transfer # SKIP
+  ---
+  duration_ms: 0.178089
+  type: 'test'
+  ...
+# Subtest: diagnostics return only known server code and do not expose arbitrary error text
+ok 7 - diagnostics return only known server code and do not expose arbitrary error text
+  ---
+  duration_ms: 32.753994
+  type: 'test'
+  ...
+# Subtest: v49 SFTP home discovery and provisioning do not list / or parent directories
+ok 8 - v49 SFTP home discovery and provisioning do not list / or parent directories # SKIP
+  ---
+  duration_ms: 0.212691
+  type: 'test'
+  ...
+# Subtest: v49 reports the exact failed write path; leaves existing website untouched
+ok 9 - v49 reports the exact failed write path; leaves existing website untouched # SKIP
+  ---
+  duration_ms: 0.077377
+  type: 'test'
+  ...
+# Subtest: v49 refuses symlinked private storage before transferring
+ok 10 - v49 refuses symlinked private storage before transferring # SKIP
+  ---
+  duration_ms: 0.066841
+  type: 'test'
+  ...
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 11 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 8.132322
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 12 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 1.645771
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 13 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 9.946437
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 14 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 49.196469
+  type: 'test'
+  ...
+# Subtest: Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+ok 15 - Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+  ---
+  duration_ms: 1040.10912
+  type: 'test'
+  ...
+# Subtest: Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+ok 16 - Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+  ---
+  duration_ms: 994.874638
+  type: 'test'
+  ...
+# Subtest: Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore
+ok 17 - Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore # SKIP
+  ---
+  duration_ms: 0.266111
+  type: 'test'
+  ...
+# Subtest: Signed Analytics and Website Security coexist on actual CBPM export
+ok 18 - Signed Analytics and Website Security coexist on actual CBPM export # SKIP
+  ---
+  duration_ms: 0.072329
+  type: 'test'
+  ...
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 19 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 2.625619
+  type: 'test'
+  ...
+# (node:54715) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 20 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 63.779121
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 21 - Actual approved module, tamper rejection, no desktop/runtime files in deployment # SKIP
+  ---
+  duration_ms: 0.252391
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 22 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.27855
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 23 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.150617
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 24 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 13.277238
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 25 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.994229
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 26 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 6.967104
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 27 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 18.792259
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 28 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 16.91298
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 29 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 3.631636
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 30 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 27.267652
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 31 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.986835
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 32 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 5.662948
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 33 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 7.391245
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 34 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 300.709178
+  type: 'test'
+  ...
+# Subtest: Content versions match actual asset bytes; repeated run is stable; PHP code is unchanged
+ok 35 - Content versions match actual asset bytes; repeated run is stable; PHP code is unchanged
+  ---
+  duration_ms: 16.652091
+  type: 'test'
+  ...
+# Subtest: Missing assets fail closed; comments and inline JS are not rewritten
+ok 36 - Missing assets fail closed; comments and inline JS are not rewritten
+  ---
+  duration_ms: 1.800044
+  type: 'test'
+  ...
+# Subtest: Actual Analytics handler installs both central and standalone runtime before publication
+ok 37 - Actual Analytics handler installs both central and standalone runtime before publication
+  ---
+  duration_ms: 6.210453
+  type: 'test'
+  ...
+# Subtest: Central Analytics cancellation, invalid origin, multiple providers and foreign configured origin never change credentials
+ok 38 - Central Analytics cancellation, invalid origin, multiple providers and foreign configured origin never change credentials
+  ---
+  duration_ms: 5.224857
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 staged archive: version all known public entrypoints and verify package hashes
+ok 39 - Actual MAL-12 staged archive: version all known public entrypoints and verify package hashes # SKIP
+  ---
+  duration_ms: 0.186541
+  type: 'test'
+  ...
+# Subtest: v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+ok 40 - v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+  ---
+  duration_ms: 22.93875
+  type: 'test'
+  ...
+# Subtest: v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+ok 41 - v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+  ---
+  duration_ms: 67.185713
+  type: 'test'
+  ...
+# Subtest: v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+ok 42 - v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+  ---
+  duration_ms: 20.568051
+  type: 'test'
+  ...
+# Subtest: v1.0.22 existing remote transaction lock blocks without changing any files
+ok 43 - v1.0.22 existing remote transaction lock blocks without changing any files
+  ---
+  duration_ms: 5.071286
+  type: 'test'
+  ...
+# Subtest: v1.0.22 cancellation during staging leaves old website intact and releases lock
+ok 44 - v1.0.22 cancellation during staging leaves old website intact and releases lock
+  ---
+  duration_ms: 9.813375
+  type: 'test'
+  ...
+# Subtest: v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+ok 45 - v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+  ---
+  duration_ms: 99.632439
+  type: 'test'
+  ...
+# Subtest: v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+ok 46 - v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+  ---
+  duration_ms: 43.977387
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rollback never removes a concurrent external change
+ok 47 - v1.0.22 rollback never removes a concurrent external change
+  ---
+  duration_ms: 35.648578
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+ok 48 - v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+  ---
+  duration_ms: 4.826086
+  type: 'test'
+  ...
+# Subtest: v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+ok 49 - v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+  ---
+  duration_ms: 22.414966
+  type: 'test'
+  ...
+# Subtest: v1.0.22 lockfile validation rejects external package artifacts
+ok 50 - v1.0.22 lockfile validation rejects external package artifacts
+  ---
+  duration_ms: 7.760551
+  type: 'test'
+  ...
+# Subtest: v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+ok 51 - v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+  ---
+  duration_ms: 6.319058
+  type: 'test'
+  ...
+# Subtest: v1.0.22 build artifact staging refuses symlinked output files
+ok 52 - v1.0.22 build artifact staging refuses symlinked output files
+  ---
+  duration_ms: 3.121046
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 53 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 247.330368
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 54 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 17.482219
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 55 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 81.378567
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 56 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 19.235903
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 57 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 60.711156
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 58 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 224.610312
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 59 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 232.140791
+  type: 'test'
+  ...
+# Subtest: v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+ok 60 - v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+  ---
+  duration_ms: 155.276125
+  type: 'test'
+  ...
+# Subtest: v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+ok 61 - v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+  ---
+  duration_ms: 130.448255
+  type: 'test'
+  ...
+# Subtest: v1.0.107 managed publication files retain the actual connection session ID
+ok 62 - v1.0.107 managed publication files retain the actual connection session ID
+  ---
+  duration_ms: 96.790715
+  type: 'test'
+  ...
+1..62
+# tests 62
+# suites 0
+# pass 50
+# fail 1
+# cancelled 0
+# skipped 11
+# todo 0
+# duration_ms 3373.629112

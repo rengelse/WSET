@@ -1,0 +1,5 @@
+PASS furniture : property editor background, WSET cards, gallery/tabs within 155px, no horizontal overflow, live language status and functional tabs
+PASS furniture : HTTP 404 is not empty register; new visual editor available, translation preserves existing text; unavailable save cannot write; reconnect saves draft; two register tabs.
+PASS rentals : property editor background, WSET cards, gallery/tabs within 155px, no horizontal overflow, live language status and functional tabs
+PASS rentals : HTTP 404 is not empty register; new visual editor available, translation preserves existing text; unavailable save cannot write; reconnect saves draft; two register tabs.
+PASS: public/private metadata, category filtering, list/grid and 25-row pagination.

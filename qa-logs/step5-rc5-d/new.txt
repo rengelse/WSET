@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: RC5D only changed XML downloaded; actual digest not timestamp; sidecars reproject; fresh revision and deletions
+ok 1 - RC5D only changed XML downloaded; actual digest not timestamp; sidecars reproject; fresh revision and deletions
+  ---
+  duration_ms: 90.172704
+  type: 'test'
+  ...
+# Subtest: RC5D SFTP-only fallback downloads exact bytes and does not use timestamp shortcut
+ok 2 - RC5D SFTP-only fallback downloads exact bytes and does not use timestamp shortcut
+  ---
+  duration_ms: 18.260815
+  type: 'test'
+  ...
+# Subtest: RC5D reject hash/download race and unsafe path rather than trusting cache
+ok 3 - RC5D reject hash/download race and unsafe path rather than trusting cache
+  ---
+  duration_ms: 17.44696
+  type: 'test'
+  ...
+# Subtest: RC5D local baseline reads matching server sources only, not obsolete unrelated files
+ok 4 - RC5D local baseline reads matching server sources only, not obsolete unrelated files
+  ---
+  duration_ms: 7.209824
+  type: 'test'
+  ...
+# Subtest: RC5D website package contains only property scaffolding and rejects reinjection
+ok 5 - RC5D website package contains only property scaffolding and rejects reinjection
+  ---
+  duration_ms: 0.514345
+  type: 'test'
+  ...
+# Subtest: RC5D SSH server digest uses constrained fixed command; refusal disables optional feature
+ok 6 - RC5D SSH server digest uses constrained fixed command; refusal disables optional feature
+  ---
+  duration_ms: 1.753342
+  type: 'test'
+  ...
+# Subtest: RC5D own listing partial snapshots merge additions, preserve server rows, and reject stale overlapping edits
+ok 7 - RC5D own listing partial snapshots merge additions, preserve server rows, and reject stale overlapping edits
+  ---
+  duration_ms: 5.579787
+  type: 'test'
+  ...
+# Subtest: RC5D two-PC own publication plan preserves all previously published own listings and existing markings, no server write during preparation
+ok 8 - RC5D two-PC own publication plan preserves all previously published own listings and existing markings, no server write during preparation
+  ---
+  duration_ms: 26.259839
+  type: 'test'
+  ...
+# Subtest: RC5D two sequential PC publications through actual checked transaction retain both additions and reject stale plans
+ok 9 - RC5D two sequential PC publications through actual checked transaction retain both additions and reject stale plans
+  ---
+  duration_ms: 68.035178
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 366.610214

@@ -1,0 +1,5 @@
+WSET v1.0.97 – Editor Navigation & Toolbar Refinement
+Krever komplett WSET v1.0.96.
+Avslutt WSET, pakk ut patchen over kildekodemappen og erstatt samsvarende filer.
+Patchen inneholder ingen fil-slettinger. Bygg/kjør programmet med eksisterende WSET-arbeidsflyt.
+Bruk FULL SOURCE hvis utgangspunktet ikke er v1.0.96.

@@ -1,0 +1,2 @@
+# WSET v1.0.309 – Universal Database Manager & Server Service Architecture
+Ny Server Manager-fane, dynamiske MariaDB-profiler med krypterte credentials, delte databasebindinger, database- og tjenestekontroll, separat Property Service-installasjon uten nettsidebygg. 96 målrettede Node-tester og én Chromium-renderertest bestått. Ingen endring i MAL-12 eller Property Service PHP. Kun CBPM-utviklingsruntime kan installeres. Se recovery/V309/installation.md for begrensninger og fremgangsmåte. Testkandidat, ikke live-verifisert.

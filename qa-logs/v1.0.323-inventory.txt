@@ -1,0 +1,9 @@
+Program inventory OK
+Aktiv pakke: 300 Node-testfiler. 178 separate nettleserskript; 43 andre skript/hjelpefiler. Ingen automatisk ekskludering av feilende filer.
+{
+  active: 166,
+  'fixture-dependent': 100,
+  'revised-contract-v276': 5,
+  'review-required': 17,
+  revised: 12
+}

@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+ok 1 - MP4 and WebM: real test clips accepted; fake signatures, truncation and mismatched extension rejected
+  ---
+  duration_ms: 22.047107
+  type: 'test'
+  ...
+# Subtest: HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+ok 2 - HTTP Range: bounded, suffix, open-ended, unsatisfiable and malformed ranges
+  ---
+  duration_ms: 0.546494
+  type: 'test'
+  ...
+# Subtest: Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+ok 3 - Live HTTP video: 200/206/416, HEAD, exact bytes, safe paths and restricted host
+  ---
+  duration_ms: 72.605262
+  type: 'test'
+  ...
+# Subtest: Shared media catalog: imported and template video, usage, hide and undo without deleting files
+ok 4 - Shared media catalog: imported and template video, usage, hide and undo without deleting files
+  ---
+  duration_ms: 220.778851
+  type: 'test'
+  ...
+# Subtest: Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+ok 5 - Copy-on-write reframe: old derivatives and original survive undo/redo (injected image processor)
+  ---
+  duration_ms: 34.343387
+  type: 'test'
+  ...
+# Subtest: Native Sharp: real pixel crops remain different and undo-safe
+ok 6 - Native Sharp: real pixel crops remain different and undo-safe # SKIP Sharp is not installed in this test environment
+  ---
+  duration_ms: 1.267329
+  type: 'test'
+  ...
+# Subtest: Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+ok 7 - Homepage projection: enabled categories, safe local image, price/city/ref filtering, coordinates, no fake records
+  ---
+  duration_ms: 9.794319
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 8 - Actual TEMPLATE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 295.069131
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 9 - Actual NORDIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 192.047401
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 10 - Actual EXCLUSIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 189.532858
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 11 - Actual PROFESSIONAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 178.242064
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 12 - Actual COASTAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 177.350947
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 13 - Actual DYNAMIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 264.847597
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 14 - Actual EXPLORER: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 242.901167
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 15 - Actual CINEMATIC: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 250.89626
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 16 - Actual INTERACTIVE: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 235.165812
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+ok 17 - Actual EDITORIAL: unsaved text/image refresh, asset bytes, and dynamic preview where supported
+  ---
+  duration_ms: 250.272965
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 2753.753116

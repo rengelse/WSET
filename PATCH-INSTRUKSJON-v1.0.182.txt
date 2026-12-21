@@ -1,0 +1,3 @@
+WSET v1.0.182 – Server Default Directory & SMTP Connection Synchronization
+Full kildekode: pakk ut i egen mappe og bygg med npm run dist (Node-versjon iht. package.json).
+Server / FTP → Tilkoblinger: Koble fra, rediger profilen, angi Standard servermappe, kontomappe utenfor webrot og offentlig webrot. Lagre og koble til på nytt. Kontaktskjema henter disse feltene og status automatisk. Eksisterende serverprofiler fungerer som før, men SMTP-reparasjon krever eksplisitt kontomappe.

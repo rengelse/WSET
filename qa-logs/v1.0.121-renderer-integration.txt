@@ -1,0 +1,111 @@
+TAP version 13
+# Subtest: unknown identity and changed renderer source are discovered without a Core registry; no optional catalogue required
+ok 1 - unknown identity and changed renderer source are discovered without a Core registry; no optional catalogue required
+  ---
+  duration_ms: 120.556149
+  type: 'test'
+  ...
+# Subtest: graph blocks external imports, dynamic import, traversal and missing mandatory methods before execution
+ok 2 - graph blocks external imports, dynamic import, traversal and missing mandatory methods before execution
+  ---
+  duration_ms: 2.993982
+  type: 'test'
+  ...
+# Subtest: graph detects a source edit after project binding and isolates per-project snapshots
+ok 3 - graph detects a source edit after project binding and isolates per-project snapshots
+  ---
+  duration_ms: 59.798575
+  type: 'test'
+  ...
+# Subtest: data projection does not deliver app secrets or drafts to guest
+ok 4 - data projection does not deliver app secrets or drafts to guest
+  ---
+  duration_ms: 2.667632
+  type: 'test'
+  ...
+# Subtest: when WASM is missing, production executor fails closed (no Node VM fallback)
+ok 5 - when WASM is missing, production executor fails closed (no Node VM fallback)
+  ---
+  duration_ms: 0.276797
+  type: 'test'
+  ...
+# Subtest: REAL WASM security and resource gate
+ok 6 - REAL WASM security and resource gate # SKIP
+  ---
+  duration_ms: 0.172774
+  type: 'test'
+  ...
+# MAL-01: 42 raw routes and shell checks
+# Subtest: MAL-01 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 7 - MAL-01 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 3193.669995
+  type: 'test'
+  ...
+# MAL-02: 42 raw routes and shell checks
+# Subtest: MAL-02 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 8 - MAL-02 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 3627.173976
+  type: 'test'
+  ...
+# MAL-03: 45 raw routes and shell checks
+# Subtest: MAL-03 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 9 - MAL-03 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 2917.152329
+  type: 'test'
+  ...
+# MAL-12: 99 raw routes and shell checks
+# Subtest: MAL-12 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+ok 10 - MAL-12 raw parity, annotated Preview and static publication shell [trusted fixture harness only]
+  ---
+  duration_ms: 10437.033991
+  type: 'test'
+  ...
+# Subtest: actual four template ZIP imports plus previously unknown v2 template ZIP and changed renderer version
+ok 11 - actual four template ZIP imports plus previously unknown v2 template ZIP and changed renderer version
+  ---
+  duration_ms: 2043.682745
+  type: 'test'
+  ...
+# Subtest: bridge returns data-only failures; guest can catch invalid URL and continue
+ok 12 - bridge returns data-only failures; guest can catch invalid URL and continue
+  ---
+  duration_ms: 1.810132
+  type: 'test'
+  ...
+# Subtest: renderer failure reports method and page without retrying unisolated
+ok 13 - renderer failure reports method and page without retrying unisolated
+  ---
+  duration_ms: 1.174657
+  type: 'test'
+  ...
+# Preview: [WSET_RENDER_UNAVAILABLE] Isolert malrenderer er utilgjengelig. Installer WSET med QuickJS-runtime. Ingen uisolert reservekjøring. (renderPage / no / home)
+# Subtest: actual missing-runtime failure is visible in project Preview and gallery
+ok 14 - actual missing-runtime failure is visible in project Preview and gallery
+  ---
+  duration_ms: 202.86088
+  type: 'test'
+  ...
+# Subtest: Unicode hyphen compatibility rewrite preserves matching, flags, comments, strings and escaped backslashes
+ok 15 - Unicode hyphen compatibility rewrite preserves matching, flags, comments, strings and escaped backslashes
+  ---
+  duration_ms: 15.104962
+  type: 'test'
+  ...
+# Subtest: REAL WASM Unicode hyphen regression, through the universal compiler
+ok 16 - REAL WASM Unicode hyphen regression, through the universal compiler # SKIP
+  ---
+  duration_ms: 0.076152
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 22898.568406

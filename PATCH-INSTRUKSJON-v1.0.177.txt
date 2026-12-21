@@ -1,0 +1,2 @@
+WSET v1.0.177 – UI Consistency & Interaction Stability
+Bygget på v1.0.176. Oppdater WSET-programmet fra komplett kildekode som vanlig. Behold arbeidsområdet, prosjektregisteret, moduler, maler og prosjektdata. Ingen ny generering eller publisering av nettstedet er nødvendig. Test kaldstart, fanene under Oversikt og Mine nettsteder. Se RELEASE-v1.0.177.md og qa-logs/v1.0.177/.

@@ -1,0 +1,4 @@
+WSET v1.0.341 – WYSIWYG Property Editor
+UPDATE requires v1.0.340, with or without the Build Inventory Hotfix.
+Close WSET, backup project/source, extract with overwrite. No files removed.
+Run npm run dist for installer. Individual agent assignment requires explicitly upgraded Property Service v0.4.12 (CBPM development only) and active MAL adaptation for public display. Normal drafts work with v0.4.11. See RELEASE-v1.0.341.md.

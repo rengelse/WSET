@@ -1,0 +1,1 @@
+PASS: new rental from empty DB, validation, languages, local image selection and cover change, visual preview, explicit save and distribution, edit published, unsaved guard (Chromium, simulated IPC).

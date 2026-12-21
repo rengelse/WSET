@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: Prepare, build isolation, activation and rollback preserve source content and identity
+ok 1 - Prepare, build isolation, activation and rollback preserve source content and identity
+  ---
+  duration_ms: 1974.654666
+  type: 'test'
+  ...
+# Subtest: Failed build and cancellation leave original untouched
+ok 2 - Failed build and cancellation leave original untouched
+  ---
+  duration_ms: 3873.618726
+  type: 'test'
+  ...
+# Subtest: Changes to unreferenced files invalidate a prepared switch
+ok 3 - Changes to unreferenced files invalidate a prepared switch
+  ---
+  duration_ms: 1956.326544
+  type: 'test'
+  ...
+# Subtest: Unknown local symlinks block candidate creation
+ok 4 - Unknown local symlinks block candidate creation
+  ---
+  duration_ms: 1073.474988
+  type: 'test'
+  ...
+# Subtest: Recovery restores original if interrupted between renames
+ok 5 - Recovery restores original if interrupted between renames
+  ---
+  duration_ms: 1796.485169
+  type: 'test'
+  ...
+# Subtest: Template switch and rollback keep publication backup history without copying generated files into build candidates
+ok 6 - Template switch and rollback keep publication backup history without copying generated files into build candidates
+  ---
+  duration_ms: 1751.675003
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12620.18319

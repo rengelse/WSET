@@ -1,0 +1,206 @@
+TAP version 13
+# Subtest: RC numeric ordering and stable versions; reject unknown or malformed tags
+ok 1 - RC numeric ordering and stable versions; reject unknown or malformed tags
+  ---
+  duration_ms: 2.094146
+  type: 'test'
+  ...
+# Subtest: manifest must match exact release and single expected installer/hash/size
+ok 2 - manifest must match exact release and single expected installer/hash/size
+  ---
+  duration_ms: 0.662049
+  type: 'test'
+  ...
+# Subtest: check is read-only; approved download, progress, preparation and silent restart
+ok 3 - check is read-only; approved download, progress, preparation and silent restart
+  ---
+  duration_ms: 3.269412
+  type: 'test'
+  ...
+# Subtest: cancel, busy and failed save block download, release lock
+ok 4 - cancel, busy and failed save block download, release lock
+  ---
+  duration_ms: 0.653756
+  type: 'test'
+  ...
+# Subtest: download errors and failed preparation never install; retry requires new check
+ok 5 - download errors and failed preparation never install; retry requires new check
+  ---
+  duration_ms: 0.754695
+  type: 'test'
+  ...
+# Subtest: missing release, network errors and development mode do not download
+ok 6 - missing release, network errors and development mode do not download
+  ---
+  duration_ms: 0.660246
+  type: 'test'
+  ...
+# Subtest: check and install cannot overlap; installer error unlocks
+ok 7 - check and install cannot overlap; installer error unlocks
+  ---
+  duration_ms: 6.090041
+  type: 'test'
+  ...
+# Subtest: resume marker lives only in runtime; exact version, workspace and project identity required
+ok 8 - resume marker lives only in runtime; exact version, workspace and project identity required
+  ---
+  duration_ms: 31.230842
+  type: 'test'
+  ...
+# Subtest: FTP and website rights are independent over all 64 combinations, including no PIN
+ok 9 - FTP and website rights are independent over all 64 combinations, including no PIN
+  ---
+  duration_ms: 12.379579
+  type: 'test'
+  ...
+# Subtest: invalid, expired, missing project rights or missing project context cannot manage FTP
+ok 10 - invalid, expired, missing project rights or missing project context cannot manage FTP
+  ---
+  duration_ms: 0.652154
+  type: 'test'
+  ...
+# Subtest: manifest no implicit grant, UI routes and removed panel, backend recovery retained
+ok 11 - manifest no implicit grant, UI routes and removed panel, backend recovery retained
+  ---
+  duration_ms: 3.535637
+  type: 'test'
+  ...
+# (node:8140) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Universal License Server preserves account types and supports independent FTP grant
+ok 12 - Universal License Server preserves account types and supports independent FTP grant
+  ---
+  duration_ms: 635.783867
+  type: 'test'
+  ...
+# Subtest: License & Product Manager preserves account types and supports independent FTP grant
+ok 13 - License & Product Manager preserves account types and supports independent FTP grant
+  ---
+  duration_ms: 374.740387
+  type: 'test'
+  ...
+# Subtest: PIN setup, salted persistent hash, project/session isolation and relock on restart
+ok 14 - PIN setup, salted persistent hash, project/session isolation and relock on restart
+  ---
+  duration_ms: 141.825715
+  type: 'test'
+  ...
+# Subtest: Inactivity expires and activity extends; incorrect PIN rate limit
+ok 15 - Inactivity expires and activity extends; incorrect PIN rate limit
+  ---
+  duration_ms: 425.099336
+  type: 'test'
+  ...
+# Subtest: Protected editing commands and full website publication; content and module operations remain available
+ok 16 - Protected editing commands and full website publication; content and module operations remain available
+  ---
+  duration_ms: 0.745412
+  type: 'test'
+  ...
+# Subtest: Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+ok 17 - Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+  ---
+  duration_ms: 14.88348
+  type: 'test'
+  ...
+# Subtest: content publication and managed connection do not require website editing or PIN
+ok 18 - content publication and managed connection do not require website editing or PIN
+  ---
+  duration_ms: 0.885749
+  type: 'test'
+  ...
+# Subtest: website actions and language mutations require both license and PIN
+ok 19 - website actions and language mutations require both license and PIN
+  ---
+  duration_ms: 0.401042
+  type: 'test'
+  ...
+# Subtest: managed connection uses stored project-scoped profile and restricted publication pins destination to profile
+ok 20 - managed connection uses stored project-scoped profile and restricted publication pins destination to profile
+  ---
+  duration_ms: 5.950405
+  type: 'test'
+  ...
+# Subtest: all 16 combinations, with and without website.edit, enforce each IPC variant
+ok 21 - all 16 combinations, with and without website.edit, enforce each IPC variant
+  ---
+  duration_ms: 7.509039
+  type: 'test'
+  ...
+# Subtest: missing, expired, wrong license and malformed type fail closed
+ok 22 - missing, expired, wrong license and malformed type fail closed
+  ---
+  duration_ms: 0.539838
+  type: 'test'
+  ...
+# Subtest: no implicit grants, manifest and UI agree, final transfer revalidates
+ok 23 - no implicit grants, manifest and UI agree, final transfer revalidates
+  ---
+  duration_ms: 5.381815
+  type: 'test'
+  ...
+# (node:8183) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Universal License Server imports additions without overwriting existing matrix
+ok 24 - Universal License Server imports additions without overwriting existing matrix
+  ---
+  duration_ms: 533.063229
+  type: 'test'
+  ...
+# Subtest: License & Product Manager imports additions without overwriting existing matrix
+ok 25 - License & Product Manager imports additions without overwriting existing matrix
+  ---
+  duration_ms: 341.762822
+  type: 'test'
+  ...
+# Subtest: Topbar only: server state and settings gear removed; existing project, update alert and edit controls remain
+ok 26 - Topbar only: server state and settings gear removed; existing project, update alert and edit controls remain
+  ---
+  duration_ms: 1.786611
+  type: 'test'
+  ...
+# Subtest: Account menu groups six actions, preserves profile/license status, and closes before opening settings dialogs
+ok 27 - Account menu groups six actions, preserves profile/license status, and closes before opening settings dialogs
+  ---
+  duration_ms: 1.445557
+  type: 'test'
+  ...
+# Subtest: Release version and all three interface language bindings remain consistent
+ok 28 - Release version and all three interface language bindings remain consistent
+  ---
+  duration_ms: 0.870177
+  type: 'test'
+  ...
+# Subtest: Logout from publishing resets the view before rendering with no active project
+ok 29 - Logout from publishing resets the view before rendering with no active project
+  ---
+  duration_ms: 0.418639
+  type: 'test'
+  ...
+# Subtest: Topbar displays project context without a project switch or duplicate actions
+ok 30 - Topbar displays project context without a project switch or duplicate actions
+  ---
+  duration_ms: 8.272518
+  type: 'test'
+  ...
+# Subtest: Project management retains original import, open, copy and both archive export routes
+ok 31 - Project management retains original import, open, copy and both archive export routes
+  ---
+  duration_ms: 3.440696
+  type: 'test'
+  ...
+# Subtest: Application settings keep unique existing bindings and translations
+ok 32 - Application settings keep unique existing bindings and translations
+  ---
+  duration_ms: 2.597029
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1191.735282

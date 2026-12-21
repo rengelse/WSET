@@ -1,0 +1,1 @@
+PASS: existing local XML and image actions, grouped layout, responsive widths; mocked IPC.

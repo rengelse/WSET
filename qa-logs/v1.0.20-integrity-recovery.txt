@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 1 - Actual TEMPLATE: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 1186.875346
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 2 - Actual NORDIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 917.012461
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 3 - Actual EXCLUSIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 1015.05154
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 4 - Actual PROFESSIONAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 977.108681
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 5 - Actual COASTAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 748.096166
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 6 - Actual DYNAMIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 777.362617
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 7 - Actual EXPLORER: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 727.496987
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 8 - Actual CINEMATIC: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 880.72051
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 9 - Actual INTERACTIVE: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 703.93552
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+ok 10 - Actual EDITORIAL: full editable backup, checksum validation, isolated restore, media and feed bytes
+  ---
+  duration_ms: 819.395433
+  type: 'test'
+  ...
+# Subtest: content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+ok 11 - content fingerprint changes on same-size media, PHP, feed, module changes; ignores generated outputs
+  ---
+  duration_ms: 89.821508
+  type: 'test'
+  ...
+# Subtest: ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+ok 12 - ZIP bounded before allocation, shared parser verifies CRC and conflicting local header
+  ---
+  duration_ms: 3.055612
+  type: 'test'
+  ...
+# Subtest: backup checksum mismatch rejected even with freshly recalculated ZIP CRC
+ok 13 - backup checksum mismatch rejected even with freshly recalculated ZIP CRC
+  ---
+  duration_ms: 1008.071516
+  type: 'test'
+  ...
+# Subtest: cleanup preserves references, originals and old model history; quarantine recoverable
+ok 14 - cleanup preserves references, originals and old model history; quarantine recoverable
+  ---
+  duration_ms: 1482.537645
+  type: 'test'
+  ...
+# Subtest: interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+ok 15 - interrupted save journal rolls back old revision, accepts committed revision, rejects external changes
+  ---
+  duration_ms: 38.969239
+  type: 'test'
+  ...
+# Subtest: explicit crash recovery will not remove live process lock; recovers dead process lock
+ok 16 - explicit crash recovery will not remove live process lock; recovers dead process lock
+  ---
+  duration_ms: 78.966439
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11575.616298

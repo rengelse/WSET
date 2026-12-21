@@ -1,0 +1,1 @@
+UPDATE v1.0.313 installeres over v1.0.312. Lukk WSET, ta backup, overskriv programfilene eller bruk FULL SOURCE i ny mappe. Ingen filslettinger. Server må også oppdateres fra v0.4.6 til v0.4.7; følg recovery/V313/server-update.md. Ingen ny MAL-12, SQL-import eller cron-endring.

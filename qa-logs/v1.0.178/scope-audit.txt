@@ -1,0 +1,42 @@
+SHA-256 comparison against WSET-Editor-v1.0.177-UI-Consistency-Interaction-Stability-FULL-SOURCE.zip
+Original files: 1387
+Unchanged: 1376
+Changed: 11
+Added: 10
+Deleted: 0
+
+Changed original files (old -> new SHA-256):
+designer/core/contact-smtp.mjs
+  bb35a02c877fa1f0ab880f27ccd3273f527a49f86dc068469414325d074ab57d -> 9460fa1b5ee7ec7c6b63b0b0b60c0f5bbd77b48ad931ad1f33a83e279b97b7c1
+designer/core/publication-transaction.mjs
+  daeecd3b8a9d280fa51664bd365e02ecceb8c52d67ab5b30f3647c53225cf54e -> c4ba1334666b937bee8e3ccce1289cf84bd9f03b3598a3553184dafd084f5cdf
+designer/core/server-manager.mjs
+  6c88f1086eaa76d81c007c4eafbcad5cdadb1a0214b05a9d798c58c1d5b7e161 -> f53b4c69c3dd2bd6869103354dae471d91aeb72a2b8168ba4d843c779d3792be
+designer/core/server-transports.mjs
+  73e5876aa5e7f8e819b5dbcd5610ca02c7b14b8b81dfb5e9f3f75833408aa1d9 -> 68ee20e687149f3e123200db33c5a2e843e86c6bde7d3665bae7ab9f9abb53c4
+designer/core/website-generator.mjs
+  f02d00116d3c976f4ceb9ebe9f63685aa9452f2c7ecd512617075019ba0adbc7 -> 7c8afafac52f22b6d7a3ce46e2bb421359e0408ba2f239eec7cd63c7afa11d72
+designer/main.cjs
+  2991ba1a4568360eb79a5a0b14973acc528cf540083dccf0d06a86502a6e97fa -> cf3e9f03447d2f10b7b610cfdc922b584ead18523c89d9f8acf43bb59ee65f5e
+designer/preload.cjs
+  66afe81d1332d52253237ff83753b8b2100e49472950d092043c9501df6bcb3b -> 3ae6b39df2dd75f813b4c84c38d238d59cc23d3bb79e71ef414aa3188fea531a
+designer/ui/app.js
+  ae7b5cbaa89f366a778420755500fb0c0fcc019583597d3852511119705dd2d6 -> ecb1d341a61eb2c938975432ff927f26c1da2590c218c31370ae8a2b926d520f
+designer/ui/index.html
+  dfaa07044b30364b870674221310a79e513fd34dccc493fda2e56ba3c09198d3 -> d360ec062febfd6cbf6f173cc819c8b7e0914349ae10bfc0ef85228b068a7c88
+package.json
+  a95e2babe86e68eaec9c95ee4eae5ae46d301525bf659577ab2499b15e0730bb -> 9c7de98edacd8b2c0ec193fef3f16563804e89e9807a430b0575c98136d34502
+tests/server-publication-rc42.test.mjs
+  7efa0350c1662b16b3914cf3b33a7ac4adc5691384252d70b506ee72fd836f6d -> 6f95a1df7c151bc29f574249e4948084dc8237860e61c20130be2608b1c4d52f
+
+Added:
+PATCH-INSTRUKSJON-v1.0.178.txt
+RELEASE-v1.0.178.md
+designer/core/contact-deployment.mjs
+qa-logs/v1.0.178/actual-mal12-preflight.log
+qa-logs/v1.0.178/baseline-publication-integrity.log
+qa-logs/v1.0.178/contact-browser.log
+qa-logs/v1.0.178/scope-audit.txt
+qa-logs/v1.0.178/targeted-node.log
+tests/contact-deployment-v1.0.178-browser.py
+tests/contact-deployment-v1.0.178.test.mjs

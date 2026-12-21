@@ -1,3 +1,4 @@
+import {projectInputFingerprint} from './project-integrity.mjs';
 /** Read-only saved project summaries. No renderer or imported code is executed. */
 import {lstat,realpath,open} from 'node:fs/promises';
 import {join,relative,isAbsolute,sep,extname} from 'node:path';
@@ -13,19 +14,20 @@ async function bounded(root,name,max){
 }
 export function normalizeDashboardInfo(input={}){
  if(!object(input))throw Error('Ugyldig prosjektinformasjon.');
- const result={};for(const [key,max] of Object.entries({name:160,customer:160,domain:253})){
+ const result={};for(const [key,max] of Object.entries({name:160,domain:253})){
   const value=input[key]??'';if(typeof value!=='string'||value.length>max||/[\x00-\x1f\x7f]/.test(value))throw Error('Ugyldig prosjektfelt: '+key);result[key]=value.trim();
  }
  // Domain is administrative information only. Never navigate to an entered URL.
  return result;
 }
 async function savedSite(root){const {bytes,stat}=await bounded(root,'project/website.json',20*1024*1024);const site=JSON.parse(bytes.toString('utf8'));if(!object(site))throw Error('Ugyldig prosjektdata.');return {site,stat,digest:contentDigest(bytes)};}
-export async function dashboardSummary(item){
+export async function dashboardSummary(item,{includeIntegrity=true}={}){
  try{
   const {site,stat,digest}=await savedSite(item.root);const info=normalizeDashboardInfo(item.dashboard||{});
   const pages=arr(site.sitePages),languages=arr(site.languages);
-  const lifecycle=normalizeLifecycle(item.lifecycle||{});const {lastPublishedDigest,...safe}=item;
-  return {...safe,lifecycle,progress:lifecycleProgress(lifecycle,digest),publication:{...item.publication,contentChanged:item.designChangedAt&&item.publication?.lastPublication&&item.designChangedAt>item.publication.lastPublication?true:lastPublishedDigest?lastPublishedDigest!==digest:null},dashboard:info,websiteName:text(site.brand?.displayName)||item.name,name:info.name||item.name,updatedAt:stat.mtime.toISOString(),pages:pages.filter(p=>p&&p.enabled!==false).length,languages:languages.filter(l=>l&&l.enabled!==false).length,media:arr(site.media?.items).length,readable:true};
+  const lifecycle=normalizeLifecycle(item.lifecycle||{});const {lastPublishedDigest,lastPublishedInputDigest,...safe}=item;
+  let inputChanged=null;if(includeIntegrity&&lastPublishedInputDigest)try{inputChanged=(await projectInputFingerprint(item.root)).projectDigest!==lastPublishedInputDigest;}catch{/* status unknown */}
+  return {...safe,lifecycle,progress:lifecycleProgress(lifecycle,digest),publication:{...item.publication,contentChanged:item.designChangedAt&&item.publication?.lastPublication&&item.designChangedAt>item.publication.lastPublication?true:inputChanged!==null?inputChanged:lastPublishedDigest&&lastPublishedDigest!==digest?true:null},dashboard:info,websiteName:text(site.brand?.displayName)||item.name,name:info.name||item.name,updatedAt:stat.mtime.toISOString(),pages:pages.filter(p=>p&&p.enabled!==false).length,languages:languages.filter(l=>l&&l.enabled!==false).length,media:arr(site.media?.items).length,readable:true};
  }catch(e){return {...item,name:item.dashboard?.name||item.name,readable:false,error:e.message};}
 }
 const mime={'.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.avif':'image/avif'};

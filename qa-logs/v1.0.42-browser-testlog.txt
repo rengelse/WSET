@@ -1,0 +1,1 @@
+PASS: profile create/test, connection, local navigation, multi-select, sync controls, queue, history, context rename, four viewport widths (simulated IPC).

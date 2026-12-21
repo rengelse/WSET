@@ -1,3 +1,5 @@
+> WSET 1.0.52: Historical compatibility contract. New templates should use [TEMPLATE-LAYOUT-CONTRACT-v1.md](TEMPLATE-LAYOUT-CONTRACT-v1.md). The per-template renderer implementations described below have been replaced by shared layout components and legacy compatibility data.
+
 # WSET Renderer Contract v1 – rc.46
 
 This is the internal trusted renderer interface, separate from the portable, declarative `project/template.json` descriptor. The existing editable-project archive format, template identity schema and two-ZIP deployment contract remain unchanged.

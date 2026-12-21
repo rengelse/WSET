@@ -1,0 +1,8 @@
+# WSET v1.0.116 – Universal Document Settings & Review
+Development candidate based exclusively on uploaded WSET v1.0.115. No changes to templates or Analytics-specific implementation.
+
+- Universal v2 manifest permits optional textarea (plain text, maximum 24,000 characters) and settingsReview, including required text fields, locale-associated text fields, and optional matching against active site language roster. No module ID checks.
+- Host-owned review UI and persisted fingerprint bind signed module assets/version, validated settings, site language roster and default language. Changed settings or languages invalidate approval. Publication lifecycle rejects incomplete/stale approval; Preview supplies draft review status. Existing modules without settingsReview keep existing behavior. Website languages and app language remain independent. No arbitrary module code added to Core.
+- New generic approval checks do not certify legal compliance, scan other content changes, or revoke previously deployed content.
+- Eight original files modified: package.json; designer/ui/index.html; designer/ui/module-management.js and .css; designer/core/universal-module-contract.mjs, module-management.mjs, universal-preview.mjs and universal-publication.mjs. No original files removed. Release notes and QA logs added.
+- Tests: selected regression suites 26 passed, 7 skipped, 0 failed; paired PCC module 49 Node + 10 Python tests passed. Missing fixture packages cause skipped cases. Browser navigation blocked by administrator policy; no full WSET regression, Windows installer/Electron acceptance, real updated template or full production export/deployment verification. Node 22.16.0 below declared minimum. Treat as staging candidate.

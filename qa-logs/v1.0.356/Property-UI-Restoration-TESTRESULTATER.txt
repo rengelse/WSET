@@ -1,0 +1,29 @@
+PROPERTY UI & FUNCTIONALITY RESTORATION — TESTRESULTATER
+WSET v1.0.356 / MAL-12 v1.0.104 / Property Service v0.4.13 (bundled)
+2026-12-17
+BASELINE: WSET v1.0.355 (WP07A), MAL-12 v1.0.103 (WP07).
+Baseline ZIP SHA-256:
+WSET 60e796e07127c2ccaffc8ff2323704481caecc16d63e0d994936db9c72b2b77b
+MAL a5a453debd95f1fb23fd8c4983a126ce46dcb1973e87c6077855f2ce2f68ae5d
+
+Test group                         baseline                 update
+MAL integration + regression       80: 71 pass, 9 fail      86: 77 pass, 9 fail
+WSET integration + regression      50: 37 pass, 8 fail,5 skip 54: 42 pass,6 fail,6 skip
+Template archive/library tests      18: 17 pass, 0 fail,1 skip 18:17 pass,0 fail,1 skip
+TOTAL UPDATE: 158 tests, 136 pass, 15 fail, 7 skip.
+NEW TESTS: 9 pass, 1 skipped (PHP binary unavailable).
+No new failures vs baseline in final tested cohorts. Two previous outdated WSET version assertions now target the current verified service version.
+14 update failures were due to unavailable PHP execution; 1 pre-existing MAL source assertion expects an earlier signature of cbpmPropertyTypeLabel. PHP tests must still be run in a suitable environment. No previous tests silently removed.
+Template archive tests include actual import/creation, preview staging, versions, identity, removal, duplicate/conflicting content, recursive catalogue, project isolation.
+All updated JS/MJS/CJS syntax checks passed; shell upgrade script bash -n passed. New upgrade archive hash, payload checksums, recovery runtime and new runtime manifest verified. Final new-tests rerun after source-role performance refinement: MAL 6/6; WSET 3/3 executable and 1 PHP skip.
+Actual approved Translation Engine 1.0.1 regression passed with simulated Ollama response; module files not changed. New real MySQL, PHP runtime, Electron, Chromium and visual/browser acceptance not executed. Preview and actual static PHP staging tested in Node; MapLibre test-only placeholder used for filesystem staging, not runtime.
+ZIP preservation: all historical source entries retained. ZIP CRC + byte-for-byte comparison to working files completed. See separate SHA256 file.
+No deployment executed.
+Status: complete candidate source packages; live acceptance outstanding.
+
+TEST SCOPE:
+MAL — coastal-air-content-team, portrait-parity, contact-layout, contact-export, native-shared-layout, property-development-v73, new-resale-filtering-v81, property-translation-wp02, preview-publication-wp07, essence-contract, property-ui-restoration-v104.
+WSET — preview-publication-wp07, property-translation-integrity-wp07a, property-translation-wp02, server-lifecycle-v318, native-workspace-v297, own-property-agent-v341, feed-reliability-v312, feed-publication-v313, feed-stability-v314, property-ui-restoration-v356.
+Template archive — template-library-rc45, workspace-rc47, template-gallery-rc49.
+
+INSTALLATION: See release documentation in both packages. Update WSET and MAL, activate Property Service 0.4.13 through the existing verified installation chain to restore imported floorplans on live site. No schema migration.

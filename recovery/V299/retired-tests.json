@@ -1,0 +1,84 @@
+[
+  {
+    "file": "tests/rc6c-runtime.test.mjs",
+    "symbols": [
+      "enqueuePropertyOperation",
+      "hasPendingPropertyOperation",
+      "nextPropertyOperation",
+      "finishPropertyOperation",
+      "queueStatus"
+    ],
+    "reason": "Retired direct legacy module cases only; other cases retained.",
+    "cases": [
+      "RC6C durable pending jobs remain bound to project and target; failed job does not consume independent job"
+    ]
+  },
+  {
+    "file": "tests/property-operations-v1.0.204.test.mjs",
+    "symbols": [
+      "enqueuePropertyOperation",
+      "nextPropertyOperation",
+      "finishPropertyOperation",
+      "resolvePropertyOperation",
+      "queueStatus"
+    ],
+    "reason": "Retired direct legacy module cases only; other cases retained.",
+    "cases": [
+      "durable per-project queue supports multiple homes, restart safety, target checks and failed resolution"
+    ]
+  },
+  {
+    "file": "tests/property-language-integrity-v1.test.mjs",
+    "symbols": [
+      "RemotePropertyStore"
+    ],
+    "reason": "Retired direct legacy module cases only; other cases retained.",
+    "cases": [
+      "v1.0.21 legacy incremental and remote endpoints reject unsupported empty/unknown uploads"
+    ]
+  },
+  {
+    "file": "tests/bulk-publication-v280.test.mjs",
+    "symbols": [
+      "RemotePropertyStore"
+    ],
+    "reason": "Retired direct legacy module cases only; other cases retained.",
+    "cases": [
+      "F74 non-JSON error reports status without disclosing HTML or credentials",
+      "v283 RemotePropertyStore propagates only exact pre-start lock contract"
+    ]
+  },
+  {
+    "file": "tests/property-register-reconnection-v232.test.mjs",
+    "symbols": [
+      "enqueuePropertyOperation",
+      "nextPropertyOperation"
+    ],
+    "reason": "Retired direct legacy module cases only; other cases retained.",
+    "cases": [
+      "queued property edit cannot run against a different recovered publisher"
+    ]
+  },
+  {
+    "file": "tests/property-register-retry-v285.test.mjs",
+    "symbols": [
+      "enqueuePropertyOperation",
+      "nextPropertyOperation"
+    ],
+    "reason": "Retired direct legacy module cases only; other cases retained."
+  },
+  {
+    "file": "tests/property-server-auth-v255.test.mjs",
+    "cases": [
+      "existing archive preserved; token hash only on server, encrypted on PC; restart reuses key",
+      "new archive initialization does not enable legacy auto feeds or overwrite operators",
+      "missing local credential on status does not write or request approval",
+      "revoked key requires approval and creates independent key; no overwrite",
+      "mismatching HTTPS proof sends no bearer and removes only new credential",
+      "cancelled setup and unsupported PHP leave archive unchanged",
+      "installed archive without operators fails closed; symlink rejected",
+      "vault scope isolated by user, project, HTTPS origin and SFTP identity"
+    ],
+    "reason": "All cases target removed old PHP authentication client; historical version v1.0.298."
+  }
+]

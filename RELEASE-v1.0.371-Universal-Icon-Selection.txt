@@ -1,0 +1,30 @@
+WSET v1.0.371 – Universal Icon Selection
+Baseline v1.0.370. Companion MAL-12 v1.0.111.
+
+In Rediger nettsted > Tjenester > Innhold, the existing icon input is replaced
+by a universal visual icon grid when the active renderer descriptor declares
+iconCatalog v1. Selection writes the existing service.icon field through the
+authorized collection:update action; undo/save/preview operate normally.
+Norwegian, English and Spanish labels follow application language. Old
+templates without a catalog keep the existing editable icon-name input.
+A saved icon not in the active catalog is not overwritten automatically.
+
+Contract: optional iconCatalog {version:1, icons:[{id, labels:{no,en,es},
+shapes:[{tag:'path',d:...}, {tag:'circle',cx,cy,r}, {tag:'rect',x,y,width,height}]}]}.
+Host validates bounded geometry, exact allowed properties, numeric coordinates,
+unique IDs, label coverage and size. No raw SVG markup, scripts, URLs or event
+attributes. Template renderer v2 only; no new host template-ID dependency,
+new IPC route or library. Explicit selection is validated against the active
+template in the main process. Existing service data and translations remain
+unchanged. Other section types may reuse the same generic picker when their
+existing content contract supports icons.
+
+Normal template update and licensing workflow applies; MAL adds catalogue
+definitions with the template. Existing PHP runtime, Analytics, Property
+Service, publication and other WSET UI remain unchanged.
+
+Tests:
+npm run test:universal-icon-selection
+For full integration, set WSET_TEST_ICON_TEMPLATE_ZIP to the new MAL-12
+v1.0.111 ZIP. Existing historical native fixture remains pinned to v1.0.110
+for existing tests (WSET_TEST_NATIVE_TEMPLATE_ZIP).

@@ -1,0 +1,11 @@
+PASS CBPM-WSET-MAL-rc.28.1-Library-Previews.zip
+PASS WSET-MAL-02-Nordic-Modern-v1.0.1-Library-Previews.zip
+PASS WSET-MAL-03-Exclusive-Living-v1.0.0.zip
+PASS WSET-MAL-04-Professional-Services-v1.0.0.zip
+PASS WSET-MAL-05-Coastal-Lifestyle-v1.0.0.zip
+PASS WSET-MAL-06-Dynamic-Real-Estate-v1.0.1.zip
+PASS WSET-MAL-07-Property-Explorer-v1.0.1.zip
+PASS WSET-MAL-08-Cinematic-Estates-v1.0.1.zip
+PASS WSET-MAL-09-Interactive-Property-v1.0.2.zip
+PASS WSET-MAL-10-Mediterranean-Editorial-v1.0.1.zip
+PASS: expired choice, settings-only dynamic shell and no analytics events without a collector.

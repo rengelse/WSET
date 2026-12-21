@@ -1,0 +1,63 @@
+/* Editor-only tree visibility and toolbar layout. No template/preview styles. */
+.area-website #pages-list .sidebar-flat-pages { gap:2px; }
+.area-website #pages-list .sidebar-page-wrap .page-row { min-height:34px; gap:3px; padding:2px 4px; }
+.area-website #pages-list .page-row .page-select { padding:5px 2px; gap:5px; min-height:28px; }
+.area-website #pages-list .page-row.is-hidden .page-name,
+.area-website #pages-list .tree-section-row.is-hidden .tree-section-title { color:#65778b; }
+.area-website #pages-list .tree-section-row.is-hidden { opacity:1; }
+.area-website #pages-list .editor-tree-switch { width:30px; height:17px; flex:0 0 30px; margin:0 2px; background:#c6cfd9; }
+.area-website #pages-list .editor-tree-switch:checked { background:#1769d2; }
+.area-website #pages-list .editor-tree-switch:disabled { cursor:default; }
+.area-website #pages-list .editor-tree-switch:focus-visible { outline:2px solid #1769d2; outline-offset:2px; }
+.area-website #pages-list .sidebar-section-item { padding:4px 2px; gap:3px; }
+.area-website #pages-list .tree-section-index { width:12px; }
+.area-website #pages-list .tree-move-actions { gap:0; }
+.area-website #pages-list .tree-move-actions button { width:16px; }
+.area-website #pages-list .page-actions summary { padding:4px 5px; }
+.area-website .canvas-head { gap:6px; }
+.area-website .canvas-head button svg { width:18px; height:18px; flex:none; pointer-events:none; }
+.area-website .canvas-head .device-switch { gap:2px; padding:2px; background:#eef3f8; border-color:#d9e4f4; }
+.area-website .canvas-head .device-switch button { display:grid; place-items:center; width:30px; height:28px; padding:0; color:#617895; }
+.area-website .canvas-head .device-switch button.selected { background:#dbe9fc; color:#1769d2; box-shadow:none; }
+.area-website .canvas-head .workspace-panel-controls { gap:2px; padding:1px; border:1px solid #d9e4f4; border-radius:7px; }
+.area-website .canvas-head .workspace-panel-controls button { width:29px; min-width:29px; height:28px; border:0; }
+.area-website .canvas-head #preview-mode { display:flex; align-items:center; gap:5px; }
+.area-website .canvas-head button:focus-visible { outline:2px solid #1769d2; outline-offset:1px; }
+
+/* Template-defined administrative page hierarchy. */
+.area-website #pages-list .sidebar-hierarchy .tree-child-pages { margin:1px 0 3px 9px; padding-left:6px; border-left:1px solid #dce5f0; min-width:0; }
+.area-website #pages-list .tree-branch-toggle { flex:0 0 18px; width:18px; min-height:26px; padding:0; border:0; background:transparent; color:#65778b; font-size:16px; cursor:pointer; border-radius:4px; }
+.area-website #pages-list .tree-branch-toggle:hover,.area-website #pages-list .tree-admin-group-label:hover { background:#eef3f8; }
+.area-website #pages-list .tree-branch-toggle:focus-visible,.area-website #pages-list .tree-admin-group-label:focus-visible { outline:2px solid #1769d2; outline-offset:1px; }
+.area-website #pages-list .tree-admin-group-row { display:flex; gap:4px; align-items:center; padding:3px 5px; min-height:34px; color:#52677c; }
+.area-website #pages-list .tree-admin-group-label { flex:1; text-align:left; min-width:0; border:0; background:transparent; font:inherit; font-weight:600; color:inherit; cursor:pointer; padding:4px 2px; border-radius:4px; overflow-wrap:anywhere; }
+.area-website #pages-list .editor-tree-switch:not(:checked) { background:#c6cfd9; }
+.area-website #pages-list .editor-tree-switch:not(:checked)::before { transform:none; }
+.area-website #pages-list .page-row:not(.active) > .tree-branch-toggle + .page-select .page-icon { display:none; }
+
+/* Parent overview and child pages are separate, editor-only controls. */
+.area-website #pages-list .tree-page-group{min-width:0;margin-bottom:3px;}
+.area-website #pages-list .tree-page-group-head{display:flex;align-items:center;gap:3px;min-height:34px;padding:2px 4px;border:1px solid #dce5f0;border-radius:6px;background:#f0f4f9;}
+.area-website #pages-list .tree-page-group-head.active{background:#e2ecfa;border-color:#c8d9ef;}
+.area-website #pages-list .tree-page-group-label{display:flex;align-items:center;justify-content:space-between;gap:5px;flex:1;min-width:0;text-align:left;background:transparent;border:0;border-radius:4px;padding:5px 3px;color:#254761;font:inherit;font-weight:600;cursor:pointer;}
+.area-website #pages-list .tree-page-group-label .tree-group-title{min-width:0;flex:1;overflow-wrap:anywhere;}
+.area-website #pages-list .tree-group-chevron{flex:0 0 18px;text-align:center;font-size:17px;line-height:1;color:#52677c;}
+.area-website #pages-list .tree-page-group-label:hover{background:#e1ebf7;}
+.area-website #pages-list .tree-page-group-label:focus-visible{outline:2px solid #1769d2;outline-offset:1px;}
+.area-website #pages-list .tree-page-overview{margin:3px 0 0 9px;padding-left:6px;border-left:1px solid #dce5f0;min-width:0;}
+.area-website #pages-list .tree-overview-name{min-width:0;flex:1;overflow-wrap:anywhere;text-align:left;}
+.area-website #pages-list .tree-subpage-heading{display:flex;align-items:center;justify-content:space-between;gap:5px;color:#65778b;font-size:11px;font-weight:600;padding:5px 4px 3px;}
+.area-website #pages-list .tree-page-group .tree-child-pages{margin-top:4px;}
+
+/* Linked overview card and full detail page, grouped by actual target ID. */
+.area-website #pages-list .tree-linked-group{min-width:0;margin:2px 0;}
+.area-website #pages-list .tree-linked-group>.tree-page-group-head{background:#fff;border-color:transparent;}
+.area-website #pages-list .tree-linked-group>.tree-page-group-head.active{background:#e2ecfa;border-color:#c8d9ef;}
+.area-website #pages-list .tree-linked-content{min-width:0;margin:2px 0 4px 9px;padding-left:6px;border-left:1px solid #dce5f0;}
+.area-website #pages-list .tree-linked-content>.tree-section-block>.tree-section-row{padding:2px 4px;min-height:34px;}
+.area-website #pages-list .tree-linked-content>.tree-section-block>.tree-section-row .tree-section-index{display:none;}
+.area-website #pages-list .tree-linked-content>.sidebar-page-wrap .page-name{font-weight:600;}
+
+.area-website #pages-list .tree-linked-content{margin-left:4px;padding-left:4px;}
+.area-website #pages-list .tree-linked-content>.sidebar-page-wrap .page-drag-handle:empty{display:none;}
+.area-website #pages-list .tree-linked-content>.sidebar-page-wrap .page-name{overflow-wrap:normal;word-break:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}

@@ -1,0 +1,91 @@
+TAP version 13
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+not ok 1 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 72.479681
+  type: 'test'
+  location: '/tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:19:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    0 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:22:42)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+not ok 2 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 22.736674
+  type: 'test'
+  location: '/tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:26:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'id')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:29:66)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+not ok 3 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 84.188398
+  type: 'test'
+  location: '/tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:32:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 2
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 2
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:34:272)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+not ok 4 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 7.612429
+  type: 'test'
+  location: '/tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:37:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /bad/. Input:
+    
+    ''
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: ''
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/wset152/tests/project-registry-consistency-v1.0.152.test.mjs:38:425)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 0
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 292.068737

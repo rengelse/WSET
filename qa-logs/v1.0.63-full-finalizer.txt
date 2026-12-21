@@ -1,0 +1,17 @@
+TAP version 13
+# Full CBPM export pages: 144
+# Subtest: Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure
+ok 1 - Actual CBPM offline generation: installed v2 module, lifecycle, Publish + Backup, transactional failure
+  ---
+  duration_ms: 6402.951445
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6505.96011

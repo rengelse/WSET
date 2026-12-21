@@ -1,0 +1,2 @@
+WSET v1.0.328 – Unified Design System & Property Workflow (development candidate)
+UPDATE krever v1.0.327. Lukk WSET, sikkerhetskopier prosjekt og kildekode, pakk ut med overskriving. Ingen filer slettes. Ingen oppgradering av serverruntime eller databaseskjema. Se RELEASE-v1.0.328.md for begrensninger; redigering av allerede publiserte egne boliger er sperret i egen editor inntil sikker versjonsdeling er på plass. Ikke produksjonsklar.

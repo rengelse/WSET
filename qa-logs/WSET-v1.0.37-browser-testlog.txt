@@ -1,0 +1,1 @@
+PASS: three real module packages, one card grid, hybrid label and pending-integration warning, explicit select/clear, equal cards at four widths. Actual core, simulated IPC.

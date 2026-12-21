@@ -1,0 +1,2 @@
+WSET v1.0.300 – UPDATE
+Installer kun over eksakt v1.0.299. Ta sikkerhetskopi av programmappe og prosjekt hver for seg; lukk WSET. Pakk ut UPDATE i programkilderoten og erstatt samsvarende filer. Ingen nye filslettinger i v300. Dersom v299 ble installert uten den tidligere slettelisten, bruk FULL SOURCE i en ny programmappe. Kontroller versjon 1.0.300 og SHA-256-manifest. Ikke slett eller overskriv kundeprosjekt, arkiv eller database. Ikke en signert installer eller endelig produksjonsgodkjenning.

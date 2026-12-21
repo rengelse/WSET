@@ -1,0 +1,220 @@
+TAP version 13
+# Subtest: schema adapter sends exact XML and schema, accepts only positive validator result
+ok 1 - schema adapter sends exact XML and schema, accepts only positive validator result
+  ---
+  duration_ms: 0.891778
+  type: 'test'
+  ...
+# Subtest: invalid result sanitized, DTD rejected before schema retrieval
+ok 2 - invalid result sanitized, DTD rejected before schema retrieval
+  ---
+  duration_ms: 0.786463
+  type: 'test'
+  ...
+# Subtest: partner feed only available prepared own listings, stable date, absolute image URL, supported languages
+ok 3 - partner feed only available prepared own listings, stable date, absolute image URL, supported languages
+  ---
+  duration_ms: 8.98835
+  type: 'test'
+  ...
+# Subtest: partner export fails closed for schema errors, unsafe slug, and no available listings
+ok 4 - partner export fails closed for schema errors, unsafe slug, and no available listings
+  ---
+  duration_ms: 3.996319
+  type: 'test'
+  ...
+# Subtest: legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+ok 5 - legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+  ---
+  duration_ms: 8.051455
+  type: 'test'
+  ...
+# Subtest: server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+ok 6 - server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+  ---
+  duration_ms: 4.357653
+  type: 'test'
+  ...
+# Subtest: export verifier rejects missing routes and legacy locked false flags
+ok 7 - export verifier rejects missing routes and legacy locked false flags
+  ---
+  duration_ms: 4.007425
+  type: 'test'
+  ...
+# Subtest: Website category settings use existing data model; navigation is independent and localized labels persist
+ok 8 - Website category settings use existing data model; navigation is independent and localized labels persist
+  ---
+  duration_ms: 6.777811
+  type: 'test'
+  ...
+# Subtest: Local XML import preserves category separation and explicit editorial choices; health opens website settings
+ok 9 - Local XML import preserves category separation and explicit editorial choices; health opens website settings
+  ---
+  duration_ms: 65.576584
+  type: 'test'
+  ...
+# Subtest: source config scoped to project; rejects duplicate and identity change
+ok 10 - source config scoped to project; rejects duplicate and identity change
+  ---
+  duration_ms: 27.19957
+  type: 'test'
+  ...
+# Subtest: test only is read-only; staged mixed feed does not create public files
+ok 11 - test only is read-only; staged mixed feed does not create public files
+  ---
+  duration_ms: 45.009799
+  type: 'test'
+  ...
+# Subtest: per-property approval, category splitting, private data excluded and stable ID
+ok 12 - per-property approval, category splitting, private data excluded and stable ID
+  ---
+  duration_ms: 84.736499
+  type: 'test'
+  ...
+# Subtest: price update retains editorial text, does not publish new IDs or remove missing
+ok 13 - price update retains editorial text, does not publish new IDs or remove missing
+  ---
+  duration_ms: 64.006251
+  type: 'test'
+  ...
+# Subtest: invalid, empty and stale snapshot cannot replace approved catalogue
+ok 14 - invalid, empty and stale snapshot cannot replace approved catalogue
+  ---
+  duration_ms: 60.816435
+  type: 'test'
+  ...
+# Subtest: multi-source identity, filter and monthly rental exclusion
+ok 15 - multi-source identity, filter and monthly rental exclusion
+  ---
+  duration_ms: 29.104432
+  type: 'test'
+  ...
+# Subtest: strict v3 business rules, public IPv4 restrictions
+ok 16 - strict v3 business rules, public IPv4 restrictions
+  ---
+  duration_ms: 1.248366
+  type: 'test'
+  ...
+# Subtest: encrypted URL and Basic credentials, masked IPC view and request headers
+ok 17 - encrypted URL and Basic credentials, masked IPC view and request headers
+  ---
+  duration_ms: 31.738637
+  type: 'test'
+  ...
+# Subtest: Bearer and API-key credential replacement and removal
+ok 18 - Bearer and API-key credential replacement and removal
+  ---
+  duration_ms: 24.444072
+  type: 'test'
+  ...
+# Subtest: legacy direct URL migrates without changing source identity
+ok 19 - legacy direct URL migrates without changing source identity
+  ---
+  duration_ms: 21.341169
+  type: 'test'
+  ...
+# Subtest: credentials fail closed without secure storage, invalid headers or invalid Basic username
+ok 20 - credentials fail closed without secure storage, invalid headers or invalid Basic username
+  ---
+  duration_ms: 3.064742
+  type: 'test'
+  ...
+# Subtest: network failure messages cannot leak raw URL or authentication
+ok 21 - network failure messages cannot leak raw URL or authentication
+  ---
+  duration_ms: 8.198382
+  type: 'test'
+  ...
+# Subtest: XSD rejection blocks staging and price updates; success records schema checksum
+ok 22 - XSD rejection blocks staging and price updates; success records schema checksum
+  ---
+  duration_ms: 29.710499
+  type: 'test'
+  ...
+# Subtest: server provisioning restricts credentials to exact project HTTPS endpoint
+ok 23 - server provisioning restricts credentials to exact project HTTPS endpoint
+  ---
+  duration_ms: 5.487554
+  type: 'test'
+  ...
+# Subtest: server provisioning fails closed if runtime prerequisites missing
+ok 24 - server provisioning fails closed if runtime prerequisites missing
+  ---
+  duration_ms: 6.738864
+  type: 'test'
+  ...
+# Subtest: server snapshot pagination checks integrity and size
+ok 25 - server snapshot pagination checks integrity and size
+  ---
+  duration_ms: 5.833675
+  type: 'test'
+  ...
+# Subtest: scheduled local mode only, interval and failures preserve snapshot
+ok 26 - scheduled local mode only, interval and failures preserve snapshot
+  ---
+  duration_ms: 34.017491
+  type: 'test'
+  ...
+# Subtest: stage-only pull never rewrites server-mirrored approved price
+ok 27 - stage-only pull never rewrites server-mirrored approved price
+  ---
+  duration_ms: 23.088718
+  type: 'test'
+  ...
+# Subtest: server mirror fails closed if local approved ID is missing on server
+ok 28 - server mirror fails closed if local approved ID is missing on server
+  ---
+  duration_ms: 22.595499
+  type: 'test'
+  ...
+# Subtest: possible cross-provider duplicates marked for review, never silently merged
+ok 29 - possible cross-provider duplicates marked for review, never silently merged
+  ---
+  duration_ms: 23.155166
+  type: 'test'
+  ...
+# Subtest: saved review draft survives refresh and approval retains draft text
+ok 30 - saved review draft survives refresh and approval retains draft text
+  ---
+  duration_ms: 43.105063
+  type: 'test'
+  ...
+# Subtest: rejection persists across snapshots and does not affect same ID from another source
+ok 31 - rejection persists across snapshots and does not affect same ID from another source
+  ---
+  duration_ms: 49.698657
+  type: 'test'
+  ...
+# Subtest: stale review cannot save or reject a changed snapshot
+ok 32 - stale review cannot save or reject a changed snapshot
+  ---
+  duration_ms: 30.73963
+  type: 'test'
+  ...
+# Subtest: queue filters across all pages, counts are global and rejected view is read-only in core
+ok 33 - queue filters across all pages, counts are global and rejected view is read-only in core
+  ---
+  duration_ms: 241.266661
+  type: 'test'
+  ...
+# Subtest: Property workspace counts categories globally and filters full XML catalogue before pagination
+ok 34 - Property workspace counts categories globally and filters full XML catalogue before pagination
+  ---
+  duration_ms: 104.931142
+  type: 'test'
+  ...
+# Subtest: Private local image preview serves the approved path and rejects paths outside the property image folder
+ok 35 - Private local image preview serves the approved path and rejects paths outside the property image folder
+  ---
+  duration_ms: 137.661515
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1115.228382

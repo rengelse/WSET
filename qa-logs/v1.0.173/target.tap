@@ -1,0 +1,328 @@
+TAP version 13
+# Subtest: kildekodegodkjenning gjelder uendret kode, mens nettsideinnhold kan redigeres
+ok 1 - kildekodegodkjenning gjelder uendret kode, mens nettsideinnhold kan redigeres
+  ---
+  duration_ms: 82.337617
+  type: 'test'
+  ...
+# Subtest: eksport-UI har kort resultatsammendrag og sammenleggbare advarsler
+ok 2 - eksport-UI har kort resultatsammendrag og sammenleggbare advarsler
+  ---
+  duration_ms: 2.665608
+  type: 'test'
+  ...
+# Subtest: Nested Astro sharp and platform-specific optional packages pass strict verification
+ok 3 - Nested Astro sharp and platform-specific optional packages pass strict verification
+  ---
+  duration_ms: 83.408944
+  type: 'test'
+  ...
+# Subtest: No lock: resolve in a clean directory, then npm ci; stale node_modules cannot influence lock
+ok 4 - No lock: resolve in a clean directory, then npm ci; stale node_modules cannot influence lock
+  ---
+  duration_ms: 30.821784
+  type: 'test'
+  ...
+# Subtest: Existing incomplete local lock: strict approval blocked, approved repair resolves cleanly
+ok 5 - Existing incomplete local lock: strict approval blocked, approved repair resolves cleanly
+  ---
+  duration_ms: 43.853938
+  type: 'test'
+  ...
+# Subtest: Bad source, invalid integrity, links, traversal and nonregistry artifacts are never eligible for repair
+ok 6 - Bad source, invalid integrity, links, traversal and nonregistry artifacts are never eligible for repair
+  ---
+  duration_ms: 21.403473
+  type: 'test'
+  ...
+# Subtest: Network or invalid fresh lock failure preserves original lock and does not touch old dependencies
+ok 7 - Network or invalid fresh lock failure preserves original lock and does not touch old dependencies
+  ---
+  duration_ms: 24.694467
+  type: 'test'
+  ...
+# Subtest: Concurrent lock edit blocks replacement and CI
+ok 8 - Concurrent lock edit blocks replacement and CI
+  ---
+  duration_ms: 17.261118
+  type: 'test'
+  ...
+# Subtest: Template source ownership is obtained from exact library, not from local lock status
+ok 9 - Template source ownership is obtained from exact library, not from local lock status
+  ---
+  duration_ms: 5.936813
+  type: 'test'
+  ...
+# Subtest: Actual export IPC returns completed results with Smart Assistant and module metadata
+ok 10 - Actual export IPC returns completed results with Smart Assistant and module metadata
+  ---
+  duration_ms: 4.487517
+  type: 'test'
+  ...
+# Subtest: Actual export IPC succeeds without optional modules
+ok 11 - Actual export IPC succeeds without optional modules
+  ---
+  duration_ms: 1.176613
+  type: 'test'
+  ...
+# Subtest: Post-build report/history errors become warnings, not export failures
+ok 12 - Post-build report/history errors become warnings, not export failures
+  ---
+  duration_ms: 2.185577
+  type: 'test'
+  ...
+# Subtest: Build errors do not leave completed state or a locked export
+ok 13 - Build errors do not leave completed state or a locked export
+  ---
+  duration_ms: 1.474534
+  type: 'test'
+  ...
+# Subtest: Install cancellation never calls generation; install confirmation reaches completion
+ok 14 - Install cancellation never calls generation; install confirmation reaches completion
+  ---
+  duration_ms: 2.47737
+  type: 'test'
+  ...
+# Subtest: Incomplete generated lock prompts even when Astro exists; rejection never installs or builds
+ok 15 - Incomplete generated lock prompts even when Astro exists; rejection never installs or builds
+  ---
+  duration_ms: 2.864202
+  type: 'test'
+  ...
+# Subtest: v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+ok 16 - v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+  ---
+  duration_ms: 46.321538
+  type: 'test'
+  ...
+# Subtest: v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+ok 17 - v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+  ---
+  duration_ms: 107.840483
+  type: 'test'
+  ...
+# Subtest: v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+ok 18 - v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+  ---
+  duration_ms: 22.186483
+  type: 'test'
+  ...
+# Subtest: v1.0.22 existing remote transaction lock blocks without changing any files
+ok 19 - v1.0.22 existing remote transaction lock blocks without changing any files
+  ---
+  duration_ms: 4.843534
+  type: 'test'
+  ...
+# Subtest: v1.0.22 cancellation during staging leaves old website intact and releases lock
+ok 20 - v1.0.22 cancellation during staging leaves old website intact and releases lock
+  ---
+  duration_ms: 13.427764
+  type: 'test'
+  ...
+# Subtest: v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+ok 21 - v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+  ---
+  duration_ms: 128.114984
+  type: 'test'
+  ...
+# Subtest: v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+ok 22 - v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+  ---
+  duration_ms: 35.930933
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rollback never removes a concurrent external change
+ok 23 - v1.0.22 rollback never removes a concurrent external change
+  ---
+  duration_ms: 62.699092
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+ok 24 - v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+  ---
+  duration_ms: 5.326329
+  type: 'test'
+  ...
+# Subtest: v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+ok 25 - v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+  ---
+  duration_ms: 29.00341
+  type: 'test'
+  ...
+# Subtest: v1.0.22 lockfile validation rejects external package artifacts
+ok 26 - v1.0.22 lockfile validation rejects external package artifacts
+  ---
+  duration_ms: 12.223767
+  type: 'test'
+  ...
+# Subtest: v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+ok 27 - v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+  ---
+  duration_ms: 6.350467
+  type: 'test'
+  ...
+# Subtest: v1.0.22 build artifact staging refuses symlinked output files
+ok 28 - v1.0.22 build artifact staging refuses symlinked output files
+  ---
+  duration_ms: 2.883962
+  type: 'test'
+  ...
+# Subtest: Legacy schema 1 recovery after first directory rename remains supported
+ok 29 - Legacy schema 1 recovery after first directory rename remains supported
+  ---
+  duration_ms: 57.571092
+  type: 'test'
+  ...
+# Subtest: Legacy directory rename never replaces an existing destination
+ok 30 - Legacy directory rename never replaces an existing destination
+  ---
+  duration_ms: 12.061576
+  type: 'test'
+  ...
+# Subtest: Drain failure and changed source after pause do not reach any file change
+ok 31 - Drain failure and changed source after pause do not reach any file change
+  ---
+  duration_ms: 31.040678
+  type: 'test'
+  ...
+# Subtest: Changed source during preview suspension invalidates candidate before journal
+ok 32 - Changed source during preview suspension invalidates candidate before journal
+  ---
+  duration_ms: 29.199992
+  type: 'test'
+  ...
+# Subtest: Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+ok 33 - Preview suspend waits for real open file handle even after socket is disconnected, then resumes same origin
+  ---
+  duration_ms: 60.876227
+  type: 'test'
+  ...
+# Subtest: Preview drain timeout fails closed, and can be resumed/retried
+ok 34 - Preview drain timeout fails closed, and can be resumed/retried
+  ---
+  duration_ms: 50.188831
+  type: 'test'
+  ...
+# Subtest: Actual preview with active video stream is suspended, then serves old origin again
+ok 35 - Actual preview with active video stream is suspended, then serves old origin again
+  ---
+  duration_ms: 109.085337
+  type: 'test'
+  ...
+# Subtest: Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+ok 36 - Main activation wrapper resumes old preview on clean failure but blocks stale sessions on unresolved/committed failures
+  ---
+  duration_ms: 4.605412
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved
+ok 37 - Actual MAL-12 .60/.61 files: isolated commit and rollback use same activation boundary; full project identity, content and tasks preserved # SKIP
+  ---
+  duration_ms: 0.338001
+  type: 'test'
+  ...
+# Subtest: Candidate edited during preview drain is rejected, not treated as validated
+ok 38 - Candidate edited during preview drain is rejected, not treated as validated
+  ---
+  duration_ms: 30.884246
+  type: 'test'
+  ...
+# Subtest: Native Windows: child holds project working directory throughout successful in-place activation
+ok 39 - Native Windows: child holds project working directory throughout successful in-place activation # SKIP
+  ---
+  duration_ms: 0.154489
+  type: 'test'
+  ...
+# Subtest: In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+ok 40 - In-place update never moves root, even with a live child whose cwd is the project; unchanged files keep inode and mtime
+  ---
+  duration_ms: 299.453742
+  type: 'test'
+  ...
+# Subtest: Transient single-file EPERM and EBUSY retry without renaming project root
+ok 41 - Transient single-file EPERM and EBUSY retry without renaming project root
+  ---
+  duration_ms: 103.093708
+  type: 'test'
+  ...
+# Subtest: Persistent EPERM on second file rolls back already changed first file and created/deleted files
+ok 42 - Persistent EPERM on second file rolls back already changed first file and created/deleted files
+  ---
+  duration_ms: 114.717929
+  type: 'test'
+  ...
+# Subtest: Locked obsolete file during removal restores any earlier changes
+ok 43 - Locked obsolete file during removal restores any earlier changes
+  ---
+  duration_ms: 100.655711
+  type: 'test'
+  ...
+# Subtest: Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+ok 44 - Rollback also blocked: verified original, candidate and journal survive, next startup restores project
+  ---
+  duration_ms: 124.04191
+  type: 'test'
+  ...
+# Subtest: Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+ok 45 - Actual abrupt process exit after installing a single file; restart rolls back from durable journal
+  ---
+  duration_ms: 213.695693
+  type: 'test'
+  ...
+# Subtest: Recovery refuses tampered original and retains journal
+ok 46 - Recovery refuses tampered original and retains journal
+  ---
+  duration_ms: 110.580653
+  type: 'test'
+  ...
+# Subtest: Recovery refuses unrecognized external edit rather than overwriting it
+ok 47 - Recovery refuses unrecognized external edit rather than overwriting it
+  ---
+  duration_ms: 103.0645
+  type: 'test'
+  ...
+# Subtest: Recovery refuses an injected symlink rather than following it
+ok 48 - Recovery refuses an injected symlink rather than following it
+  ---
+  duration_ms: 95.799408
+  type: 'test'
+  ...
+# Subtest: Prepared candidate changed during preview drain never alters the root
+ok 49 - Prepared candidate changed during preview drain never alters the root
+  ---
+  duration_ms: 40.586849
+  type: 'test'
+  ...
+# Subtest: Project identity cannot change; existing project and history untouched
+ok 50 - Project identity cannot change; existing project and history untouched
+  ---
+  duration_ms: 90.699157
+  type: 'test'
+  ...
+# Subtest: Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+ok 51 - Generated dependencies are retained but not accepted for next build until reinstalled and stamped; later package changes invalidate stamp
+  ---
+  duration_ms: 89.638869
+  type: 'test'
+  ...
+# Subtest: Successful commit marker with uncleared journal is recognized after restart without rolling back
+ok 52 - Successful commit marker with uncleared journal is recognized after restart without rolling back
+  ---
+  duration_ms: 109.108187
+  type: 'test'
+  ...
+# Subtest: An externally changed backup or Publish tree is not silently overwritten during activation recovery
+ok 53 - An externally changed backup or Publish tree is not silently overwritten during activation recovery
+  ---
+  duration_ms: 96.123692
+  type: 'test'
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 2193.54064

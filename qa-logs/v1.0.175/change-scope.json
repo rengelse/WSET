@@ -1,0 +1,53 @@
+{
+  "baseline": "1.0.174",
+  "target": "1.0.175",
+  "baselineFileCount": 1355,
+  "unchangedBaselineFiles": 1348,
+  "modifiedBaselineFiles": {
+    "designer/core/security-publication.mjs": {
+      "before": "8b84b0e08c6cbde5b98a5f2663579f7e87d5659dbb83f754f8b5996f7b9ba3b5",
+      "after": "7cf926c97a50ed54dfe88579e12767e1a95f6abcdeea74c46484b3e75371a997"
+    },
+    "designer/core/security-server-provision.mjs": {
+      "before": "c008e4db3c98623c175e8a5b7669f83febec17cb0dcb5fd14854e853e46bdcc7",
+      "after": "109ae8327892da34d938b010916595d21442d1c6b5b388d3b887f0e8eee4051e"
+    },
+    "designer/core/server-manager.mjs": {
+      "before": "f0e48e398b9a33820b5e5add8d9ed15705868715c1e6154be1fe46a9343040e2",
+      "after": "6c88f1086eaa76d81c007c4eafbcad5cdadb1a0214b05a9d798c58c1d5b7e161"
+    },
+    "designer/main.cjs": {
+      "before": "5ed8b573eb42d1865006381b8ea4a3b2ae85de6dda52b1dca00cfa9b23c585d5",
+      "after": "2991ba1a4568360eb79a5a0b14973acc528cf540083dccf0d06a86502a6e97fa"
+    },
+    "designer/ui/app.js": {
+      "before": "1af32a5e9032999b2a28de7c70dbd3bd2e47f8f93950ce91eb5cf89a5b467a4f",
+      "after": "bf49e01b5085625566645a78358385fb69fbc92ceb5ae049cb4b2e8ff0447644"
+    },
+    "designer/ui/index.html": {
+      "before": "0e49a1511841b97b822739553e34d383634e1336c4dee3654bf8259959a1b8fa",
+      "after": "71962f92fb6ece8a190375817153a2ba97b973e23a7034abb37fbb7621526525"
+    },
+    "package.json": {
+      "before": "fb7c4096c7e90c158a926b04b025d787f2ba203eb15fe38711274943d8804861",
+      "after": "bd8b58d1bcc5bf1bd03f6c27c01b10c4c2e3ec6114ac3377ed11ebfb36b6da54"
+    }
+  },
+  "removedBaselineFiles": [],
+  "newFiles": [
+    "PATCH-INSTRUKSJON-v1.0.175.txt",
+    "RELEASE-v1.0.175.md",
+    "WEBSITE-SECURITY-POLICY-CONTRACT-v2.md",
+    "qa-logs/v1.0.175/baseline-full.tap",
+    "qa-logs/v1.0.175/baseline-regression.tap",
+    "qa-logs/v1.0.175/baseline-security.tap",
+    "qa-logs/v1.0.175/change-scope.json",
+    "qa-logs/v1.0.175/final-full.tap",
+    "qa-logs/v1.0.175/full-before-apache.tap",
+    "qa-logs/v1.0.175/legacy-security.tap",
+    "qa-logs/v1.0.175/new-security.tap",
+    "qa-logs/v1.0.175/regression.tap",
+    "qa-logs/v1.0.175/verification-summary.json",
+    "tests/security-policy-publication-v1.0.175.test.mjs"
+  ]
+}

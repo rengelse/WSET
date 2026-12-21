@@ -1,0 +1,10 @@
+Historical failures (v295 audit; not a new v296 full run):
+not ok 34 - tests/assistant-industry-v1.test.mjs
+not ok 227 - main preflight precedes job scheduling and UI loading; overview still counts published register
+not ok 232 - v250 price retry scheduler is independent from queue handler, uses verified target and rechecks snapshots
+not ok 56 - tests/currency-core-decoupling-v1.0.111.test.mjs
+not ok 60 - tests/dynamic-catalog-preview-v1.test.mjs
+not ok 88 - tests/global-content-rc43.test.mjs
+not ok 516 - WSET production flow uses server reconciliation; legacy price helper remains independent
+Expanded audit run also recorded template-switching-rc52.test.mjs failing to import legacyRenderer.
+These remain open for contract-based remediation.

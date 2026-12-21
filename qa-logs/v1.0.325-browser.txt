@@ -1,0 +1,4 @@
+PASS: empty server register → native package/supplier creation, rooms, products and images, pricing, languages, tabs and preview; save, distribution, edit published with old public version preserved, remount/unsaved guard (Chromium + simulated IPC).
+PASS: legacy register actions retained with approved server tabs; existing FTP selection; database pull/save/publish via existing dialog; demo excluded from DB publication (simulated IPC).
+PASS: actual published/private title separation, pending jobs, DEMO exclusion, bulk distribution and explicit withdrawal, revision payload (Chromium + simulated IPC).
+PASS: new rental from empty DB, validation, languages, local image selection and cover change, visual preview, explicit save and distribution, edit published, unsaved guard (Chromium, simulated IPC).

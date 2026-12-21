@@ -1,0 +1,47 @@
+WSET v1.0.367 – Template Content Integration
+Baseline: WSET 1.0.366. Behold gjeldende MAL-12 1.0.109.
+Ingen endringer i MAL, Property Service, Translation Engine eller global CSS.
+
+HVORDAN
+1. Installer WSET 1.0.367 (vanlig npm run dist-prosess).
+2. Kontroller at MAL-12 1.0.109 er aktiv og finnes i det lisensierte malbiblioteket.
+3. Rediger nettsted > Hjem > Legg til seksjon > Legg til seksjon fra mal.
+   Velg «Vi tar vare på boligen din», godkjenn Legg til. Kortet plasseres sist
+   og kan flyttes via vanlige piler/dra-og-slipp. Lagre.
+4. Rediger nettsted > Tjenester > Oversikt (tjenestelisten), eller Hjem >
+   Tjenester. Velg «Legg til tjeneste fra mal» og Håndverk og vedlikehold.
+   Én tjenesteoppføring gir tjenestekort på Tjenester og flis på forsiden
+   dersom den eksisterende tjenesteseksjonen er aktivert.
+5. Kontroller synlighet og plassering, oversettelser og forhåndsvisning.
+   Lagre og distribuer på vanlig måte. Ingen automatisk publisering.
+
+IMPLEMENTASJON
+- Generisk import av manglende ordinære redigerbare seksjoner på samme side,
+  og tjenesteoppføringer fra aktiv mal. Ingen MAL-spesifikke ID-er i WSET.
+- Leser verifisert, eksakt, lisensiert aktiv mal-ZIP (ID, versjon, kontrakt og
+  SHA-256). Innhold hentes fra malens website.json, ikke prosjektets egen kopi.
+- Viser ikke ID-er eller titler som allerede finnes; kontroll gjentas ved innsetting.
+- Kopierer kun valgte oppføringer med godkjente datafelt og genuine oversettelser.
+  Mangler et strengt påkrevd språk, legges innholdet til som utkast.
+- Tjenestens kategori legges kun til hvis den mangler og er i malens data.
+  En eksisterende kategori, også skjult, endres ikke.
+- Bilde fra verifisert ZIP gjenbrukes ved identiske bytes. Ved konflikt med
+  brukerbilde velges en kontrollsumidentifisert ny fil; ingen overskriving.
+- Manipulasjon skjer gjennom eksisterende prosjektbundet, autorisert
+  cbpm:change, PIN/rollevern, kommandohistorikk, lagring og forhåndsvisning.
+  Angre/Gjør om gjelder prosjektinnhold; importerte bilder forblir tilgjengelige.
+- Standard tomme seksjoner, seksjonsskille og ordinær oppretting av tjenester
+  fungerer som før. Malseksjoner av type template og andre registre er ikke
+  nye importtyper i denne versjonen.
+- Nye etiketter i eksisterende NO/EN/ES-register. Ny knapp i eksisterende
+  seksjonsvelger og tjenesteliste; ingen ny navigasjon eller CSS.
+
+TEST
+72 bestått, 0 feil, 2 hoppet over (QuickJS ikke installert i testmiljøet).
+10 nye tester (6 integrasjon/vern og 4 UI-handlingstester).
+Faktisk MAL 1.0.106-kundeinnhold med aktiv 1.0.109-mal: innsetting av begge
+manglende oppføringer, lagring, gjenåpning og alle 3 visninger NO/EN/ES kontrollert.
+Renderer brukt i test: faktisk kildegraf med test-only VM-eksekutor.
+UI-testene kjører de faktiske handlerne med simulert DOM, ikke Electron-vindu.
+Windows NSIS / faktisk Electron / brukers aktive prosjekt / live publisering
+ikke kjørt i dette miljøet. Ingen påstand om at disse er verifisert.

@@ -1,0 +1,162 @@
+TAP version 13
+# Subtest: 1.2.0 actual module and trusted patch; no AI scope or hook when off; unapproved bytes rejected
+ok 1 - 1.2.0 actual module and trusted patch; no AI scope or hook when off; unapproved bytes rejected # SKIP
+  ---
+  duration_ms: 0.808095
+  type: 'test'
+  ...
+# Subtest: Server consent guard, normalized event, scope and no duplicate carried preferences
+ok 2 - Server consent guard, normalized event, scope and no duplicate carried preferences # SKIP
+  ---
+  duration_ms: 0.115844
+  type: 'test'
+  ...
+# (node:3850) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Independent AI report cache; missing usage is null, invalid response preserves previous data
+ok 3 - Independent AI report cache; missing usage is null, invalid response preserves previous data
+  ---
+  duration_ms: 58.44516
+  type: 'test'
+  ...
+# Subtest: Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.2.0; ON/OFF and restore
+ok 4 - Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.2.0; ON/OFF and restore # SKIP
+  ---
+  duration_ms: 0.201874
+  type: 'test'
+  ...
+# Subtest: Strict HTTPS origin and private config contain only hashed token
+ok 5 - Strict HTTPS origin and private config contain only hashed token
+  ---
+  duration_ms: 3.837921
+  type: 'test'
+  ...
+# (node:3851) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+ok 6 - SQLite cache isolates site and period; complete snapshot replaces, failed sync retains cache
+  ---
+  duration_ms: 54.380403
+  type: 'test'
+  ...
+# Subtest: Actual approved module, tamper rejection, no desktop/runtime files in deployment
+ok 7 - Actual approved module, tamper rejection, no desktop/runtime files in deployment # SKIP
+  ---
+  duration_ms: 0.244888
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 8 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.158048
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary
+ok 9 - Actual PROFESSIONAL offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.131207
+  type: 'test'
+  ...
+# Subtest: Actual 1.3.0 import, approved payload, contact/favourite patches and OFF
+ok 10 - Actual 1.3.0 import, approved payload, contact/favourite patches and OFF # SKIP
+  ---
+  duration_ms: 0.648155
+  type: 'test'
+  ...
+# Subtest: Actual PHP consent proof, site binding, withdrawal and favourite token validation
+ok 11 - Actual PHP consent proof, site binding, withdrawal and favourite token validation # SKIP
+  ---
+  duration_ms: 0.117247
+  type: 'test'
+  ...
+# (node:3852) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Conversion cache, independent traffic, CSV and invalid report retention
+ok 12 - Conversion cache, independent traffic, CSV and invalid report retention
+  ---
+  duration_ms: 45.235674
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary
+ok 13 - Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary # SKIP
+  ---
+  duration_ms: 0.149986
+  type: 'test'
+  ...
+# Subtest: Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore
+ok 14 - Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore # SKIP
+  ---
+  duration_ms: 0.068353
+  type: 'test'
+  ...
+# Subtest: Cookie settings script retains four independent scope keys, translations and approval gates
+ok 15 - Cookie settings script retains four independent scope keys, translations and approval gates
+  ---
+  duration_ms: 3.526422
+  type: 'test'
+  ...
+# Subtest: Approved 1.1.0 module: static page and dynamic shell settings, without expanding collection scope
+ok 16 - Approved 1.1.0 module: static page and dynamic shell settings, without expanding collection scope
+  ---
+  duration_ms: 36.018796
+  type: 'test'
+  ...
+# Subtest: Markup: autoplay, muted, inline and loop, no controls, safe source only
+ok 17 - Markup: autoplay, muted, inline and loop, no controls, safe source only
+  ---
+  duration_ms: 1.521298
+  type: 'test'
+  ...
+# Subtest: Published autoplay, tab resume, footer motion and reduced motion; duplicate script inert
+ok 18 - Published autoplay, tab resume, footer motion and reduced motion; duplicate script inert
+  ---
+  duration_ms: 8.099838
+  type: 'test'
+  ...
+# Subtest: Editor never loads before preview; direct mode switch and fast transition; gallery starts
+ok 19 - Editor never loads before preview; direct mode switch and fast transition; gallery starts
+  ---
+  duration_ms: 4.504482
+  type: 'test'
+  ...
+# Subtest: Policy gates and denied playback retain fallback
+ok 20 - Policy gates and denied playback retain fallback
+  ---
+  duration_ms: 3.473072
+  type: 'test'
+  ...
+# Subtest: Actual 1.1.0 import, exact version hashes, distinct legacy support, mixed archive rejected
+ok 21 - Actual 1.1.0 import, exact version hashes, distinct legacy support, mixed archive rejected # SKIP
+  ---
+  duration_ms: 0.681935
+  type: 'test'
+  ...
+# Subtest: Actual renderer instrumentation, explicit search form, PHP syntax and module boundary
+ok 22 - Actual renderer instrumentation, explicit search form, PHP syntax and module boundary
+  ---
+  duration_ms: 168.852417
+  type: 'test'
+  ...
+# (node:3900) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Separate scope cache retains traffic and estate history, rejects wrong scope and impossible counts
+ok 23 - Separate scope cache retains traffic and estate history, rejects wrong scope and impossible counts
+  ---
+  duration_ms: 38.161037
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+ok 24 - Actual NORDIC offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 12526.805037
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 11
+# todo 0
+# duration_ms 13033.515213

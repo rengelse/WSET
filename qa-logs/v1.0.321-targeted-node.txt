@@ -1,0 +1,374 @@
+TAP version 13
+# Subtest: both fixed services are available, with distinct development databases and URLs
+ok 1 - both fixed services are available, with distinct development databases and URLs
+  ---
+  duration_ms: 2.227642
+  type: 'test'
+  ...
+# Subtest: both trusted adapters install via private stdin and return sanitized status
+ok 2 - both trusted adapters install via private stdin and return sanitized status
+  ---
+  duration_ms: 1.982034
+  type: 'test'
+  ...
+# Subtest: reject wrong account, DB, host, project ID and SSH fingerprint before transport
+ok 3 - reject wrong account, DB, host, project ID and SSH fingerprint before transport
+  ---
+  duration_ms: 0.844596
+  type: 'test'
+  ...
+# Subtest: read-only empty status and server errors fail closed, including unknown transport outcomes
+ok 4 - read-only empty status and server errors fail closed, including unknown transport outcomes
+  ---
+  duration_ms: 2.841132
+  type: 'test'
+  ...
+# Subtest: install cannot claim success with missing files or another service response
+ok 5 - install cannot claim success with missing files or another service response
+  ---
+  duration_ms: 0.583805
+  type: 'test'
+  ...
+# Subtest: HTTPS verifies the exact service and project binding with no redirects
+ok 6 - HTTPS verifies the exact service and project binding with no redirects
+  ---
+  duration_ms: 32.948978
+  type: 'test'
+  ...
+# Subtest: bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+ok 7 - bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+  ---
+  duration_ms: 84.811105
+  type: 'test'
+  ...
+# Subtest: PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+ok 8 - PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+  ---
+  duration_ms: 68.616232
+  type: 'test'
+  ...
+# Subtest: schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+ok 9 - schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+  ---
+  duration_ms: 2.661032
+  type: 'test'
+  ...
+# Subtest: archive manifest includes an image and can be read without extraction
+ok 10 - archive manifest includes an image and can be read without extraction
+  ---
+  duration_ms: 6.45886
+  type: 'test'
+  ...
+# Subtest: archive rejects undeclared images and unexpected files
+ok 11 - archive rejects undeclared images and unexpected files
+  ---
+  duration_ms: 3.316015
+  type: 'test'
+  ...
+# Subtest: archive rejects invalid source ID and unsafe paths
+ok 12 - archive rejects invalid source ID and unsafe paths
+  ---
+  duration_ms: 1.337797
+  type: 'test'
+  ...
+# Subtest: v1.0.67: empty catalog is optional for all pre-existing WSET projects
+ok 13 - v1.0.67: empty catalog is optional for all pre-existing WSET projects
+  ---
+  duration_ms: 1.607842
+  type: 'test'
+  ...
+# Subtest: v1.0.67: supplier and complete multi-language package use WSET editor command pipeline
+ok 14 - v1.0.67: supplier and complete multi-language package use WSET editor command pipeline
+  ---
+  duration_ms: 4.007983
+  type: 'test'
+  ...
+# Subtest: v1.0.67: explicit publication, private supplier contact not included in public projection
+ok 15 - v1.0.67: explicit publication, private supplier contact not included in public projection
+  ---
+  duration_ms: 1.176565
+  type: 'test'
+  ...
+# Subtest: v1.0.67: publishing requires cover image; suppliers cannot be removed when referenced
+ok 16 - v1.0.67: publishing requires cover image; suppliers cannot be removed when referenced
+  ---
+  duration_ms: 1.059219
+  type: 'test'
+  ...
+# Subtest: v1.0.67: no external media URL, unsafe slug, invalid prices, duplicate names or duplicate slugs
+ok 17 - v1.0.67: no external media URL, unsafe slug, invalid prices, duplicate names or duplicate slugs
+  ---
+  duration_ms: 2.154272
+  type: 'test'
+  ...
+# Subtest: v1.0.67: duplicate is an unpublished, separately addressable package and can be deleted
+ok 18 - v1.0.67: duplicate is an unpublished, separately addressable package and can be deleted
+  ---
+  duration_ms: 0.467752
+  type: 'test'
+  ...
+# Subtest: v1.0.67: supplier-neutral import adds drafts and does not overwrite existing packages
+ok 19 - v1.0.67: supplier-neutral import adds drafts and does not overwrite existing packages
+  ---
+  duration_ms: 0.480771
+  type: 'test'
+  ...
+# Subtest: v1.0.67: existing site validator accepts furniture data; malformed catalog cannot save
+ok 20 - v1.0.67: existing site validator accepts furniture data; malformed catalog cannot save
+  ---
+  duration_ms: 1.406309
+  type: 'test'
+  ...
+# Subtest: v1.0.67: UI and packaged assets include furniture workspace while frontend is explicitly pending
+ok 21 - v1.0.67: UI and packaged assets include furniture workspace while frontend is explicitly pending
+  ---
+  duration_ms: 12.617929
+  type: 'test'
+  ...
+# Subtest: v1.0.67: malformed supplier, package, price or gallery are rejected without throwing
+ok 22 - v1.0.67: malformed supplier, package, price or gallery are rejected without throwing
+  ---
+  duration_ms: 2.627481
+  type: 'test'
+  ...
+# Subtest: private catalogue retains original IDs, private data and revision only in local project
+ok 23 - private catalogue retains original IDs, private data and revision only in local project
+  ---
+  duration_ms: 5.023657
+  type: 'test'
+  ...
+# Subtest: only non-demo published packages with active suppliers and cover are eligible
+ok 24 - only non-demo published packages with active suppliers and cover are eligible
+  ---
+  duration_ms: 0.448002
+  type: 'test'
+  ...
+# Subtest: reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+ok 25 - reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+  ---
+  duration_ms: 1.411908
+  type: 'test'
+  ...
+# Subtest: HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+ok 26 - HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+  ---
+  duration_ms: 28.900809
+  type: 'test'
+  ...
+# Subtest: media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+ok 27 - media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+  ---
+  duration_ms: 57.737431
+  type: 'test'
+  ...
+# Subtest: private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+ok 28 - private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+  ---
+  duration_ms: 18.1906
+  type: 'test'
+  ...
+# Subtest: PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+ok 29 - PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+  ---
+  duration_ms: 45.530934
+  type: 'test'
+  ...
+# Subtest: actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO
+ok 30 - actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO
+  ---
+  duration_ms: 435.57399
+  type: 'test'
+  ...
+# Subtest: v1.0.69: explicit demo seed creates four published, labeled, localized packages
+not ok 31 - v1.0.69: explicit demo seed creates four published, labeled, localized packages
+  ---
+  duration_ms: 0.816214
+  type: 'test'
+  location: '/tmp/w321/tests/furniture-demo-v1.test.mjs:8:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w321/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: v1.0.69: demo seeding is opt-in, non-duplicating and removable
+ok 32 - v1.0.69: demo seeding is opt-in, non-duplicating and removable
+  ---
+  duration_ms: 6.529175
+  type: 'test'
+  ...
+# Subtest: v1.0.69: real suppliers and packages remain unchanged when demos removed
+ok 33 - v1.0.69: real suppliers and packages remain unchanged when demos removed
+  ---
+  duration_ms: 1.661693
+  type: 'test'
+  ...
+# Subtest: v1.0.69: editor can turn demo into ordinary package with explicit isDemo=false
+not ok 34 - v1.0.69: editor can turn demo into ordinary package with explicit isDemo=false
+  ---
+  duration_ms: 0.146289
+  type: 'test'
+  location: '/tmp/w321/tests/furniture-demo-v1.test.mjs:38:1'
+  failureType: 'testCodeFailure'
+  error: 'Native testfixture mangler: sett WSET_TEST_NATIVE_TEMPLATE_ROOT til utpakket native MAL (gjeldende MAL-12 v1.0.96 for aktiv verifisering).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/w321/tests/helpers/native-test-renderer.mjs:10:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: v1.0.71 product table stores optional images/descriptions/prices without disturbing legacy package format
+ok 35 - v1.0.71 product table stores optional images/descriptions/prices without disturbing legacy package format
+  ---
+  duration_ms: 6.220683
+  type: 'test'
+  ...
+# Subtest: v1.0.71 import with omitted item IDs preserves old room and product identity
+ok 36 - v1.0.71 import with omitted item IDs preserves old room and product identity
+  ---
+  duration_ms: 1.018508
+  type: 'test'
+  ...
+# Subtest: v1.0.71 invalid product photo and unit price rejected
+ok 37 - v1.0.71 invalid product photo and unit price rejected
+  ---
+  duration_ms: 2.530246
+  type: 'test'
+  ...
+# Subtest: v1.0.71 furniture editor renders room navigation and editable table, retaining data after switching rooms
+ok 38 - v1.0.71 furniture editor renders room navigation and editable table, retaining data after switching rooms
+  ---
+  duration_ms: 56.220956
+  type: 'test'
+  ...
+# Subtest: v1.0.70 stable external IDs, no duplicate import and unchanged stays unchanged
+ok 39 - v1.0.70 stable external IDs, no duplicate import and unchanged stays unchanged
+  ---
+  duration_ms: 6.026742
+  type: 'test'
+  ...
+# Subtest: v1.0.70 update preserves local publication and identity, and does not delete absent entries
+ok 40 - v1.0.70 update preserves local publication and identity, and does not delete absent entries
+  ---
+  duration_ms: 1.177607
+  type: 'test'
+  ...
+# Subtest: v1.0.70 rejects local edit conflict without changing source
+ok 41 - v1.0.70 rejects local edit conflict without changing source
+  ---
+  duration_ms: 2.530116
+  type: 'test'
+  ...
+# Subtest: v1.0.70 invalid input and colliding slugs fail atomically
+ok 42 - v1.0.70 invalid input and colliding slugs fail atomically
+  ---
+  duration_ms: 1.391527
+  type: 'test'
+  ...
+# Subtest: v1.0.70 numeric supplier IDs and independently changed publication status survive refresh
+ok 43 - v1.0.70 numeric supplier IDs and independently changed publication status survive refresh
+  ---
+  duration_ms: 0.797546
+  type: 'test'
+  ...
+# Subtest: furniture language UI metadata persists under narrowly scoped preference keys
+ok 44 - furniture language UI metadata persists under narrowly scoped preference keys
+  ---
+  duration_ms: 2.996426
+  type: 'test'
+  ...
+# Subtest: v1.0.72 furniture register matches property workspace anatomy, with tabbed detail and no metric wall
+ok 45 - v1.0.72 furniture register matches property workspace anatomy, with tabbed detail and no metric wall
+  ---
+  duration_ms: 19.799825
+  type: 'test'
+  ...
+# Subtest: v1.0.72 option and FAQ editors use structured rows and retain imported record identity
+ok 46 - v1.0.72 option and FAQ editors use structured rows and retain imported record identity
+  ---
+  duration_ms: 23.412531
+  type: 'test'
+  ...
+# Subtest: v1.0.72 CSS changes are scoped and align with property register
+ok 47 - v1.0.72 CSS changes are scoped and align with property register
+  ---
+  duration_ms: 3.839059
+  type: 'test'
+  ...
+# Subtest: Møbelpakker keeps independent transfer; Eiendommer uses approve and publish
+ok 48 - Møbelpakker keeps independent transfer; Eiendommer uses approve and publish
+  ---
+  duration_ms: 2.171487
+  type: 'test'
+  ...
+# Subtest: Existing furniture transfer action opens shared publication workflow, without a new FTP component
+ok 49 - Existing furniture transfer action opens shared publication workflow, without a new FTP component
+  ---
+  duration_ms: 3.168864
+  type: 'test'
+  ...
+# Subtest: Furniture transfer targets private folder only (website export stays separate)
+ok 50 - Furniture transfer targets private folder only (website export stays separate)
+  ---
+  duration_ms: 3.482735
+  type: 'test'
+  ...
+# Subtest: only explicit shareable profile fields, no credentials, identity or local paths
+ok 51 - only explicit shareable profile fields, no credentials, identity or local paths
+  ---
+  duration_ms: 2.503446
+  type: 'test'
+  ...
+# Subtest: validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+ok 52 - validate metadata, project and customer boundaries, reject inconsistent revisions; never expose unknown fields
+  ---
+  duration_ms: 0.624487
+  type: 'test'
+  ...
+# Subtest: scope isolates account, license, service and project
+ok 53 - scope isolates account, license, service and project
+  ---
+  duration_ms: 1.33285
+  type: 'test'
+  ...
+# Subtest: local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+ok 54 - local proposal tracks individual field changes, source profile and remote revisions; no overwriting configured server
+  ---
+  duration_ms: 1.416275
+  type: 'test'
+  ...
+# Subtest: existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+ok 55 - existing OS vault contract: encrypted file, roundtrip, fail closed without encryption
+  ---
+  duration_ms: 21.050041
+  type: 'test'
+  ...
+# Subtest: dedicated managed client sends signed metadata action only, no configuration or supplied customer
+ok 56 - dedicated managed client sends signed metadata action only, no configuration or supplied customer
+  ---
+  duration_ms: 32.34166
+  type: 'test'
+  ...
+# Subtest: new IPC requires project admin and server management
+ok 57 - new IPC requires project admin and server management
+  ---
+  duration_ms: 1.479079
+  type: 'test'
+  ...
+1..57
+# tests 57
+# suites 0
+# pass 55
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 933.380091

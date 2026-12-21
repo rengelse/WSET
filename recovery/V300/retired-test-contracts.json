@@ -1,0 +1,32 @@
+[
+  {
+    "file": "server-publication-rc42.test.mjs",
+    "case": "RC6-B property publication stages image and own XML, preserves supplier and rejects direct replacement",
+    "reason": "Direct XML commit is no longer supported. Replaced by no-write rejection and project ownership tests; historical assertions remain in v1.0.299."
+  },
+  {
+    "file": "server-publication-rc42.test.mjs",
+    "case": "RC6-B corrupt image staging blocks all live XML activation",
+    "reason": "Direct XML commit is no longer supported. Replaced by no-write rejection and project ownership tests; historical assertions remain in v1.0.299."
+  },
+  {
+    "file": "server-publication-rc42.test.mjs",
+    "case": "RC6-B old whole-file withdrawal rejected, use explicit property archive; cancellation preserves files",
+    "reason": "Direct XML commit is no longer supported. Replaced by no-write rejection and project ownership tests; historical assertions remain in v1.0.299."
+  },
+  {
+    "file": "server-publication-rc42.test.mjs",
+    "case": "RC6-B recovered property publication binds original publisher without granting website publication",
+    "reason": "Direct XML commit is no longer supported. Replaced by no-write rejection and project ownership tests; historical assertions remain in v1.0.299."
+  },
+  {
+    "file": "server-publication-rc42.test.mjs",
+    "case": "RC6-B independent verified register publishes first own property without website manifest; unverified upload rejected",
+    "reason": "Direct XML commit is no longer supported. Replaced by no-write rejection and project ownership tests; historical assertions remain in v1.0.299."
+  },
+  {
+    "file": "server-publication-rc42.test.mjs",
+    "case": "v251 own new-build publication uses shared private images, fails closed on old PHP, preserves resale XML",
+    "reason": "Direct XML commit is no longer supported. Replaced by no-write rejection and project ownership tests; historical assertions remain in v1.0.299."
+  }
+]

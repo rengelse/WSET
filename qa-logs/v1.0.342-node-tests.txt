@@ -1,0 +1,220 @@
+TAP version 13
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 1 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 5.592485
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 2 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.551503
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 3 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 11.121783
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 4 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 14.675941
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 5 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 4.096482
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 6 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 9.24152
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 7 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 11.481688
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 8 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.64098
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 9 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 5.130677
+  type: 'test'
+  ...
+# Subtest: furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 10 - furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 20.287299
+  type: 'test'
+  ...
+# Subtest: furniture fails closed on revision conflict and invalid distribution acknowledgement
+ok 11 - furniture fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 1.25691
+  type: 'test'
+  ...
+# Subtest: furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 12 - furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 28.036624
+  type: 'test'
+  ...
+# Subtest: furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 13 - furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 17.299993
+  type: 'test'
+  ...
+# Subtest: rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 14 - rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 2.186275
+  type: 'test'
+  ...
+# Subtest: rentals fails closed on revision conflict and invalid distribution acknowledgement
+ok 15 - rentals fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 1.722564
+  type: 'test'
+  ...
+# Subtest: rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 16 - rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 14.448477
+  type: 'test'
+  ...
+# Subtest: rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 17 - rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 18.417763
+  type: 'test'
+  ...
+# Subtest: one presentation renderer for the operational overview, editing overview, property, content and diagnostics
+ok 18 - one presentation renderer for the operational overview, editing overview, property, content and diagnostics
+  ---
+  duration_ms: 8.564097
+  type: 'test'
+  ...
+# Subtest: overview palette roles are stable and independent of filter selection
+ok 19 - overview palette roles are stable and independent of filter selection
+  ---
+  duration_ms: 1.349821
+  type: 'test'
+  ...
+# Subtest: text and action attributes are escaped; disabled and routing preserved
+ok 20 - text and action attributes are escaped; disabled and routing preserved
+  ---
+  duration_ms: 0.214034
+  type: 'test'
+  ...
+# Subtest: read-only diagnostics preserve progress, omit nonfinite progress, adapt long text
+ok 21 - read-only diagnostics preserve progress, omit nonfinite progress, adapt long text
+  ---
+  duration_ms: 0.195365
+  type: 'test'
+  ...
+# Subtest: dynamic publication status IDs are preserved
+ok 22 - dynamic publication status IDs are preserved
+  ---
+  duration_ms: 0.136146
+  type: 'test'
+  ...
+# Subtest: own agent ID: opt-in only, strict validation, backward-compatible overlay and public detail only
+ok 23 - own agent ID: opt-in only, strict validation, backward-compatible overlay and public detail only
+  ---
+  duration_ms: 40.229977
+  type: 'test'
+  ...
+# Subtest: deployment candidate scope: only verified CBPM SFTP, never CB1, FTP or arbitrary user
+ok 24 - deployment candidate scope: only verified CBPM SFTP, never CB1, FTP or arbitrary user
+  ---
+  duration_ms: 1.406005
+  type: 'test'
+  ...
+# Subtest: recovery payload contains exact pinned runtime only, no config, token, fixtures or verify scripts
+ok 25 - recovery payload contains exact pinned runtime only, no config, token, fixtures or verify scripts
+  ---
+  duration_ms: 22.973779
+  type: 'test'
+  ...
+# Subtest: actual bundled PHP bootstrap: missing service, config, valid-config unauthorized and broken service distinguished
+ok 26 - actual bundled PHP bootstrap: missing service, config, valid-config unauthorized and broken service distinguished
+  ---
+  duration_ms: 108.964053
+  type: 'test'
+  ...
+# Subtest: WSET client supplies actionable 503 diagnostics and preserves error code
+ok 27 - WSET client supplies actionable 503 diagnostics and preserves error code
+  ---
+  duration_ms: 20.071993
+  type: 'test'
+  ...
+# Subtest: v308 DB inspection command runs as PHP CLI, no credential output even on failure
+ok 28 - v308 DB inspection command runs as PHP CLI, no credential output even on failure
+  ---
+  duration_ms: 13.424685
+  type: 'test'
+  ...
+# Subtest: v308 validates database target and refuses unknown DB inspection; never uses server data as credentials
+ok 29 - v308 validates database target and refuses unknown DB inspection; never uses server data as credentials
+  ---
+  duration_ms: 0.847361
+  type: 'test'
+  ...
+# Subtest: v308 actual PHP install probe refuses missing configuration, CLI mode is mandatory
+ok 30 - v308 actual PHP install probe refuses missing configuration, CLI mode is mandatory
+  ---
+  duration_ms: 85.994734
+  type: 'test'
+  ...
+# Subtest: rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 31 - rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 56.273139
+  type: 'test'
+  ...
+# Subtest: rentals older runtime is rejected explicitly, not silently used to save drafts
+ok 32 - rentals older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 19.65966
+  type: 'test'
+  ...
+# Subtest: furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 33 - furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 49.491757
+  type: 'test'
+  ...
+# Subtest: furniture older runtime is rejected explicitly, not silently used to save drafts
+ok 34 - furniture older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 0.816524
+  type: 'test'
+  ...
+# Subtest: own property draft endpoint accepts empty private content; publication validation remains strict
+ok 35 - own property draft endpoint accepts empty private content; publication validation remains strict
+  ---
+  duration_ms: 19.118522
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 495.537256

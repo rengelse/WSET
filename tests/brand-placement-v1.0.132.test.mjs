@@ -1,0 +1,16 @@
+import nodeTest from 'node:test';
+import {nativeTest} from './helpers/native-test-renderer.mjs';
+const test=(name,fn)=>nodeTest(name,nativeTest(fn));
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
+import {migrateProjectForDesigner} from '../designer/core/project-migrations.mjs';
+import {mediaReferences} from '../designer/core/media-references.mjs';
+import {buildMediaCatalog} from '../designer/core/media-catalog.mjs';
+import {renderDynamicSite} from '../designer/core/renderer-runtime.mjs';
+const fields=['logoUrl','lightLogoUrl','footerLogoUrl'];
+const seed=()=>{const s=migrateProjectForDesigner(JSON.parse(readFileSync(new URL('./fixtures/website-seed.json',import.meta.url))));s.brand={...s.brand,logoMode:'logo-only',logoUrl:'/assets/logo-light.svg',lightLogoUrl:'/assets/logo-dark.svg',footerLogoUrl:'/assets/logo-footer.svg'};return s;};
+const change=(s,c)=>applyEditorCommand(s,c).site;
+test('all three placements independent, whole header is a single explicit global operation',()=>{const s=seed();for(const field of fields){const next=change(s,{action:'media:assign',target:{kind:'brand'},field,src:'/assets/logo-new.svg'});for(const f of fields)assert.equal(next.brand[f],f===field?'/assets/logo-new.svg':s.brand[f]);assert.deepEqual(next.sitePages,s.sitePages);const cleared=change(next,{action:'media:clear',target:{kind:'brand'},field});assert.equal(cleared.brand[field],'');for(const f of fields.filter(f=>f!==field))assert.equal(cleared.brand[f],s.brand[f]);}const both=change(s,{action:'media:header-logo',src:'/assets/logo-new.svg'});assert.equal(both.brand.logoUrl,both.brand.lightLogoUrl);assert.equal(both.brand.footerLogoUrl,s.brand.footerLogoUrl);assert.deepEqual(both.sitePages,s.sitePages);assert.deepEqual(migrateProjectForDesigner(JSON.parse(JSON.stringify(both))).brand,both.brand);assert.throws(()=>change(s,{action:'media:header-logo',src:'https://example.org/logo.svg'}));});
+test('quick logo catalog does not confuse placement or omit footer references',()=>{const s=seed();const files=fields.map(f=>({src:s.brand[f]}));const catalog=buildMediaCatalog(s,files,{logoOnly:true});for(const field of fields){assert.equal(mediaReferences(s).find(r=>r.id===`brand:${field}`).src,s.brand[field]);const item=catalog.find(m=>m.src===s.brand[field]);assert.equal(item.kind,'logo');assert.ok(item.placements.some(r=>r.field===field));}});
+test('built-in renderer selects light/dark and footer independently on all visible pages and active languages',()=>{const s=seed();for(const surface of ['light','dark'])for(const p of s.sitePages.filter(p=>p.enabled!==false))for(const l of s.languages.filter(l=>l.enabled)){const {html}=renderDynamicSite({site:s,locale:l.code,page:p.id,headerSurface:surface});for(const [role,field] of [[surface,surface==='light'?'logoUrl':'lightLogoUrl'],['footer','footerLogoUrl']]){const mark=html.match(new RegExp(`<a\\b[^>]*data-brand-placement="${role}"[^>]*>([\\s\\S]*?)<\\/a>`));assert.ok(mark,`${p.id}/${l.code}/${role}`);assert.ok(mark[1].includes(`src="${s.brand[field]}"`));}}});

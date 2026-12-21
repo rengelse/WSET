@@ -1,0 +1,9 @@
+WSET 1.0.386 & Property Service 0.4.20 – Property Queue Collation Compatibility
+21.12.2026
+
+Observed on Alwaysdata from 0.4.19 read-only preflight:
+SQLSTATE HY000, MariaDB 1267, ascii_general_ci (IMPLICIT) vs utf8mb4_uca1400_ai_ci (COERCIBLE) for '='.
+The new missing-property SHA2 value uses the connection collation while ps_review_decisions.basis_hash is ASCII. Correct byte comparisons for SHA2 and JSON hash equality, with ASCII projection of the canonical SHA2 digest across the UNION. Preserve the exact same digest and all queue actions, revisions, authorization, schema and data.
+Direct upgrade from exact 0.4.18 or 0.4.19. No intermediate 0.4.19 installation required. Old runtime hash pins remain; new package is pinned in WSET. 0.4.19 upgrade bundle superseded. WSET updated due to exact service-version allowlists, recovery and package pins; approved 1.0.385 badge controls unchanged.
+Read-only preflight compiles actual queue SQL, exercises real data if available, checks exact review IDs and connection-collation hash semantics, and reports phase and MariaDB error number. Activation only after all checks. Failure before swap leaves old runtime intact; post-swap probe failure rolls back. No schema or private configuration changes. No MAL or license server update.
+Testing: 50 Node test executions passed, 0 failed, 7 skipped; 6 shell scenarios passed with mocked PHP (both baselines, failed preflight, failed final probe, success and idempotence). PHP/MariaDB not installed in this environment; no live SQL execution or Windows Electron build. Actual MariaDB acceptance is enforced by the server preflight. User-reported collation cause isolated to SQL hash comparison; final live confirmation required.

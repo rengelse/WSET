@@ -5,7 +5,7 @@ import {migrateProjectForDesigner} from '../designer/core/project-migrations.mjs
 import {applyEditorCommand} from '../designer/core/editor-operations.mjs';
 import {enabledPropertyModules,propertyModuleSettings,moduleRoute} from '../designer/engines/cbpm-astro-v1/lib/property-modules.mjs';
 import {verifyPropertyPublication} from '../designer/core/website-generator.mjs';
-const seed=JSON.parse(await readFile(new URL('../designer/compat/website-seed.json',import.meta.url),'utf8'));
+const seed=JSON.parse(await readFile(new URL('./fixtures/website-seed.json',import.meta.url),'utf8'));
 const setPage=(s,v)=>applyEditorCommand(s,{action:'page:update',id:'properties',field:'enabled',value:v}).site;
 const setModule=(s,id,v)=>applyEditorCommand(s,{action:'property-module:update',id,field:'enabled',value:v}).site;
 test('legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist',()=>{

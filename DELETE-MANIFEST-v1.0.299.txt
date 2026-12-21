@@ -1,0 +1,6 @@
+# Delete ONLY these paths relative to the WSET v1.0.298 SOURCE root, after backup.
+# Expected original SHA-256 (for verification) follows each path.
+designer/core/property-operation-queue.mjs  24a602f186291fa2489105aab6de3795fc0888deb665ecccbe526f500e0ababb
+designer/core/property-remote.mjs  b2470e7c16e2f48a8f626d1774796526779a1472677ddc15066899ca6189cdb5
+designer/core/property-server-auth.mjs  8f003c867b05e50455c93c6d8ddcc9f9e29ffc9c8ee235b63956a6e56fb73ac1
+tests/property-server-auth-v255.test.mjs  f524b40c04ff78d6b9a1bc21b2b2aa11021a000e5ad72884159c6092b12faf67

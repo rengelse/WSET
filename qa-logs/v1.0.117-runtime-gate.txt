@@ -1,0 +1,5 @@
+
+> wset-editor@1.0.117 verify:renderer
+> node scripts/verify-universal-renderer.mjs
+
+BLOCKED: QuickJS WebAssembly runtime is not installed/initialized.

@@ -1,0 +1,2 @@
+PASS: empty Overview startup, recent history False
+PASS: actual renderer with MAL-12 data and mocked IPC: 34 unique pages, collapsed groups, search, independent switches, section defaults, four profile URLs.

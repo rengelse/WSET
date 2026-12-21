@@ -31,6 +31,12 @@ export function preparePublicTextPage(site,pageId,locale,publicHtml){
  const mainTag=publicHtml.match(/<main\b(?=[^>]*\bid\s*=\s*(['"])main\1)[^>]*>/i)?.[0];
  const normalized=mainTag?publicHtml.replace(mainTag,'<main id="main">'):publicHtml;
  const parts=splitMainSections(normalized).sections;
+ if(pageId==='furniture'){
+  // Furniture is a data-driven catalogue, not a regular editor section graph.
+  // Keep root/language validation in verifyPublicationRoutes; no stale section
+  // or element mapping may be applied against the furniture module markup.
+  return {html:publicHtml,map:new Map(),ids:[]};
+ }
  if(parts.length!==l.fragments.length||parts.some((f,i)=>rootSignature(f)!==rootSignature(l.fragments[i])))throw Error(`Design: eksportmotorens seksjoner avviker på ${pageId}/${locale}.`);
  const actual=prepareTextPage(l.draft,pageId,locale,normalized,{sectionIds:l.prepared.ids});
  for(const [key,b] of l.prepared.map){const a=actual.map.get(key);if(!a||a.path!==b.path)throw Error(`Design: tekstelementet avviker i eksport på ${pageId}/${locale}.`);if(a.button!==b.button)throw Error(`Design: knappen avviker i eksport på ${pageId}/${locale}.`);}
@@ -69,6 +75,7 @@ export function pageDesignCss(site,pageId,locale,{publicHtml,prefix=''}={}){
  if(!hasDesign(site))return '';const d=site.wsetDesign;const base=`${prefix}main#main`;let css='';
  for(const role of Object.keys(roles))css+=cssRule(roleSelector(base,role),own(d.global,role));
  const sectionStyles=own(d.sections,pageId);if(!plain(sectionStyles)||!Object.keys(sectionStyles).length)return css;
+ if(pageId==='furniture')return css;
  const l=layout(site,pageId,locale);if(!l)return css;
  const actual=publicHtml===undefined?l.prepared:preparePublicTextPage(site,pageId,locale,publicHtml);
  l.fragments.forEach((fragment,i)=>{

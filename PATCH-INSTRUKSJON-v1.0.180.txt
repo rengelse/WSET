@@ -1,0 +1,2 @@
+WSET v1.0.180 – Contact Form Settings Layout
+Komplett kildekode basert på v1.0.179. Pakk ut i separat mappe og bygg med npm run dist (installer prosjektavhengigheter ved behov). Ingen endring av prosjekter, moduler eller nettsidemaler. Kun kontaktskjemaets visning og versjonsmetadata er endret.

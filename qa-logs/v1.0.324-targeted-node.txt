@@ -1,0 +1,262 @@
+TAP version 13
+# Subtest: both fixed services are available, with distinct development databases and URLs
+ok 1 - both fixed services are available, with distinct development databases and URLs
+  ---
+  duration_ms: 2.337329
+  type: 'test'
+  ...
+# Subtest: both trusted adapters install via private stdin and return sanitized status
+ok 2 - both trusted adapters install via private stdin and return sanitized status
+  ---
+  duration_ms: 1.342095
+  type: 'test'
+  ...
+# Subtest: reject wrong account, DB, host, project ID and SSH fingerprint before transport
+ok 3 - reject wrong account, DB, host, project ID and SSH fingerprint before transport
+  ---
+  duration_ms: 0.556255
+  type: 'test'
+  ...
+# Subtest: read-only empty status and server errors fail closed, including unknown transport outcomes
+ok 4 - read-only empty status and server errors fail closed, including unknown transport outcomes
+  ---
+  duration_ms: 1.405119
+  type: 'test'
+  ...
+# Subtest: install cannot claim success with missing files or another service response
+ok 5 - install cannot claim success with missing files or another service response
+  ---
+  duration_ms: 0.478188
+  type: 'test'
+  ...
+# Subtest: HTTPS verifies the exact service and project binding with no redirects
+ok 6 - HTTPS verifies the exact service and project binding with no redirects
+  ---
+  duration_ms: 26.887437
+  type: 'test'
+  ...
+# Subtest: bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+ok 7 - bundled PHP lints and actual fixed SSH command rejects wrong account without touching files
+  ---
+  duration_ms: 86.518795
+  type: 'test'
+  ...
+# Subtest: PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+ok 8 - PHP API rejects mutation, unknown routes and unavailable config; no private payload is selected
+  ---
+  duration_ms: 75.171611
+  type: 'test'
+  ...
+# Subtest: schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+ok 9 - schemas have shared tables and isolated service-specific children, preserve original JSON and public projection
+  ---
+  duration_ms: 2.469888
+  type: 'test'
+  ...
+# Subtest: furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 10 - furniture register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 27.273711
+  type: 'test'
+  ...
+# Subtest: furniture fails closed on revision conflict and invalid distribution acknowledgement
+ok 11 - furniture fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 1.661445
+  type: 'test'
+  ...
+# Subtest: furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 12 - furniture actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 25.429458
+  type: 'test'
+  ...
+# Subtest: furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 13 - furniture register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 34.695688
+  type: 'test'
+  ...
+# Subtest: rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+ok 14 - rentals register authenticates, preserves actual published title, sends selected IDs and visible revision
+  ---
+  duration_ms: 6.505572
+  type: 'test'
+  ...
+# Subtest: rentals fails closed on revision conflict and invalid distribution acknowledgement
+ok 15 - rentals fails closed on revision conflict and invalid distribution acknowledgement
+  ---
+  duration_ms: 2.321451
+  type: 'test'
+  ...
+# Subtest: rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+ok 16 - rentals actual PHP publication decision preserves old snapshot on save, explicitly withdraws and blocks DEMO
+  ---
+  duration_ms: 29.712678
+  type: 'test'
+  ...
+# Subtest: rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+ok 17 - rentals register reads stored public payload independently of private payload (actual PHP with PDO fixture)
+  ---
+  duration_ms: 29.713974
+  type: 'test'
+  ...
+# Subtest: private catalogue retains original IDs, private data and revision only in local project
+ok 18 - private catalogue retains original IDs, private data and revision only in local project
+  ---
+  duration_ms: 5.459125
+  type: 'test'
+  ...
+# Subtest: only non-demo published packages with active suppliers and cover are eligible
+ok 19 - only non-demo published packages with active suppliers and cover are eligible
+  ---
+  duration_ms: 0.349195
+  type: 'test'
+  ...
+# Subtest: reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+ok 20 - reject invalid media paths, incomplete snapshot maps, mismatched revisions and unknown IDs
+  ---
+  duration_ms: 1.335435
+  type: 'test'
+  ...
+# Subtest: HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+ok 21 - HTTPS client checks fixed route, token, project, runtime version and handles revision conflicts
+  ---
+  duration_ms: 23.824919
+  type: 'test'
+  ...
+# Subtest: media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+ok 22 - media upload deduplicates content, verifies hash, and local restore never overwrites a collision
+  ---
+  duration_ms: 58.379666
+  type: 'test'
+  ...
+# Subtest: private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+ok 23 - private import accepts exact IDs and images, ignores HTML fragments, rejects conflicts and ordinary ZIP falls through
+  ---
+  duration_ms: 20.888735
+  type: 'test'
+  ...
+# Subtest: PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+ok 24 - PHP actual validator and public projection exclude private fields, validate media map and never publish demos through eligibility gate
+  ---
+  duration_ms: 57.51016
+  type: 'test'
+  ...
+# Subtest: actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO
+ok 25 - actual uploaded demo archive validates locally and in PHP without importing HTML or publishing DEMO
+  ---
+  duration_ms: 346.826022
+  type: 'test'
+  ...
+# Subtest: original private ZIP and standard ZIP import preserve ids, media and demo status; non-demo starts as draft
+ok 26 - original private ZIP and standard ZIP import preserve ids, media and demo status; non-demo starts as draft
+  ---
+  duration_ms: 12.729061
+  type: 'test'
+  ...
+# Subtest: actual uploaded rental demo 6 listings and 29 images, all blocked from DB publication
+ok 27 - actual uploaded rental demo 6 listings and 29 images, all blocked from DB publication
+  ---
+  duration_ms: 335.53823
+  type: 'test'
+  ...
+# Subtest: import merge preserves local rows, rejects conflicting IDs, references and image bytes
+ok 28 - import merge preserves local rows, rejects conflicting IDs, references and image bytes
+  ---
+  duration_ms: 1.750257
+  type: 'test'
+  ...
+# Subtest: working copy writes local folder, revision, and protects same-name assets; XML source remains untouched
+ok 29 - working copy writes local folder, revision, and protects same-name assets; XML source remains untouched
+  ---
+  duration_ms: 55.433718
+  type: 'test'
+  ...
+# Subtest: revision and snapshot validation rejects conflicts, extra media and published demo records
+ok 30 - revision and snapshot validation rejects conflicts, extra media and published demo records
+  ---
+  duration_ms: 1.197768
+  type: 'test'
+  ...
+# Subtest: fixed HTTPS endpoint, project/token binding, no redirects, revision conflict and upload/download hash validation
+ok 31 - fixed HTTPS endpoint, project/token binding, no redirects, revision conflict and upload/download hash validation
+  ---
+  duration_ms: 17.973483
+  type: 'test'
+  ...
+# Subtest: upload deduplicates assets and download verifies hash before local write
+ok 32 - upload deduplicates assets and download verifies hash before local write
+  ---
+  duration_ms: 1.361043
+  type: 'test'
+  ...
+# Subtest: PHP validator and public projection retain rental fields, deny demos, reject unknown fields and cross-property media
+ok 33 - PHP validator and public projection retain rental fields, deny demos, reject unknown fields and cross-property media
+  ---
+  duration_ms: 119.674634
+  type: 'test'
+  ...
+# Subtest: install accepts old rental read-only status for upgrade, but installation requires 1.2.0
+ok 34 - install accepts old rental read-only status for upgrade, but installation requires 1.2.0
+  ---
+  duration_ms: 1.917029
+  type: 'test'
+  ...
+# Subtest: rental database IPC requires project admin, server and property edit; public write requires rental publication right
+ok 35 - rental database IPC requires project admin, server and property edit; public write requires rental publication right
+  ---
+  duration_ms: 6.469662
+  type: 'test'
+  ...
+# Subtest: empty database creates native draft identity without catalogue files
+ok 36 - empty database creates native draft identity without catalogue files
+  ---
+  duration_ms: 2.346613
+  type: 'test'
+  ...
+# Subtest: open only selected record and verified images; published state distinct
+ok 37 - open only selected record and verified images; published state distinct
+  ---
+  duration_ms: 2.321015
+  type: 'test'
+  ...
+# Subtest: single record edit preserves every other record, media and publication
+ok 38 - single record edit preserves every other record, media and publication
+  ---
+  duration_ms: 3.067265
+  type: 'test'
+  ...
+# Subtest: new record image content-addressed; old references preserved; new record not distributed
+ok 39 - new record image content-addressed; old references preserved; new record not distributed
+  ---
+  duration_ms: 1.027633
+  type: 'test'
+  ...
+# Subtest: stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+ok 40 - stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+  ---
+  duration_ms: 1.032431
+  type: 'test'
+  ...
+# Subtest: editor requests reject arbitrary input and malformed revision
+ok 41 - editor requests reject arbitrary input and malformed revision
+  ---
+  duration_ms: 0.334192
+  type: 'test'
+  ...
+# Subtest: actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+ok 42 - actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+  ---
+  duration_ms: 10.89799
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1121.496296

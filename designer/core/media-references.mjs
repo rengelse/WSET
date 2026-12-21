@@ -19,6 +19,7 @@ function enumerate(site){
   const title=text(site,p.title)||p.id,section=text(site,s.title)||({hero:'Hovedbilde',why:'Hvorfor',overview:'Introduksjon',intro:'Om oss',team:'Personell',gallery:'Galleri'}[s.slot||s.type]||s.slot||s.type);
   const common={pageId:p.id,sectionId:s.id,kind:'section',category:categoryFor(s)};
   if(s.image||defaultSrc)add({...common,id:`section:${p.id}:${s.id}:image`,field:'image',src:s.image||defaultSrc,preset:s.type==='imageText'?'card':'hero',title:`${title} / ${section}`},v=>s.image=v);
+  for(const field of ['nordicSlide2','nordicSlide3'])if(s[field])add({...common,id:`section:${p.id}:${s.id}:${field}`,field,src:s[field],preset:'hero',title:`${title} / ${section} / Bilde ${field.slice(-1)}`},v=>s[field]=v);
   if(s.type==='gallery')for(const [i,g] of (s.images||[]).entries())add({...common,id:`section:${p.id}:${s.id}:gallery:${i}`,field:'gallery',index:i,src:g.src,preset:'gallery',title:`${title} / ${section} / Bilde ${i+1}`},v=>g.src=v);
  }}
  for(const group of Object.keys(groupNames))for(const r of site[group]||[]){
@@ -33,7 +34,7 @@ function enumerate(site){
    for(const [i,g] of gallery.entries())add({...common,id:`${group}:${r.id}:gallery:${i}`,field:'gallery',index:i,src:typeof g==='string'?g:g.url,preset:'gallery',title:`${title} / Galleri ${i+1}`},v=>{if(!r.gallery?.length)r.gallery=structuredClone(gallery);if(typeof r.gallery[i]==='string')r.gallery[i]=v;else r.gallery[i].url=v;});
   }
  }
- for(const field of ['logoUrl','lightLogoUrl','faviconUrl'])add({kind:'brand',id:`brand:${field}`,field,src:site.brand?.[field],preset:field==='faviconUrl'?'favicon':'logo',category:'graphics',title:`Logo og grafikk / ${field==='logoUrl'?'Logo':field==='lightLogoUrl'?'Lys logo':'Favicon'}`},v=>site.brand[field]=v);
+ for(const field of ['logoUrl','lightLogoUrl','footerLogoUrl','faviconUrl'])add({kind:'brand',id:`brand:${field}`,field,src:site.brand?.[field],preset:field==='faviconUrl'?'favicon':'logo',category:'graphics',title:`Logo og grafikk / ${field==='logoUrl'?'Logo':field==='lightLogoUrl'?'Logo for mørk bakgrunn':field==='footerLogoUrl'?'Footer-logo':'Favicon'}`},v=>site.brand[field]=v);
  const identity=site.smartAssistant?.identity;
  if(identity?.avatar)add({kind:'assistant',id:'assistant:avatar',field:'avatar',src:identity.avatar,preset:'portrait',category:'website',title:'Smart Assistant / Avatar'},v=>{identity.avatar=v;});
  return out;

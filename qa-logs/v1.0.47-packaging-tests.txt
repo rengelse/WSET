@@ -1,0 +1,349 @@
+TAP version 13
+# Subtest: managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+ok 1 - managed PHP merge preserves custom MySQL credentials, policy, comments and hash
+  ---
+  duration_ms: 4.199315
+  type: 'test'
+  ...
+# Subtest: additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+ok 2 - additive migration without trailing comma; rejects expressions, duplicate keys and foreign credentials
+  ---
+  duration_ms: 1.779586
+  type: 'test'
+  ...
+# Subtest: new config only in private path, disable, existing config hash and fail closed
+ok 3 - new config only in private path, disable, existing config hash and fail closed
+  ---
+  duration_ms: 17.319616
+  type: 'test'
+  ...
+# Subtest: verification performs authenticated HTTPS report, records failure and keeps key
+ok 4 - verification performs authenticated HTTPS report, records failure and keeps key
+  ---
+  duration_ms: 32.846097
+  type: 'test'
+  ...
+# Subtest: Windows package identity, dedicated install policy, single latest channel
+ok 5 - Windows package identity, dedicated install policy, single latest channel
+  ---
+  duration_ms: 7.500449
+  type: 'test'
+  ...
+# Subtest: Reject Windows program paths, their parents and descendants, not siblings
+ok 6 - Reject Windows program paths, their parents and descendants, not siblings
+  ---
+  duration_ms: 0.873814
+  type: 'test'
+  ...
+# Subtest: Reject nonexistent children and aliases to program files
+ok 7 - Reject nonexistent children and aliases to program files
+  ---
+  duration_ms: 9.682431
+  type: 'test'
+  ...
+# Subtest: Preserve rc55 pointer byte-for-byte and never copy project content
+ok 8 - Preserve rc55 pointer byte-for-byte and never copy project content
+  ---
+  duration_ms: 9.911876
+  type: 'test'
+  ...
+# Subtest: Ambiguous legacy roots and malformed pointers fail closed
+ok 9 - Ambiguous legacy roots and malformed pointers fail closed
+  ---
+  duration_ms: 8.120183
+  type: 'test'
+  ...
+# Subtest: Reject forbidden workspace before any migration or pointer write
+ok 10 - Reject forbidden workspace before any migration or pointer write
+  ---
+  duration_ms: 2.24077
+  type: 'test'
+  ...
+# Subtest: Release verifier checks version, hash, size and rejects separate RC manifests
+ok 11 - Release verifier checks version, hash, size and rejects separate RC manifests
+  ---
+  duration_ms: 14.005262
+  type: 'test'
+  ...
+# Subtest: Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+ok 12 - Installer path guard uses checked Win32 normalization and never accepts blank or arbitrary targets
+  ---
+  duration_ms: 1.186615
+  type: 'test'
+  ...
+# Subtest: Installer default agrees with package identity, old owned install can remain, both roots reserved
+ok 13 - Installer default agrees with package identity, old owned install can remain, both roots reserved
+  ---
+  duration_ms: 8.03925
+  type: 'test'
+  ...
+# Subtest: Only the three approved Chromium UI locales are configured
+ok 14 - Only the three approved Chromium UI locales are configured
+  ---
+  duration_ms: 1.063379
+  type: 'test'
+  ...
+# Subtest: Norwegian and Spanish variants resolve to installed packs; others fall back to English
+ok 15 - Norwegian and Spanish variants resolve to installed packs; others fall back to English
+  ---
+  duration_ms: 0.229355
+  type: 'test'
+  ...
+# Subtest: Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+ok 16 - Before ready, locale switch uses explicit request or preferred Windows language, with safe fallback
+  ---
+  duration_ms: 19.800166
+  type: 'test'
+  ...
+# Subtest: Staged package validation requires exactly three nonempty real locale packs
+ok 17 - Staged package validation requires exactly three nonempty real locale packs
+  ---
+  duration_ms: 11.272673
+  type: 'test'
+  ...
+# Subtest: Regional extras are removed only from the staged Chromium locales directory
+ok 18 - Regional extras are removed only from the staged Chromium locales directory
+  ---
+  duration_ms: 11.82902
+  type: 'test'
+  ...
+# Subtest: Actual 1.3.0 import, approved payload, contact/favourite patches and OFF
+ok 19 - Actual 1.3.0 import, approved payload, contact/favourite patches and OFF
+  ---
+  duration_ms: 737.634096
+  type: 'test'
+  ...
+# Subtest: Actual PHP consent proof, site binding, withdrawal and favourite token validation
+ok 20 - Actual PHP consent proof, site binding, withdrawal and favourite token validation
+  ---
+  duration_ms: 140.275418
+  type: 'test'
+  ...
+# (node:7450) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Conversion cache, independent traffic, CSV and invalid report retention
+ok 21 - Conversion cache, independent traffic, CSV and invalid report retention
+  ---
+  duration_ms: 45.725386
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary
+ok 22 - Actual NORDIC conversion offline generation ON/OFF and restore preserve private boundary
+  ---
+  duration_ms: 11927.603772
+  type: 'test'
+  ...
+# Subtest: Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore
+ok 23 - Actual Nordic offline export with Smart Assistant 2.0.0 and Analytics 1.3.0; ON/OFF and restore # SKIP
+  ---
+  duration_ms: 0.208163
+  type: 'test'
+  ...
+# Subtest: parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+ok 24 - parallel workers use separate sessions, directory listing reuse and persisted sync receipts
+  ---
+  duration_ms: 268.428296
+  type: 'test'
+  ...
+# Subtest: server connection limit gracefully falls back; retry does not send completed files
+ok 25 - server connection limit gracefully falls back; retry does not send completed files
+  ---
+  duration_ms: 28.478138
+  type: 'test'
+  ...
+# Subtest: all forces transfer; missing preserves existing; unknown equal size is not skipped
+ok 26 - all forces transfer; missing preserves existing; unknown equal size is not skipped
+  ---
+  duration_ms: 23.380361
+  type: 'test'
+  ...
+# Subtest: Publish protects existing config and storage and excludes analytics data even in all mode
+ok 27 - Publish protects existing config and storage and excludes analytics data even in all mode
+  ---
+  duration_ms: 74.259589
+  type: 'test'
+  ...
+# Subtest: sync download uses local hash and preserves prior file on transfer failure
+ok 28 - sync download uses local hash and preserves prior file on transfer failure
+  ---
+  duration_ms: 39.629237
+  type: 'test'
+  ...
+# Subtest: cancel closes all transfer sessions and no new commits after cancellation
+ok 29 - cancel closes all transfer sessions and no new commits after cancellation
+  ---
+  duration_ms: 71.669833
+  type: 'test'
+  ...
+# Subtest: small-file latency benchmark: serial vs four workers vs unchanged sync
+ok 30 - small-file latency benchmark: serial vs four workers vs unchanged sync
+  ---
+  duration_ms: 2918.648415
+  type: 'test'
+  ...
+# {"files":48,"simulatedLatencyMs":8,"serialMs":2223,"parallelMs":597,"unchangedMs":67,"serialLists":97,"parallelLists":98,"unchangedLists":2,"unchangedUploads":0}
+# Subtest: a destination changed externally during upload is not replaced
+ok 31 - a destination changed externally during upload is not replaced
+  ---
+  duration_ms: 10.150139
+  type: 'test'
+  ...
+# Subtest: server without modification times does not skip based on equal size
+ok 32 - server without modification times does not skip based on equal size
+  ---
+  duration_ms: 17.173122
+  type: 'test'
+  ...
+# Subtest: Build preflight rejects the exact v1.0.46 omission from the allowlist
+ok 33 - Build preflight rejects the exact v1.0.46 omission from the allowlist
+  ---
+  duration_ms: 3.247273
+  type: 'test'
+  ...
+# Subtest: Server manager imports in an isolated directory staged from the builder allowlist
+ok 34 - Server manager imports in an isolated directory staged from the builder allowlist
+  ---
+  duration_ms: 222.75607
+  type: 'test'
+  ...
+# Subtest: rc41 profile validation and path / command injection checks
+ok 35 - rc41 profile validation and path / command injection checks
+  ---
+  duration_ms: 2.538227
+  type: 'test'
+  ...
+# Subtest: rc41 credentials are encrypted and isolated from project and renderer
+ok 36 - rc41 credentials are encrypted and isolated from project and renderer
+  ---
+  duration_ms: 12.446708
+  type: 'test'
+  ...
+# Subtest: rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+ok 37 - rc41 recursive upload, download, verification, conflict skip, explicit overwrite and history
+  ---
+  duration_ms: 38.674903
+  type: 'test'
+  ...
+# Subtest: rc41 failed verification never replaces existing file
+ok 38 - rc41 failed verification never replaces existing file
+  ---
+  duration_ms: 18.82445
+  type: 'test'
+  ...
+# Subtest: rc41 cancellation interrupts queue and blocks project switches during work
+ok 39 - rc41 cancellation interrupts queue and blocks project switches during work
+  ---
+  duration_ms: 92.160975
+  type: 'test'
+  ...
+# Subtest: rc41 file operations require confirmation; no recursive deletion
+ok 40 - rc41 file operations require confirmation; no recursive deletion
+  ---
+  duration_ms: 6.465453
+  type: 'test'
+  ...
+# Subtest: rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+ok 41 - rc41 SFTP host-key approval and mismatch rejection using mock SSH transport
+  ---
+  duration_ms: 1.342319
+  type: 'test'
+  ...
+# Subtest: rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+ok 42 - rc41 FTPS requires trusted certificate and explicit TLS unless implicit selected
+  ---
+  duration_ms: 0.380282
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 43 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 159.292807
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 44 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 15.111335
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 45 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 78.015186
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 46 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 18.226541
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 47 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 47.061786
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 48 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 148.620233
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 49 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 225.412084
+  type: 'test'
+  ...
+# Subtest: Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+ok 50 - Standalone package allowlist covers only actual editor files and rejects unexpected payloads
+  ---
+  duration_ms: 16.485362
+  type: 'test'
+  ...
+# Subtest: Fresh workspace contains no projects, templates or modules and does not require bundled website
+ok 51 - Fresh workspace contains no projects, templates or modules and does not require bundled website
+  ---
+  duration_ms: 11.890392
+  type: 'test'
+  ...
+# Subtest: No embedded listing fallback: property preview with no XML contains no sample cards
+ok 52 - No embedded listing fallback: property preview with no XML contains no sample cards
+  ---
+  duration_ms: 19.706206
+  type: 'test'
+  ...
+# Subtest: Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+ok 53 - Importing two assistant ZIPs keeps project bindings isolated and does not execute imported code
+  ---
+  duration_ms: 160.264294
+  type: 'test'
+  ...
+# Subtest: Legacy shared selection survives new import unchanged, explicit reference can select old version
+ok 54 - Legacy shared selection survives new import unchanged, explicit reference can select old version
+  ---
+  duration_ms: 90.98405
+  type: 'test'
+  ...
+# Subtest: Actual template import and demo content are external; template export drops project module binding
+ok 55 - Actual template import and demo content are external; template export drops project module binding
+  ---
+  duration_ms: 521.156659
+  type: 'test'
+  ...
+# Subtest: ZIP discovery is read-only; import approval uses exact checksum
+ok 56 - ZIP discovery is read-only; import approval uses exact checksum
+  ---
+  duration_ms: 6.934308
+  type: 'test'
+  ...
+1..56
+# tests 56
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 13084.498933

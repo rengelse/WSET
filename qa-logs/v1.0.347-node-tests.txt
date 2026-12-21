@@ -1,0 +1,335 @@
+TAP version 13
+# Subtest: Default first installed Windows start registers exact executable with hidden-start marker; persist and honor external startup disable
+ok 1 - Default first installed Windows start registers exact executable with hidden-start marker; persist and honor external startup disable
+  ---
+  duration_ms: 8.447095
+  type: 'test'
+  ...
+# Subtest: Windows setting changes and language persist across launch; OS denial is not reported as success
+ok 2 - Windows setting changes and language persist across launch; OS denial is not reported as success
+  ---
+  duration_ms: 2.683238
+  type: 'test'
+  ...
+# Subtest: Unsupported platform/development cannot register login item: {"platform":"linux"}
+ok 3 - Unsupported platform/development cannot register login item: {"platform":"linux"}
+  ---
+  duration_ms: 2.996502
+  type: 'test'
+  ...
+# Subtest: Unsupported platform/development cannot register login item: {"packaged":false}
+ok 4 - Unsupported platform/development cannot register login item: {"packaged":false}
+  ---
+  duration_ms: 0.765428
+  type: 'test'
+  ...
+# Subtest: X hides with tray; single/double/second instance restore and focus without a new window
+ok 5 - X hides with tray; single/double/second instance restore and focus without a new window
+  ---
+  duration_ms: 0.85266
+  type: 'test'
+  ...
+# Subtest: Automatic startup is hidden only with an available tray and configured preference
+ok 6 - Automatic startup is hidden only with an available tray and configured preference
+  ---
+  duration_ms: 0.559226
+  type: 'test'
+  ...
+# Subtest: No tray, disabled background, and active shutdown route through guarded quit; approved quit and updater bypass hide
+ok 7 - No tray, disabled background, and active shutdown route through guarded quit; approved quit and updater bypass hide
+  ---
+  duration_ms: 0.48238
+  type: 'test'
+  ...
+# Subtest: Explicit quit shows the window and invokes original shutdown coordinator; cancel keeps program active
+ok 8 - Explicit quit shows the window and invokes original shutdown coordinator; cancel keeps program active
+  ---
+  duration_ms: 0.585706
+  type: 'test'
+  ...
+# Subtest: Main process registers second instance, uses trusted sender, packages real icon and keeps updater bypass
+ok 9 - Main process registers second instance, uses trusted sender, packages real icon and keeps updater bypass
+  ---
+  duration_ms: 2.681665
+  type: 'test'
+  ...
+# Subtest: new package and supplier from an empty remote register, no local manifest or cover required for draft
+ok 10 - new package and supplier from an empty remote register, no local manifest or cover required for draft
+  ---
+  duration_ms: 6.715076
+  type: 'test'
+  ...
+# Subtest: opening selected package downloads only unique selected images, validates hash and returns actual public state
+ok 11 - opening selected package downloads only unique selected images, validates hash and returns actual public state
+  ---
+  duration_ms: 1.389542
+  type: 'test'
+  ...
+# Subtest: editing one package keeps all other records, supplier and media; does not distribute; preserves disabled translations
+ok 12 - editing one package keeps all other records, supplier and media; does not distribute; preserves disabled translations
+  ---
+  duration_ms: 1.05138
+  type: 'test'
+  ...
+# Subtest: product and cover media uploaded once by content hash and full planned catalogue accepted by PHP validator
+ok 13 - product and cover media uploaded once by content hash and full planned catalogue accepted by PHP validator
+  ---
+  duration_ms: 41.999528
+  type: 'test'
+  ...
+# Subtest: reject stale revision, identity collision, invalid media, DEMO/status changes and duplicate supplier before upload
+ok 14 - reject stale revision, identity collision, invalid media, DEMO/status changes and duplicate supplier before upload
+  ---
+  duration_ms: 2.328352
+  type: 'test'
+  ...
+# Subtest: existing DEMO identity cannot be silently converted; published status cannot be altered in editor
+ok 15 - existing DEMO identity cannot be silently converted; published status cannot be altered in editor
+  ---
+  duration_ms: 0.575391
+  type: 'test'
+  ...
+# Subtest: IPC input allowlist and project-bound wiring; visual editor uses no local or FTP operations
+ok 16 - IPC input allowlist and project-bound wiring; visual editor uses no local or FTP operations
+  ---
+  duration_ms: 12.977701
+  type: 'test'
+  ...
+# Subtest: actual supplied furniture DEMO opens with original media, and single edit preserves other packages and DEMO flag
+ok 17 - actual supplied furniture DEMO opens with original media, and single edit preserves other packages and DEMO flag # SKIP
+  ---
+  duration_ms: 0.242457
+  type: 'test'
+  ...
+# Subtest: discard only one unpublished ordinary package, keeping suppliers, other packages and shared assets
+ok 18 - discard only one unpublished ordinary package, keeping suppliers, other packages and shared assets
+  ---
+  duration_ms: 1.60694
+  type: 'test'
+  ...
+# Subtest: Language reorder and settings preserve source, active status, messages and undo
+ok 19 - Language reorder and settings preserve source, active status, messages and undo
+  ---
+  duration_ms: 16.227141
+  type: 'test'
+  ...
+# Subtest: Existing language catalog and JSON format round-trip; status is filled, not quality; update reaches renderer
+ok 20 - Existing language catalog and JSON format round-trip; status is filled, not quality; update reaches renderer
+  ---
+  duration_ms: 848.157221
+  type: 'test'
+  ...
+# Preview: Malen mangler eksplisitt WSET-malkontrakt. Ingen eldre standardmal benyttes.
+# Subtest: Preview serves recognized language flags and refuses unknown/private and symlink paths
+ok 21 - Preview serves recognized language flags and refuses unknown/private and symlink paths
+  ---
+  duration_ms: 115.169719
+  type: 'test'
+  ...
+# Subtest: Workspace assigns rendered template texts to real pages without changing the JSON pack
+ok 22 - Workspace assigns rendered template texts to real pages without changing the JSON pack
+  ---
+  duration_ms: 404.301901
+  type: 'test'
+  ...
+# Subtest: Editing session persists after days; project, manual lock, restart boundaries still apply
+ok 23 - Editing session persists after days; project, manual lock, restart boundaries still apply
+  ---
+  duration_ms: 244.698077
+  type: 'test'
+  ...
+# Subtest: Only signed declarative local module accepted; website universal registry rejects ID
+ok 24 - Only signed declarative local module accepted; website universal registry rejects ID
+  ---
+  duration_ms: 9.259293
+  type: 'test'
+  ...
+# Subtest: Existing ULM distribution verifies signed manifest, downloads, installs, caches offline, revokes
+ok 25 - Existing ULM distribution verifies signed manifest, downloads, installs, caches offline, revokes
+  ---
+  duration_ms: 154.018332
+  type: 'test'
+  ...
+# Subtest: Vault requires explicit module assignment and configure right; not implicit Enterprise
+ok 26 - Vault requires explicit module assignment and configure right; not implicit Enterprise
+  ---
+  duration_ms: 0.55565
+  type: 'test'
+  ...
+# Subtest: Delivered Password Vault ZIP validates and installs through the existing signed release adapter
+ok 27 - Delivered Password Vault ZIP validates and installs through the existing signed release adapter # SKIP
+  ---
+  duration_ms: 0.114563
+  type: 'test'
+  ...
+# Subtest: Six-digit PIN, leading zero, OS key binding, encrypted CRUD, idle expiry and fail closed
+ok 28 - Six-digit PIN, leading zero, OS key binding, encrypted CRUD, idle expiry and fail closed
+  ---
+  duration_ms: 992.69589
+  type: 'test'
+  ...
+# Subtest: Legacy master code migrates atomically without losing entries; PIN rotation
+ok 29 - Legacy master code migrates atomically without losing entries; PIN rotation
+  ---
+  duration_ms: 2258.974977
+  type: 'test'
+  ...
+# Subtest: Progressive retry delay persists after process restart and increases
+ok 30 - Progressive retry delay persists after process restart and increases
+  ---
+  duration_ms: 1449.149491
+  type: 'test'
+  ...
+# Subtest: Portable backup requires separate strong passphrase; restores on different device and old backup remains readable
+ok 31 - Portable backup requires separate strong passphrase; restores on different device and old backup remains readable
+  ---
+  duration_ms: 2268.809075
+  type: 'test'
+  ...
+# Subtest: RC34 validates photo identities, ordering, roles and keeps legacy drafts compatible
+ok 32 - RC34 validates photo identities, ordering, roles and keeps legacy drafts compatible
+  ---
+  duration_ms: 5.769866
+  type: 'test'
+  ...
+# Subtest: Native preview rejects historical draft photos; migration reader rejects unsafe paths and symlinks; map assets retained
+ok 33 - Native preview rejects historical draft photos; migration reader rejects unsafe paths and symlinks; map assets retained
+  ---
+  duration_ms: 93.31431
+  type: 'test'
+  ...
+# Subtest: RC34 real image conversion, private storage and unchanged original
+ok 34 - RC34 real image conversion, private storage and unchanged original # SKIP
+  ---
+  duration_ms: 0.258101
+  type: 'test'
+  ...
+# Subtest: empty database creates native draft identity without catalogue files
+ok 35 - empty database creates native draft identity without catalogue files
+  ---
+  duration_ms: 2.249321
+  type: 'test'
+  ...
+# Subtest: open only selected record and verified images; published state distinct
+ok 36 - open only selected record and verified images; published state distinct
+  ---
+  duration_ms: 1.983289
+  type: 'test'
+  ...
+# Subtest: single record edit preserves every other record, media and publication
+ok 37 - single record edit preserves every other record, media and publication
+  ---
+  duration_ms: 1.70596
+  type: 'test'
+  ...
+# Subtest: new record image content-addressed; old references preserved; new record not distributed
+ok 38 - new record image content-addressed; old references preserved; new record not distributed
+  ---
+  duration_ms: 5.410423
+  type: 'test'
+  ...
+# Subtest: stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+ok 39 - stale revision, missing image, existing image overwrite, duplicate reference, DEMO/status changes fail before upload
+  ---
+  duration_ms: 1.324934
+  type: 'test'
+  ...
+# Subtest: editor requests reject arbitrary input and malformed revision
+ok 40 - editor requests reject arbitrary input and malformed revision
+  ---
+  duration_ms: 0.373695
+  type: 'test'
+  ...
+# Subtest: actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+ok 41 - actual application uses project-bound existing IPC and scoped visual editor, not ZIP or FTP
+  ---
+  duration_ms: 10.979395
+  type: 'test'
+  ...
+# Subtest: discard is revision-checked, only removes selected unpublished non-demo rental and preserves public entries/assets
+ok 42 - discard is revision-checked, only removes selected unpublished non-demo rental and preserves public entries/assets
+  ---
+  duration_ms: 1.55399
+  type: 'test'
+  ...
+# Subtest: Locked dirty update waits for one exact confirmation, saves before downloading and silently restarts
+ok 43 - Locked dirty update waits for one exact confirmation, saves before downloading and silently restarts
+  ---
+  duration_ms: 7.636379
+  type: 'test'
+  ...
+# Subtest: Cancel or renderer loss unlocks without saving, downloading or installing
+ok 44 - Cancel or renderer loss unlocks without saving, downloading or installing
+  ---
+  duration_ms: 3.348354
+  type: 'test'
+  ...
+# Subtest: Discard is explicit and clean updates accept install only
+ok 45 - Discard is explicit and clean updates accept install only
+  ---
+  duration_ms: 2.246838
+  type: 'test'
+  ...
+# Subtest: Failed save, busy guard and timeout do not download; stale confirmation cannot approve retry
+ok 46 - Failed save, busy guard and timeout do not download; stale confirmation cannot approve retry
+  ---
+  duration_ms: 23.982891
+  type: 'test'
+  ...
+# Subtest: Failed delivery rejects and cleans pending challenge
+ok 47 - Failed delivery rejects and cleans pending challenge
+  ---
+  duration_ms: 1.187736
+  type: 'test'
+  ...
+# Subtest: main confirmation resolves only matching explicit response; stale/cancel never authorizes
+ok 48 - main confirmation resolves only matching explicit response; stale/cancel never authorizes
+  ---
+  duration_ms: 2.934508
+  type: 'test'
+  ...
+# Subtest: editor does not call browser native confirm, prompt or alert; only startup error retains OS fallback
+ok 49 - editor does not call browser native confirm, prompt or alert; only startup error retains OS fallback
+  ---
+  duration_ms: 18.595103
+  type: 'test'
+  ...
+# Subtest: rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 50 - rentals two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 120.151042
+  type: 'test'
+  ...
+# Subtest: rentals older runtime is rejected explicitly, not silently used to save drafts
+ok 51 - rentals older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 55.674591
+  type: 'test'
+  ...
+# Subtest: furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+ok 52 - furniture two entirely blank drafts are accepted by actual JS and PHP validation, uniquely indexed and never eligible for publication
+  ---
+  duration_ms: 126.413077
+  type: 'test'
+  ...
+# Subtest: furniture older runtime is rejected explicitly, not silently used to save drafts
+ok 53 - furniture older runtime is rejected explicitly, not silently used to save drafts
+  ---
+  duration_ms: 1.182749
+  type: 'test'
+  ...
+# Subtest: own property draft endpoint accepts empty private content; publication validation remains strict
+ok 54 - own property draft endpoint accepts empty private content; publication validation remains strict
+  ---
+  duration_ms: 30.546212
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 3
+# todo 0
+# duration_ms 7757.205453

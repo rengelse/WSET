@@ -1,0 +1,17 @@
+PROPERTY UI & FUNCTIONALITY RESTORATION
+WSET v1.0.356 / Mediterranean Essence (MAL-12) v1.0.104
+Base: WSET 1.0.355 (WP07A), MAL 1.0.103 (WP07).
+Scope:
+- Native property catalogue: remove the new-build horizontal scroll rail; all three categories use existing responsive list grid and keep existing map view/pagination.
+- Header: selected language flag and dropdown chevron, accessible language name and named dropdown options retained.
+- Footer: remove only the redundant contact-page arrow link; address, phone, email, WhatsApp and legal links are unchanged.
+- Details: approved floorplans use the existing tab and full-size lightbox, not the photo gallery. Development-level floorplans identify each owning listing reference. No media are guessed or reclassified based on filenames. No empty tab is created.
+- Contact panel: 1 or more ordered people selected from the existing employee register. In Website > Pages > Properties > Publishing (All), select contacts, use Up/Down independently of staff order, or return to automatic. Explicit empty selection shows company contact; missing, hidden, disabled and unpublished people are omitted. Existing example profiles keep explicit DEMO labeling. Profile link uses existing About staff card and modal if it is present; otherwise existing contact page. Existing contact form, viewing button, printing and employee management are unchanged. This setting is a site-level selection, not new per-listing assignment; existing stored per-property agent ID is not rewritten.
+- No translation engine change, no automatic text rewriting. Existing locale register key is reused for the Norwegian Planløsning default; project translations remain authoritative.
+- Existing native Property Service lost explicit XML <tags><tag>floorplan</tag></tags> labels during normalization. v0.4.13 preserves explicit roles and projects legacy records by exact source URL only if no manual role is set. Stored source, media URL, restriction flag, manual role, schema and DB remain unchanged. Existing WSET preview can also recover these tags from its native snapshot.
+Installation (CBPM development server):
+1. Backup project and MariaDB. Install WSET v1.0.356; keep existing Translation Engine 1.0.1.
+2. Update MAL through existing template update flow; save project before preparation. Select desired employees in the Properties publishing inspector; save.
+3. For live imported floorplans, upgrade existing Property Service via Servers > Databases > Installation and maintenance. Pause scheduled jobs (including legacy cron) and close other clients; choose Upgrade to 0.4.13. Exact baseline and new payload hashes are checked, lock obtained, PHP syntax and fixture checks plus database binding probe run before runtime activation. The established backup/rollback mechanism is retained. No database migration. If any check fails, stop and inspect; do not bypass.
+4. Generate and publish updated MAL via existing process. Confirm actual live listing with known source floorplans and manually uploaded floorplans, gallery separation, new/resale/all list, flags and contact panel. Resume paused jobs after successful server verification.
+5. No live server was contacted. PHP and Chromium binaries unavailable in local test environment. Server and visual browser acceptance remain outstanding; treat the packages as release candidates until verified on the actual installation. Do not infer full acceptance from mock/Node tests.

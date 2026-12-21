@@ -1,0 +1,369 @@
+TAP version 13
+# (node:5284) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke
+ok 1 - Actual WSET and universal ULM: enrollment, signed module installation, offline password/PIN with zero HTTP, revoke
+  ---
+  duration_ms: 2756.050917
+  type: 'test'
+  ...
+# Subtest: commercial website editing is separate from module rights and normal operation
+ok 2 - commercial website editing is separate from module rights and normal operation
+  ---
+  duration_ms: 2.894098
+  type: 'test'
+  ...
+# Subtest: automatic module activation preserves all existing configuration and never grants a missing package
+ok 3 - automatic module activation preserves all existing configuration and never grants a missing package
+  ---
+  duration_ms: 0.384298
+  type: 'test'
+  ...
+# Subtest: PIN setup, salted persistent hash, project/session isolation and relock on restart
+ok 4 - PIN setup, salted persistent hash, project/session isolation and relock on restart
+  ---
+  duration_ms: 128.372153
+  type: 'test'
+  ...
+# Subtest: Inactivity expires and activity extends; incorrect PIN rate limit
+ok 5 - Inactivity expires and activity extends; incorrect PIN rate limit
+  ---
+  duration_ms: 428.389563
+  type: 'test'
+  ...
+# Subtest: Protected editing commands and full website publication; content and module operations remain available
+ok 6 - Protected editing commands and full website publication; content and module operations remain available
+  ---
+  duration_ms: 0.525938
+  type: 'test'
+  ...
+# Subtest: Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+ok 7 - Persistent notifications, deduplication, read state, resolution, reappearance, and project isolation
+  ---
+  duration_ms: 41.042265
+  type: 'test'
+  ...
+# Subtest: legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+ok 8 - legacy implicit OFF migrates to ON, but explicit OFF and page visibility persist
+  ---
+  duration_ms: 6.984555
+  type: 'test'
+  ...
+# Subtest: server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+ok 9 - server-only XML: enabled page enables both categories even with no local XML; independent explicit toggles
+  ---
+  duration_ms: 7.411206
+  type: 'test'
+  ...
+# Subtest: export verifier rejects missing routes and legacy locked false flags
+ok 10 - export verifier rejects missing routes and legacy locked false flags
+  ---
+  duration_ms: 4.655042
+  type: 'test'
+  ...
+# Subtest: content publication and managed connection do not require website editing or PIN
+ok 11 - content publication and managed connection do not require website editing or PIN
+  ---
+  duration_ms: 0.705934
+  type: 'test'
+  ...
+# Subtest: website actions and language mutations require both license and PIN
+ok 12 - website actions and language mutations require both license and PIN
+  ---
+  duration_ms: 0.384348
+  type: 'test'
+  ...
+# Subtest: managed connection uses stored project-scoped profile and restricted publication pins destination to profile
+ok 13 - managed connection uses stored project-scoped profile and restricted publication pins destination to profile
+  ---
+  duration_ms: 1.496432
+  type: 'test'
+  ...
+# Subtest: all 16 combinations, with and without website.edit, enforce each IPC variant
+ok 14 - all 16 combinations, with and without website.edit, enforce each IPC variant
+  ---
+  duration_ms: 7.520437
+  type: 'test'
+  ...
+# Subtest: missing, expired, wrong license and malformed type fail closed
+ok 15 - missing, expired, wrong license and malformed type fail closed
+  ---
+  duration_ms: 0.565126
+  type: 'test'
+  ...
+# Subtest: no implicit grants, manifest and UI agree, final transfer revalidates
+ok 16 - no implicit grants, manifest and UI agree, final transfer revalidates
+  ---
+  duration_ms: 4.221801
+  type: 'test'
+  ...
+# (node:5328) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Universal License Server imports additions without overwriting existing matrix
+ok 17 - Universal License Server imports additions without overwriting existing matrix
+  ---
+  duration_ms: 519.197119
+  type: 'test'
+  ...
+# Subtest: License & Product Manager imports additions without overwriting existing matrix
+ok 18 - License & Product Manager imports additions without overwriting existing matrix
+  ---
+  duration_ms: 414.95496
+  type: 'test'
+  ...
+# Subtest: Publish and dated backups contain exact deployment bytes, private roots and empty directories; new build removes obsolete files
+ok 19 - Publish and dated backups contain exact deployment bytes, private roots and empty directories; new build removes obsolete files
+  ---
+  duration_ms: 138.139037
+  type: 'test'
+  ...
+# Subtest: Failed validation or revision change leaves Publish and backup history untouched
+ok 20 - Failed validation or revision change leaves Publish and backup history untouched
+  ---
+  duration_ms: 66.504606
+  type: 'test'
+  ...
+# Subtest: Restore rejects wrong project and corrupted archive; no writes to current Publish
+ok 21 - Restore rejects wrong project and corrupted archive; no writes to current Publish
+  ---
+  duration_ms: 37.476814
+  type: 'test'
+  ...
+# Subtest: Publish symlink is rejected and interrupted activation recovers prior folder
+ok 22 - Publish symlink is rejected and interrupted activation recovers prior folder
+  ---
+  duration_ms: 29.31727
+  type: 'test'
+  ...
+# Subtest: FTP starts in Publish, preserves project profile scope, and creates empty workspace
+ok 23 - FTP starts in Publish, preserves project profile scope, and creates empty workspace
+  ---
+  duration_ms: 8.414359
+  type: 'test'
+  ...
+# Subtest: Actual TEMPLATE: offline generation → verified Publish, backup, split ZIP and restore
+ok 24 - Actual TEMPLATE: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.334144
+  type: 'test'
+  ...
+# Subtest: Actual NORDIC: offline generation → verified Publish, backup, split ZIP and restore
+ok 25 - Actual NORDIC: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.098645
+  type: 'test'
+  ...
+# Subtest: Actual EXCLUSIVE: offline generation → verified Publish, backup, split ZIP and restore
+ok 26 - Actual EXCLUSIVE: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.04735
+  type: 'test'
+  ...
+# Subtest: Actual PROFESSIONAL: offline generation → verified Publish, backup, split ZIP and restore
+ok 27 - Actual PROFESSIONAL: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.179576
+  type: 'test'
+  ...
+# Subtest: Actual COASTAL: offline generation → verified Publish, backup, split ZIP and restore
+ok 28 - Actual COASTAL: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.137193
+  type: 'test'
+  ...
+# Subtest: Actual DYNAMIC: offline generation → verified Publish, backup, split ZIP and restore
+ok 29 - Actual DYNAMIC: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.037726
+  type: 'test'
+  ...
+# Subtest: Actual EXPLORER: offline generation → verified Publish, backup, split ZIP and restore
+ok 30 - Actual EXPLORER: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.02702
+  type: 'test'
+  ...
+# Subtest: Actual CINEMATIC: offline generation → verified Publish, backup, split ZIP and restore
+ok 31 - Actual CINEMATIC: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.129221
+  type: 'test'
+  ...
+# Subtest: Actual INTERACTIVE: offline generation → verified Publish, backup, split ZIP and restore
+ok 32 - Actual INTERACTIVE: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.067771
+  type: 'test'
+  ...
+# Subtest: Actual EDITORIAL: offline generation → verified Publish, backup, split ZIP and restore
+ok 33 - Actual EDITORIAL: offline generation → verified Publish, backup, split ZIP and restore # SKIP
+  ---
+  duration_ms: 0.097374
+  type: 'test'
+  ...
+# Subtest: v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+ok 34 - v1.0.22 same-size corrupted staging is rejected before replacing any existing files
+  ---
+  duration_ms: 19.959886
+  type: 'test'
+  ...
+# Subtest: v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+ok 35 - v1.0.22 all uploads precede activation and a later failed rename rolls back old and new files
+  ---
+  duration_ms: 87.426596
+  type: 'test'
+  ...
+# Subtest: v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+ok 36 - v1.0.22 interrupted connection retains server backup and local journal and blocks later jobs
+  ---
+  duration_ms: 11.504629
+  type: 'test'
+  ...
+# Subtest: v1.0.22 existing remote transaction lock blocks without changing any files
+ok 37 - v1.0.22 existing remote transaction lock blocks without changing any files
+  ---
+  duration_ms: 4.562575
+  type: 'test'
+  ...
+# Subtest: v1.0.22 cancellation during staging leaves old website intact and releases lock
+ok 38 - v1.0.22 cancellation during staging leaves old website intact and releases lock
+  ---
+  duration_ms: 16.892403
+  type: 'test'
+  ...
+# Subtest: v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+ok 39 - v1.0.22 ownership manifest removes only exact stale WSET files after successful publication
+  ---
+  duration_ms: 75.278517
+  type: 'test'
+  ...
+# Subtest: v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+ok 40 - v1.0.22 modified stale file, foreign owner, and manifest traversal fail closed
+  ---
+  duration_ms: 32.810204
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rollback never removes a concurrent external change
+ok 41 - v1.0.22 rollback never removes a concurrent external change
+  ---
+  duration_ms: 42.016575
+  type: 'test'
+  ...
+# Subtest: v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+ok 42 - v1.0.22 rejects lifecycle hooks, substituted validate script, git/file dependencies and config override
+  ---
+  duration_ms: 5.5602
+  type: 'test'
+  ...
+# Subtest: v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+ok 43 - v1.0.22 explicit build approval is bound to source fingerprint, filtered environment excludes credentials
+  ---
+  duration_ms: 23.805482
+  type: 'test'
+  ...
+# Subtest: v1.0.22 lockfile validation rejects external package artifacts
+ok 44 - v1.0.22 lockfile validation rejects external package artifacts
+  ---
+  duration_ms: 9.335751
+  type: 'test'
+  ...
+# Subtest: v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+ok 45 - v1.0.22 stale or incomplete build cannot reuse earlier output; previous pair survives
+  ---
+  duration_ms: 13.781945
+  type: 'test'
+  ...
+# Subtest: v1.0.22 build artifact staging refuses symlinked output files
+ok 46 - v1.0.22 build artifact staging refuses symlinked output files
+  ---
+  duration_ms: 2.307982
+  type: 'test'
+  ...
+# Subtest: rc42 exact webroot mapping, private protection, private staging and ordering
+ok 47 - rc42 exact webroot mapping, private protection, private staging and ordering
+  ---
+  duration_ms: 177.534666
+  type: 'test'
+  ...
+# Subtest: rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+ok 48 - rc42 stale archive, invalid roots, private files in public zip and symlink rejection
+  ---
+  duration_ms: 11.873703
+  type: 'test'
+  ...
+# Subtest: rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+ok 49 - rc42 category publishes images before own XML, protects suppliers and ignores sidecars
+  ---
+  duration_ms: 60.349949
+  type: 'test'
+  ...
+# Subtest: rc42 failure in image blocks later XML and preserves existing content
+ok 50 - rc42 failure in image blocks later XML and preserves existing content
+  ---
+  duration_ms: 14.869131
+  type: 'test'
+  ...
+# Subtest: rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+ok 51 - rc42 withdrawal is explicit, limited to marked own feed, and confirmation is required
+  ---
+  duration_ms: 43.811429
+  type: 'test'
+  ...
+# Subtest: rc50 publication completion callback uses actual terminal result and original scope
+ok 52 - rc50 publication completion callback uses actual terminal result and original scope
+  ---
+  duration_ms: 166.394818
+  type: 'test'
+  ...
+# Subtest: Analytics automation through managed publication: install, preserve database, update and deactivate
+ok 53 - Analytics automation through managed publication: install, preserve database, update and deactivate
+  ---
+  duration_ms: 214.230787
+  type: 'test'
+  ...
+# Subtest: v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+ok 54 - v1.0.57 after-publication module hook runs once after commit, never on rollback or rejected confirmation
+  ---
+  duration_ms: 156.786698
+  type: 'test'
+  ...
+# Subtest: v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+ok 55 - v1.0.66 SMTP settings use private account-root transaction, with rollback and no public exposure
+  ---
+  duration_ms: 161.371256
+  type: 'test'
+  ...
+# Subtest: v1.0.107 managed publication files retain the actual connection session ID
+ok 56 - v1.0.107 managed publication files retain the actual connection session ID
+  ---
+  duration_ms: 110.31472
+  type: 'test'
+  ...
+# Subtest: v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+ok 57 - v1.0.178 SMTP repair checks website ownership and deployed dependencies, leaves all other files untouched
+  ---
+  duration_ms: 187.738416
+  type: 'test'
+  ...
+# Subtest: v1.0.178 managed SMTP never replaces existing unowned configuration
+ok 58 - v1.0.178 managed SMTP never replaces existing unowned configuration
+  ---
+  duration_ms: 8.877975
+  type: 'test'
+  ...
+# WSET: automatisk modulhandling ikke fullført; kontroller modulstatus.
+# Subtest: v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+ok 59 - v1.0.186 post-publication callback receives committed server and plan only after success; errors do not roll back website
+  ---
+  duration_ms: 166.769971
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 49
+# fail 0
+# cancelled 0
+# skipped 10
+# todo 0
+# duration_ms 2941.335386

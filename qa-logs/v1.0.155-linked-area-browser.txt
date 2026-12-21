@@ -1,0 +1,4 @@
+PASS: empty Overview startup, recent history False
+PASS: all 15 area groups, independent cards and detail pages, 105 sections and reverse navigation
+PASS: detail text, gallery caption, image controls and SEO use correct detail page
+PASS: search, overview access, rental hierarchy and NO/EN/ES editor labels; no browser errors

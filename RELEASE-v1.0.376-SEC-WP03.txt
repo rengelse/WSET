@@ -1,0 +1,33 @@
+SEC-WP03 – Effective Server Protection & Verification
+17.12.2026 | RELEASE CANDIDATE – staging/produksjonsverifisering gjenstår.
+Grunnlag: SEC-WP02 WSET 1.0.375 og Website Security 1.10.0.
+Kandidater: WSET 1.0.376 og Website Security & Production Protection 1.11.0 (usignert komplett kildekode).
+MAL-12 1.0.115 og Property Service 0.4.15 beholdes byteidentisk; ingen ny MAL/Property Service-pakke.
+Ingen endringer på faktisk webhotell.
+
+SEC-06
+Eksisterende live-kontroll tar nå de aktiverte språkforsidene, direkte lenkede JS/CSS-filer og det allerede deklarerte, aktive Analytics-lese-API-et (to negative statuskontroller, uten responsinnhold). Opptil 12 språk/48 forespørsler, 1 MiB per respons, 170 sekunder før nye forespørsler. Ufullstendig dekning og manglende språk vises; ingen ukjente API-ruter, omdirigeringer, gyldige nøkler eller private filer hentes.
+SFTP/HTTPS installasjon verifiserer ufarlige tilfeldig navngitte .txt, .bak, .map og .sql markører via samme transaksjon; tilbakeføring hvis noen privatmarkør kan hentes eller deklarerte headere mangler. Kontrollfiler fjernes. Eksisterende brukerbekreftelse og signaturbevis beholdes.
+Etter publisering kontrolleres installert policy og HTTP-headere på opptil 12 aktiverte språkforsider, ikke bare standardspråk. Det er ikke en ny filisolasjonstest.
+
+SEC-07
+Eksisterende signerte server-policy.json versjon 2 er byteidentisk. Ingen automatisk policyoppgradering, ingen endret HSTS, ingen ny håndhevende CSP, ingen nye eksterne rapporteringsendepunkter.
+Rapporten skiller CSP header og Report-Only, om en rapporteringsdestinasjon er deklarert, og markerer faktisk rapportlevering/nettleserkompatibilitet som ikke verifisert. UI-tekst korrigert på NO/EN/ES, eksisterende layout/knapper beholdt.
+CSP-rapportendepunkt og håndheving behandles etter staging og kompatibilitetstest; ingen antakelse om at report-only er beskyttelse.
+
+SEC-08
+Offentlig utviklingsartefakt (kildekartfil, innebygd kildekart eller utviklingskilde identifisert av eksisterende audit) blokkerer nå lokal generering; rapporten navngir konflikt. Ingen vilkårlig flytting, sletting eller omskriving av ressursbytes. Ved funn korrigeres kilden og genereres på nytt. Private kildekart beholdes privat. Referanse alene uten offentlig kildekartfil forblir informativ/medium.
+Etter publisering kan eksisterende SFTP-sesjon gjøre avgrenset read-only navneinventar av webrot: opptil 10 000 oppføringer/1000 mapper/15 sekunder før neste listing, 100 rapporterte stier. Ingen filinnhold hentes, ingen lenker følges. Navneinventar viser mulige gamle utviklingsfiler, ikke bevist HTTP-eksponering. Manglende dekning markeres; inventar-status er separat fra header-status, ikke en ny automatisk slettefunksjon.
+Eksisterende WSET-eierskapsmanifest og innholds-SHA brukes fortsatt til kontrollert opprydding. Kun tidligere registrerte uendrede filer kan fjernes; ukjent fil, fremmed eier eller endret hash skal ikke fjernes.
+
+TESTER
+- WSET: 75 målrettede tester; 72 bestått, 0 feil, 3 hoppet over (reell Apache/PHP og PHP-medietest).
+- Modul: 59/59 bestått (49 tidligere + 10 nye); mocked HTTPS, budsjett, språk, negative API, kildekart og inline-kart, originalbytes, private kildekart, bridge-blokk.
+- Tidligere 7 policyregresjoner fra audit: nå bestått i relevant testforløp. Legacy- og descriptor-fixtures signert med testidentitet, korrekt ABI og lokal godkjenning; ingen produksjonssjekk svekket. Oppdatert eldre manifest-fixture for å unngå selvrefererende hash; negativ konflikt godtar eksplisitt blokkeringsrapport.
+- Signert testmodul i faktisk WSET-bro med tidligere generert MAL-12 1.0.115 fixture og syntetisk native runtime-håndtak: 393 versjonerte referanser, 256 offentlige filer byteidentiske, 27 private ZIP-oppføringer, to kjente metadata flyttet privat. 3 deklarerte API-er, dekning partial, 0 kritiske/0 høye/24 medium i denne fixture. Signaturmanipulering avvist; privat inline-JSON og offentlig .map blokkerte; input uendret.
+- WSET kildeinventar godkjent; policy v2 og Property Service 0.4.15 upgrade SHA-256 uendret.
+- Dette er ikke hele WSET-testpakken eller en full Windows npm run dist.
+- Ingen faktisk Apache/PHP/MariaDB, staging eller live HTTPS/SFTP test. Ingen bekreftelse av API-autentisering for alle aktive moduler, CSP-kompatibilitet, eksterne rapporter eller serverens faktiske filisolasjon. SEC-WP02 serverakseptanse gjenstår. Full staging/produksjonsakseptanse i SEC-WP06.
+- Original privat utgivernøkkel mangler; bruk sign-release.mjs med eksisterende utgiver på egen maskin; testidentitet skal aldri distribueres.
+
+NESTE: SEC-WP04 – Production Asset Optimization (egen avgrenset pakke).

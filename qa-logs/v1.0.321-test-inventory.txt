@@ -1,0 +1,8 @@
+Aktiv pakke: 298 Node-testfiler. 176 separate nettleserskript; 43 andre skript/hjelpefiler. Ingen automatisk ekskludering av feilende filer.
+{
+  active: 164,
+  'fixture-dependent': 100,
+  'revised-contract-v276': 5,
+  'review-required': 17,
+  revised: 12
+}

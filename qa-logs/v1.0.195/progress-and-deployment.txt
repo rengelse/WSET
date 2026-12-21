@@ -1,0 +1,272 @@
+
+> wset-editor@1.0.195 test:deployment-progress
+> node --test tests/module-deployment-v1.0.190.test.mjs tests/module-deployment-v1.0.195-progress.test.mjs
+
+TAP version 13
+# Subtest: compatible signed backend changes only
+ok 1 - compatible signed backend changes only
+  ---
+  duration_ms: 4.419421
+  type: 'test'
+  ...
+# Subtest: verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+ok 2 - verify is read-only; update uploads only changed private PHP and ownership; repeat is no-op; prior release rollback
+  ---
+  duration_ms: 231.115926
+  type: 'test'
+  ...
+# Subtest: missing approved runtime file repaired; modified file never overwritten
+ok 3 - missing approved runtime file repaired; modified file never overwritten
+  ---
+  duration_ms: 93.550779
+  type: 'test'
+  ...
+# Subtest: cancel before upload
+ok 4 - cancel before upload
+  ---
+  duration_ms: 19.528378
+  type: 'test'
+  ...
+# Subtest: wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+ok 5 - wrong owner, unknown release, changed public integration, changed contract, publication lock all rejected
+  ---
+  duration_ms: 27.605669
+  type: 'test'
+  ...
+# Subtest: activation failure rolls back prior files and manifest
+ok 6 - activation failure rolls back prior files and manifest
+  ---
+  duration_ms: 78.684846
+  type: 'test'
+  ...
+# Subtest: corrupt upload rejected before activation
+ok 7 - corrupt upload rejected before activation
+  ---
+  duration_ms: 26.322944
+  type: 'test'
+  ...
+# Subtest: symlink rejected
+ok 8 - symlink rejected
+  ---
+  duration_ms: 9.88285
+  type: 'test'
+  ...
+# Subtest: server changed during confirmation rejected before activation
+ok 9 - server changed during confirmation rejected before activation
+  ---
+  duration_ms: 40.103316
+  type: 'test'
+  ...
+# Subtest: real signed library resolution, approval, project binding and catalogue flag
+ok 10 - real signed library resolution, approval, project binding and catalogue flag
+  ---
+  duration_ms: 226.986076
+  type: 'test'
+  ...
+# Subtest: Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+ok 11 - Smart Assistant signed SDK: separate source update retains public widget and deployment gate; changed frontend deployed
+  ---
+  duration_ms: 705.09974
+  type: 'test'
+  ...
+# Subtest: Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+ok 12 - Existing signed SEO v1.1.0 package: no manifest change required for runtime verification and missing-file repair
+  ---
+  duration_ms: 64.833741
+  type: 'test'
+  ...
+# Subtest: server manager uses verified active SFTP profile, configured account/webroot and shared lock
+ok 13 - server manager uses verified active SFTP profile, configured account/webroot and shared lock
+  ---
+  duration_ms: 59.818745
+  type: 'test'
+  ...
+# Subtest: v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+ok 14 - v191: signed JS CSS JSON image and helper update, add/remove, security manifest, no unrelated files
+  ---
+  duration_ms: 179.426738
+  type: 'test'
+  ...
+# Subtest: v191: public resource collision and tampered security manifest block update
+ok 15 - v191: public resource collision and tampered security manifest block update
+  ---
+  duration_ms: 55.931924
+  type: 'test'
+  ...
+# Subtest: v191: fresh self-contained server module installation, including new directories, without HTML changes
+ok 16 - v191: fresh self-contained server module installation, including new directories, without HTML changes
+  ---
+  duration_ms: 90.628952
+  type: 'test'
+  ...
+# Subtest: v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+ok 17 - v191: full publication refuses stale module and allows current signed version; independent analytics preserves receipt
+  ---
+  duration_ms: 82.892927
+  type: 'test'
+  ...
+# Subtest: v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+ok 18 - v191: existing Analytics-conversion transformed Assistant runtime is updated with exact same consent adapter
+  ---
+  duration_ms: 434.88721
+  type: 'test'
+  ...
+# Subtest: v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+ok 19 - v191: public resource missing is repaired; late failure restores deleted and newly added resources and both manifests
+  ---
+  duration_ms: 240.272568
+  type: 'test'
+  ...
+# Subtest: v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+ok 20 - v191: declared passive resources included in ordinary signed publication, only entry scripts/styles injected
+  ---
+  duration_ms: 11.34353
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+ok 21 - v193: ordinary publication -> AI verify and repair, login home with profile account "/"
+  ---
+  duration_ms: 750.130698
+  type: 'test'
+  ...
+# Subtest: v193: ordinary publication -> AI verify and repair, login home with profile account ""
+ok 22 - v193: ordinary publication -> AI verify and repair, login home with profile account ""
+  ---
+  duration_ms: 883.079504
+  type: 'test'
+  ...
+# Subtest: v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+ok 23 - v193: canonical target supports chroot and explicit non-default webroot; rejects symlink and invalid request
+  ---
+  duration_ms: 6.601131
+  type: 'test'
+  ...
+# Subtest: v193: missing ownership names exact canonical account and refuses any transfer
+ok 24 - v193: missing ownership names exact canonical account and refuses any transfer
+  ---
+  duration_ms: 5.831315
+  type: 'test'
+  ...
+# Subtest: v194: public backup -> read-only preview, same-version registration, no website files uploaded
+ok 25 - v194: public backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 1049.346851
+  type: 'test'
+  ...
+# Subtest: v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 26 - v194: manual-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 832.085728
+  type: 'test'
+  ...
+# Subtest: v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+ok 27 - v194: managed-private backup -> read-only preview, same-version registration, no website files uploaded
+  ---
+  duration_ms: 803.226676
+  type: 'test'
+  ...
+# Subtest: v194: AI update and recovered ownership commit together, no upload of unrelated pages
+ok 28 - v194: AI update and recovered ownership commit together, no upload of unrelated pages
+  ---
+  duration_ms: 702.716458
+  type: 'test'
+  ...
+# Subtest: v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+ok 29 - v194: different project backup, cancelled registration, unknown modified files and foreign manifest are fail-closed
+  ---
+  duration_ms: 49.595068
+  type: 'test'
+  ...
+# Subtest: v194: corrupted backup metadata or missing local backup rejects ownership adoption
+ok 30 - v194: corrupted backup metadata or missing local backup rejects ownership adoption
+  ---
+  duration_ms: 16.357669
+  type: 'test'
+  ...
+# Subtest: v194: registration plus module update rolls back together on activation failure
+ok 31 - v194: registration plus module update rolls back together on activation failure
+  ---
+  duration_ms: 99.616913
+  type: 'test'
+  ...
+# Subtest: v194: server changes after confirmation cannot be adopted; ownership remains absent
+ok 32 - v194: server changes after confirmation cannot be adopted; ownership remains absent
+  ---
+  duration_ms: 56.879021
+  type: 'test'
+  ...
+# Subtest: v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+ok 33 - v194: partial same-project manifest can be completed; foreign or inconsistent partial manifest cannot
+  ---
+  duration_ms: 67.936563
+  type: 'test'
+  ...
+# Subtest: v194: private provisioning shares recovery without changing module or data
+ok 34 - v194: private provisioning shares recovery without changing module or data
+  ---
+  duration_ms: 43.479567
+  type: 'test'
+  ...
+# Subtest: v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+ok 35 - v194: an approved independent Security overlay survives registration; foreign policy ownership blocks recovery
+  ---
+  duration_ms: 98.034268
+  type: 'test'
+  ...
+# Subtest: v194: managed publication fails and rolls back if ownership read-back fails at final commit
+ok 36 - v194: managed publication fails and rolls back if ownership read-back fails at final commit
+  ---
+  duration_ms: 38.682007
+  type: 'test'
+  ...
+# Subtest: v195: verify reports real runtime counters, no writes and no transfer phase
+ok 37 - v195: verify reports real runtime counters, no writes and no transfer phase
+  ---
+  duration_ms: 25.568822
+  type: 'test'
+  ...
+# Subtest: v195: update reports staging, recheck, activation, manifest verification and actual bytes
+ok 38 - v195: update reports staging, recheck, activation, manifest verification and actual bytes
+  ---
+  duration_ms: 101.767747
+  type: 'test'
+  ...
+# Subtest: v195: rollback reports only completed compensations and no false completion
+ok 39 - v195: rollback reports only completed compensations and no false completion
+  ---
+  duration_ms: 81.361243
+  type: 'test'
+  ...
+# Subtest: v195: read-only cancellation stops ownership scan without confirmation or writes
+ok 40 - v195: read-only cancellation stops ownership scan without confirmation or writes
+  ---
+  duration_ms: 12.505124
+  type: 'test'
+  ...
+# Subtest: v195: rejected confirmation and feedback observer exception cannot mutate the operation
+ok 41 - v195: rejected confirmation and feedback observer exception cannot mutate the operation
+  ---
+  duration_ms: 74.823145
+  type: 'test'
+  ...
+# Subtest: progress contract is limited to known phases and valid numeric data
+ok 42 - progress contract is limited to known phases and valid numeric data
+  ---
+  duration_ms: 1.351794
+  type: 'test'
+  ...
+# Subtest: main and preload keep request-scoped progress and safe preflight cancellation
+ok 43 - main and preload keep request-scoped progress and safe preflight cancellation
+  ---
+  duration_ms: 2.010827
+  type: 'test'
+  ...
+1..43
+# tests 43
+# suites 0
+# pass 43
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8740.592606

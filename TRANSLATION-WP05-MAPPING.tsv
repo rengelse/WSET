@@ -1,0 +1,63 @@
+Area	Source file	Source field	Existing registry key	Norwegian	English
+common.layout	src/lib/universal-layout.mjs	playVideo	ui.common.layout.playVideo	Spill av video	Play video
+common.layout	src/lib/universal-layout.mjs	pauseVideo	ui.common.layout.pauseVideo	Sett video på pause	Pause video
+common.layout	src/lib/universal-layout.mjs	featured	ui.common.layout.featured	Utvalgte eiendommer	Featured properties
+common.layout	src/lib/universal-layout.mjs	allProperties	ui.common.layout.allProperties	Se alle eiendommer	View all properties
+common.layout	src/lib/universal-layout.mjs	exploreAreas	ui.common.layout.exploreAreas	Utforsk boligområdene	Explore the neighbourhoods
+common.layout	src/lib/universal-layout.mjs	sale	ui.common.layout.sale	Boliger til salgs	Homes for sale
+common.layout	src/lib/universal-layout.mjs	areas	ui.common.layout.areas	Boligområder	Areas
+common.layout	src/lib/universal-layout.mjs	previous	ui.property.home.previous	Forrige	Previous
+common.layout	src/lib/universal-layout.mjs	next	ui.property.home.next	Neste	Next
+common.layout	src/lib/universal-layout.mjs	catalogueNote	ui.common.layout.catalogueNote	Eiendomskatalogen vises når nettstedet er publisert og boliger er tilgjengelige.	Listings appear when the website is published and properties are available.
+common.layout	src/lib/universal-layout.mjs	map	ui.common.layout.map	Utforsk kartet	Explore the map
+common.services	public/site.js	readMore	ui.read-more.44e0a901	Les mer	Read more
+common.services	public/site.js	close	ui.close.faa44301	Lukk	Close
+common.services	public/site.js	contact	ui.property.detail.contactLink	Kontakt oss	Contact us
+common.services	public/site.js	previous	ui.property.home.previous	Forrige	Previous
+common.services	public/site.js	next	ui.property.home.next	Neste	Next
+common.footer	src/lib/render-site.mjs	contact	ui.common.footer.contact	Kontakt	Contact
+common.footer	src/lib/render-site.mjs	follow	ui.common.footer.follow	Følg oss	Follow us
+common.footer	src/lib/render-site.mjs	privacy	ui.common.footer.privacy	Personvern	Privacy
+common.footer	src/lib/render-site.mjs	terms	ui.rental.booking.terms	Vilkår	Terms
+common.footer	src/lib/render-site.mjs	cookies	ui.common.footer.cookies	Informasjonskapsler	Cookies
+common.serviceModal	src/lib/render-site.mjs	learnMore	ui.common.serviceModal.learnMore	Les mer	Learn more
+common.serviceModal	src/lib/render-site.mjs	close	ui.close.faa44301	Lukk	Close
+common.serviceModal	src/lib/render-site.mjs	contact	ui.common.serviceModal.contact	Kontakt oss	Contact us
+common.team	src/lib/render-site.mjs	call	ui.common.team.call	Ring	Call
+common.team	src/lib/render-site.mjs	email	ui.email.1295ad74	E-post	Email
+common.team	src/lib/render-site.mjs	details	ui.common.team.details	Vis profil	View profile
+common.team	src/lib/render-site.mjs	portrait	ui.common.team.portrait	Portrett mangler	Portrait unavailable
+common.areaCarousel	public/site.js	previous	ui.property.home.previous	Forrige	Previous
+common.areaCarousel	public/site.js	next	ui.property.home.next	Neste	Next
+common.areaCarousel	public/site.js	showing	ui.property.home.showing	Viser	Showing
+common.areaCarousel	public/site.js	of	ui.property.home.of	av	of
+common.areaCarousel	public/site.js	areas	ui.common.areaCarousel.areas	områder	areas
+common.teamModal	public/site.js	call	ui.common.team.call	Ring	Call
+common.teamModal	public/site.js	email	ui.email.1295ad74	E-post	Email
+common.teamModal	public/site.js	role	ui.common.teamModal.role	Teammedlem	Team member
+common.hero	src/lib/homepage-media-layout.mjs	searchHeading	ui.common.hero.searchHeading	Finn din bolig i Spania	Find your home in Spain
+common.hero	src/lib/homepage-media-layout.mjs	searchHint	ui.common.hero.searchHint	Bolig eller egenskap	Property or feature
+common.hero	src/lib/homepage-media-layout.mjs	maximum	ui.property.homeMap.maximum	Makspris (€)	Maximum price (€)
+common.hero	src/lib/homepage-media-layout.mjs	searchButton	ui.common.hero.searchButton	Søk etter bolig	Find properties
+common.hero	src/lib/homepage-media-layout.mjs	previous	ui.property.detail.previous	Forrige bilde	Previous image
+common.hero	src/lib/homepage-media-layout.mjs	next	ui.property.detail.next	Neste bilde	Next image
+common.hero	src/lib/homepage-media-layout.mjs	pause	ui.common.hero.pause	Sett på pause	Pause
+common.hero	src/lib/homepage-media-layout.mjs	play	ui.common.hero.play	Spill av	Play
+common.trust	src/lib/render-site.mjs	sun	ui.common.trust.sun	Over 300 soldager i året	Over 300 sunny days a year
+common.trust	src/lib/render-site.mjs	lifestyle	ui.common.trust.lifestyle	Kyst, golf og byliv	Coast, golf and city life
+common.trust	src/lib/render-site.mjs	agent	ui.common.trust.agent	Erfaren og lokalkjent megler	Experienced local agents
+common.trust	src/lib/render-site.mjs	move	ui.common.trust.move	Fra kjøp til innflytting	From purchase to moving in
+common.country	src/lib/render-site.mjs	spain	ui.common.country.spain	SPANIA	SPAIN
+common.areas	src/lib/essence-presentation.mjs	exploreAll	ui.common.areas.exploreAll	Se alle områder	Explore all areas
+common.areas	src/lib/dynamic-site.mjs	viewProperties	ui.common.areas.viewProperties	Se boliger	View properties
+common.team	src/lib/render-site.mjs	demo	ui.common.team.demo	DEMO	DEMO
+common.teamModal	public/site.js	demo	ui.common.team.demo	DEMO	DEMO
+common.reviews	src/lib/render-site.mjs	previous	ui.property.home.previous	Forrige	Previous
+common.reviews	src/lib/render-site.mjs	next	ui.property.home.next	Neste	Next
+common.teamRail	public/site.js	previous	ui.property.home.previous	Forrige	Previous
+common.teamRail	public/site.js	next	ui.property.home.next	Neste	Next
+common.services	public/site.js	learnMore	ui.common.serviceModal.learnMore	Les mer	Learn more
+common.contactEnquiry	public/site.js	loading	ui.property.enquiry.loading	Henter valgte boliger …	Loading selected properties …
+common.contactEnquiry	public/site.js	intro	ui.property.enquiry.intro	Jeg ønsker mer informasjon om boliger med følgende referanser:	I would like more information about properties with these references:
+common.contactEnquiry	public/site.js	error	ui.property.enquiry.error	Kunne ikke hente referansene til boligene. Kontroller at boligene fortsatt er publisert.	Could not retrieve the property references.
+common.contactEnquiry	public/site.js	singlePrefix	ui.property.enquiry.singlePrefix	Jeg ønsker informasjon om bolig med referanse:	I would like information about property reference:

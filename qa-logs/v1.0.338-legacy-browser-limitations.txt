@@ -1,0 +1,128 @@
+
+== baseline-files ==
+Traceback (most recent call last):
+  File "/tmp/w337/tests/server-workspace-rc41-browser.py", line 12, in <module>
+    pg.locator('[data-area=server]').click();pg.locator('#fm-workspace').wait_for();pg.get_by_role('button',name='Ny tilkobling').click();f=pg.locator('.fm-dialog');f.locator('[name=name]').fill('CBPM – Produksjon');f.locator('[name=host]').fill('ftp.example.test');f.locator('[name=username]').fill('cbpm');f.locator('[name=password]').fill('secret');f.locator('[name=remoteRoot]').fill('/home/cbpm');f.locator('[name=accountRoot]').fill('/home/cbpm');f.locator('[name=webRoot]').select_option('www');f.get_by_role('button',name='Lagre profil').click();pg.locator('.fm-profile-list article').wait_for();assert pg.evaluate("async()=>{const p=(await cbpm.serverStatus()).profiles[0];return p.remoteRoot==='/home/cbpm'&&p.accountRoot==='/home/cbpm'&&p.webRoot==='www'}");pg.get_by_role('button',name='Test',exact=True).click();pg.wait_for_function("document.querySelector('.fm-message').textContent.includes('verifisert')")
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18080, in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 710, in wait_for
+    await self._frame.wait_for_selector(
+        self._selector, strict=True, timeout=timeout, state=state
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("#fm-workspace") to be visible
+
+
+== server-workspace-rc41 ==
+Traceback (most recent call last):
+  File "/tmp/w338/tests/server-workspace-rc41-browser.py", line 12, in <module>
+    pg.locator('[data-area=server]').click();pg.locator('#fm-workspace').wait_for();pg.get_by_role('button',name='Ny tilkobling').click();f=pg.locator('.fm-dialog');f.locator('[name=name]').fill('CBPM – Produksjon');f.locator('[name=host]').fill('ftp.example.test');f.locator('[name=username]').fill('cbpm');f.locator('[name=password]').fill('secret');f.locator('[name=remoteRoot]').fill('/home/cbpm');f.locator('[name=accountRoot]').fill('/home/cbpm');f.locator('[name=webRoot]').select_option('www');f.get_by_role('button',name='Lagre profil').click();pg.locator('.fm-profile-list tbody tr').wait_for();assert pg.evaluate("async()=>{const p=(await cbpm.serverStatus()).profiles[0];return p.remoteRoot==='/home/cbpm'&&p.accountRoot==='/home/cbpm'&&p.webRoot==='www'}");pg.get_by_role('button',name='Test',exact=True).click();pg.wait_for_function("document.querySelector('.fm-message').textContent.includes('verifisert')")
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18080, in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 710, in wait_for
+    await self._frame.wait_for_selector(
+        self._selector, strict=True, timeout=timeout, state=state
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("#fm-workspace") to be visible
+
+
+== ftp-performance-v1 ==
+Traceback (most recent call last):
+  File "/tmp/w338/tests/ftp-performance-v1-browser.py", line 12, in <module>
+    pg.locator('[data-area=server]').click();pg.locator('#fm-workspace').wait_for();pg.get_by_role('button',name='Ny tilkobling').click();f=pg.locator('.fm-dialog');f.locator('[name=name]').fill('CBPM – Produksjon');f.locator('[name=host]').fill('ftp.example.test');f.locator('[name=username]').fill('cbpm');f.locator('[name=password]').fill('secret');f.locator('[name=remoteRoot]').fill('/home/cbpm');f.get_by_role('button',name='Lagre profil').click();pg.locator('.fm-profile-list tbody tr').wait_for();pg.get_by_role('button',name='Test',exact=True).click();pg.wait_for_function("document.querySelector('.fm-message').textContent.includes('verifisert')")
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18080, in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 710, in wait_for
+    await self._frame.wait_for_selector(
+        self._selector, strict=True, timeout=timeout, state=state
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("#fm-workspace") to be visible
+
+
+== server-password-v1 ==
+Traceback (most recent call last):
+  File "/tmp/w338/tests/server-password-v1-browser.py", line 12, in <module>
+    pg.locator('[data-area=server]').click();pg.locator('#fm-workspace').wait_for();pg.get_by_role('button',name='Ny tilkobling').click();f=pg.locator('.fm-dialog');f.locator('[name=name]').fill('CBPM – Produksjon');f.locator('[name=host]').fill('ftp.example.test');f.locator('[name=username]').fill('cbpm');f.locator('[name=password]').fill('secret');f.locator('[name=remoteRoot]').fill('/home/cbpm');f.get_by_role('button',name='Lagre profil').click();pg.locator('.fm-profile-list tbody tr').wait_for();pg.get_by_role('button',name='Test',exact=True).click();pg.locator('.fm-dialog [name=password]').wait_for();pg.locator('.fm-dialog [name=password]').fill('temporary-test');pg.locator('.fm-dialog').get_by_role('button',name='Koble til',exact=True).click();pg.wait_for_function("window.testCredentials?.password==='temporary-test' && !window.testCredentials.remember");pg.wait_for_function("document.querySelector('.fm-message').textContent.includes('verifisert')")
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18080, in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 710, in wait_for
+    await self._frame.wait_for_selector(
+        self._selector, strict=True, timeout=timeout, state=state
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("#fm-workspace") to be visible
+

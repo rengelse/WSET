@@ -1,0 +1,5 @@
+WSET v1.0.140 – Publication Completion Reference Fix
+Pakk FULL-SOURCE ZIP ut i en ny, tom kildekodemappe og bygg som vanlig.
+Behold prosjektdata, malbibliotek og modulbibliotek. MAL-12 v1.0.56 og Smart Assistant v2.1.2 beholdes.
+Generer nettsiden på nytt. Ingen endring i modulinnstillinger eller sikkerhetsinnstillinger er nødvendig.
+Se RELEASE-v1.0.140.md og qa-logs/v1.0.140/. Utviklingskandidat; full akseptanse gjenstår.

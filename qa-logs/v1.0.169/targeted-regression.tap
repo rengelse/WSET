@@ -1,0 +1,362 @@
+TAP version 13
+# Subtest: Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+ok 1 - Free-text v1.5.5 real PHP fixture and exact spellings accepted; structural invalid text rejected
+  ---
+  duration_ms: 6.210631
+  type: 'test'
+  ...
+# Subtest: Header 3 succeeds and fallback only on a valid old projection without keyword series
+ok 2 - Header 3 succeeds and fallback only on a valid old projection without keyword series
+  ---
+  duration_ms: 32.645484
+  type: 'test'
+  ...
+# Subtest: Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+ok 3 - Exact removal across all three measures, no deletion of unrelated spellings or ordinary search totals
+  ---
+  duration_ms: 0.895444
+  type: 'test'
+  ...
+# Subtest: CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+ok 4 - CSV formula neutralization and PDF HTML escaping; XLSX strings are typed, not formulas
+  ---
+  duration_ms: 1270.46939
+  type: 'test'
+  ...
+# (node:7839) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+ok 5 - SQLite local cache scrubs exact phrase across saved ranges while preserving all ordinary totals
+  ---
+  duration_ms: 46.533646
+  type: 'test'
+  ...
+# (node:7840) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+ok 6 - Recovered project: update actual signed modules, preserve real SQLite, consent, config, original ownership; second run no writes
+  ---
+  duration_ms: 1658.100486
+  type: 'test'
+  ...
+# Subtest: Legacy consent stays unchanged; cancellation performs no writes
+ok 7 - Legacy consent stays unchanged; cancellation performs no writes
+  ---
+  duration_ms: 1426.267665
+  type: 'test'
+  ...
+# Subtest: Failed HTTPS verification rolls back exact runtime and manifest
+ok 8 - Failed HTTPS verification rolls back exact runtime and manifest
+  ---
+  duration_ms: 865.292754
+  type: 'test'
+  ...
+# Subtest: Failed staging and wrong server identity fail without data change
+ok 9 - Failed staging and wrong server identity fail without data change
+  ---
+  duration_ms: 808.189687
+  type: 'test'
+  ...
+# Subtest: Concurrent config change during staging prevents activation
+ok 10 - Concurrent config change during staging prevents activation
+  ---
+  duration_ms: 708.88043
+  type: 'test'
+  ...
+# Subtest: Unknown server runtime, missing identity and plaintext FTP blocked
+ok 11 - Unknown server runtime, missing identity and plaintext FTP blocked
+  ---
+  duration_ms: 1411.00275
+  type: 'test'
+  ...
+# Subtest: Existing runtime with no configured report identity is not treated as a new install
+ok 12 - Existing runtime with no configured report identity is not treated as a new install
+  ---
+  duration_ms: 777.44966
+  type: 'test'
+  ...
+# Subtest: Absent private storage with existing runtime cannot initialize a replacement
+ok 13 - Absent private storage with existing runtime cannot initialize a replacement
+  ---
+  duration_ms: 634.076254
+  type: 'test'
+  ...
+# Subtest: Wrong local report key is rejected before transfer
+ok 14 - Wrong local report key is rejected before transfer
+  ---
+  duration_ms: 527.839757
+  type: 'test'
+  ...
+# Subtest: Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+ok 15 - Known 1.5.1 runtime updates directly to 1.5.3 without replacing existing database
+  ---
+  duration_ms: 840.642611
+  type: 'test'
+  ...
+# Subtest: Diagnostics identify exact unknown runtime files without uploads
+ok 16 - Diagnostics identify exact unknown runtime files without uploads
+  ---
+  duration_ms: 687.169644
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 17 - Upgrade 1.5.1 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 741.258454
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 18 - Upgrade 1.5.2 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 762.83588
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 19 - Upgrade 1.5.3 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 829.867856
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 20 - Upgrade 1.5.4 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 892.972847
+  type: 'test'
+  ...
+# Subtest: Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+ok 21 - Upgrade 1.5.5 to reviewed signed 1.5.5, preserve database and repeat idempotently
+  ---
+  duration_ms: 758.916746
+  type: 'test'
+  ...
+# Subtest: 1.5.5 verification failure rolls back exact runtime and manifest
+ok 22 - 1.5.5 verification failure rolls back exact runtime and manifest
+  ---
+  duration_ms: 795.092935
+  type: 'test'
+  ...
+# Subtest: Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+ok 23 - Delete exact phrase uses verified SFTP, authenticated site, explicit approval and stdin only
+  ---
+  duration_ms: 741.24808
+  type: 'test'
+  ...
+# Subtest: Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+ok 24 - Real Analytics code can be updated, selected and rolled back without host pins; unsigned and unapproved code is blocked
+  ---
+  duration_ms: 1482.107159
+  type: 'test'
+  ...
+# Subtest: Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+ok 25 - Signatures bind all files; no replacement of pinned releases; approval is version-content-specific and revocable
+  ---
+  duration_ms: 1123.72493
+  type: 'test'
+  ...
+# Subtest: Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore
+ok 26 - Signed Analytics on actual CBPM exported pair, Publish/Backup, transfer plan and restore # SKIP
+  ---
+  duration_ms: 0.362676
+  type: 'test'
+  ...
+# Subtest: Signed Analytics and Website Security coexist on actual CBPM export
+ok 27 - Signed Analytics and Website Security coexist on actual CBPM export # SKIP
+  ---
+  duration_ms: 0.102592
+  type: 'test'
+  ...
+# Subtest: Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+ok 28 - Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+  ---
+  duration_ms: 95.689405
+  type: 'test'
+  ...
+# Subtest: Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+ok 29 - Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+  ---
+  duration_ms: 32.492558
+  type: 'test'
+  ...
+# Subtest: Failed or ineffective recycle operation never falls back to permanent removal
+ok 30 - Failed or ineffective recycle operation never falls back to permanent removal
+  ---
+  duration_ms: 21.971813
+  type: 'test'
+  ...
+# Subtest: Duplicate identity blocks deletion
+ok 31 - Duplicate identity blocks deletion
+  ---
+  duration_ms: 16.991326
+  type: 'test'
+  ...
+# Subtest: Reject project with linked project directory before trash
+ok 32 - Reject project with linked project directory before trash
+  ---
+  duration_ms: 8.809653
+  type: 'test'
+  ...
+# Subtest: Actual template project can be deleted and restored from simulated recycle bin without changing template
+ok 33 - Actual template project can be deleted and restored from simulated recycle bin without changing template # SKIP
+  ---
+  duration_ms: 0.174167
+  type: 'test'
+  ...
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+ok 34 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 156.800878
+  type: 'test'
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+ok 35 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 115.894671
+  type: 'test'
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+ok 36 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 230.049008
+  type: 'test'
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+ok 37 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 16.273249
+  type: 'test'
+  ...
+# Subtest: Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+ok 38 - Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+  ---
+  duration_ms: 54.269078
+  type: 'test'
+  ...
+# Subtest: Duplicate native ID is not auto-reassigned; missing registered website file is reported
+ok 39 - Duplicate native ID is not auto-reassigned; missing registered website file is reported
+  ---
+  duration_ms: 53.718174
+  type: 'test'
+  ...
+# Subtest: Registered original opens even with alphabetically earlier manual copy; copy and deletion remain blocked
+ok 40 - Registered original opens even with alphabetically earlier manual copy; copy and deletion remain blocked
+  ---
+  duration_ms: 128.696076
+  type: 'test'
+  ...
+# Subtest: No registry plus conflicting identity does not silently select an arbitrary project; moving copy resolves it
+ok 41 - No registry plus conflicting identity does not silently select an arbitrary project; moving copy resolves it
+  ---
+  duration_ms: 62.189222
+  type: 'test'
+  ...
+# Subtest: Legacy task migration preserves raw fields, survives new workspace and retains old source
+ok 42 - Legacy task migration preserves raw fields, survives new workspace and retains old source
+  ---
+  duration_ms: 167.704788
+  type: 'test'
+  ...
+# Subtest: Browser legacy import is additive, migrated task list wins including empty list
+ok 43 - Browser legacy import is additive, migrated task list wins including empty list
+  ---
+  duration_ms: 32.272572
+  type: 'test'
+  ...
+# Subtest: Task writes are scoped, malformed existing task file is not overwritten
+ok 44 - Task writes are scoped, malformed existing task file is not overwritten
+  ---
+  duration_ms: 54.974105
+  type: 'test'
+  ...
+# Subtest: Symlink task data is rejected and external data unchanged
+ok 45 - Symlink task data is rejected and external data unchanged
+  ---
+  duration_ms: 26.197861
+  type: 'test'
+  ...
+# Subtest: Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+ok 46 - Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+  ---
+  duration_ms: 82.977485
+  type: 'test'
+  ...
+# Subtest: Task changes do not change website publication fingerprint
+ok 47 - Task changes do not change website publication fingerprint
+  ---
+  duration_ms: 134.185944
+  type: 'test'
+  ...
+# Subtest: Restore folder preserves identity and tasks; copy receives a different identity
+ok 48 - Restore folder preserves identity and tasks; copy receives a different identity
+  ---
+  duration_ms: 234.326632
+  type: 'test'
+  ...
+# Subtest: Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+ok 49 - Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+  ---
+  duration_ms: 160.653313
+  type: 'test'
+  ...
+# Subtest: Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+ok 50 - Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+  ---
+  duration_ms: 138.791572
+  type: 'test'
+  ...
+# Subtest: Actual isolated file copy counts and stages; original and history preserved
+ok 51 - Actual isolated file copy counts and stages; original and history preserved
+  ---
+  duration_ms: 132.001608
+  type: 'test'
+  ...
+# Subtest: Build failure never emits activation or changes active project
+ok 52 - Build failure never emits activation or changes active project
+  ---
+  duration_ms: 63.717281
+  type: 'test'
+  ...
+# Subtest: Stale candidate does not advance past inspection
+ok 53 - Stale candidate does not advance past inspection
+  ---
+  duration_ms: 30.123505
+  type: 'test'
+  ...
+# Subtest: No approval no mutation or progress
+ok 54 - No approval no mutation or progress
+  ---
+  duration_ms: 17.233178
+  type: 'test'
+  ...
+# Subtest: Actual signed Analytics 1.5.5 stays trusted throughout both template IPC operations and dry publication with MAL-12 .61 adapters
+ok 55 - Actual signed Analytics 1.5.5 stays trusted throughout both template IPC operations and dry publication with MAL-12 .61 adapters
+  ---
+  duration_ms: 898.411063
+  type: 'test'
+  ...
+# Subtest: Revoked module approval fails at inspection before copying, npm/build or activation; original unchanged
+ok 56 - Revoked module approval fails at inspection before copying, npm/build or activation; original unchanged
+  ---
+  duration_ms: 388.373879
+  type: 'test'
+  ...
+# Subtest: Main verifies modules during prepare and re-resolves before dependency install; trust is not bypassed
+ok 57 - Main verifies modules during prepare and re-resolves before dependency install; trust is not bypassed
+  ---
+  duration_ms: 0.329037
+  type: 'test'
+  ...
+# Subtest: Known core project fields are preserved; unknown fields still require review
+ok 58 - Known core project fields are preserved; unknown fields still require review
+  ---
+  duration_ms: 0.354153
+  type: 'test'
+  ...
+1..58
+# tests 58
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 3
+# todo 0
+# duration_ms 16080.872169

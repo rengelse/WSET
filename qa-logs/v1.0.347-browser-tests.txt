@@ -1,0 +1,11 @@
+=== dialog ===
+PASS publish, cancel, Escape, close, focus, theme, text input, nested modal, concurrent request, IPC button indices, narrow viewport.
+=== property ===
+PASS: SVG flags, compact toolbar, identical listing cards and gallery dimensions, modal import/order/type/close, floorplan modal, draft deletion failure/success, new discard, published discard without writes. Simulated IPC.
+=== furniture ===
+PASS furniture WYSIWYG, rooms/products, images, modal cancel, translation, all tabs, draft save, publish, discard and revision conflict.
+=== rental ===
+PASS rental WYSIWYG, flags, all six tabs, modal apply/cancel/Escape, manual translations, incomplete draft, image ordering, publish, published discard, draft deletion cancellation/conflict/success (simulated IPC).
+=== drafts ===
+PASS furniture : completely empty save, publication guard, register reopen, partial save; simulated IPC.
+PASS rentals : completely empty save, publication guard, register reopen, partial save; simulated IPC.

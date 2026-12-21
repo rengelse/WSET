@@ -1,0 +1,9 @@
+﻿version;input;MiB;phpLimit;status;peakPHP_MiB;RSS_MiB;CPU_seconds;wall_seconds;transaction_seconds;shaVerified;error
+1.0.92;string;32;96M;PASS;36.01;46.37;1.44;1.88;1.23;True;
+1.0.93;file;32;96M;PASS;6.0;14.73;0.97;1.29;0.99;True;
+1.0.92;string;32;32M;FAIL;;14.73;0.11;0.20;;False;PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 33562656 bytes) in /tmp/wp278/bench.php on line 8
+1.0.93;file;32;32M;PASS;6.0;14.73;0.67;0.95;0.785;True;
+1.0.92;string;64;96M;PASS;68.01;78.25;1.56;2.16;1.74;True;
+1.0.93;file;64;96M;PASS;6.0;14.73;1.66;2.25;1.86;True;
+1.0.92;string;64;32M;FAIL;;14.62;0.18;0.23;;False;PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 67117088 bytes) in /tmp/wp278/bench.php on line 8
+1.0.93;file;64;32M;PASS;6.0;14.5;1.71;2.09;1.806;True;

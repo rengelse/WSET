@@ -1,0 +1,462 @@
+﻿Fil;Kategori;Klassifisering;Bestått;Feilet;Hoppet over;Merknad
+tests/account-bound-pin-v245.test.mjs;Node;active;3;0;0;
+tests/account-redesign-v229.test.mjs;Node;active;3;0;0;
+tests/acquisition-modes-v261.test.mjs;Node;fixture-dependent;3;0;1;WSET_REDSP_TEST_FEED
+tests/ai-analytics-v1.test.mjs;Node;fixture-dependent;1;0;3;"WSET_TEST_AI_ANALYTICS_ZIP; WSET_TEST_ASSISTANT_ZIP; WSET_TEST_NORDIC_ZIP"
+tests/analytics-access-recovery-v1.0.150.test.mjs;Node;active;11;0;0;WSET_TEST_ANALYTICS_CANDIDATE_ZIP
+tests/analytics-area-search-v1.0.161.test.mjs;Node;fixture-dependent;2;0;1;WSET_TEST_ANALYTICS_153_ZIP
+tests/analytics-completion-v1.0.165.test.mjs;Node;active;3;0;0;WSET_TEST_XLSX
+tests/analytics-dashboard-v1.0.125.test.mjs;Node;active;9;0;0;
+tests/analytics-decoupling-v1.0.123.test.mjs;Node;revised-contract-v276;0;0;5;"WSET_MAL12_ARCHIVE; WSET_TEST_ANALYTICS_CANDIDATE_ZIP; WSET_TEST_FURNITURE_ANALYTICS_ZIP"
+tests/analytics-independent-provision-v1.0.148.test.mjs;Node;fixture-dependent;0;0;3;"WSET_TEST_ANALYTICS_CANDIDATE_ZIP; WSET_TEST_PCC_ZIP"
+tests/analytics-insights-v1.0.166.test.mjs;Node;active;5;0;0;
+tests/analytics-keywords-v1.0.167.test.mjs;Node;active;5;0;0;
+tests/analytics-presentation-v1.0.156.test.mjs;Node;fixture-dependent;7;0;1;"WSET_TEST_ANALYTICS_152_ZIP; WSET_TEST_REPORT_HTML"
+tests/analytics-property-resolution-v1.0.160.test.mjs;Node;active;9;0;0;
+tests/analytics-provision-v1.test.mjs;Node;fixture-dependent;1;0;5;WSET_TEST_ANALYTICS_ZIP
+tests/analytics-renderer-integrity-v1.0.89.test.mjs;Node;fixture-dependent;2;0;1;WSET_TEST_LATEST_MAL01_ZIP
+tests/analytics-reporting-v1.0.124.test.mjs;Node;active;11;0;0;
+tests/analytics-runtime-update-v1.0.163.test.mjs;Node;fixture-dependent;0;0;18;"WSET_TEST_ANALYTICS_151_ZIP; WSET_TEST_ANALYTICS_152_ZIP; WSET_TEST_ANALYTICS_153_ZIP; WSET_TEST_ANALYTICS_154_ZIP; WSET_TEST_ANALYTICS_155_ZIP"
+tests/analytics-runtime-update-v1.0.174.test.mjs;Node;fixture-dependent;0;0;16;"WSET_TEST_ANALYTICS_155_ZIP; WSET_TEST_ANALYTICS_156_ZIP"
+tests/analytics-security-v1.test.mjs;Node;fixture-dependent;2;0;1;WSET_TEST_ANALYTICS_ZIP
+tests/analytics-server-automation-v1.test.mjs;Node;active;4;0;0;
+tests/analytics-signed-release-v1.test.mjs;Node;fixture-dependent;2;0;2;"WSET_TEST_ANALYTICS_CBPM_ROOT; WSET_TEST_ANALYTICS_ZIP; WSET_TEST_SECURITY_ZIP"
+tests/analytics-visitor-kpis-v1.0.176.test.mjs;Node;active;6;0;0;
+tests/analytics-visitor-transition-v1.5.7.test.mjs;Node;fixture-dependent;0;0;4;"WSET_TEST_ANALYTICS_155_ZIP; WSET_TEST_ANALYTICS_156_ZIP; WSET_TEST_ANALYTICS_157_ZIP"
+tests/analytics-workspace-v1.test.mjs;Node;fixture-dependent;2;0;3;WSET_TEST_ANALYTICS_ZIP
+tests/app-packaging-rc56.test.mjs;Node;active;9;0;0;LOCALAPPDATA
+tests/application-updater-rc57.test.mjs;Node;active;8;0;0;
+tests/area-subpage-navigation-v1.0.154.test.mjs;Node;fixture-dependent;0;0;3;WSET_MAL12_ROOT
+tests/asar-license-path-v219.test.mjs;Node;active;4;0;0;
+tests/asset-version-paths-v1.0.144.test.mjs;Node;active;5;0;0;
+tests/assigned-project-v224.test.mjs;Node;active;5;0;0;
+tests/assistant-identity-rc42.test.mjs;Node;fixture-dependent;7;0;2;"WSET_TEST_IDENTITY_MODULE; WSET_TEST_PUBLIC_ZIP; WSET_TEST_WEBSITE"
+tests/assistant-industry-v1.test.mjs;Node;review-required;0;1;0;
+tests/assistant-signed-release-v1.test.mjs;Node;fixture-dependent;3;0;3;"WSET_TEST_ANALYTICS_ZIP; WSET_TEST_ASSISTANT_ZIP; WSET_TEST_RUNTIME_TEMPLATE_ZIP; WSET_TEST_SECURITY_ZIP"
+tests/audit-recovery-v1.0.142.test.mjs;Node;fixture-dependent;10;0;2;"WSET_AUDIT_AFTER; WSET_AUDIT_BEFORE; WSET_AUDIT_PROTECTION_REPORT; WSET_TEST_NATIVE_TEMPLATE_ROOT; WSET_TEST_RENTAL_FOLDER"
+tests/automatic-price-integrity-v249.test.mjs;Node;revised;13;0;0;
+tests/background-job-engine-rc4-v240.test.mjs;Node;active;3;0;0;
+tests/brand-placement-v1.0.132.test.mjs;Node;fixture-dependent;3;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/build-ux-v1.0.87.test.mjs;Node;active;2;0;0;
+tests/central-consent-consumers-v2.test.mjs;Node;fixture-dependent;0;0;2;"WSET_TEST_CURRENCY_ZIP; WSET_TEST_SMART_ASSISTANT_ZIP"
+tests/central-consent-v2.test.mjs;Node;revised-contract-v276;1;0;4;"WSET_TEST_FURNITURE_ANALYTICS_ZIP; WSET_TEST_PCC_ZIP; WSET_TEST_SECURITY_ZIP"
+tests/chromium-locales-v1.test.mjs;Node;active;5;0;0;
+tests/clean-license-v220.test.mjs;Node;fixture-dependent;2;0;1;ULM_SOURCE
+tests/coastal-lifestyle-v1.test.mjs;Node;fixture-dependent;0;0;1;WSET_TEST_COASTAL_ZIP
+tests/consent-preview-recovery-v1.0.145.test.mjs;Node;fixture-dependent;2;0;1;"WSET_TEST_PCC_PREVIEW_TEMPLATE_ROOT; WSET_TEST_PRIVACY_130_ZIP"
+tests/contact-analytics-v1.0.187.test.mjs;Node;fixture-dependent;2;0;1;WSET_TEST_MAL12_ZIP
+tests/contact-deployment-v1.0.178.test.mjs;Node;active;6;0;0;
+tests/contact-smtp-auth-v1.0.181.test.mjs;Node;active;13;0;0;
+tests/contact-smtp-v1.test.mjs;Node;active;4;0;0;
+tests/content-register-v1.0.81.test.mjs;Node;active;2;0;0;
+tests/contextual-rc22.test.mjs;Node;revised;3;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/conversion-analytics-v1.test.mjs;Node;fixture-dependent;1;0;4;"WSET_TEST_ASSISTANT_ZIP; WSET_TEST_CONVERSION_ANALYTICS_ZIP; WSET_TEST_NORDIC_ZIP"
+tests/cookie-consent-v1.test.mjs;Node;fixture-dependent;1;0;1;WSET_TEST_ESTATE_ANALYTICS_ZIP
+tests/currency-core-decoupling-v1.0.111.test.mjs;Node;review-required;0;1;0;WSET_CURRENCY_MODULE_ARCHIVE
+tests/dependency-integrity-v1.0.173.test.mjs;Node;active;7;0;0;
+tests/design-rc21.test.mjs;Node;revised;6;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/desktop-lifecycle-v229.test.mjs;Node;active;9;0;0;
+tests/dynamic-catalog-preview-v1.test.mjs;Node;review-required;0;1;0;
+tests/dynamic-real-estate-v1.test.mjs;Node;fixture-dependent;1;0;1;WSET_TEST_DYNAMIC_ZIP
+tests/dynamic-template-collection-v1.test.mjs;Node;active;1;0;0;
+tests/entity-media-storage-v1.test.mjs;Node;active;7;0;0;
+tests/exclusive-living-v1.test.mjs;Node;fixture-dependent;0;0;2;"WSET_TEST_EXCLUSIVE_ZIP; WSET_TEST_NORDIC_PREVIEW_ZIP"
+tests/feed-acquisition-recovery-v263.test.mjs;Node;active;16;0;0;
+tests/feed-runtime-recovery-v265.test.mjs;Node;active;15;0;0;
+tests/final-acceptance-v1.test.mjs;Node;fixture-dependent;2;0;1;WSET_TEST_TEMPLATE_ZIP
+tests/ftp-access-v227.test.mjs;Node;fixture-dependent;3;0;2;"ULM_SOURCE; ULS_SOURCE"
+tests/ftp-performance-v1.test.mjs;Node;active;10;0;0;
+tests/furniture-analytics-v1.4.test.mjs;Node;revised-contract-v276;1;0;3;WSET_TEST_FURNITURE_ANALYTICS_ZIP
+tests/furniture-archive-v1.test.mjs;Node;active;3;0;0;
+tests/furniture-carousel-v1.0.88.test.mjs;Node;revised;3;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/furniture-catalog-v1.test.mjs;Node;active;10;0;0;
+tests/furniture-demo-v1.test.mjs;Node;revised;4;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/furniture-editor-v1.0.71.test.mjs;Node;active;4;0;0;
+tests/furniture-import-sync-v1.test.mjs;Node;active;5;0;0;
+tests/furniture-independent-export-v1.0.77.test.mjs;Node;fixture-dependent;5;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/furniture-language-preferences-v1.0.103.test.mjs;Node;active;1;0;0;
+tests/furniture-layout-parity-v1.0.72.test.mjs;Node;active;3;0;0;
+tests/furniture-private-publication-v1.0.76.test.mjs;Node;fixture-dependent;8;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/furniture-remote-security-v1.test.mjs;Node;active;2;0;0;
+tests/furniture-search-publication-v1.0.188.test.mjs;Node;fixture-dependent;3;0;0;"PHP_BINARY; WSET_TEST_NATIVE_TEMPLATE_ROOT"
+tests/furniture-selective-v1.0.81.test.mjs;Node;fixture-dependent;4;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/furniture-single-index-v1.0.86.test.mjs;Node;revised;7;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/furniture-template-parity-v1.0.74.test.mjs;Node;revised;5;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/furniture-transfer-action-v1.0.78.test.mjs;Node;revised;3;0;0;
+tests/global-content-rc43.test.mjs;Node;review-required;0;1;0;
+tests/global-performance-v256.test.mjs;Node;active;12;0;0;
+tests/granular-permissions-v230.test.mjs;Node;fixture-dependent;4;0;2;"ULM_SOURCE; ULS_SOURCE"
+tests/hero-video-standard-v1.test.mjs;Node;active;4;0;0;
+tests/hybrid-module-v1.test.mjs;Node;fixture-dependent;7;0;1;"WSET_TEST_ANALYTICS_ZIP; WSET_TEST_ASSISTANT_ZIP; WSET_TEST_TRANSLATION_RUNTIME_ZIP"
+tests/import-storage-v1.0.83.test.mjs;Node;active;5;0;0;
+tests/independent-price-sync-v254.test.mjs;Node;active;5;0;0;
+tests/inline-rc20.test.mjs;Node;revised;5;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/kyero-schema-partner-v1.0.201.test.mjs;Node;active;4;0;0;
+tests/language-workspace-rc32.test.mjs;Node;fixture-dependent;4;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/large-scale-publication-v257.test.mjs;Node;active;7;0;0;
+tests/legacy-module-migration-v1.test.mjs;Node;active;5;0;0;
+tests/license-trust-v218.test.mjs;Node;fixture-dependent;5;0;1;ULM_SOURCE
+tests/linked-area-navigation-v1.0.155.test.mjs;Node;fixture-dependent;3;0;1;WSET_MAL12_ROOT
+tests/local-feed-test-v260.test.mjs;Node;fixture-dependent;3;0;1;WSET_REDSP_TEST_FEED
+tests/media-lifecycle-rc31.test.mjs;Node;fixture-dependent;3;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/media-replacement-rc30.test.mjs;Node;fixture-dependent;6;0;1;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/media-workspace-rc29.test.mjs;Node;active;5;0;0;
+tests/module-adapter-decoupling-v1.test.mjs;Node;fixture-dependent;4;0;1;"WSET_TEST_SECURITY_ZIP; WSET_TEST_UNIVERSAL_CBPM"
+tests/module-archive-startup-v1.test.mjs;Node;active;6;0;0;
+tests/module-build-integration-v1.test.mjs;Node;review-required;0;1;0;"WSET_TEST_ASSISTANT_ZIP; WSET_TEST_TEMPLATE_ZIP"
+tests/module-deployment-v1.0.190.test.mjs;Node;fixture-dependent;41;0;2;"WSET_TEST_ASSISTANT_NEW; WSET_TEST_ASSISTANT_OLD; WSET_TEST_SEO_MODULE_ZIP"
+tests/module-deployment-v1.0.195-progress.test.mjs;Node;active;2;0;0;
+tests/module-deployment-v1.0.196-reliability.test.mjs;Node;active;8;0;0;
+tests/module-discovery-v1.test.mjs;Node;fixture-dependent;1;0;1;"WSET_TEST_ANALYTICS_ZIP; WSET_TEST_ASSISTANT_ZIP; WSET_TEST_SECURITY_ZIP"
+tests/module-ftp-folders-v1.0.80.test.mjs;Node;active;3;0;0;
+tests/module-ftp-preview-v1.0.79.test.mjs;Node;active;4;0;0;
+tests/module-integration.test.mjs;Node;fixture-dependent;0;0;4;"WSET_REQUIRE_INTEGRATION; WSET_TEST_MODULE_ZIP; WSET_TEST_OLD_MODULE_ZIP; WSET_TEST_WEBSITE"
+tests/module-management-v1.test.mjs;Node;active;6;0;0;
+tests/multi-template-qa-rc54.test.mjs;Node;review-required;0;1;0;WSET_TEST_TEMPLATE_ZIP
+tests/new-resale-v251.test.mjs;Node;active;3;0;0;
+tests/nonblocking-publication-v243.test.mjs;Node;active;4;0;0;
+tests/nordic-industry-merge-v1.test.mjs;Node;review-required;0;1;0;WSET_TEST_NORDIC_ZIP
+tests/nordic-modern-v1.test.mjs;Node;active;1;0;0;
+tests/operational-dashboard-v1.0.203.test.mjs;Node;active;2;0;0;
+tests/overview-tasks-v1.test.mjs;Node;active;6;0;0;
+tests/packaging-startup-v1.test.mjs;Node;active;4;0;0;
+tests/page-hierarchy-v1.0.113.test.mjs;Node;fixture-dependent;5;0;1;WSET_MAL12_ARCHIVE
+tests/password-vault-v242.test.mjs;Node;fixture-dependent;8;0;1;WSET_TEST_VAULT_MODULE_ZIP
+tests/performance-release-v1.test.mjs;Node;fixture-dependent;8;0;3;"WSET_TEST_INTERACTIVE_ZIP; WSET_TEST_TEMPLATE_ZIP"
+tests/portable-project-v223.test.mjs;Node;fixture-dependent;7;0;3;"LPM_SOURCE; ULM_SOURCE; WSET_TEST_EXPORT_FIXTURE; WSET_TEST_LARGE_PROJECT"
+tests/preview-media-v1.test.mjs;Node;fixture-dependent;7;0;11;
+tests/private-provision-v1.0.126.test.mjs;Node;active;10;0;0;
+tests/production-export-integrity-v244.test.mjs;Node;active;3;0;0;
+tests/professional-services-v1.test.mjs;Node;fixture-dependent;0;0;1;WSET_TEST_PROFESSIONAL_ZIP
+tests/program-module-v1.test.mjs;Node;fixture-dependent;7;0;1;WSET_TEST_ASSISTANT_ZIP
+tests/project-archive-rc43.1.test.mjs;Node;fixture-dependent;5;0;1;WSET_TEST_PROJECT_ZIP
+tests/project-creation-v1.test.mjs;Node;fixture-dependent;1;0;1;WSET_TEST_TEMPLATE_ZIP
+tests/project-dashboard-rc48.test.mjs;Node;fixture-dependent;5;0;1;WSET_TEST_TEMPLATE_ZIP
+tests/project-deletion-v1.test.mjs;Node;fixture-dependent;5;0;1;WSET_TEST_TEMPLATE_ZIP
+tests/project-integrity-v1.test.mjs;Node;fixture-dependent;4;0;12;WSET_TEST_TEMPLATE_ZIP
+tests/project-library.test.mjs;Node;active;2;0;0;
+tests/project-lifecycle-rc50.test.mjs;Node;fixture-dependent;5;0;1;WSET_TEST_TEMPLATE_ZIP
+tests/project-registry-consistency-v1.0.152.test.mjs;Node;active;8;0;0;
+tests/project-registry-task-persistence-v1.0.151.test.mjs;Node;active;9;0;0;
+tests/project-transaction-native-v1.0.142.test.mjs;Node;fixture-dependent;11;0;10;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/project-transaction-v1.test.mjs;Node;fixture-dependent;11;0;10;"WSET_TEST_NATIVE_TEMPLATE_ROOT; WSET_TEST_NATIVE_TEMPLATE_ZIP"
+tests/project-workspace-v1.0.202.test.mjs;Node;active;4;0;0;
+tests/property-background-rc3-v240.test.mjs;Node;active;4;0;0;
+tests/property-cold-queue-v264.test.mjs;Node;active;8;0;0;
+tests/property-developments-v235.test.mjs;Node;active;9;0;0;
+tests/property-dispatcher-publication-v1.0.147.test.mjs;Node;fixture-dependent;2;0;1;"WSET_TEST_PRIVACY_130_ZIP; WSET_TEST_PROPERTY_DISPATCHER_ASSISTANT_ZIP; WSET_TEST_PROPERTY_DISPATCHER_BASELINE_ROOT; WSET_TEST_PROPERTY_DISPATCHER_TEMPLATE_ROOT"
+tests/property-draft-editor-rc34.test.mjs;Node;fixture-dependent;2;0;1;
+tests/property-drafts-rc33.test.mjs;Node;active;2;0;0;
+tests/property-feed-workflow-v266.test.mjs;Node;active;14;0;0;
+tests/property-identity-v1.0.201.test.mjs;Node;active;22;0;0;
+tests/property-language-integrity-v1.test.mjs;Node;fixture-dependent;13;0;10;
+tests/property-location-facilities-v1.0.99.test.mjs;Node;active;3;0;0;
+tests/property-marking-runtime-rc6e.test.mjs;Node;fixture-dependent;3;0;1;WSET_TEST_MARKING_TEMPLATE_ZIP
+tests/property-markings-rc36.test.mjs;Node;active;5;0;0;
+tests/property-operations-v1.0.204.test.mjs;Node;active;6;0;0;
+tests/property-owned-feed-rc35.test.mjs;Node;active;2;0;0;
+tests/property-publication-rc27.test.mjs;Node;active;3;0;0;
+tests/property-queue-recovery-v262.test.mjs;Node;active;24;0;0;
+tests/property-register-initialization-v236.test.mjs;Node;active;8;0;0;
+tests/property-register-legacy-rc2-v240.test.mjs;Node;active;14;0;0;
+tests/property-register-reconnection-v232.test.mjs;Node;active;12;0;0;
+tests/property-registry-recovery-v264.test.mjs;Node;active;5;0;0;
+tests/property-separation-rc26.test.mjs;Node;active;2;0;0;
+tests/property-server-auth-v255.test.mjs;Node;active;8;0;0;
+tests/property-settings-v269.test.mjs;Node;active;5;0;0;
+tests/property-settings-v270.test.mjs;Node;active;4;0;0;
+tests/property-url-feeds-v1.0.201.test.mjs;Node;active;44;0;0;
+tests/property-workspace-rc25.test.mjs;Node;active;2;0;0;
+tests/property-workspace-v1.0.207.test.mjs;Node;active;2;0;0;
+tests/publication-access-v225.test.mjs;Node;active;3;0;0;
+tests/publication-access-v226.test.mjs;Node;fixture-dependent;3;0;2;"ULM_SOURCE; ULS_SOURCE"
+tests/publication-diagnostics-v1.0.146.test.mjs;Node;active;6;0;0;
+tests/publication-handler-v1.0.140.test.mjs;Node;active;6;0;0;
+tests/publication-integrity-v1.0.141.test.mjs;Node;fixture-dependent;4;0;1;WSET_TEST_STAGED_PUBLIC_ZIP
+tests/publication-manifest-lifecycle-v1.0.91.test.mjs;Node;revised-contract-v276;3;0;0;
+tests/publication-phase-v1.0.139.test.mjs;Node;revised;3;0;0;
+tests/publication-pipeline-v1.0.85.test.mjs;Node;active;4;0;0;
+tests/publish-workspace-v1.test.mjs;Node;fixture-dependent;5;0;10;
+tests/rc5-view-and-access.test.mjs;Node;active;4;0;0;
+tests/rc5b-resource-scheduler.test.mjs;Node;revised;6;0;0;
+tests/rc5c-unified-property.test.mjs;Node;active;4;0;0;
+tests/rc5d-incremental-property.test.mjs;Node;active;16;0;0;
+tests/rc6b-prepared-transport.test.mjs;Node;active;11;0;0;
+tests/rc6b-server-change-batch.test.mjs;Node;active;4;0;0;
+tests/rc6c-runtime.test.mjs;Node;active;5;0;0;
+tests/real-estate-analytics-v1.test.mjs;Node;fixture-dependent;1;0;3;"WSET_TEST_ANALYTICS_ZIP; WSET_TEST_ESTATE_ANALYTICS_ZIP; WSET_TEST_NORDIC_ZIP"
+tests/register-preview-v1.0.81.test.mjs;Node;active;1;0;0;
+tests/rental-catalog-v1.0.135.test.mjs;Node;active;9;0;0;
+tests/safe-publication-v1.test.mjs;Node;active;13;0;0;
+tests/security-independent-provision-v1.0.149.test.mjs;Node;fixture-dependent;0;0;13;"WSET_TEST_EXPORT_TREE; WSET_TEST_SECURITY_APACHE; WSET_TEST_SECURITY_SIGNED_ZIP"
+tests/security-metadata-relocation-v1.0.170.test.mjs;Node;fixture-dependent;0;0;4;WSET_TEST_SECURITY_SIGNED_ZIP
+tests/security-policy-publication-v1.0.175.test.mjs;Node;fixture-dependent;1;0;7;"WSET_TEST_SECURITY_APACHE_175; WSET_TEST_SECURITY_SIGNED_ZIP"
+tests/seo-compact-publication-v1.0.189.test.mjs;Node;active;5;0;0;
+tests/separated-property-feeds-v252.test.mjs;Node;active;4;0;0;
+tests/server-feed-state-v258.test.mjs;Node;active;10;0;0;
+tests/server-integration-v237.test.mjs;Node;active;3;0;0;
+tests/server-manager-rc41.test.mjs;Node;active;17;0;0;
+tests/server-publication-rc42.test.mjs;Node;active;17;0;0;
+tests/settings-ui-consistency-v1.test.mjs;Node;active;3;0;0;
+tests/settings-workspace-rc40.test.mjs;Node;fixture-dependent;3;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/smart-assistant-global-v1.test.mjs;Node;review-required;0;1;0;"WSET_TEST_ASSISTANT_ZIP; WSET_TEST_TEMPLATE_ZIP"
+tests/smart-feed-operations-v268.test.mjs;Node;active;7;0;0;
+tests/split-project-archives.test.mjs;Node;fixture-dependent;2;0;4;"WSET_REQUIRE_INTEGRATION; WSET_TEST_WEBSITE"
+tests/standalone-core-v1.test.mjs;Node;fixture-dependent;6;0;1;"WSET_TEST_NATIVE_TEMPLATE_ROOT; WSET_TEST_NATIVE_TEMPLATE_ZIP"
+tests/standalone-ui-v1.0.82.test.mjs;Node;active;3;0;0;
+tests/step4-preview-http.test.mjs;Node;fixture-dependent;1;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/streamlined-workflows-v248.test.mjs;Node;active;7;0;0;
+tests/styled-update-v1.test.mjs;Node;active;5;0;0;
+tests/technical-stabilization-v1.0.143.test.mjs;Node;fixture-dependent;5;0;2;"WSET_TEST_FURNITURE_DEMO_ZIP; WSET_TEST_NATIVE_TEMPLATE_ROOT; WSET_TEST_RENTAL_FOLDER"
+tests/template-activation-v1.0.171.test.mjs;Node;fixture-dependent;9;0;2;"WSET_TEST_MAL60_ZIP; WSET_TEST_MAL61_ZIP"
+tests/template-assistant-merge-v1.test.mjs;Node;review-required;0;1;0;
+tests/template-compatibility-rc51.test.mjs;Node;review-required;0;1;0;WSET_TEST_TEMPLATE_ZIP
+tests/template-contract-rc44.test.mjs;Node;fixture-dependent;4;0;2;
+tests/template-gallery-rc49.test.mjs;Node;review-required;0;1;0;WSET_TEST_TEMPLATE_ZIP
+tests/template-in-place-v1.0.172.test.mjs;Node;active;14;0;0;
+tests/template-independence-v1.test.mjs;Node;revised;3;0;0;
+tests/template-library-rc45.test.mjs;Node;review-required;0;1;0;WSET_TEST_TEMPLATE_ZIP
+tests/template-module-contract-v1.test.mjs;Node;review-required;0;1;0;"WSET_TEST_ASSISTANT_ZIP; WSET_TEST_NORDIC_PREVIEW_ZIP"
+tests/template-progress-v1.0.168.test.mjs;Node;active;4;0;0;
+tests/template-registry-integrity-v1.0.169.test.mjs;Node;fixture-dependent;2;0;2;"WSET_TEST_ANALYTICS_155_ZIP; WSET_TEST_MAL61_ZIP"
+tests/template-renderer-rc46.test.mjs;Node;review-required;0;1;0;
+tests/template-runtime-v1.0.137.test.mjs;Node;revised-contract-v276;3;0;0;"WSET_TEST_RENTAL_DEMO_ZIP; WSET_TEST_RENTAL_NEW_TEMPLATE; WSET_TEST_RENTAL_OLD_TEMPLATE"
+tests/template-switching-rc52.test.mjs;Node;review-required;0;1;0;WSET_TEST_SWITCH_TEMPLATE_ZIP
+tests/template-versions-rc53.test.mjs;Node;fixture-dependent;5;0;2;"WSET_TEST_NATIVE_TEMPLATE_ZIP; WSET_TEST_SWITCH_TEMPLATE_ZIP"
+tests/topbar-refinement-v228.test.mjs;Node;active;4;0;0;
+tests/topbar-settings-v1.test.mjs;Node;active;3;0;0;
+tests/transaction-integrity-v271.test.mjs;Node;active;6;0;0;
+tests/translation-engine-rc37.test.mjs;Node;active;4;0;0;
+tests/translation-module-independence-v1.test.mjs;Node;fixture-dependent;0;0;4;WSET_TEST_TRANSLATION_RUNTIME_ZIP
+tests/translation-module-integration-v1.test.mjs;Node;active;5;0;0;
+tests/translation-rc38.test.mjs;Node;active;3;0;0;
+tests/translation-rc39.test.mjs;Node;fixture-dependent;6;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/unified-auth-v222.test.mjs;Node;active;2;0;0;
+tests/unified-property-approval-v239.test.mjs;Node;active;20;0;0;
+tests/unified-property-feed-v267.test.mjs;Node;active;6;0;0;
+tests/unified-publication-v259.test.mjs;Node;fixture-dependent;2;0;1;WSET_REDSP_TEST_FEED
+tests/unified-rendering-v1.0.114.test.mjs;Node;active;1;0;0;
+tests/unified-rendering-v1.0.138.test.mjs;Node;fixture-dependent;8;0;1;"WSET_TEST_NATIVE_TEMPLATE_ROOT; WSET_TEST_NATIVE_TEMPLATE_ZIP"
+tests/unified-workspace-rc55.test.mjs;Node;fixture-dependent;8;0;1;WSET_TEST_TEMPLATE_ZIP
+tests/universal-capabilities-v1.test.mjs;Node;fixture-dependent;7;0;1;"WSET_TEST_SECURITY_ZIP; WSET_TEST_UNIVERSAL_CBPM"
+tests/universal-document-management-v1.0.133.test.mjs;Node;fixture-dependent;2;0;1;WSET_TEST_PRIVACY_130_ZIP
+tests/universal-localized-settings-v1.0.119.test.mjs;Node;active;6;0;0;
+tests/universal-media-capabilities-v2.test.mjs;Node;review-required;0;1;0;"WSET_MEDIA_V1_ARCHIVE_DIR; WSET_MEDIA_V2_ARCHIVE_DIR; WSET_MEDIA_V2_TEMPLATE_DIR"
+tests/universal-media-v1.test.mjs;Node;review-required;0;1;0;WSET_CURRENCY_TEMPLATE_DIR
+tests/universal-module-settings-layout-v1.0.112.test.mjs;Node;active;3;0;0;
+tests/universal-module-v1.test.mjs;Node;fixture-dependent;2;0;2;"WSET_TEST_SECURITY_ZIP; WSET_TEST_UNIVERSAL_CBPM"
+tests/universal-preview-language-v1.0.115.test.mjs;Node;review-required;0;1;0;"WSET_MAL12_40_ZIP; WSET_MAL12_41_ZIP"
+tests/universal-property-feed-v234.test.mjs;Node;active;9;0;0;
+tests/universal-rc23.test.mjs;Node;review-required;0;1;0;WSET_TEST_SITE_ROOT
+tests/universal-runtime-v2.test.mjs;Node;fixture-dependent;6;0;3;"WSET_TEST_RUNTIME_TEMPLATE_ZIP; WSET_TEST_SECURITY_ZIP; WSET_TEST_UNIVERSAL_CBPM"
+tests/universal-search-publication-v1.0.184.test.mjs;Node;active;6;0;0;
+tests/universal-template-v117.test.mjs;Node;fixture-dependent;8;0;8;"WSET_V117_ARCHIVE_ROOT; WSET_V117_STATIC_ROOT; WSET_V117_TEMPLATE_ROOT"
+tests/universal-ui-v2.test.mjs;Node;active;4;0;0;
+tests/universal-website-capabilities-v1.0.110.test.mjs;Node;review-required;0;1;0;
+tests/video-processing-v1.test.mjs;Node;fixture-dependent;2;0;3;"WSET_V54_NEW_ARCHIVE_DIR; WSET_V54_OLD_ARCHIVE_DIR; WSET_V54_TEMPLATE_DIR"
+tests/video-thumbnails-v1.test.mjs;Node;active;3;0;0;
+tests/visual-property-editor-v253.test.mjs;Node;fixture-dependent;4;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/website-management-v1.0.153.test.mjs;Node;active;3;0;0;
+tests/website-security-integration-v1.test.mjs;Node;fixture-dependent;0;0;6;"WSET_TEST_ANALYTICS_ZIP; WSET_TEST_SECURITY_ANALYTICS_PRIVATE; WSET_TEST_SECURITY_ANALYTICS_PUBLIC; WSET_TEST_SECURITY_TEMPLATE_ZIP; WSET_TEST_SECURITY_ZIP"
+tests/workspace-bootstrap-recovery-v1.test.mjs;Node;active;6;0;0;
+tests/workspace-login-v231.test.mjs;Node;active;5;0;0;
+tests/workspace-rc18.test.mjs;Node;fixture-dependent;4;0;0;WSET_TEST_NATIVE_TEMPLATE_ROOT
+tests/workspace-rc47.test.mjs;Node;review-required;0;1;0;WSET_TEST_TEMPLATE_ZIP
+tests/workspace-reliability-v1.test.mjs;Node;active;7;0;0;
+tests/xml-engine-step1-v240.test.mjs;Node;active;83;0;0;
+tests/account-bound-pin-v245-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/account-redesign-v229-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/acquisition-ui-v261-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/ai-analytics-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-ai-conversion-v1.0.164-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-area-search-v1.0.161-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-area-search-v1.0.162-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-compact-v1.0.157-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-completion-v1.0.165-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-dashboard-v1.0.125-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-insight-v1.0.166-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-keywords-v1.0.167-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-presentation-v1.0.156-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-refinement-v1.0.158-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-refinement-v1.0.159-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-reporting-v1.0.124-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-ui-consolidation-v1.0.163-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-visitor-kpis-v1.0.176-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-workspace-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/area-subpage-navigation-v1.0.154-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/automatic-price-integrity-v249-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/brand-placement-v1.0.132-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/clean-license-v220-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/compact-import-v1.0.208-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/contact-deployment-v1.0.178-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/contextual-rc22-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/contextual-rc22-panel-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/conversion-analytics-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/cookie-consent-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/currency-core-decoupling-v1.0.111-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/design-rc21-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/editor-navigation-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/ftp-access-v227-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/ftp-performance-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/furniture-editor-v1.0.100-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/furniture-language-v1.0.103-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/furniture-media-v1.0.102-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/furniture-products-v1.0.101-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/global-content-rc43-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/global-content-rc43-preview-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/granular-permissions-v230-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/hybrid-module-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/inline-rc20-bridge-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/inline-rc20-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/inline-rc20-panel-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/language-workspace-rc32-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/linked-area-navigation-v1.0.155-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/local-feed-ui-v260-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/lpm-project-import-v224-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/media-replacement-rc30-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/media-workspace-rc29-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-archive-startup-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-build-integration-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-deployment-v1.0.190-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-deployment-v1.0.192-settings-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-deployment-v1.0.195-progress-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-discovery-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-ftp-folders-v1.0.80-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-management-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/module-ui-consistency-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/new-resale-v251-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/notification-center-v268-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/operational-dashboard-v1.0.203-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/overview-tasks-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/page-hierarchy-v1.0.113-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/password-vault-v242-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/portable-project-v223-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/private-provision-v1.0.126-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/program-module-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/project-creation-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/project-dashboard-rc48-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/project-deletion-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/project-lifecycle-rc50-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/project-registry-task-persistence-v1.0.151-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/project-workspace-v1.0.202-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/project-workspace-v224-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-developments-v235-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-draft-editor-rc34-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-drafts-rc33-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-editor-usability-v1.0.98-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-feed-settings-v1.0.201-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-feed-workflow-v266-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-import-queue-v1.0.201-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-local-files-v1.0.201-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-location-facilities-v1.0.99-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-markings-rc36-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-operations-v1.0.204-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-register-reconnection-v232-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-server-auth-v255-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-settings-v269-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-settings-v270-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-workspace-rc26-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/property-workspace-rc27-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/publication-workspace-v1.0.109-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/publication-workspace-v225-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/publication-workspace-v226-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/publish-workspace-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/queue-empty-v250-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/rc5-queue-view-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/rc6c-server-browse-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/real-estate-analytics-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/seo-compact-publication-v1.0.189-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/separated-property-files-v252-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/server-integration-v237-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/server-password-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/server-profile-layout-v1.0.183-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/server-publication-rc42-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/server-session-history-v1.0.107-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/server-workspace-rc41-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/settings-ui-consistency-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/settings-workspace-rc40-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/settings-workspace-v1.0.108-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/smart-assistant-settings-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/smart-assistant-settings-v1.0.197-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/smart-assistant-settings-v2.2-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/smart-feed-operations-v268-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/step4-preview-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/styled-update-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/supplier-groups-v251-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-compatibility-rc51-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-gallery-rc49-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-gallery-v116-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-library-rc45-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-progress-v1.0.168-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-renderer-rc46-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-switching-rc52-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/template-versions-rc53-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/topbar-refinement-v228-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/topbar-settings-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/translation-language-rc38-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/translation-module-integration-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/translation-rc37-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/ui-interaction-stability-v1.0.177-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/unified-auth-v222-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/unified-project-dashboard-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/unified-property-approval-v239-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/unified-property-feed-v267-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-capabilities-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-document-management-v1.0.133-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-media-capabilities-v2-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-media-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-module-settings-layout-v1.0.112-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-rc23-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-ui-v2-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/universal-website-capabilities-v1.0.110-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/video-thumbnails-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/visual-media-picker-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/visual-property-editor-v253-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/website-management-v1.0.153-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/workspace-rc19-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/workspace-rc47-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/workspace-reliability-v1-browser.py;Nettleser;Separat skript;;;;Ikke kjørt v276
+tests/analytics-browser-batch-fixture.js;Andre;helper;;;;Ikke del av Node-kjøring
+tests/analytics-property-resolution-v1.0.160-php.py;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/analytics-rolling-sql-v1.5.2.py;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/analytics-search-keywords-v1.0.161-php.py;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/assistant-experience-v2.2-php.php;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/assistant-identity-rc42-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/assistant-industry-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/contact-analytics-v1.0.187-actual-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/conversion-analytics-v1-php.py;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/currency-core-decoupling-v1.0.111-preview-fixture.mjs;Andre;helper;;;;Ikke del av Node-kjøring
+tests/dependency-npm-real-v1.0.173-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/final-renderer-matrix.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/furniture-seo-v1.0.188-actual-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/global-content-rc43-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/inline-rc20-fixture.mjs;Andre;helper;;;;Ikke del av Node-kjøring
+tests/language-workspace-rc32-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/media-replacement-rc30-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/module-build-integration-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/performance-benchmark-v1.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/prepared-property-transport-fixture.mjs;Andre;helper;;;;Ikke del av Node-kjøring
+tests/property-draft-editor-rc34-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/property-drafts-rc33-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/property-export-rc27-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/property-markings-rc36-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/property-owned-feed-rc35-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/publication-modules-v1.0.170-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/publication-phase-actual-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/publish-workspace-assistant-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/real-estate-analytics-v1-php.py;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/search-publication-v1.0.184-actual-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/seo030-actual-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/seo110-actual-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/server-publication-rc42-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/settings-workspace-rc40-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/smart-assistant-global-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/step4-preview-browser-fixture.mjs;Andre;helper;;;;Ikke del av Node-kjøring
+tests/template-gallery-rc49-live.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/template-module-contract-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/translation-module-import-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/translation-rc37-project-check.mjs;Andre;manual-integration;;;;Ikke del av Node-kjøring
+tests/universal-media-capabilities-v2-browser.mjs;Andre;manual-browser;;;;Ikke del av Node-kjøring
+tests/wp273-transition-diagnostic.mjs;Andre;historical-diagnostic;;;;Ikke del av Node-kjøring
+tests/queue-category-isolation-v278.test.mjs;Node;active;4;0;0;"v278; se chromium-278.log for nettleser"
+tests/queue-category-isolation-v278-browser.py;Nettleser;separat;0;0;0;"v278; se chromium-278.log for nettleser"

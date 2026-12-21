@@ -1,0 +1,3 @@
+PASS: existing publication choice handler, FTP fallback, import, pull/save/publish, cancel and changed-project guard (isolated Chromium + simulated IPC).
+PASS: both catalog services configure and install independently; correct paths, API status and per-service action (simulated IPC).
+PASS: unchanged register header; existing FTP selection; database pull/save/publish via existing dialog; demo excluded from DB publication (simulated IPC).

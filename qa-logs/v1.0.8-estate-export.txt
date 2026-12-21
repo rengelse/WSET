@@ -1,0 +1,16 @@
+{"mode":"real-estate","records":88,"capabilities":["conversation","website.pages","website.services","website.contact","navigation","catalogue.search","catalogue.detail","catalogue.compare","catalogue.recommend","catalogue.map","catalogue.enquiry","catalogue.alternatives"]}
+{
+  "configs": 176,
+  "publicFiles": 402,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "1.9.18-module.32"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.

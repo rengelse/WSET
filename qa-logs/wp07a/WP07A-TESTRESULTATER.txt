@@ -1,0 +1,50 @@
+WP07A – Property Translation Quality & Integrity
+WSET v1.0.355, eksisterende MAL-12 v1.0.103
+17.12.2026
+
+KILDEGRUNNLAG (SHA256)
+WSET v1.0.354: 7f07171d6b4f542e6c3a845f0b8a24e66b604e5e9d4ac861ab674c9a2561f17e
+MAL-12 v1.0.103: a5a453debd95f1fb23fd8c4983a126ce46dcb1973e87c6077855f2ce2f68ae5d
+Translation Engine v1.0.1 original modul: f6cca105ce33cf84ecba3af40d76a781675b8af211070187d06a8699246a58a5
+Ingen ny mal eller oversettelsesmotor leveres; begge eksisterende pakker er urørt.
+
+WP07A TESTER (samme testsett før og etter)
+                                      WP07        WP07A
+Tester                                  14           14
+Bestått                                  1           14
+Ikke bestått                            13            0
+Hoppet over                              0            0
+
+Dekning: valgt originalspråk og språkmerkede punkter; rå kildedata beholdes;
+4/4-symptomet med beholdte eksisterende og delvise høydepunkter; bekreftet
+feltvis ny oversettelse og avbrytelse; bypassCache for vanlig tekst gjennom
+faktisk godkjent v1.0.1-modul med simulert Ollama; beskyttede tekstsegmenter
+beholder translateContent; avvisning av ufullstendige/multilinjeoversettelser;
+separat kontrollstatus med bevart manual/automatic-metadata; endrede
+originaler; eksisterende tekst uten metadata; strukturert bassengstatus;
+språkvalg uten overskriving av rå kildedata; endret prosjektsesjon; lagring
+og gjenåpning med faktisk UI/manager-kode og simulert Property Service;
+native MAL-12 property-detail med lagret overskrift og høydepunkter.
+
+REGRESJON
+77 eksisterende målrettede WSET-tester, inkl. WP01–WP07.
+66 bestått, 11 hoppet over (eksterne mal-/bilde-fixtures mangler), 0 feil.
+4 eksisterende Translation Engine v1.0.1 uavhengighets-/trust-tester bestått,
+0 feil, 0 hoppet over; samme modularkiv brukt på WP07 og WP07A.
+SUM eksisterende regresjonstester: 81; 70 bestått, 11 hoppet over, 0 feil.
+Samme utfall per test på WP07 og WP07A.
+Node v24.24.0; JS-syntaks på endrede JS-filer kontrollert.
+
+OMFANG OG BEGRENSNINGER
+UI VM og faktiske produksjonsfunksjoner; test-double for modell/API-svar.
+Reell godkjent Translation Engine v1.0.1 gjennom hostens normale valg og trust-
+kontrakt; cache-bypass verifisert med simulert lokal Ollama. Ikke en test av
+TranslateGemmas faktiske språkkvalitet. Ingen automatisk tekstomskriving.
+Native preview bruker eksisterende WSET Node VM-testexecutor med faktisk
+MAL-12 v1.0.103, ikke produksjons-QuickJS.
+V344 nettlesertest kunne ikke starte på både WP07 og WP07A: Chromium-wrapper
+finner ikke /usr/lib/chromium/chromium. PHP/live server, live database og
+produksjons-Electron er ikke kjørt. Disse begrensningene skal ikke tolkes
+som at visuell aksept eller språkmodellens kvalitet er bekreftet.
+Property Service v0.4.12, MAL-12 og Translation Engine uendret.
+Full avsluttende revisjon er fortsatt planlagt etter øvrige nettsideendringer.

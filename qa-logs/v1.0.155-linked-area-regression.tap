@@ -1,0 +1,264 @@
+TAP version 13
+# (node:16697) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+ok 1 - Fresh PC: rotate only read hash, keep historical SQLite rows, recover all report scopes and CSV, retry idempotent
+  ---
+  duration_ms: 305.833096
+  type: 'test'
+  ...
+# Subtest: Lost original project: link new local project to original server identity without transferring ownership
+ok 2 - Lost original project: link new local project to original server identity without transferring ownership
+  ---
+  duration_ms: 101.964439
+  type: 'test'
+  ...
+# Subtest: Copied but undecryptable PC credential is recoverable; old key is never required
+ok 3 - Copied but undecryptable PC credential is recoverable; old key is never required
+  ---
+  duration_ms: 110.184106
+  type: 'test'
+  ...
+# Subtest: Cancelled confirmation leaves server and local key untouched
+ok 4 - Cancelled confirmation leaves server and local key untouched
+  ---
+  duration_ms: 46.583211
+  type: 'test'
+  ...
+# Subtest: Wrong domain, missing config/marker/database and mismatched identity fail closed
+ok 5 - Wrong domain, missing config/marker/database and mismatched identity fail closed
+  ---
+  duration_ms: 59.106404
+  type: 'test'
+  ...
+# Subtest: Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+ok 6 - Untrusted report API fails before remote mutation; HTTPS mismatch after rotation rolls back exact config
+  ---
+  duration_ms: 120.613523
+  type: 'test'
+  ...
+# Subtest: Failed atomic replace never moves or deletes the live configuration; safe retry
+ok 7 - Failed atomic replace never moves or deletes the live configuration; safe retry
+  ---
+  duration_ms: 154.513803
+  type: 'test'
+  ...
+# Subtest: Concurrent external config change during staging is detected before activation
+ok 8 - Concurrent external config change during staging is detected before activation
+  ---
+  duration_ms: 55.841757
+  type: 'test'
+  ...
+# Subtest: Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+ok 9 - Local secure-storage failure blocks server writes; after committed rotation, a retry reuses encrypted pending key
+  ---
+  duration_ms: 155.805536
+  type: 'test'
+  ...
+# Subtest: FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+ok 10 - FTPS simulated atomic replacement preserves disabled state and retention; plaintext FTP is refused before private read
+  ---
+  duration_ms: 126.117318
+  type: 'test'
+  ...
+# Subtest: MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+ok 11 - MySQL identity and private DSN/user/password are preserved byte for byte (simulated report server)
+  ---
+  duration_ms: 114.330551
+  type: 'test'
+  ...
+# Subtest: All 15 actual area pages render their own active sections in NO/EN/ES, without overview card IDs
+ok 12 - All 15 actual area pages render their own active sections in NO/EN/ES, without overview card IDs
+  ---
+  duration_ms: 295.000273
+  type: 'test'
+  ...
+# Subtest: Detail edit commands change rendered title, text and gallery captions without changing overview or sibling
+ok 13 - Detail edit commands change rendered title, text and gallery captions without changing overview or sibling
+  ---
+  duration_ms: 55.084809
+  type: 'test'
+  ...
+# Subtest: Page SEO and overview card remain independent of child title and sections
+ok 14 - Page SEO and overview card remain independent of child title and sections
+  ---
+  duration_ms: 19.193642
+  type: 'test'
+  ...
+# Subtest: Link identity, not localized title or slug, pairs a card with an explicit direct child
+ok 15 - Link identity, not localized title or slug, pairs a card with an explicit direct child
+  ---
+  duration_ms: 0.949361
+  type: 'test'
+  ...
+# Subtest: Duplicate target, unrelated page, and missing target remain unpaired and retain their original nodes
+ok 16 - Duplicate target, unrelated page, and missing target remain unpaired and retain their original nodes
+  ---
+  duration_ms: 1.364192
+  type: 'test'
+  ...
+# Subtest: Nested pairs preserve direct relationships without reparenting
+ok 17 - Nested pairs preserve direct relationships without reparenting
+  ---
+  duration_ms: 0.344455
+  type: 'test'
+  ...
+# Subtest: Actual MAL-12 links pair all 15 area cards with unique direct children
+ok 18 - Actual MAL-12 links pair all 15 area cards with unique direct children
+  ---
+  duration_ms: 15.651606
+  type: 'test'
+  ...
+# Subtest: Generic template hierarchy uses explicit parent and group IDs, supports multiple levels and never mutates the model
+ok 19 - Generic template hierarchy uses explicit parent and group IDs, supports multiple levels and never mutates the model
+  ---
+  duration_ms: 5.399922
+  type: 'test'
+  ...
+# Subtest: Missing parents and invalid cycles remain reachable; no duplicate rendered pages or hidden orphan records
+ok 20 - Missing parents and invalid cycles remain reachable; no duplicate rendered pages or hidden orphan records
+  ---
+  duration_ms: 0.950383
+  type: 'test'
+  ...
+# Subtest: Templates without hierarchy stay flat, sorted input order preserved
+ok 21 - Templates without hierarchy stay flat, sorted input order preserved
+  ---
+  duration_ms: 0.246879
+  type: 'test'
+  ...
+# Subtest: Brand edit commands preserve other fields and accept clearing all four URLs
+ok 22 - Brand edit commands preserve other fields and accept clearing all four URLs
+  ---
+  duration_ms: 2.063889
+  type: 'test'
+  ...
+# Subtest: Unsafe, malformed, or wrong-platform links are rejected without modifying data
+ok 23 - Unsafe, malformed, or wrong-platform links are rejected without modifying data
+  ---
+  duration_ms: 3.42055
+  type: 'test'
+  ...
+# Subtest: Real MAL-12 import, all page and section flags, independent toggle, URL persistence through save and reopen
+ok 24 - Real MAL-12 import, all page and section flags, independent toggle, URL persistence through save and reopen
+  ---
+  duration_ms: 1486.229046
+  type: 'test'
+  ...
+# Subtest: Opened native project without package.json appears in Mine nettsteder and stays registered
+ok 25 - Opened native project without package.json appears in Mine nettsteder and stays registered
+  ---
+  duration_ms: 211.695331
+  type: 'test'
+  ...
+# Subtest: Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+ok 26 - Missing or corrupt registry rebuilds native project, preserving tasks and local identity
+  ---
+  duration_ms: 155.483143
+  type: 'test'
+  ...
+# Subtest: Native project and conventional project appear together; archive and restore keep identity
+ok 27 - Native project and conventional project appear together; archive and restore keep identity
+  ---
+  duration_ms: 289.514562
+  type: 'test'
+  ...
+# Subtest: Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+ok 28 - Incomplete unrelated folder is not listed as a native project; bad descriptor reported
+  ---
+  duration_ms: 15.399643
+  type: 'test'
+  ...
+# Subtest: Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+ok 29 - Registered native project can be removed through existing recycle-bin workflow, never arbitrary deletion
+  ---
+  duration_ms: 73.367673
+  type: 'test'
+  ...
+# Subtest: Duplicate native ID is not auto-reassigned; missing registered website file is reported
+ok 30 - Duplicate native ID is not auto-reassigned; missing registered website file is reported
+  ---
+  duration_ms: 80.842692
+  type: 'test'
+  ...
+# Subtest: Legacy task migration preserves raw fields, survives new workspace and retains old source
+ok 31 - Legacy task migration preserves raw fields, survives new workspace and retains old source
+  ---
+  duration_ms: 158.413037
+  type: 'test'
+  ...
+# Subtest: Browser legacy import is additive, migrated task list wins including empty list
+ok 32 - Browser legacy import is additive, migrated task list wins including empty list
+  ---
+  duration_ms: 26.413834
+  type: 'test'
+  ...
+# Subtest: Task writes are scoped, malformed existing task file is not overwritten
+ok 33 - Task writes are scoped, malformed existing task file is not overwritten
+  ---
+  duration_ms: 53.448867
+  type: 'test'
+  ...
+# Subtest: Symlink task data is rejected and external data unchanged
+ok 34 - Symlink task data is rejected and external data unchanged
+  ---
+  duration_ms: 21.850747
+  type: 'test'
+  ...
+# Subtest: Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+ok 35 - Deleted and corrupt registry rebuilds, preserved ID; archive and restore retain task file
+  ---
+  duration_ms: 80.860704
+  type: 'test'
+  ...
+# Subtest: Task changes do not change website publication fingerprint
+ok 36 - Task changes do not change website publication fingerprint
+  ---
+  duration_ms: 107.229621
+  type: 'test'
+  ...
+# Subtest: Restore folder preserves identity and tasks; copy receives a different identity
+ok 37 - Restore folder preserves identity and tasks; copy receives a different identity
+  ---
+  duration_ms: 149.87338
+  type: 'test'
+  ...
+# Subtest: Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+ok 38 - Backup round-trip preserves identity, tasks; duplicate ID blocked before extraction; copy gets new ID
+  ---
+  duration_ms: 205.421106
+  type: 'test'
+  ...
+# Subtest: Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+ok 39 - Editable project ZIP includes tasks, template ZIP excludes private task and identity files
+  ---
+  duration_ms: 133.265634
+  type: 'test'
+  ...
+# Subtest: Chosen external folder backup and recovery of native project without package.json preserve identity and tasks
+ok 40 - Chosen external folder backup and recovery of native project without package.json preserve identity and tasks
+  ---
+  duration_ms: 283.342063
+  type: 'test'
+  ...
+# Subtest: Cannot select project itself or child for backup
+ok 41 - Cannot select project itself or child for backup
+  ---
+  duration_ms: 16.555702
+  type: 'test'
+  ...
+# Subtest: Older editable project ZIP can be restored as a new identity; template archive rejected
+ok 42 - Older editable project ZIP can be restored as a new identity; template archive rejected
+  ---
+  duration_ms: 165.974962
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2553.122525

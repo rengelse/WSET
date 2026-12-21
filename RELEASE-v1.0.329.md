@@ -1,0 +1,13 @@
+# WSET v1.0.329 – Unrestricted Draft Management
+
+Development candidate based on v1.0.328. No UI redesign, no changes to Property Service or database table definitions.
+
+## Changes
+- Rental and furniture editors no longer require publication-complete fields to save. Both database-specific JS validators and PHP managers accept incomplete working copies (including blank name, reference/slug, supplier, descriptions, null prices/areas and no cover image). Legacy file import/export validation stays strict.
+- Empty slug remains empty in private JSON. `cs_entries.slug` uses a reserved internal `~draft-<sha256(id)>` storage key only when the user's slug is empty. It is never a public slug or fabricated content. The existing schema and uniqueness constraint remain intact.
+- Server-side publication eligibility checks completeness before a selected record is published. Rental eligibility requires title and description in at least one common language, reference, slug, type, place, province, country, capacity, area, price and cover; the editor additionally checks the selected original language. Furniture retains its publication prerequisites (title, slug, category, active supplier, price when not on request and cover). DEMO, project binding, revision, path and asset validations remain in force. Previous public payload remains untouched on save.
+- Blank own-property drafts already use the existing hidden draft endpoint; normalize empty PHP language arrays to JS objects on reopen, preserving subsequent text and translations. Existing safe block on edits to already published own properties remains; isolated private working copies for these require a separate Property Service upgrade. No claim that that is implemented here.
+- Upgrade both catalog managers to 1.2.2 in Server Manager. Known previous manager hashes (1.1.0/1.2.0/1.2.1) are allowed; unexpected files still stop installation. The old public read gateway stays 1.0.0. Desktop clients explicitly require manager 1.2.2. No data migration or reimport required.
+
+## Verification
+74/74 targeted Node tests (including actual PHP validation, PDO test doubles for SQL commands, both supplied demos), three Chromium scripts passed with simulated IPC, including creation, empty save, reopen, partial save, publication blocking and property language map round trip. PHP CLI lint passed. Test inventory verified. No real MariaDB, Alwaysdata, Windows/Electron or full regression test. No actual server files changed by this delivery. Original-language persistence for furniture/rentals, separate drafts for already published own property listings and MAL-12 integration remain outside this corrective release.

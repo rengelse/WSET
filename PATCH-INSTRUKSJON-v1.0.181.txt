@@ -1,0 +1,5 @@
+WSET v1.0.181 – SMTP Authentication Compatibility & Diagnostics
+
+Pakk ut komplett kildekode i egen mappe. Bygg som tidligere med npm run dist (bruk støttet Node-versjon og installerte prosjektavhengigheter). Ingen endring i pakkeregisteret eller sikkerhetskontrollen.
+
+Etter installasjon: Innstillinger > Kontaktskjema. Behold eksisterende SMTP-innstillinger og kryptert passord. Lokal test kan utføres i Demo, uten å lagre prosjektet. Ved 535: kopier hele nye feilmeldingen, men ikke passord. Kontroller mottak etter lokal testmelding. Ikke republiser nettsiden kun for lokal test.

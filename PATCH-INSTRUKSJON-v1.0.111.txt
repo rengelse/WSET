@@ -1,0 +1,12 @@
+WSET v1.0.111 — SOURCE PATCH over v1.0.110
+
+1. Ta sikkerhetskopi av kildekoden. Full source i en ren kildekodemappe er anbefalt.
+2. Pakk patchen over v1.0.110-kildekoden. Ikke pakk over WSETs data-/prosjektområde.
+3. Slett disse tre avviklede kildefilene fra kildekodemappen (hvis de finnes):
+   designer/core/local-currency.mjs
+   tests/local-currency-v1.test.mjs
+   tests/local-currency-v1-browser.py
+4. Kontroller at package.json og statuslinjen viser 1.0.111. Kjør npm test.
+5. Importer separat Currency-Pricing-v1.0.1-MODULE.zip hvis valutafunksjonen ønskes.
+
+ZIP-overlegg alene sletter ikke filer. Steg 3 er nødvendig for identisk kildekode med FULL SOURCE.

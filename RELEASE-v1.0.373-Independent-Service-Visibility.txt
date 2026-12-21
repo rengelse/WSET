@@ -1,0 +1,23 @@
+WSET v1.0.373 – Independent Service Visibility
+For MAL-12 v1.0.114 – Service Visibility & Navigation.
+
+Install WSET first, then import and update to MAL-12 v1.0.114.
+Save project before update; review and approve candidate; publish as usual.
+Rediger nettsted > Hjem > Tjenester (or Tjenester > listing)
+> select a service in the tree > Innstillinger / publish controls.
+- "Vis denne oppføringen på nettsiden" stays the global master.
+- "Vis på forsiden" controls only the home service strip.
+- "Vis under Tjenester" controls only the detailed service listing.
+- Both controls appear only for templates declaring serviceVisibility v1.
+- Existing category and global visibility still apply.
+- Missing fields inherit the active template default, with no automatic
+  project rewrite. In MAL-12 v1.0.114 Visningsreiser is enabled by default
+  if the master/category are active; legal assistance defaults to off on home.
+- Existing record ID, titles, translations, images, icons, points, global
+  visibility, contact options and order are retained. No template-specific
+  hardcoded ID in WSET. Order is determined by the existing tree controls.
+- New records and template-content insertion support the same fields.
+- Existing undo/redo, save/reopen and localization paths are reused.
+
+No changes to WSET global layout, translation engine, Property Service,
+Analytics or server runtime. No server update needed.

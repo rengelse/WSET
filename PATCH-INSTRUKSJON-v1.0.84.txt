@@ -1,0 +1,10 @@
+WSET v1.0.84 – SOURCE PATCH
+
+Utgangspunkt: WSET v1.0.83 FULL SOURCE.
+1. Ta kopi av WSET-kildekoden.
+2. Pakk ut denne patchen i roten av kildekoden, og erstatt filer.
+3. Kontroller package.json (versjon 1.0.84), kjør npm test og bygg normal distribusjon.
+4. Åpne en ny nettside uten møbelpakker og velg Generer nettside.
+5. Verifiser at Publish/storage/imports/Interior/Furniture/ finnes, og at ingen møbeldata er kopiert inn i nettsideeksporten.
+
+Merk: Dette er kildekode, ikke en ferdig Windows-installer.

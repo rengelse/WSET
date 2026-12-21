@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+ok 1 - Deletion removes one project from registry and recent history; other projects, backup, export, template and settings unchanged
+  ---
+  duration_ms: 78.811777
+  type: 'test'
+  ...
+# Subtest: Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+ok 2 - Archived project can be deleted; stale path, unknown ID, or arbitrary root are rejected
+  ---
+  duration_ms: 27.359499
+  type: 'test'
+  ...
+# Subtest: Failed or ineffective recycle operation never falls back to permanent removal
+ok 3 - Failed or ineffective recycle operation never falls back to permanent removal
+  ---
+  duration_ms: 25.692255
+  type: 'test'
+  ...
+# Subtest: Duplicate identity blocks deletion
+ok 4 - Duplicate identity blocks deletion
+  ---
+  duration_ms: 15.087642
+  type: 'test'
+  ...
+# Subtest: Reject project with linked project directory before trash
+ok 5 - Reject project with linked project directory before trash
+  ---
+  duration_ms: 8.58361
+  type: 'test'
+  ...
+# Subtest: Actual template project can be deleted and restored from simulated recycle bin without changing template
+ok 6 - Actual template project can be deleted and restored from simulated recycle bin without changing template
+  ---
+  duration_ms: 829.322942
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1153.314517

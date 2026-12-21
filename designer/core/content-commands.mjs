@@ -1,3 +1,4 @@
+import {recordManualWebsite} from './translation-status.mjs';
 import {editIdentity} from '../engines/cbpm-astro-v1/lib/assistant-identity.mjs';
 import {bindRecordImage} from './media-references.mjs';
 import {applyMediaWorkspace} from './media-catalog.mjs';
@@ -6,7 +7,7 @@ const clone=structuredClone;
 const str=v=>String(v??'');
 const specifications={
  categories:{local:['title'],plain:[],bool:['enabled'],relations:[]},
- services:{local:['title','desc','items'],plain:['icon'],bool:['enabled','isVisible','isSample'],relations:['type']},
+ services:{local:['title','desc','items'],plain:['icon'],bool:['enabled','isVisible','isSample','showOnHome','showOnServices'],relations:['type']},
  projects:{local:['title','place','desc'],plain:[],bool:['enabled','isVisible','isSample','featuredOnHome'],relations:['type']},
  team:{local:['role','description'],plain:['name','phone','email','whatsapp','spokenLanguages'],bool:['enabled','isVisible','isSample'],relations:[]},
  reviews:{local:['head','body','by'],plain:['source'],bool:['enabled','isVisible','isSample','permissionConfirmed'],relations:[]}
@@ -22,6 +23,44 @@ const checkImage=(site,path)=>{
  // Files must be in the project's controlled assets directory. Disk existence is
  // checked by project validation; UI cannot inject remote URLs or executable HTML.
 };
+// Positional translation keys are part of the existing project contract. A
+// structural deletion must move the WHOLE language map and its bound metadata.
+function removeServiceItem(site,item,index){
+ const renumber=key=>{
+  const prefix='content.services.'+item.id+'.items.';
+  if(!key.startsWith(prefix)||!/^\d+$/.test(key.slice(prefix.length)))return key;
+  const i=Number(key.slice(prefix.length));return i===index?null:i>index?prefix+(i-1):key;
+ };
+ const entries=site.translationStatus?.entries;
+ if(entries){
+  const next={};
+  for(const [key,value] of Object.entries(entries)){
+   let pair;try{pair=JSON.parse(key);}catch{}
+   if(!Array.isArray(pair)||pair.length!==2||typeof pair[1]!=='string'){next[key]=value;continue;}
+   const id=renumber(pair[1]);if(id!==null)next[JSON.stringify([pair[0],id])]=value;
+  }
+  site.translationStatus.entries=next;
+ }
+ const prefix='record:services:'+item.id+':items:';
+ for(const page of Object.values(site.wsetDesign?.sections||{}))for(const section of Object.values(page))
+  for(const elements of Object.values(section.elements||{})){
+   const next={};
+   for(const [key,value] of Object.entries(elements)){
+    if(!key.startsWith(prefix)||!/^\d+$/.test(key.slice(prefix.length))){next[key]=value;continue;}
+    const i=Number(key.slice(prefix.length));if(i!==index)next[i>index?prefix+(i-1):key]=value;
+   }
+   for(const key of Object.keys(elements))delete elements[key];
+   Object.assign(elements,next);
+  }
+ item.items.splice(index,1);
+}
+const blankItem=row=>typeof row==='string'?!row.trim():!Object.values(row||{}).some(v=>typeof v==='string'&&v.trim());
+function serviceItemIndex(item,command){
+ const i=command.index;
+ if(!Array.isArray(item.items)||!Number.isInteger(i)||i<0||i>=item.items.length)throw Error('Ugyldig listepunkt.');
+ if(command.expected!==undefined&&JSON.stringify(item.items[i])!==command.expected)throw Error('Tjenestepunktet er endret. Prøv på nytt.');
+ return i;
+}
 function editLocalized(item,field,locale,value,site){
  if(!site.languages.some(l=>l.code===locale))throw Error('Ukjent språk.');
  if(field==='items'){
@@ -29,6 +68,9 @@ function editLocalized(item,field,locale,value,site){
   const prev=Array.isArray(item.items)?item.items:[];
   const count=Math.max(lines.length,prev.length);
   item.items=Array.from({length:count},(_,i)=>({...((prev[i]&&typeof prev[i]==='object'&&!Array.isArray(prev[i]))?prev[i]:{}),[locale]:(lines[i]||'').slice(0,600)}));
+  // Legacy multiline callers can clear the tail, but never discard another
+  // language's text. The new inspector uses individual row commands instead.
+  while(item.items.length&&blankItem(item.items.at(-1)))removeServiceItem(site,item,item.items.length-1);
  }else{
   const old=item[field];
   item[field]={...(old&&typeof old==='object'&&!Array.isArray(old)?old:{}),[locale]:str(value).slice(0,10000)};
@@ -45,7 +87,7 @@ export function applyContentCommand(site,command){
    if(!safeId(id)||s[group].some(x=>x.id===id))throw Error('ID må være unik og bruke små bokstaver/bindestrek.');
    const item={id,enabled:false,order:Math.max(0,...s[group].map(x=>x.order??0))+10};
    for(const key of spec.local)item[key]=localMap(s,key==='title'||key==='head'?str(command.title||id).slice(0,160):'');
-   if(group==='services'){Object.assign(item,{type:s.categories[0]?.id||'maintenance',img:'repairs',icon:'wrench',items:[],isSample:true,isVisible:false});}
+   if(group==='services'){Object.assign(item,{type:s.categories[0]?.id||'maintenance',img:'repairs',icon:'wrench',items:[],isSample:true,isVisible:false,showOnHome:true,showOnServices:true});}
    if(group==='projects'){Object.assign(item,{type:s.categories[0]?.id||'maintenance',img:'repairs',gallery:[],isSample:false,isVisible:false});}
    if(group==='team'){Object.assign(item,{name:str(command.title||id).slice(0,160),portrait:'',phone:'',email:'',whatsapp:'',spokenLanguages:'',isSample:false,isVisible:false});}
    if(group==='reviews'){Object.assign(item,{isSample:true,isVisible:false,permissionConfirmed:false});}
@@ -77,7 +119,7 @@ export function applyContentCommand(site,command){
    const visible=command.value===true;
    if(group==='reviews'&&visible&&item.isSample!==true&&!item.permissionConfirmed)
     throw Error('Publisering av ekte omtaler krever bekreftet samtykke.');
-   item.enabled=visible;item.isVisible=visible;
+   item.enabled=visible;item.isVisible=visible;if(group==='team')item.published=visible;
   }else if(action==='collection:delete'){
    requireItem(s,group,command.id);
    if(group==='categories'&&s.services.some(x=>x.type===command.id))throw Error('Kategori er i bruk. Flytt tjenestene først.');
@@ -87,14 +129,30 @@ export function applyContentCommand(site,command){
    const i=items.findIndex(x=>x.id===command.id),j=i+(command.direction===-1?-1:1);
    if(i>=0&&j>=0&&j<items.length)[items[i],items[j]]=[items[j],items[i]];
    items.forEach((item,index)=>item.order=index*10);
-  }else if(action==='collection:item-text'){
-   const item=requireItem(s,group,command.id),index=command.index;
-   if(group!=='services'||!Number.isInteger(index)||index<0||index>=item.items.length||!s.languages.some(l=>l.code===command.locale)||typeof command.value!=='string'||command.value.length>600)throw Error('Ugyldig listepunkt.');
-   const old=item.items[index];item.items[index]={...(old&&typeof old==='object'?old:{}),[command.locale]:command.value};
+  }else if(['collection:item-add','collection:item-delete','collection:item-text'].includes(action)){
+   if(group!=='services')throw Error('Ugyldig listepunkt.');
+   const item=requireItem(s,group,command.id);
+   if(action==='collection:item-add'){
+    item.items??=[];
+    if(!Array.isArray(item.items)||item.items.length>=12)throw Error('Maksimalt 12 tjenestepunkter.');
+    item.items.push(Object.fromEntries(s.languages.map(l=>[l.code,''])));
+   }else{
+    const index=serviceItemIndex(item,command);
+    if(action==='collection:item-delete')removeServiceItem(s,item,index);
+    else{
+     if(!s.languages.some(l=>l.code===command.locale)||typeof command.value!=='string'||command.value.length>600)throw Error('Ugyldig listepunkt.');
+     const old=item.items[index];
+     const map=Array.isArray(old)?Object.fromEntries(['no','en','es'].map((l,i)=>[l,old[i]??''])):typeof old==='string'?{[s.defaultLanguage]:old}:old||{};
+     const value=command.value.trim();
+     item.items[index]={...map,[command.locale]:value};
+     recordManualWebsite(s,command.locale,`content.services.${item.id}.items.${index}`,value);
+    }
+   }
   }else if(action==='collection:update'){
    const item=requireItem(s,group,command.id),field=str(command.field);
    if(spec.local.includes(field))editLocalized(item,field,command.locale,command.value,s);
    else if(spec.bool.includes(field)){
+    if(group==='services'&&['showOnHome','showOnServices'].includes(field)&&typeof command.value!=='boolean')throw Error('Ugyldig tjenestesynlighet.');
     if(group==='reviews'&&field==='isVisible'&&command.value===true&&item.isSample!==true&&!item.permissionConfirmed)throw Error('Publisering av ekte omtaler krever samtykke.');
     item[field]=Boolean(command.value);
     if(group==='reviews'&&field==='isSample'&&item.isSample===false&&!item.permissionConfirmed)item.isVisible=false;
@@ -130,10 +188,15 @@ export function applyContentCommand(site,command){
   if(!safeId(key))throw Error('Ugyldig bildefelt.');
   s.brand.images??={};s.brand.images[key]=command.src;return s;
  }
+ if(action==='media:header-logo'){
+  if(typeof command.src!=='string')throw Error('Ugyldig header-logo.');
+  if(command.src)checkImage(s,command.src);
+  s.brand.logoUrl=command.src;s.brand.lightLogoUrl=command.src;return s;
+ }
  if(action==='media:clear'){
   const {target,field}=command;
   if(target?.kind==='assistant'&&field==='avatar'){editIdentity(s,{field:'avatar',value:''});return s;}
-  if(target?.kind==='brand'&&['logoUrl','lightLogoUrl','faviconUrl'].includes(field)){s.brand[field]='';return s;}
+  if(target?.kind==='brand'&&['logoUrl','lightLogoUrl','footerLogoUrl','faviconUrl'].includes(field)){s.brand[field]='';return s;}
   if(target?.kind!=='team'||field!=='portrait')throw Error('Ukjent bilde som skal fjernes.');
   requireItem(s,'team',target.id).portrait='';
   return s;
@@ -141,7 +204,7 @@ export function applyContentCommand(site,command){
  if(action==='media:assign'){
   const {target,field,src}=command;checkImage(s,src);
   if(target?.kind==='assistant'&&field==='avatar'){editIdentity(s,{field:'avatar',value:src});return s;}
-  const allowed={brand:['logoUrl','lightLogoUrl','faviconUrl'],section:['image'],service:['img'],project:['img','beforeUrl','afterUrl'],team:['portrait']};
+  const allowed={brand:['logoUrl','lightLogoUrl','footerLogoUrl','faviconUrl'],section:['image'],service:['img'],project:['img','beforeUrl','afterUrl'],team:['portrait']};
   if(!allowed[target?.kind]?.includes(field))throw Error('Ukjent mediefelt.');
   let item;
   if(target.kind==='brand')item=s.brand;

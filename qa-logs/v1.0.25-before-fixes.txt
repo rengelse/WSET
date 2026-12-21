@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: Windows-invalid names are rejected by the ZIP reader and writer on every platform
+not ok 1 - Windows-invalid names are rejected by the ZIP reader and writer on every platform
+  ---
+  duration_ms: 3.806665
+  type: 'test'
+  location: '/tmp/wset25/tests/final-acceptance-v1.test.mjs:12:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception: public/a?.txt'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/wset25/tests/final-acceptance-v1.test.mjs:14:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Local project path resolver enforces Windows-portable names, even on Linux
+not ok 2 - Local project path resolver enforces Windows-portable names, even on Linux
+  ---
+  duration_ms: 10.919645
+  type: 'test'
+  location: '/tmp/wset25/tests/final-acceptance-v1.test.mjs:18:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'WSET_UNSAFE_PATH'
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (file:///tmp/wset25/tests/final-acceptance-v1.test.mjs:20:82)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Project duplication excludes case variants of private files and history without altering original
+not ok 3 - Project duplication excludes case variants of private files and history without altering original
+  ---
+  duration_ms: 417.626004
+  type: 'test'
+  location: '/tmp/wset25/tests/final-acceptance-v1.test.mjs:24:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'ENOENT'
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (file:///tmp/wset25/tests/final-acceptance-v1.test.mjs:28:146)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 0
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 562.228111

@@ -1,0 +1,57 @@
+WSET v1.0.365 / MAL-12 v1.0.108 – Section Presentation
+17.12.2026
+
+Utgangspunkt: WSET v1.0.364, MAL-12 v1.0.107.
+Denne oppdateringen endrer ikke Property Service, Translation Engine, eksisterende
+tjenestekort, sideinnhold eller standardutseende. Ingen automatisk innsetting
+av skillebarer eller bakgrunnsoverstyringer i eksisterende eller nye prosjekter.
+
+INSTALLASJON
+1. Oppdater WSET til 1.0.365 med komplett kildepakke og vanlig npm run dist-prosess.
+2. Importer MAL-12 1.0.108 i malbiblioteket. Lagre prosjektet, klargjør og godkjenn
+   oppdateringen av nettsidemal via eksisterende funksjon.
+3. Åpne Rediger nettsted, velg Hjem (selve siden) i Sider og seksjoner.
+   Legg til seksjon > velg Seksjonsskille > Legg til. Dra seksjonen til ønsket sted.
+   I Innhold/Utseende velges høyde (24/40/56/80/104 px), farge og Vis dekorasjon.
+   Velg olivengrønn, mørkegrønn, gull, krem, sand eller lys olivengrønn.
+   Seksjonen har ingen nettsidetekster og trenger ikke oversettelse.
+   Flere skillebarer, duplisering, flytting, synlighet og sletting bruker normal
+   WSET-seksjonsfunksjonalitet.
+4. For et eksisterende kort på Hjem, velg kortet i sidetreet > Utseende >
+   Seksjonsbakgrunn. Velg hvit, krem, sand eller lys olivengrønn. Malens standard
+   fjerner overstyringen. Hovedbilde og eiendomsgraf som tilhører hovedbildet
+   beholder egen layout. Tjenestebaren har eksisterende hvite tekster og kan
+   velges i oliven/mørkegrønt for lesbarhet. Den kan skjules som tidligere.
+5. Lagre, kontroller forhåndsvisning på alle skjermstørrelser, og publiser som før.
+
+ARKITEKTUR
+Eksplisitt, versjonert malfunksjon sectionPresentation:1. Kun maler med deklarert
+støtte får kontrollene. Native section:add, section:update og eksisterende
+sidegraf brukes. Innstillingene lagres per seksjon; farger/høyder er validerte
+verdier, ikke fri CSS/HTML. MAL renderer samme valg i preview og eksport.
+Malbytte til en mal uten støtte blokkeres dersom slike innstillinger er i bruk,
+slik at de ikke forsvinner ubemerket. Ingen endring av oversettelsesmotor.
+UI-etiketter i eksisterende NO/EN/ES-register. Utseende-innstillingene gjelder
+forsidens vanlige kort; hovedbildets spesiallayout er uttrykkelig unntatt.
+
+TESTRESULTATER
+MAL: baseline 296 tester / 210 bestått / 13 feil / 73 hoppet over.
+Ny utgave: 299 tester / 213 bestått / 13 feil / 73 hoppet over.
+Alle tre nye tester bestått. Samme 13 testfeil som baseline, bl.a. PHP som
+mangler og eldre statisk PHP-kontraktsjekk. Ingen nye feil.
+WSET: målrettede regresjonstester baseline 36 / 33 bestått / 1 feil / 2 hoppet over.
+Ny utgave: 40 / 37 bestått / 1 feil / 2 hoppet over.
+Samme feil som baseline: historisk template-switching-rc52 importerer
+legacyRenderer som ikke eksisterer. Ikke reparert med en ny fallback.
+Alle fire nye WSET-integrasjonstester bestått (native editor commands,
+validering, capability, lokalisering, annotert rendering og eksportbinding).
+198 ordinære renderinger på NO/EN/ES med og uten editorannotering sammenlignet
+byte for byte mot 1.0.107: 0 forskjeller når de nye innstillingene ikke brukes.
+MAL-prosjektvalidering og kildekontrakt: bestått, 34 sider/99 ruter/3 språk.
+WSET kildeinventar for pakkebygg: bestått.
+Faktisk MAL-12 ZIP: WSET validateTemplateArchive bestått.
+Malbibliotek/nytt prosjekt/arbeidsområde: 17 bestått, 0 feil, 1 hoppet over
+(QuickJS-miljø mangler). Testfixtures oppdatert til gjeldende malversjon.
+Visuell nettleserkontroll forsøkt, men Chromium-binæren mangler. Windows NSIS,
+ekte QuickJS/Electron-runtime og produksjonspublisering ikke verifisert her.
+Eksisterende malforhåndsbilder er uendret, da standardforsiden ikke er endret.

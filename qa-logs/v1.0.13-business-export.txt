@@ -1,0 +1,16 @@
+{"mode":"generic-business","records":88,"capabilities":["conversation","website.pages","website.services","website.contact","navigation"]}
+{
+  "configs": 143,
+  "publicFiles": 201,
+  "privateFiles": 100,
+  "services": 1,
+  "staff": 0,
+  "pages": 7,
+  "module": [
+    {
+      "id": "smart-assistant",
+      "version": "2.0.0"
+    }
+  ]
+}
+PASS: actual CBPM staging, two ZIPs, identity configuration, avatar, hashes and private/public separation. Offline renderer, injected runner and local dependency fixture; not Astro/browser/live.
